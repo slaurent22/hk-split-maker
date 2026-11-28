@@ -1,158 +1,20 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
-import type {
-  ContainerProps,
-  GroupBase,
-  OptionProps,
-  SingleValue,
-  SingleValueProps,
-} from "react-select";
-import { components, createFilter } from "react-select";
+import type { SingleValue } from "react-select";
+import { createFilter } from "react-select";
 import type { CategoryDefinition } from "../../asset/hollowknight/categories/category-directory.json.d";
-import Schy from "../../asset/image/schy.png";
 import BaseSelect from "../BaseSelect";
+import CategorySelectOption from "./CategorySelectOption";
+import CategorySelectSelectContainer from "./CategorySelectSelectContainer";
+import CategorySelectSingleValue from "./CategorySelectSingleValue";
+import type { CategoryOption } from "./category-select-util";
+import { defToOption, filterConfig, optionToDef } from "./category-select-util";
 
 interface Props {
   data?: Record<string, Array<CategoryDefinition>>;
   defaultValue: CategoryDefinition | null;
   id: string;
   onChange: (newValue: CategoryDefinition | null) => void;
-}
-
-interface CategoryOption {
-  data?: {
-    routeNotesURL?: string;
-    searchTerms?: Array<string>;
-  };
-  label: string;
-  value: string;
-}
-
-interface FilterOptionOption<Option> {
-  readonly data: Option;
-  readonly label: string;
-  readonly value: string;
-}
-
-const filterConfig = {
-  stringify: (option: FilterOptionOption<CategoryOption>): string => {
-    const searchTerms = option.data.data?.searchTerms?.join(" ");
-    const defaultStringified = `${option.label} ${option.value}`;
-    if (searchTerms) {
-      return `${defaultStringified} ${searchTerms}`;
-    }
-    return defaultStringified;
-  },
-};
-
-function defToOption({
-  fileName,
-  displayName,
-  data,
-}: CategoryDefinition): CategoryOption {
-  return {
-    data,
-    label: displayName,
-    value: fileName,
-  };
-}
-
-function optionToDef({
-  value,
-  label,
-  data,
-}: CategoryOption): CategoryDefinition {
-  return {
-    data,
-    displayName: label,
-    fileName: value,
-  };
-}
-interface RouteNotesLinkProps {
-  isSelected: boolean;
-  url: string;
-}
-function RouteNotesLink({ url, isSelected }: RouteNotesLinkProps): ReactNode {
-  const color = isSelected ? "hsl(0, 0%, 20%)" : "hsl(0, 0%, 80%)";
-  return (
-    <a
-      href={url}
-      rel="noopener noreferrer"
-      style={{
-        color,
-        float: "right",
-      }}
-      target="_blank"
-    >
-      Route Notes
-    </a>
-  );
-}
-
-function SchyPicture(): ReactNode {
-  return <img alt="Schy logo" height="7%" src={Schy} width="7%" />;
-}
-
-function CategorySelectOption<
-  IsMulti extends boolean = false,
-  Group extends GroupBase<CategoryOption> = GroupBase<CategoryOption>,
->({
-  children,
-  ...rest
-}: OptionProps<CategoryOption, IsMulti, Group>): ReactNode {
-  const { data, isSelected } = rest;
-  return (
-    <components.Option {...rest}>
-      {children}
-      {rest.data.value === "pop" && <SchyPicture />}
-      {data.data?.routeNotesURL ? (
-        <RouteNotesLink isSelected={isSelected} url={data.data.routeNotesURL} />
-      ) : null}
-    </components.Option>
-  );
-}
-
-function CategorySelectSingleValue<
-  IsMulti extends boolean = false,
-  Group extends GroupBase<CategoryOption> = GroupBase<CategoryOption>,
->({
-  children,
-  ...rest
-}: SingleValueProps<CategoryOption, IsMulti, Group>): ReactNode {
-  return (
-    <components.SingleValue {...rest}>
-      {children}
-      {rest.data.value === "pop" && <SchyPicture />}
-      {rest.data.data?.routeNotesURL ? (
-        <em style={{ float: "right" }}>Route notes available</em>
-      ) : null}
-    </components.SingleValue>
-  );
-}
-
-function CategorySelectSelectContainer<
-  IsMulti extends boolean = false,
-  Group extends GroupBase<CategoryOption> = GroupBase<CategoryOption>,
->({
-  children,
-  ...rest
-}: ContainerProps<CategoryOption, IsMulti, Group>): ReactNode {
-  const selectedOption = rest.getValue()[0];
-  return (
-    <components.SelectContainer {...rest}>
-      {children}
-      {selectedOption?.data?.routeNotesURL ? (
-        <a
-          href={selectedOption.data.routeNotesURL}
-          rel="noopener noreferrer"
-          style={{ display: "block", marginBottom: "0.5rem" }}
-          target="_blank"
-        >
-          Route Notes for {selectedOption.label}
-        </a>
-      ) : null}
-    </components.SelectContainer>
-  );
 }
 
 export default function CategorySelect({
