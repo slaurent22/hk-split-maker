@@ -957,16 +957,17 @@ function importHKSplitsXml(str: string): Config {
       hasNameOverrides = true;
     }
   }
+  // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
   let config: Config = {
     categoryName,
-    endingSplit: endName.length > 0 ? { name: endName } : undefined,
-    endTriggeringAutosplit,
-    gameName,
-    names: hasNameOverrides ? potentialNameOverrides : undefined,
-    pauseOnMainMenu,
-    splitIds,
     startTriggeringAutosplit,
+    splitIds,
+    names: hasNameOverrides ? potentialNameOverrides : undefined,
+    endTriggeringAutosplit,
+    endingSplit: endName.length > 0 ? { name: endName } : undefined,
+    gameName,
     variables: hasVariables ? potentialVariables : undefined,
+    pauseOnMainMenu,
   };
   if (offset && offset !== DEFAULT_OFFSET) {
     config = { offset, ...config };
@@ -1093,14 +1094,15 @@ function importSSSplitsXml(str: string): Config {
       hasNameOverrides = true;
     }
   }
+  // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
   let config: Config = {
     categoryName,
+    splitIds,
+    names: hasNameOverrides ? potentialNameOverrides : undefined,
     endingSplit: endName.length > 0 ? { name: endName } : undefined,
     gameName,
-    names: hasNameOverrides ? potentialNameOverrides : undefined,
-    pauseOnFileSelect,
-    splitIds,
     variables: hasVariables ? potentialVariables : undefined,
+    pauseOnFileSelect,
   };
   if (offset && offset !== DEFAULT_OFFSET) {
     config = { offset, ...config };
