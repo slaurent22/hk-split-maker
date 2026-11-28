@@ -1,13 +1,14 @@
 import classNames from "classnames";
-import type { ReactNode } from "react";
+import type { ReactNode, Ref } from "react";
 import "./HKSMButton.css";
 
 interface Props {
-  children: React.ReactNode;
+  children: ReactNode;
   className?: string;
   disabled?: boolean;
   id: string;
   onClick: () => void;
+  ref?: Ref<HTMLButtonElement>;
 }
 
 function HKSMButton({
@@ -16,6 +17,7 @@ function HKSMButton({
   disabled,
   className,
   children,
+  ref,
 }: Props): ReactNode {
   return (
     <button
@@ -23,6 +25,7 @@ function HKSMButton({
       disabled={disabled ?? false}
       id={id}
       onClick={onClick}
+      ref={ref}
       type="button"
     >
       {children}
