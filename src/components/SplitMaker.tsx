@@ -21,6 +21,8 @@ import type { Game } from "../store/game-slice";
 import ArrowButton from "./ArrowButton";
 import EditorLoading from "./EditorLoading";
 import { LABELS } from "./labels";
+import type { ModalState } from "./Modal";
+import Modal from "./Modal";
 import ShareButton from "./ShareButton";
 
 const CategorySelect = lazy(() => import("./CategorySelect"));
@@ -48,6 +50,19 @@ export default function SplitMaker(): ReactElement {
   const [splitConfig, setSplitConfig] = useState<Config | null>(null);
   const [downloadButtonsDisabled, setDownloadButtonsDisabled] = useState(false);
   const [includeIcons, setIncludeIcons] = useState(true);
+  const [modal, setModal] = useState<ModalState | null>(null);
+
+  const closeModal = useCallback((): void => {
+    setModal(null);
+  }, []);
+
+  const showError = useCallback((title: string, message: string): void => {
+    setModal({ kind: "alert", message, title, variant: "error" });
+  }, []);
+
+  const showInfo = useCallback((title: string, message: string): void => {
+    setModal({ kind: "alert", message, title, variant: "info" });
+  }, []);
 
   useEffect(() => {
     if (globalThis.location.hash) {
@@ -70,17 +85,29 @@ export default function SplitMaker(): ReactElement {
   };
 
   const onShare = (): void => {
-    const confirmed = confirm(
-      "This will create a disgusting URL. Only use for custom configurations. Proceed?",
-    );
-    if (confirmed) {
-      const condensed = JSON.stringify(JSON.parse(configInput));
-      setSearchParams({
-        config: btoa(condensed),
-        game,
-      });
-      alert("Copy the URL from your browser's URL bar!");
-    }
+    setModal({
+      confirmLabel: "Proceed",
+      kind: "confirm",
+      message:
+        "This will create a disgusting URL. Only use for custom configurations. Proceed?",
+      onConfirm: (): void => {
+        try {
+          const condensed = JSON.stringify(JSON.parse(configInput));
+          setSearchParams({
+            config: btoa(condensed),
+            game,
+          });
+          showInfo(
+            "Share URL Ready",
+            "Copy the URL from your browser's URL bar!",
+          );
+        } catch (e) {
+          console.log(e);
+          showError("Invalid JSON", "Failed to parse config as JSON");
+        }
+      },
+      title: "Share Custom Configuration",
+    });
   };
 
   const getCategoryDefinition = useCallback(
@@ -164,7 +191,8 @@ export default function SplitMaker(): ReactElement {
             setConfigInput(JSON.stringify(jsonConfig, null, 4));
           } catch (e) {
             console.error(e);
-            alert(
+            showError(
+              "Import Failed",
               "Failed to import splits. The error has been logged to console.error",
             );
           }
@@ -172,20 +200,24 @@ export default function SplitMaker(): ReactElement {
       };
       reader.readAsText(file);
     },
-    [],
+    [showError],
   );
 
   const validateAutosplits = (configObject: Config): boolean => {
     if (game === "hollowknight") {
       if (!configObject.splitIds?.length) {
-        alert("For Hollow Knight, you need at least one autosplit.");
+        showError(
+          "Invalid Configuration",
+          "For Hollow Knight, you need at least one autosplit.",
+        );
         return false;
       }
     } else if (
       game === "silksong" &&
       (!configObject.splitIds || configObject.splitIds.length < 2)
     ) {
-      alert(
+      showError(
+        "Invalid Configuration",
         "For Silksong, you need at least two autosplits. The first one is the start trigger, and subsequent ones are the segments.",
       );
       return false;
@@ -200,7 +232,7 @@ export default function SplitMaker(): ReactElement {
       configObject = parseConfigInput();
     } catch (e) {
       console.log(e);
-      alert("Failed to parse config as JSON");
+      showError("Invalid JSON", "Failed to parse config as JSON");
       return;
     }
     // Don't let the user generate an invalid splits file
@@ -223,7 +255,8 @@ export default function SplitMaker(): ReactElement {
       output = await createSplitsXml(configObject, game, includeIcons);
     } catch (e) {
       console.error(e);
-      alert(
+      showError(
+        "Generation Failed",
         "Failed to create splits. The error has been logged to console.error",
       );
       return;
@@ -265,10 +298,12 @@ export default function SplitMaker(): ReactElement {
       ));
     } catch (e) {
       console.error(e);
-      alert(
+      showError(
+        "Export Failed",
         "Failed to create ILs pack. The error has been logged to console.error",
       );
       setDownloadButtonsDisabled(false);
+      return;
     }
 
     const zip = new JSZip();
@@ -285,7 +320,8 @@ export default function SplitMaker(): ReactElement {
       })
       .catch((e) => {
         console.error(e);
-        alert(
+        showError(
+          "Export Failed",
           "Failed to create ILs pack. The error has been logged to console.error",
         );
       })
@@ -300,7 +336,7 @@ export default function SplitMaker(): ReactElement {
       configObject = parseConfigInput();
     } catch (e) {
       console.log(e);
-      alert("Failed to parse config as JSON");
+      showError("Invalid JSON", "Failed to parse config as JSON");
       return;
     }
 
@@ -317,9 +353,11 @@ export default function SplitMaker(): ReactElement {
       newConfig.splitIds[0] = "StartNewGame";
       delete newConfig.offset;
     } else {
-      alert(
+      showError(
+        "Cannot Toggle Autosave Start",
         "Cannot toggle autosave start unless the first split is either StartNewGame or Act1Start",
       );
+      return;
     }
 
     setConfigInput(JSON.stringify(newConfig, null, 4));
@@ -339,6 +377,7 @@ export default function SplitMaker(): ReactElement {
 
   return (
     <div id="input-output">
+      <Modal modal={modal} onClose={closeModal} />
       <div className="side" id="editor-section">
         <h2>Input Configuration</h2>
         <div className="output-container">
