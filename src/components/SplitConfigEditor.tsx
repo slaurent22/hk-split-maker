@@ -22,10 +22,13 @@ import type { SplitOption } from "./SplitSelect";
 import SplitSelect from "./SplitSelect";
 import Tooltip from "./Tooltip";
 import "react-tabs/style/react-tabs.css";
+import EditorLoading from "./EditorLoading";
+import { LABELS } from "./labels";
 
 const SplitConfigJsonEditor = lazy(() => import("./SplitConfigJsonEditor"));
 
 interface Props {
+  isLoading?: boolean;
   onChange: (value: string | undefined) => void;
   value: string;
 }
@@ -396,7 +399,10 @@ export default function SplitConfigEditor(props: Props): ReactElement {
       <TabPanel>
         <SplitSelect onChange={onChangeSplitSelect} />
         <div className="hk-split-maker-monaco-editor">
-          <Suspense fallback={<div>Loading editor...</div>}>
+          {props.isLoading ? (
+            <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
+          ) : null}
+          <Suspense fallback={<EditorLoading label={LABELS.LOADING_EDITOR} />}>
             <SplitConfigJsonEditor
               onChange={onChange}
               onMount={handleEditorDidMount}
