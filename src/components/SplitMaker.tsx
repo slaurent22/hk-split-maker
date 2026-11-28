@@ -66,15 +66,6 @@ export default function SplitMaker(): ReactNode {
     setModal({ kind: "alert", message, title, variant: "info" });
   }, []);
 
-  useEffect(() => {
-    if (globalThis.location.hash) {
-      setSearchParams({
-        builtin: globalThis.location.hash.slice(1),
-        game,
-      });
-    }
-  }, [setSearchParams, game]);
-
   const onUpdateCategoryName = useCallback(
     (newCategoryName: string) => {
       setSearchParams({ builtin: newCategoryName, game });

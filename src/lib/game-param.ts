@@ -12,14 +12,24 @@ export function parseGameParam(value: string | null): Game | null {
   return VALID_GAMES.find((game) => game === value) ?? null;
 }
 
-/**
- * Returns a copy of the search params with `game` set to the default game,
- * keeping every other param.
- */
-export function withDefaultGameParam(
+export function startupNavigator(
   searchParams: URLSearchParams,
-): URLSearchParams {
+  hash: string,
+): { newParams: URLSearchParams; shouldNavigate: boolean } {
   const newParams = new URLSearchParams(searchParams);
-  newParams.set("game", DEFAULT_GAME);
-  return newParams;
+  let shouldNavigate = false;
+  const gameParam = parseGameParam(searchParams.get("game"));
+  if (!gameParam) {
+    newParams.set("game", DEFAULT_GAME);
+    shouldNavigate = true;
+  }
+  if (!searchParams.has("builtin") && hash) {
+    // legacy #category links should redirect to the ?builtin=category
+    newParams.set("builtin", hash.slice(1));
+    shouldNavigate = true;
+  }
+  return {
+    newParams,
+    shouldNavigate,
+  };
 }

@@ -2,7 +2,7 @@ import { describe, expect, test } from "vitest";
 import {
   DEFAULT_GAME,
   parseGameParam,
-  withDefaultGameParam,
+  startupNavigator,
 } from "../src/lib/game-param";
 
 describe("parseGameParam", () => {
@@ -22,17 +22,51 @@ describe("parseGameParam", () => {
   });
 });
 
-describe("withDefaultGameParam", () => {
-  test("should add the default game", () => {
-    const params = withDefaultGameParam(new URLSearchParams());
-    expect(params.toString()).toBe(`game=${DEFAULT_GAME}`);
+describe("startupNavigator", () => {
+  test("should redirect to the default game", () => {
+    const params = new URLSearchParams();
+    const hash = "";
+    const { newParams, shouldNavigate } = startupNavigator(params, hash);
+    expect(newParams.get("game")).toBe(DEFAULT_GAME);
+    expect(newParams.has("builtin")).toBe(false);
+    expect(shouldNavigate).toBe(true);
   });
 
   test("should replace an unknown game and keep other params", () => {
-    const original = new URLSearchParams("builtin=any&game=nope");
-    const params = withDefaultGameParam(original);
-    expect(params.get("builtin")).toBe("any");
-    expect(params.get("game")).toBe(DEFAULT_GAME);
-    expect(original.get("game")).toBe("nope");
+    const params = new URLSearchParams("builtin=any&game=nope");
+    const hash = "";
+    const { newParams, shouldNavigate } = startupNavigator(params, hash);
+    expect(newParams.get("game")).toBe(DEFAULT_GAME);
+    expect(newParams.get("builtin")).toBe("any");
+    expect(shouldNavigate).toBe(true);
+  });
+
+  test("should redirect a holowknight legacy #category link to a builtin", () => {
+    const params = new URLSearchParams();
+    const hash = "#any";
+    const { newParams, shouldNavigate } = startupNavigator(params, hash);
+    expect(newParams.get("game")).toBe(DEFAULT_GAME);
+    expect(newParams.get("builtin")).toBe("any");
+    expect(shouldNavigate).toBe(true);
+  });
+
+  test("should redirect a silksong legacy #category link to a builtin", () => {
+    const params = new URLSearchParams("game=silksong");
+    const hash = "#any";
+    const { newParams, shouldNavigate } = startupNavigator(params, hash);
+    expect(newParams.get("game")).toBe("silksong");
+    expect(newParams.get("builtin")).toBe("any");
+    expect(shouldNavigate).toBe(true);
+  });
+
+  test.each([
+    ["builtin=any&game=silksong", ""],
+    ["game=silksong", ""],
+    ["game=hollowknight", ""],
+    ["game=silksong&builtin=any", ""],
+  ])("should not navigate hksplitmaker.com/?%s#%s", (paramstring, hash) => {
+    const params = new URLSearchParams(paramstring);
+    const { shouldNavigate } = startupNavigator(params, hash);
+    expect(shouldNavigate).toBe(false);
   });
 });
