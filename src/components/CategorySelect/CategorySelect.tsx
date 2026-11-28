@@ -8,9 +8,9 @@ import type {
   SingleValueProps,
 } from "react-select";
 import { components, createFilter } from "react-select";
-import type { CategoryDefinition } from "../asset/hollowknight/categories/category-directory.json.d";
-import Schy from "../asset/image/schy.png";
-import BaseSelect from "./BaseSelect";
+import type { CategoryDefinition } from "../../asset/hollowknight/categories/category-directory.json.d";
+import Schy from "../../asset/image/schy.png";
+import BaseSelect from "../BaseSelect";
 
 interface Props {
   data?: Record<string, Array<CategoryDefinition>>;
