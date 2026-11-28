@@ -26,7 +26,9 @@ import Modal from "./Modal";
 import ShareButton from "./ShareButton";
 
 const CategorySelect = lazy(() => import("./CategorySelect"));
-const SplitConfigEditor = lazy(() => import("./SplitConfigEditor"));
+const SplitConfigEditor = lazy(
+  () => import("./SplitConfigEditor/SplitConfigEditor"),
+);
 const SplitOutputEditor = lazy(() => import("./SplitOutputEditor"));
 
 export default function SplitMaker(): ReactNode {
