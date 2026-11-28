@@ -1,7 +1,13 @@
+:root {
+  --color-accent: #00b0f4;
+  --color-bg: #2f3136;
+  --color-text: #dcddde;
+}
+
 body {
   margin: 0;
-  color: rgb(220 221 222);
-  background-color: #2f3136;
+  color: var(--color-text);
+  background-color: var(--color-bg);
 }
 
 #app {
@@ -17,7 +23,7 @@ h3 {
 }
 
 a {
-  color: #00b0f4;
+  color: var(--color-accent);
 }
 
 #logo {
@@ -99,7 +105,7 @@ input[type="file"] {
 .hk-split-maker-monaco-editor .monaco-editor,
 .hk-split-maker-monaco-editor .monaco-editor .margin,
 .hk-split-maker-monaco-editor .monaco-editor-background {
-  background-color: #2f3136;
+  background-color: var(--color-bg);
 }
 
 .alert-banner {
