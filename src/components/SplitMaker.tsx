@@ -95,7 +95,7 @@ export default function SplitMaker(): ReactNode {
             "Copy the URL from your browser's URL bar!",
           );
         } catch (e) {
-          console.log(e);
+          console.error(e);
           showError("Invalid JSON", "Failed to parse config as JSON");
         }
       },
@@ -224,7 +224,7 @@ export default function SplitMaker(): ReactNode {
     try {
       configObject = parseConfigInput();
     } catch (e) {
-      console.log(e);
+      console.error(e);
       showError("Invalid JSON", "Failed to parse config as JSON");
       return;
     }
@@ -328,7 +328,7 @@ export default function SplitMaker(): ReactNode {
     try {
       configObject = parseConfigInput();
     } catch (e) {
-      console.log(e);
+      console.error(e);
       showError("Invalid JSON", "Failed to parse config as JSON");
       return;
     }
