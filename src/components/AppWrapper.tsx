@@ -7,11 +7,11 @@ import { parseGameParam, withDefaultGameParam } from "../lib/game-param";
 import type { AppDispatch } from "../store";
 import { setGame } from "../store/game-slice";
 
-interface AppWrapperProps {
+interface Props {
   children: ReactNode;
 }
 
-export default function AppWrapper({ children }: AppWrapperProps): ReactNode {
+export default function AppWrapper({ children }: Props): ReactNode {
   const dispatch = useDispatch<AppDispatch>();
   const [searchParams] = useSearchParams();
   const { hash } = useLocation();

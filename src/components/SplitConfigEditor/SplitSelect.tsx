@@ -8,9 +8,9 @@ import type {
   SingleValue,
 } from "react-select";
 import { components } from "react-select";
-import { useSplitsFunctions } from "../hooks";
-import BaseSelect from "./BaseSelect";
-import Tooltip from "./Tooltip";
+import { useSplitsFunctions } from "../../hooks";
+import BaseSelect from "../BaseSelect";
+import Tooltip from "../Tooltip";
 
 export interface SplitOption {
   label: string;
