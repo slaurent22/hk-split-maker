@@ -286,6 +286,21 @@
                 "noNegationElse": "error",
                 "noNestedTernary": "error",
                 "noParameterAssign": "error",
+                "noRestrictedTypes": {
+                    "level": "error",
+                    "options": {
+                        "types": {
+                            "JSX.Element": {
+                                "message": "Prefer ReactNode to JSX.Element",
+                                "use": "ReactNode"
+                            },
+                            "ReactElement": {
+                                "message": "Prefer ReactNode to ReactElement",
+                                "use": "ReactNode"
+                            }
+                        }
+                    }
+                },
                 "noSubstr": "error",
                 "noTopLevelLiterals": "error",
                 "noUnusedTemplateLiteral": "error",

@@ -1,4 +1,4 @@
-import type { ReactElement, ReactNode } from "react";
+import type { ReactNode } from "react";
 import { useCallback } from "react";
 import type {
   ContainerProps,
@@ -72,10 +72,7 @@ interface RouteNotesLinkProps {
   isSelected: boolean;
   url: string;
 }
-function RouteNotesLink({
-  url,
-  isSelected,
-}: RouteNotesLinkProps): ReactElement {
+function RouteNotesLink({ url, isSelected }: RouteNotesLinkProps): ReactNode {
   const color = isSelected ? "hsl(0, 0%, 20%)" : "hsl(0, 0%, 80%)";
   return (
     <a
@@ -92,7 +89,7 @@ function RouteNotesLink({
   );
 }
 
-function SchyPicture(): ReactElement {
+function SchyPicture(): ReactNode {
   return <img alt="Schy logo" height="7%" src={Schy} width="7%" />;
 }
 
@@ -102,7 +99,7 @@ function CategorySelectOption<
 >({
   children,
   ...rest
-}: OptionProps<CategoryOption, IsMulti, Group>): ReactElement {
+}: OptionProps<CategoryOption, IsMulti, Group>): ReactNode {
   const { data, isSelected } = rest;
   return (
     <components.Option {...rest}>
@@ -121,7 +118,7 @@ function CategorySelectSingleValue<
 >({
   children,
   ...rest
-}: SingleValueProps<CategoryOption, IsMulti, Group>): ReactElement {
+}: SingleValueProps<CategoryOption, IsMulti, Group>): ReactNode {
   return (
     <components.SingleValue {...rest}>
       {children}
@@ -139,7 +136,7 @@ function CategorySelectSelectContainer<
 >({
   children,
   ...rest
-}: ContainerProps<CategoryOption, IsMulti, Group>): ReactElement {
+}: ContainerProps<CategoryOption, IsMulti, Group>): ReactNode {
   const selectedOption = rest.getValue()[0];
   return (
     <components.SelectContainer {...rest}>

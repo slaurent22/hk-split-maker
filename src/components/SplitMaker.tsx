@@ -1,7 +1,7 @@
 import { saveAs } from "file-saver";
 import JSON5 from "json5";
 import JSZip from "jszip";
-import type { ChangeEvent, ReactElement } from "react";
+import type { ChangeEvent, ReactNode } from "react";
 import { lazy, Suspense, useCallback, useEffect, useState } from "react";
 import { IoMdInformationCircleOutline } from "react-icons/io";
 import { useSearchParams } from "react-router-dom";
@@ -29,7 +29,7 @@ const CategorySelect = lazy(() => import("./CategorySelect"));
 const SplitConfigEditor = lazy(() => import("./SplitConfigEditor"));
 const SplitOutputEditor = lazy(() => import("./SplitOutputEditor"));
 
-export default function SplitMaker(): ReactElement {
+export default function SplitMaker(): ReactNode {
   const game = useCurrentGame();
   const defaultCategory =
     game === "hollowknight" ? HKCategoryAnyPercent : SSCategoryAnyPercent;

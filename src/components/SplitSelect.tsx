@@ -1,4 +1,4 @@
-import type { ReactElement, ReactNode } from "react";
+import type { ReactNode } from "react";
 import { useCallback, useMemo } from "react";
 import type {
   CSSObjectWithLabel,
@@ -27,10 +27,7 @@ interface Props {
 function SplitSelectOption<
   IsMulti extends boolean = false,
   Group extends GroupBase<SplitOption> = GroupBase<SplitOption>,
->({
-  children,
-  ...rest
-}: OptionProps<SplitOption, IsMulti, Group>): ReactElement {
+>({ children, ...rest }: OptionProps<SplitOption, IsMulti, Group>): ReactNode {
   return (
     <Tooltip content={rest.data.tooltip}>
       <components.Option {...rest}>

@@ -1,6 +1,6 @@
 import JSON5 from "json5";
 import type { editor } from "monaco-editor";
-import type { ReactElement, ReactNode } from "react";
+import type { ReactNode } from "react";
 import { lazy, Suspense, useCallback, useRef } from "react";
 import {
   TiArrowMaximise,
@@ -338,7 +338,7 @@ function hasSplits(parsedConfig: Partial<Config>): parsedConfig is Config {
   return parsedConfig.splitIds ? parsedConfig.splitIds.length > 0 : false;
 }
 
-export default function SplitConfigEditor(props: Props): ReactElement {
+export default function SplitConfigEditor(props: Props): ReactNode {
   const editorRef = useRef<editor.IStandaloneCodeEditor | null>(null);
   const handleEditorDidMount = (
     editorInstance: editor.IStandaloneCodeEditor,

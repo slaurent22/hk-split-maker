@@ -1,6 +1,6 @@
-import type { ReactElement } from "react";
+import type { ReactNode } from "react";
 
-export default function Footer(): ReactElement {
+export default function Footer(): ReactNode {
   const commit = import.meta.env.VITE_GIT_VERSION;
   const url = `https://github.com/slaurent22/hk-split-maker/commit/${commit}`;
   return (

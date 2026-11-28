@@ -1,4 +1,4 @@
-import type { ReactElement } from "react";
+import type { ReactNode } from "react";
 import "./EditorLoading.css";
 
 interface Props {
@@ -7,7 +7,7 @@ interface Props {
 
 export default function EditorLoading({
   label = "Loading...",
-}: Props): ReactElement {
+}: Props): ReactNode {
   return (
     <output aria-live="polite" className="editor-loading-overlay">
       <span aria-hidden="true" className="editor-loading-spinner" />

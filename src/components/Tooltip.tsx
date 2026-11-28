@@ -3,6 +3,7 @@ import { cloneElement, useId } from "react";
 import { Tooltip as ReactTooltip } from "react-tooltip";
 
 interface TooltipProps {
+  // biome-ignore lint/style/noRestrictedTypes: needs to be a proper element to clone and attach props
   children: ReactElement;
   content: string;
 }

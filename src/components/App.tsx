@@ -1,4 +1,4 @@
-import type { ReactElement } from "react";
+import type { ReactNode } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Tab, TabList, TabPanel, Tabs } from "react-tabs";
 import { useCurrentGame } from "../hooks";
@@ -9,7 +9,7 @@ import Header from "./Header";
 import Instructions from "./Instructions";
 import SplitMaker from "./SplitMaker";
 
-export default function App(): ReactElement {
+export default function App(): ReactNode {
   const currentGame = useCurrentGame();
   let selectedIndex = 0;
   if (currentGame === "silksong") {

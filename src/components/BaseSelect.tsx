@@ -1,4 +1,4 @@
-import type { ReactElement } from "react";
+import type { ReactNode } from "react";
 import type {
   CSSObjectWithLabel,
   GroupBase,
@@ -137,7 +137,7 @@ export default function BaseSelect<
   props: Props<Option, IsMulti, Group> & {
     controlStyleOverrides?: CSSObjectWithLabel;
   },
-): ReactElement {
+): ReactNode {
   return (
     <Select
       onMenuOpen={createOnMenuOpen(props.classNamePrefix ?? "BaseSelect")}

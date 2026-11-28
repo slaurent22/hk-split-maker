@@ -1,7 +1,7 @@
-import type { ReactElement } from "react";
+import type { ReactNode } from "react";
 import { useState } from "react";
 
-export default function AlertBanner(): ReactElement {
+export default function AlertBanner(): ReactNode {
   const [alertBannerVisible, setAlertBannerVisible] = useState(true);
   function onClickCloseAlertBanner(): void {
     setAlertBannerVisible(false);
