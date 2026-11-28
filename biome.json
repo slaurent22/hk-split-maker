@@ -433,5 +433,6 @@
             "includes": ["src/asset/**/*.json", "package*.json"]
         }
     ],
+    "plugins": ["./plugins/inline-default-export.ts"],
     "vcs": { "clientKind": "git", "enabled": true, "useIgnoreFile": true }
 }

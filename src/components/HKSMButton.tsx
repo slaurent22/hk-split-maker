@@ -11,7 +11,7 @@ interface Props {
   ref?: Ref<HTMLButtonElement>;
 }
 
-function HKSMButton({
+export default function HKSMButton({
   id,
   onClick,
   disabled,
@@ -32,5 +32,3 @@ function HKSMButton({
     </button>
   );
 }
-
-export default HKSMButton;

@@ -9,7 +9,11 @@ interface Props {
   onClick: () => void;
 }
 
-function ShareButton({ id, onClick, disabled }: Props): ReactNode {
+export default function ShareButton({
+  id,
+  onClick,
+  disabled,
+}: Props): ReactNode {
   return (
     <HKSMButton disabled={disabled ?? false} id={id} onClick={onClick}>
       <span className="button-text">Share</span>
@@ -17,5 +21,3 @@ function ShareButton({ id, onClick, disabled }: Props): ReactNode {
     </HKSMButton>
   );
 }
-
-export default ShareButton;

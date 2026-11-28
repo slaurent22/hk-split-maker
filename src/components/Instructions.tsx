@@ -35,7 +35,7 @@ const SPLITS_EXAMPLE: Record<Game, { name: string; id: string }> = {
   },
 };
 
-function Instructions(): ReactNode {
+export default function Instructions(): ReactNode {
   const game = useCurrentGame();
   return (
     <div id="instructions">
@@ -107,5 +107,3 @@ function Instructions(): ReactNode {
     </div>
   );
 }
-
-export default Instructions;

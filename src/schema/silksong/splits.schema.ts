@@ -66,4 +66,5 @@ names.properties = namesProperties;
 const icons: SchemaPropertyOptions = SplitConfigSchemaSource.properties.icons;
 icons.properties = iconsProperties;
 
+// biome-ignore lint/plugin: re-exporting a mutated import, no inline form exists
 export default SplitConfigSchemaSource;

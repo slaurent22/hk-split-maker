@@ -49,7 +49,7 @@ function SplitSelectOption<
   );
 }
 
-function SplitSelect({
+export default function SplitSelect({
   onChange,
   value,
   controlStyleOverrides,
@@ -75,4 +75,3 @@ function SplitSelect({
     />
   );
 }
-export default SplitSelect;

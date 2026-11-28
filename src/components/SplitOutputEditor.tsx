@@ -10,7 +10,7 @@ interface Props {
   onChange: OnChange;
 }
 
-function SplitOutputEditor({
+export default function SplitOutputEditor({
   defaultValue,
   isLoading = false,
   onChange,
@@ -33,5 +33,3 @@ function SplitOutputEditor({
     </div>
   );
 }
-
-export default SplitOutputEditor;

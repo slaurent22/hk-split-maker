@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import logo from "../asset/image/logo.png";
 
-function Header(): ReactNode {
+export default function Header(): ReactNode {
   return (
     <div id="app">
       <header>
@@ -12,5 +12,3 @@ function Header(): ReactNode {
     </div>
   );
 }
-
-export default Header;

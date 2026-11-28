@@ -158,7 +158,7 @@ function CategorySelectSelectContainer<
   );
 }
 
-function CategorySelect({
+export default function CategorySelect({
   id,
   onChange,
   data,
@@ -196,4 +196,3 @@ function CategorySelect({
     />
   );
 }
-export default CategorySelect;

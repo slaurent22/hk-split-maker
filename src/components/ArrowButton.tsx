@@ -11,7 +11,12 @@ interface Props {
   text: string;
 }
 
-function ArrowButton({ id, onClick, text, disabled }: Props): ReactNode {
+export default function ArrowButton({
+  id,
+  onClick,
+  text,
+  disabled,
+}: Props): ReactNode {
   return (
     <HKSMButton
       className="arrow-button"
@@ -25,5 +30,3 @@ function ArrowButton({ id, onClick, text, disabled }: Props): ReactNode {
     </HKSMButton>
   );
 }
-
-export default ArrowButton;
