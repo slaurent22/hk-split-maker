@@ -13,19 +13,19 @@ import {
 import type { ItemInterface } from "react-sortablejs";
 import { ReactSortable } from "react-sortablejs";
 import { Tab, TabList, TabPanel, Tabs } from "react-tabs";
-import { useCurrentGame } from "../hooks";
-import { parseSplitsDefinitions as hollowKnightParseSplitsDefinitions } from "../lib/hollowknight-splits";
-import type { Config } from "../lib/lss";
-import { SUB_SPLIT_RE } from "../lib/lss";
-import { parseSplitsDefinitions as silksongParseSplitsDefinitions } from "../lib/silksong-splits";
-import type { SplitOption } from "./SplitSelect";
-import SplitSelect from "./SplitSelect";
-import Tooltip from "./Tooltip";
+import { useCurrentGame } from "../../hooks";
+import { parseSplitsDefinitions as hollowKnightParseSplitsDefinitions } from "../../lib/hollowknight-splits";
+import type { Config } from "../../lib/lss";
+import { SUB_SPLIT_RE } from "../../lib/lss";
+import { parseSplitsDefinitions as silksongParseSplitsDefinitions } from "../../lib/silksong-splits";
+import type { SplitOption } from "../SplitSelect";
+import SplitSelect from "../SplitSelect";
+import Tooltip from "../Tooltip";
 import "react-tabs/style/react-tabs.css";
-import EditorLoading from "./EditorLoading";
-import { LABELS } from "./labels";
+import EditorLoading from "../EditorLoading";
+import { LABELS } from "../labels";
 
-const SplitConfigJsonEditor = lazy(() => import("./SplitConfigJsonEditor"));
+const SplitConfigJsonEditor = lazy(() => import("../SplitConfigJsonEditor"));
 
 interface Props {
   isLoading?: boolean;
