@@ -67,7 +67,10 @@ const DEFAULT_OFFSET = "00:00:00";
 
 export const SUB_SPLIT_RE = /-(?<name>.+)/u;
 
-export function buildSplitsFileName(splitsConfig: Config): string {
+export function buildSplitsFileName(splitsConfig: Config | null): string {
+  if (!splitsConfig) {
+    return "splits";
+  }
   const filename = (splitsConfig?.categoryName || "splits")
     .toLowerCase() // Make file name compatible:
     .replace(/['"]/gu, "") // remove ' and "
