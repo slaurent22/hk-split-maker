@@ -2,16 +2,16 @@ import type { ChangeEvent, ReactNode } from "react";
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { IoMdInformationCircleOutline } from "react-icons/io";
 import { useSearchParams } from "react-router-dom";
-import type { CategoryDefinition } from "../asset/hollowknight/categories/category-directory.json.d";
-import { useCurrentGame, useModal } from "../hooks";
-import { getCategoryDirectory } from "../lib/categories";
-import type { Config } from "../lib/lss";
-import ArrowButton from "./ArrowButton";
-import EditorLoading from "./EditorLoading";
-import { CSS_CLASS as HKSM_BUTTON_CSS_CLASS } from "./HKSMButton";
-import { LABELS } from "./labels";
-import Modal from "./Modal";
-import ShareButton from "./ShareButton";
+import type { CategoryDefinition } from "../../asset/hollowknight/categories/category-directory.json.d";
+import { useCurrentGame, useModal } from "../../hooks";
+import { getCategoryDirectory } from "../../lib/categories";
+import type { Config } from "../../lib/lss";
+import ArrowButton from "../ArrowButton";
+import EditorLoading from "../EditorLoading";
+import { CSS_CLASS as HKSM_BUTTON_CSS_CLASS } from "../HKSMButton";
+import { LABELS } from "../labels";
+import Modal from "../Modal";
+import ShareButton from "../ShareButton";
 import {
   getCategoryDefinition,
   getInitialConfig,
@@ -25,11 +25,11 @@ import {
   onUserEditGenerator,
 } from "./split-maker-utils";
 
-const CategorySelect = lazy(() => import("./CategorySelect"));
+const CategorySelect = lazy(() => import("../CategorySelect"));
 const SplitConfigEditor = lazy(
-  () => import("./SplitConfigEditor/SplitConfigEditor"),
+  () => import("../SplitConfigEditor/SplitConfigEditor"),
 );
-const SplitOutputEditor = lazy(() => import("./SplitOutputEditor"));
+const SplitOutputEditor = lazy(() => import("../SplitOutputEditor"));
 
 export default function SplitMaker(): ReactNode {
   const game = useCurrentGame();

@@ -3,19 +3,19 @@ import JSON5 from "json5";
 import JSZip from "jszip";
 import type { ChangeEvent, Dispatch, SetStateAction } from "react";
 import type { SetURLSearchParams } from "react-router-dom";
-import HKCategoryAnyPercent from "../asset/hollowknight/categories/any.json";
-import type { CategoryDefinition } from "../asset/hollowknight/categories/category-directory.json.d";
-import SSCategoryAnyPercent from "../asset/silksong/categories/any-bells.json";
-import type { ModalAPI } from "../hooks";
-import { getCategoryConfigJSON } from "../lib/categories";
-import type { Game } from "../lib/game-param";
-import type { Config } from "../lib/lss";
+import HKCategoryAnyPercent from "../../asset/hollowknight/categories/any.json";
+import type { CategoryDefinition } from "../../asset/hollowknight/categories/category-directory.json.d";
+import SSCategoryAnyPercent from "../../asset/silksong/categories/any-bells.json";
+import type { ModalAPI } from "../../hooks";
+import { getCategoryConfigJSON } from "../../lib/categories";
+import type { Game } from "../../lib/game-param";
+import type { Config } from "../../lib/lss";
 import {
   buildSplitsFileName,
   createILPack,
   createSplitsXml,
   importSplitsXml,
-} from "../lib/lss";
+} from "../../lib/lss";
 
 export function tryParseConfig(configInput: string): Config | null {
   try {
