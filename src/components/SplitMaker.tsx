@@ -133,6 +133,7 @@ export default function SplitMaker(): ReactNode {
           <div className="row">
             <input onChange={onImport} ref={importInputRef} type="file" />
             <ArrowButton
+              disabled={splitOutputIsLoading}
               id="import-button"
               onClick={onImportButton}
               text="Import Splits"
@@ -145,7 +146,7 @@ export default function SplitMaker(): ReactNode {
               text="Generate"
             />
             <ShareButton
-              disabled={shareButtonDisabled}
+              disabled={shareButtonDisabled || splitOutputIsLoading}
               id="share-button"
               onClick={onShare}
             />
@@ -156,6 +157,7 @@ export default function SplitMaker(): ReactNode {
               defaultValue={
                 getCategoryDefinition(categories, builtin ?? "") ?? null
               }
+              disabled={splitOutputIsLoading}
               id="categories"
               onChange={onCategorySelect}
             />
@@ -163,6 +165,7 @@ export default function SplitMaker(): ReactNode {
           <div>
             <input
               checked={includeIcons}
+              disabled={splitOutputIsLoading}
               id="generate-icons-toggle"
               onChange={toggleIconsOnChange}
               type="checkbox"
@@ -172,6 +175,7 @@ export default function SplitMaker(): ReactNode {
           {game === "silksong" && (
             <div className="row" style={{ alignItems: "center" }}>
               <ArrowButton
+                disabled={splitOutputIsLoading}
                 id="toggle-act1-start"
                 onClick={onToggleAct1Start}
                 text="Toggle Autosave Start"
@@ -193,6 +197,7 @@ export default function SplitMaker(): ReactNode {
             }
           >
             <SplitConfigEditor
+              isGeneratingSplits={splitOutputIsLoading}
               isLoading={configInputIsLoading}
               onChange={onUserEdit}
               value={configInput}

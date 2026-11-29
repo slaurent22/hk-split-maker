@@ -20,6 +20,7 @@ export interface SplitOption {
 
 interface Props {
   controlStyleOverrides?: CSSObjectWithLabel;
+  disabled?: boolean;
   onChange: (newValue: SplitOption | null) => void;
   value?: PropsValue<SplitOption>;
 }
@@ -47,9 +48,10 @@ function SplitSelectOption<
 }
 
 export default function SplitSelect({
+  controlStyleOverrides,
+  disabled,
   onChange,
   value,
-  controlStyleOverrides,
 }: Props): ReactNode {
   const { getSelectOptionGroups } = useSplitsFunctions();
   const options = useMemo(
@@ -65,6 +67,7 @@ export default function SplitSelect({
       components={{ Option: SplitSelectOption }}
       controlStyleOverrides={controlStyleOverrides}
       id="id"
+      isDisabled={disabled}
       onChange={baseSelectOnChange}
       options={options}
       placeholder="Add autosplit: Select or type to search..."

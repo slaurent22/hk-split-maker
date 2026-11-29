@@ -47,6 +47,7 @@ function useSplitOption(splitId: string): SplitOptionWithSubsplit | undefined {
 }
 
 interface Props {
+  disabled: boolean;
   index: number;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
@@ -54,10 +55,11 @@ interface Props {
 }
 
 export default function SingleAutosplitSelect({
-  splitId,
+  disabled,
   index,
-  parsedConfig,
   onChange,
+  parsedConfig,
+  splitId,
 }: Props): ReactNode {
   const value = useSplitOption(splitId);
   const splitSelectOnChange = useCallback(
@@ -88,6 +90,7 @@ export default function SingleAutosplitSelect({
         {value?.subsplit ? <SubsplitIndicator /> : null}
         <SplitSelect
           controlStyleOverrides={{ margin: "8px 8px 8px 8px" }}
+          disabled={disabled}
           onChange={splitSelectOnChange}
           value={value}
         />

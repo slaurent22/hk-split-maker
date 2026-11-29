@@ -3,11 +3,13 @@ import { useCallback } from "react";
 import type { Config } from "../../lib/lss";
 
 interface Props {
+  disabled: boolean;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
 }
 
 export default function EndTriggeringAutosplit({
+  disabled,
   onChange,
   parsedConfig,
 }: Props): ReactNode {
@@ -25,6 +27,7 @@ export default function EndTriggeringAutosplit({
       <div style={{ fontSize: "1.5em", margin: "5px" }}>
         <input
           checked={parsedConfig.endTriggeringAutosplit ?? false}
+          disabled={disabled}
           id="end-triggering-autosplit"
           onChange={inputOnChange}
           type="checkbox"

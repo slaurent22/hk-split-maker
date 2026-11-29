@@ -19,7 +19,8 @@ import SingleAutosplitSelect from "./SingleAutosplitSelect";
 const SplitConfigJsonEditor = lazy(() => import("../SplitConfigJsonEditor"));
 
 interface Props {
-  isLoading?: boolean;
+  isGeneratingSplits: boolean;
+  isLoading: boolean;
   onChange: (value: string | undefined) => void;
   value: string;
 }
@@ -90,6 +91,8 @@ export default function SplitConfigEditor(props: Props): ReactNode {
     onChangeParsedConfig(newConfig);
   };
 
+  const disabled = props.isLoading || props.isGeneratingSplits;
+
   return (
     <Tabs focusTabOnClick={false}>
       <TabList>
@@ -98,10 +101,13 @@ export default function SplitConfigEditor(props: Props): ReactNode {
       </TabList>
 
       <TabPanel>
-        <SplitSelect onChange={onChangeSplitSelect} />
+        <SplitSelect disabled={disabled} onChange={onChangeSplitSelect} />
         <div className="hk-split-maker-monaco-editor">
           {props.isLoading ? (
             <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
+          ) : null}
+          {props.isGeneratingSplits ? (
+            <EditorLoading label={LABELS.GENERATING_SPLITS} />
           ) : null}
           <Suspense fallback={<EditorLoading label={LABELS.LOADING_EDITOR} />}>
             <SplitConfigJsonEditor
@@ -122,6 +128,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
           >
             {parsedConfig.splitIds.map((splitId, index) => (
               <SingleAutosplitSelect
+                disabled={disabled}
                 index={index}
                 // biome-ignore lint/suspicious/noArrayIndexKey: designing a robust unique-key system for this list is too complicated for now
                 key={index}
@@ -139,6 +146,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
         )}
         {game === "hollowknight" && (
           <EndTriggeringAutosplit
+            disabled={disabled}
             onChange={onChangeParsedConfig}
             parsedConfig={parsedConfig}
           />

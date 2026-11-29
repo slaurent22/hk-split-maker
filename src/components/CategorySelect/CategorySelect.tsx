@@ -13,15 +13,17 @@ import { defToOption, filterConfig, optionToDef } from "./category-select-util";
 interface Props {
   data?: Record<string, Array<CategoryDefinition>>;
   defaultValue: CategoryDefinition | null;
+  disabled: boolean;
   id: string;
   onChange: (newValue: CategoryDefinition | null) => void;
 }
 
 export default function CategorySelect({
-  id,
-  onChange,
   data,
   defaultValue,
+  disabled,
+  id,
+  onChange,
 }: Props): ReactNode {
   const baseSelectOnChange = useCallback(
     (newValue: SingleValue<CategoryOption>): void =>
@@ -49,6 +51,7 @@ export default function CategorySelect({
       defaultValue={defaultValue ? defToOption(defaultValue) : undefined}
       filterOption={createFilter(filterConfig)}
       id={id}
+      isDisabled={disabled}
       onChange={baseSelectOnChange}
       options={optGroups}
       placeholder="Pre-made Category: Select or type to search..."
