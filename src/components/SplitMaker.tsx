@@ -42,7 +42,6 @@ export default function SplitMaker(): ReactNode {
   const [configInput, setConfigInput] = useState(
     JSON.stringify(initialConfig, null, 4),
   );
-  const [categoryName, setCategoryName] = useState(builtin);
   const categories = getCategoryDirectory(game);
   const [shareButtonDisabled, setShareButtonDisabled] = useState(true);
 
@@ -65,13 +64,6 @@ export default function SplitMaker(): ReactNode {
   const showInfo = useCallback((title: string, message: string): void => {
     setModal({ kind: "alert", message, title, variant: "info" });
   }, []);
-
-  const onUpdateCategoryName = useCallback(
-    (newCategoryName: string) => {
-      setSearchParams({ builtin: newCategoryName, game });
-    },
-    [game, setSearchParams],
-  );
 
   const onSplitOutputChange = (value: string | undefined): void => {
     setSplitOutput(value ?? "");
@@ -123,7 +115,7 @@ export default function SplitMaker(): ReactNode {
 
   // Loads a builtin; no dependency on the handler above
   useEffect(() => {
-    if (!(categoryName && getCategoryDefinition(categoryName))) {
+    if (!(builtin && getCategoryDefinition(builtin))) {
       return;
     }
 
@@ -132,7 +124,7 @@ export default function SplitMaker(): ReactNode {
     setShareButtonDisabled(true);
 
     // biome-ignore lint/nursery/noFloatingPromises: valid inside useEffect
-    getCategoryConfigJSON(categoryName, game)
+    getCategoryConfigJSON(builtin, game)
       .then((json) => {
         if (!cancelled) {
           setConfigInput(json);
@@ -148,19 +140,16 @@ export default function SplitMaker(): ReactNode {
       cancelled = true;
       setConfigInputIsLoading(false);
     };
-  }, [categoryName, game, getCategoryDefinition]);
+  }, [builtin, game, getCategoryDefinition]);
 
-  const onCategorySelect = (newValue: CategoryDefinition | null): void => {
-    if (newValue) {
-      setCategoryName(newValue.fileName);
-    }
-  };
-
-  useEffect(() => {
-    if (categoryName) {
-      onUpdateCategoryName(categoryName);
-    }
-  }, [categoryName, onUpdateCategoryName]);
+  const onCategorySelect = useCallback(
+    (newValue: CategoryDefinition | null): void => {
+      if (newValue) {
+        setSearchParams({ builtin: newValue.fileName, game });
+      }
+    },
+    [game, setSearchParams],
+  );
 
   const parseConfigInput = (): Config => JSON5.parse<Config>(configInput);
 
