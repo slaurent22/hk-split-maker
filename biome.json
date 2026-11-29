@@ -225,7 +225,6 @@
                 "useConsistentIndexedObjectStyle": "error",
                 "useConsistentUnicodeBom": "error",
                 "useControlLabel": "error",
-                "useEarlyContinue": "error",
                 "useExhaustiveSwitchCases": "error",
                 "useExpectEqualityMatcher": "error",
                 "useExpectToStrictEqual": "error",

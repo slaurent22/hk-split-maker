@@ -473,11 +473,10 @@ function parseHKAutoSplitterSettings(
     // autosplitIds vs splitIds: autosplitIds do not contain "-" for subsplits, splitIds can
     const autosplitIds: Array<string> = [];
     for (const c of xmlDocSplits.childNodes) {
-      if (!(c.nodeName === "Split")) {
-        continue;
+      if (c.nodeName === "Split") {
+        const autosplitId = getTextContent(c) ?? "";
+        autosplitIds.push(autosplitId);
       }
-      const autosplitId = getTextContent(c) ?? "";
-      autosplitIds.push(autosplitId);
     }
     const endTriggeringAutosplit = autosplitEndRuns === "True";
     return {
@@ -493,13 +492,14 @@ function parseHKAutoSplitterSettings(
     const xmlDocSettings = xmlDocCustomSettings.getElementsByTagName("Setting");
     const autostartsplitIds: Array<string> = [];
     for (const xmlDocSetting of xmlDocSettings) {
-      if (!(xmlDocSetting.getAttribute("id") === "splits")) {
-        continue;
-      }
-      const xmlDocSplitsSettings =
-        xmlDocSetting.getElementsByTagName("Setting");
-      for (const xmlDocSplitsSetting of xmlDocSplitsSettings) {
-        autostartsplitIds.push(xmlDocSplitsSetting.getAttribute("value") || "");
+      if (xmlDocSetting.getAttribute("id") === "splits") {
+        const xmlDocSplitsSettings =
+          xmlDocSetting.getElementsByTagName("Setting");
+        for (const xmlDocSplitsSetting of xmlDocSplitsSettings) {
+          autostartsplitIds.push(
+            xmlDocSplitsSetting.getAttribute("value") || "",
+          );
+        }
       }
     }
     const autostartId = autostartsplitIds[0];
@@ -580,11 +580,10 @@ function importHKSplitsXml(str: string): Config {
   if (xmlDocVariables && xmlDocVariables.length > 0) {
     for (const xmlDocVariable of xmlDocVariables) {
       const variableName = xmlDocVariable.getAttribute("name");
-      if (!variableName) {
-        continue;
+      if (variableName) {
+        potentialVariables[variableName] = getTextContent(xmlDocVariable) ?? "";
+        hasVariables = true;
       }
-      potentialVariables[variableName] = getTextContent(xmlDocVariable) ?? "";
-      hasVariables = true;
     }
   }
   // AutoSplitterSettings -> startTriggeringAutosplit, splitIds, endTriggeringAutosplit
@@ -725,11 +724,10 @@ function importSSSplitsXml(str: string): Config {
   if (xmlDocVariables && xmlDocVariables.length > 0) {
     for (const xmlDocVariable of xmlDocVariables) {
       const variableName = xmlDocVariable.getAttribute("name");
-      if (!variableName) {
-        continue;
+      if (variableName) {
+        potentialVariables[variableName] = getTextContent(xmlDocVariable) || "";
+        hasVariables = true;
       }
-      potentialVariables[variableName] = getTextContent(xmlDocVariable) || "";
-      hasVariables = true;
     }
   }
   let autoSplitterSettings = xmlDoc.getElementsByTagName(
@@ -894,6 +892,7 @@ export async function createILPack(
     if (currentSplit[0] === "-") {
       continue;
     }
+
     if (game === "silksong") {
       configTemplate.splitIds.unshift(
         configTemplate.startTriggeringAutosplit ?? "StartNewGame",
