@@ -1,29 +1,29 @@
-import { saveAs } from "file-saver";
-import JSON5 from "json5";
-import JSZip from "jszip";
 import type { ChangeEvent, ReactNode } from "react";
 import { lazy, Suspense, useCallback, useEffect, useState } from "react";
 import { IoMdInformationCircleOutline } from "react-icons/io";
 import { useSearchParams } from "react-router-dom";
-import HKCategoryAnyPercent from "../asset/hollowknight/categories/any.json";
 import type { CategoryDefinition } from "../asset/hollowknight/categories/category-directory.json.d";
-import SSCategoryAnyPercent from "../asset/silksong/categories/any-bells.json";
 import { useCurrentGame } from "../hooks";
-import { getCategoryConfigJSON, getCategoryDirectory } from "../lib/categories";
-import type { Game } from "../lib/game-param";
+import { getCategoryDirectory } from "../lib/categories";
 import type { Config } from "../lib/lss";
-import {
-  buildSplitsFileName,
-  createILPack,
-  createSplitsXml,
-  importSplitsXml,
-} from "../lib/lss";
 import ArrowButton from "./ArrowButton";
 import EditorLoading from "./EditorLoading";
 import { LABELS } from "./labels";
 import type { ModalState } from "./Modal";
 import Modal from "./Modal";
 import ShareButton from "./ShareButton";
+import {
+  getCategoryDefinition,
+  getInitialConfig,
+  loadBuiltin,
+  onDownloadGenerator,
+  onDownloadILsGenerator,
+  onImportGenerator,
+  onShareGenerator,
+  onSubmitGenerator,
+  onToggleAct1StartGenerator,
+  onUserEditGenerator,
+} from "./split-maker-utils";
 
 const CategorySelect = lazy(() => import("./CategorySelect"));
 const SplitConfigEditor = lazy(
@@ -33,12 +33,9 @@ const SplitOutputEditor = lazy(() => import("./SplitOutputEditor"));
 
 export default function SplitMaker(): ReactNode {
   const game = useCurrentGame();
-  const defaultCategory =
-    game === "hollowknight" ? HKCategoryAnyPercent : SSCategoryAnyPercent;
   const [searchParams, setSearchParams] = useSearchParams();
   const builtin = searchParams.get("builtin") ?? undefined;
-  const config = searchParams.get("config") ?? undefined;
-  const initialConfig = config ? JSON.parse(atob(config)) : defaultCategory;
+  const initialConfig = getInitialConfig(game, searchParams);
   const [configInput, setConfigInput] = useState(
     JSON.stringify(initialConfig, null, 4),
   );
@@ -69,293 +66,74 @@ export default function SplitMaker(): ReactNode {
     setSplitOutput(value ?? "");
   };
 
-  const onShare = (): void => {
-    setModal({
-      confirmLabel: "Proceed",
-      kind: "confirm",
-      message:
-        "This will create a disgusting URL. Only use for custom configurations. Proceed?",
-      onConfirm: (): void => {
-        try {
-          const condensed = JSON.stringify(JSON.parse(configInput));
-          setSearchParams({
-            config: btoa(condensed),
-            game,
-          });
-          showInfo(
-            "Share URL Ready",
-            "Copy the URL from your browser's URL bar!",
-          );
-        } catch (e) {
-          console.error(e);
-          showError("Invalid JSON", "Failed to parse config as JSON");
-        }
-      },
-      title: "Share Custom Configuration",
-    });
-  };
-
-  const getCategoryDefinition = useCallback(
-    (targetCategoryName: string) =>
-      Object.values(categories)
-        .flat()
-        .find((category) => category.fileName === targetCategoryName),
-    [categories],
-  );
+  const onShare = onShareGenerator({
+    configInput,
+    game,
+    setModal,
+    setSearchParams,
+    showError,
+    showInfo,
+  });
 
   // Called only by the editor
-  const onUserEdit = useCallback(
-    (value: string | undefined) => {
-      setConfigInput(value ?? "");
-      setShareButtonDisabled(false);
-      setSearchParams({ game });
-    },
-    [game, setSearchParams],
-  );
+  const onUserEdit = onUserEditGenerator({
+    game,
+    setConfigInput,
+    setSearchParams,
+    setShareButtonDisabled,
+  });
 
-  // Loads a builtin; no dependency on the handler above
   useEffect(() => {
-    if (!(builtin && getCategoryDefinition(builtin))) {
-      return;
-    }
-
-    let cancelled = false;
-    setConfigInputIsLoading(true);
-    setShareButtonDisabled(true);
-
     // biome-ignore lint/nursery/noFloatingPromises: valid inside useEffect
-    getCategoryConfigJSON(builtin, game)
-      .then((json) => {
-        if (!cancelled) {
-          setConfigInput(json);
-        }
-      })
-      .finally(() => {
-        if (!cancelled) {
-          setConfigInputIsLoading(false);
-        }
-      });
+    loadBuiltin({
+      builtin,
+      game,
+      setConfigInput,
+      setConfigInputIsLoading,
+      setShareButtonDisabled,
+    });
+  }, [builtin, game]);
 
-    return (): void => {
-      cancelled = true;
-      setConfigInputIsLoading(false);
-    };
-  }, [builtin, game, getCategoryDefinition]);
-
-  const onCategorySelect = useCallback(
-    (newValue: CategoryDefinition | null): void => {
-      if (newValue) {
-        setSearchParams({ builtin: newValue.fileName, game });
-      }
-    },
-    [game, setSearchParams],
-  );
-
-  const parseConfigInput = (): Config => JSON5.parse<Config>(configInput);
+  const onCategorySelect = (newValue: CategoryDefinition | null): void => {
+    if (newValue) {
+      setSearchParams({ builtin: newValue.fileName, game });
+    }
+  };
 
   const onImportButton = (): void => {
     document.getElementById("import-input")?.click();
   };
 
-  const onImport = useCallback(
-    (ce: ChangeEvent<HTMLInputElement>, currentGame: Game): void => {
-      // file select
-      if (!ce.target.files) {
-        return;
-      }
-      const file = ce.target.files[0];
-      const reader = new FileReader();
-      reader.onload = (pe: ProgressEvent<FileReader>): void => {
-        const fileContents = pe.target?.result;
-        if (typeof fileContents === "string") {
-          try {
-            const jsonConfig = importSplitsXml(fileContents, currentGame);
-            setConfigInput(JSON.stringify(jsonConfig, null, 4));
-          } catch (e) {
-            console.error(e);
-            showError(
-              "Import Failed",
-              "Failed to import splits. The error has been logged to console.error",
-            );
-          }
-        }
-      };
-      reader.readAsText(file);
-    },
-    [showError],
-  );
+  const onImport = onImportGenerator({ game, setConfigInput, showError });
 
-  const validateAutosplits = (configObject: Config): boolean => {
-    if (game === "hollowknight") {
-      if (!configObject.splitIds?.length) {
-        showError(
-          "Invalid Configuration",
-          "For Hollow Knight, you need at least one autosplit.",
-        );
-        return false;
-      }
-    } else if (
-      game === "silksong" &&
-      (!configObject.splitIds || configObject.splitIds.length < 2)
-    ) {
-      showError(
-        "Invalid Configuration",
-        "For Silksong, you need at least two autosplits. The first one is the start trigger, and subsequent ones are the segments.",
-      );
-      return false;
-    }
+  const onSubmit = onSubmitGenerator({
+    configInput,
+    game,
+    includeIcons,
+    setSplitConfig,
+    setSplitOutput,
+    setSplitOutputIsLoading,
+    showError,
+  });
 
-    return true;
-  };
+  const onDownload = onDownloadGenerator(splitOutput, configInput);
 
-  const onSubmit = async (): Promise<void> => {
-    let configObject: Config | undefined;
-    try {
-      configObject = parseConfigInput();
-    } catch (e) {
-      console.error(e);
-      showError("Invalid JSON", "Failed to parse config as JSON");
-      return;
-    }
-    // Don't let the user generate an invalid splits file
-    if (!validateAutosplits(configObject)) {
-      return;
-    }
+  const onDownloadILs = onDownloadILsGenerator({
+    game,
+    includeIcons,
+    setDownloadButtonsDisabled,
+    showError,
+    splitConfig,
+  });
 
-    setSplitConfig(configObject);
+  const onToggleAct1Start = onToggleAct1StartGenerator({
+    configInput,
+    setConfigInput,
+    showError,
+  });
 
-    let output = "";
-
-    const submitButton = document.getElementById(
-      "submit-button",
-    ) as HTMLInputElement;
-    submitButton.disabled = true;
-    setSplitOutputIsLoading(true);
-
-    try {
-      // todo: runtime schema validation
-      output = await createSplitsXml(configObject, game, includeIcons);
-    } catch (e) {
-      console.error(e);
-      showError(
-        "Generation Failed",
-        "Failed to create splits. The error has been logged to console.error",
-      );
-      return;
-    } finally {
-      submitButton.disabled = false;
-      setSplitOutputIsLoading(false);
-    }
-
-    setSplitOutput(output);
-  };
-
-  const onDownload = (): void => {
-    const outBlob = new Blob([splitOutput]);
-
-    // Guess a good file name.
-    // Can be inaccurate if a new config has been entered but not processed yet.
-    let splitName: string;
-    try {
-      const splitsConfig = parseConfigInput();
-      splitName = buildSplitsFileName(splitsConfig);
-    } catch {
-      splitName = "splits";
-    }
-    saveAs(outBlob, `${splitName}.lss`);
-  };
-
-  const onDownloadILs = async (): Promise<void> => {
-    let output: Array<string> = [];
-    let outputNames: Array<string> = [];
-    let zipName = "";
-
-    setDownloadButtonsDisabled(true);
-
-    try {
-      ({ output, outputNames, zipName } = await createILPack(
-        splitConfig,
-        game,
-        includeIcons,
-      ));
-    } catch (e) {
-      console.error(e);
-      showError(
-        "Export Failed",
-        "Failed to create ILs pack. The error has been logged to console.error",
-      );
-      setDownloadButtonsDisabled(false);
-      return;
-    }
-
-    const zip = new JSZip();
-    for (let i = 0; i < output.length; i++) {
-      zip.file(outputNames[i], output[i]);
-    }
-
-    // do not try to await zip.generateAsync, because React needs to re-render
-    // to use the effect of the above setDownloadILsDisabled
-    zip
-      .generateAsync({ type: "blob" })
-      .then((content) => {
-        saveAs(content, zipName);
-      })
-      .catch((e) => {
-        console.error(e);
-        showError(
-          "Export Failed",
-          "Failed to create ILs pack. The error has been logged to console.error",
-        );
-      })
-      .finally(() => {
-        setDownloadButtonsDisabled(false);
-      });
-  };
-
-  const onToggleAct1Start = (): void => {
-    let configObject: Config | undefined;
-    try {
-      configObject = parseConfigInput();
-    } catch (e) {
-      console.error(e);
-      showError("Invalid JSON", "Failed to parse config as JSON");
-      return;
-    }
-
-    let newConfig = structuredClone(configObject);
-
-    if (newConfig.splitIds?.[0] === "StartNewGame") {
-      newConfig.splitIds[0] = "Act1Start";
-      // so offset appears at the top of the serialized config
-      newConfig = {
-        offset: "00:00:21.7600000",
-        ...newConfig,
-      };
-    } else if (newConfig.splitIds?.[0] === "Act1Start") {
-      newConfig.splitIds[0] = "StartNewGame";
-      delete newConfig.offset;
-    } else {
-      showError(
-        "Cannot Toggle Autosave Start",
-        "Cannot toggle autosave start unless the first split is either StartNewGame or Act1Start",
-      );
-      return;
-    }
-
-    setConfigInput(JSON.stringify(newConfig, null, 4));
-  };
-
-  const importOnChange = useCallback(
-    (e: ChangeEvent<HTMLInputElement>): void => onImport(e, game),
-    [game, onImport],
-  );
-
-  const toggleIconsOnChange = useCallback(
-    (e: ChangeEvent<HTMLInputElement>): void => {
-      setIncludeIcons(e.target.checked);
-    },
-    [],
-  );
+  const toggleIconsOnChange = (e: ChangeEvent<HTMLInputElement>): void =>
+    setIncludeIcons(e.target.checked);
 
   return (
     <div id="input-output">
@@ -364,7 +142,7 @@ export default function SplitMaker(): ReactNode {
         <h2>Input Configuration</h2>
         <div className="output-container">
           <div className="row">
-            <input id="import-input" onChange={importOnChange} type="file" />
+            <input id="import-input" onChange={onImport} type="file" />
             <ArrowButton
               id="import-button"
               onClick={onImportButton}
@@ -385,7 +163,9 @@ export default function SplitMaker(): ReactNode {
           <Suspense fallback={<div>Loading category select...</div>}>
             <CategorySelect
               data={categories}
-              defaultValue={getCategoryDefinition(builtin ?? "") ?? null}
+              defaultValue={
+                getCategoryDefinition(categories, builtin ?? "") ?? null
+              }
               id="categories"
               onChange={onCategorySelect}
             />
