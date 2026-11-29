@@ -2,6 +2,7 @@ import { saveAs } from "file-saver";
 import JSON5 from "json5";
 import JSZip from "jszip";
 import type { ChangeEvent, Dispatch, SetStateAction } from "react";
+import { useState } from "react";
 import type { SetURLSearchParams } from "react-router-dom";
 import HKCategoryAnyPercent from "../../asset/hollowknight/categories/any.json";
 import type { CategoryDefinition } from "../../asset/hollowknight/categories/category-directory.json.d";
@@ -393,5 +394,68 @@ export function onUserEditGenerator({
     setConfigInput(value ?? "");
     setShareButtonDisabled(false);
     setSearchParams({ game });
+  };
+}
+
+interface UseSplitGenerationOptions {
+  configInput: string;
+  game: Game;
+  includeIcons: boolean;
+  modalAPI: ModalAPI;
+}
+
+interface Generation {
+  downloadButtonsDisabled: boolean;
+  onDownload: () => void;
+  onDownloadILs: () => Promise<void>;
+  onSplitOutputChange: (value: string | undefined) => void;
+  onSubmit: () => Promise<void>;
+  splitOutput: string;
+  splitOutputIsLoading: boolean;
+}
+
+export function useSplitGeneration({
+  configInput,
+  game,
+  includeIcons,
+  modalAPI,
+}: UseSplitGenerationOptions): Generation {
+  const [splitOutput, setSplitOutput] = useState("");
+  const [splitOutputIsLoading, setSplitOutputIsLoading] = useState(false);
+  const [splitConfig, setSplitConfig] = useState<Config | null>(null);
+  const [downloadButtonsDisabled, setDownloadButtonsDisabled] = useState(false);
+
+  const onSplitOutputChange = (value: string | undefined): void => {
+    setSplitOutput(value ?? "");
+  };
+
+  const onSubmit = onSubmitGenerator({
+    configInput,
+    game,
+    includeIcons,
+    modalAPI,
+    setSplitConfig,
+    setSplitOutput,
+    setSplitOutputIsLoading,
+  });
+
+  const onDownload = onDownloadGenerator(splitOutput, configInput);
+
+  const onDownloadILs = onDownloadILsGenerator({
+    game,
+    includeIcons,
+    modalAPI,
+    setDownloadButtonsDisabled,
+    splitConfig,
+  });
+
+  return {
+    downloadButtonsDisabled,
+    onDownload,
+    onDownloadILs,
+    onSplitOutputChange,
+    onSubmit,
+    splitOutput,
+    splitOutputIsLoading,
   };
 }

@@ -2,16 +2,10 @@ import type { ReactNode } from "react";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { useCurrentGame, useModal } from "../../hooks";
-import type { Config } from "../../lib/lss";
 import Modal from "../Modal";
 import InputPanel from "./InputPanel";
 import OutputPanel from "./OutputPanel";
-import {
-  getInitialConfig,
-  onDownloadGenerator,
-  onDownloadILsGenerator,
-  onSubmitGenerator,
-} from "./split-maker-utils";
+import { getInitialConfig, useSplitGeneration } from "./split-maker-utils";
 
 export default function SplitMaker(): ReactNode {
   const game = useCurrentGame();
@@ -19,36 +13,14 @@ export default function SplitMaker(): ReactNode {
   const [configInput, setConfigInput] = useState(() =>
     JSON.stringify(getInitialConfig(game, searchParams), null, 4),
   );
-
-  const [splitOutput, setSplitOutput] = useState("");
-  const [splitOutputIsLoading, setSplitOutputIsLoading] = useState(false);
-  const [splitConfig, setSplitConfig] = useState<Config | null>(null);
-  const [downloadButtonsDisabled, setDownloadButtonsDisabled] = useState(false);
   const [includeIcons, setIncludeIcons] = useState(true);
   const modalAPI = useModal();
 
-  const onSplitOutputChange = (value: string | undefined): void => {
-    setSplitOutput(value ?? "");
-  };
-
-  const onSubmit = onSubmitGenerator({
+  const generation = useSplitGeneration({
     configInput,
     game,
     includeIcons,
     modalAPI,
-    setSplitConfig,
-    setSplitOutput,
-    setSplitOutputIsLoading,
-  });
-
-  const onDownload = onDownloadGenerator(splitOutput, configInput);
-
-  const onDownloadILs = onDownloadILsGenerator({
-    game,
-    includeIcons,
-    modalAPI,
-    setDownloadButtonsDisabled,
-    splitConfig,
   });
 
   return (
@@ -59,18 +31,18 @@ export default function SplitMaker(): ReactNode {
         game={game}
         includeIcons={includeIcons}
         modalAPI={modalAPI}
-        onSubmit={onSubmit}
+        onSubmit={generation.onSubmit}
         setConfigInput={setConfigInput}
         setIncludeIcons={setIncludeIcons}
-        splitOutputIsLoading={splitOutputIsLoading}
+        splitOutputIsLoading={generation.splitOutputIsLoading}
       />
       <OutputPanel
-        downloadButtonsDisabled={downloadButtonsDisabled}
-        onDownload={onDownload}
-        onDownloadILs={onDownloadILs}
-        onSplitOutputChange={onSplitOutputChange}
-        splitOutput={splitOutput}
-        splitOutputIsLoading={splitOutputIsLoading}
+        downloadButtonsDisabled={generation.downloadButtonsDisabled}
+        onDownload={generation.onDownload}
+        onDownloadILs={generation.onDownloadILs}
+        onSplitOutputChange={generation.onSplitOutputChange}
+        splitOutput={generation.splitOutput}
+        splitOutputIsLoading={generation.splitOutputIsLoading}
       />
     </div>
   );
