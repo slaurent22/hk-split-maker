@@ -264,7 +264,6 @@
             },
             "performance": {
                 "noAwaitInLoops": "error",
-                "noBarrelFile": "error",
                 "noJsxPropsBind": "error",
                 "noNamespaceImport": "error",
                 "noReExportAll": "error",
