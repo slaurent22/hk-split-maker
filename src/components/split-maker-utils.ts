@@ -31,7 +31,7 @@ export function getInitialConfig(
   searchParams: URLSearchParams,
 ): Config {
   const config = searchParams.get("config") ?? undefined;
-  const parsedConfig = config ? tryParseConfig(config) : null;
+  const parsedConfig = config ? tryParseConfig(atob(config)) : null;
   if (parsedConfig) {
     return parsedConfig;
   }
@@ -230,13 +230,13 @@ interface LoadBuiltinOptions {
   setShareButtonDisabled: Dispatch<SetStateAction<boolean>>;
 }
 
-export async function loadBuiltin({
+export function loadBuiltin({
   builtin,
   game,
   setConfigInput,
   setConfigInputIsLoading,
   setShareButtonDisabled,
-}: LoadBuiltinOptions): Promise<(() => void) | undefined> {
+}: LoadBuiltinOptions): (() => void) | undefined {
   const categories = getCategoryDirectory(game);
   if (!(builtin && getCategoryDefinition(categories, builtin))) {
     return;
@@ -246,7 +246,8 @@ export async function loadBuiltin({
   setConfigInputIsLoading(true);
   setShareButtonDisabled(true);
 
-  await getCategoryConfigJSON(builtin, game)
+  // biome-ignore lint/nursery/noFloatingPromises: intentional
+  getCategoryConfigJSON(builtin, game)
     .then((json) => {
       if (!cancelled) {
         setConfigInput(json);
@@ -258,7 +259,7 @@ export async function loadBuiltin({
       }
     });
 
-  return (): void => {
+  return () => {
     cancelled = true;
     setConfigInputIsLoading(false);
   };

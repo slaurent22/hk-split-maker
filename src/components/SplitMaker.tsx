@@ -68,16 +68,17 @@ export default function SplitMaker(): ReactNode {
     setShareButtonDisabled,
   });
 
-  useEffect(() => {
-    // biome-ignore lint/nursery/noFloatingPromises: valid inside useEffect
-    loadBuiltin({
-      builtin,
-      game,
-      setConfigInput,
-      setConfigInputIsLoading,
-      setShareButtonDisabled,
-    });
-  }, [builtin, game]);
+  useEffect(
+    () =>
+      loadBuiltin({
+        builtin,
+        game,
+        setConfigInput,
+        setConfigInputIsLoading,
+        setShareButtonDisabled,
+      }),
+    [builtin, game],
+  );
 
   const onCategorySelect = (newValue: CategoryDefinition | null): void => {
     if (newValue) {
