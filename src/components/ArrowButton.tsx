@@ -1,3 +1,4 @@
+import classNames from "classnames";
 import type { ReactNode } from "react";
 import arrow from "../asset/image/arrow.png";
 import HKSMButton from "./HKSMButton";
@@ -5,6 +6,7 @@ import "./ArrowButton.css";
 import "./HKSMButton.css";
 
 interface Props {
+  className?: string;
   disabled?: boolean;
   id: string;
   onClick: () => void;
@@ -12,14 +14,15 @@ interface Props {
 }
 
 export default function ArrowButton({
+  className,
+  disabled,
   id,
   onClick,
   text,
-  disabled,
 }: Props): ReactNode {
   return (
     <HKSMButton
-      className="arrow-button"
+      className={classNames("arrow-button", className)}
       disabled={disabled ?? false}
       id={id}
       onClick={onClick}

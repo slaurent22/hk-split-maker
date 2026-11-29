@@ -8,6 +8,7 @@ import { getCategoryDirectory } from "../lib/categories";
 import type { Config } from "../lib/lss";
 import ArrowButton from "./ArrowButton";
 import EditorLoading from "./EditorLoading";
+import { CSS_CLASS as HKSM_BUTTON_CSS_CLASS } from "./HKSMButton";
 import { LABELS } from "./labels";
 import Modal from "./Modal";
 import ShareButton from "./ShareButton";
@@ -210,22 +211,24 @@ export default function SplitMaker(): ReactNode {
         <div className="output-container">
           <div className="row">
             <ArrowButton
+              className={HKSM_BUTTON_CSS_CLASS.DOWNLOAD_BUTTON}
               disabled={
                 splitOutput.length === 0 ||
                 splitOutputIsLoading ||
                 downloadButtonsDisabled
               }
-              id="download-button"
+              id="download-splits-button"
               onClick={onDownload}
               text="Download"
             />
             <ArrowButton
+              className={HKSM_BUTTON_CSS_CLASS.DOWNLOAD_BUTTON}
               disabled={
                 splitOutput.length === 0 ||
                 splitOutputIsLoading ||
                 downloadButtonsDisabled
               }
-              id="download-button"
+              id="download-ils-button"
               onClick={onDownloadILs}
               text="Download ILs"
             />

@@ -87,10 +87,6 @@ a {
   margin-left: auto;
 }
 
-#download-button {
-  margin-left: 0;
-}
-
 input[type="file"] {
   display: none;
 }

@@ -312,7 +312,6 @@
                 "useBlockStatements": "error",
                 "useCollapsedElseIf": "error",
                 "useCollapsedIf": "error",
-                "useComponentExportOnlyModules": "error",
                 "useConsistentArrayType": {
                     "level": "on",
                     "options": {
