@@ -188,10 +188,6 @@ export function onSubmitGenerator({
 
     let output = "";
 
-    const submitButton = document.getElementById(
-      "submit-button",
-    ) as HTMLInputElement;
-    submitButton.disabled = true;
     setSplitOutputIsLoading(true);
 
     try {
@@ -205,7 +201,6 @@ export function onSubmitGenerator({
       );
       return;
     } finally {
-      submitButton.disabled = false;
       setSplitOutputIsLoading(false);
     }
 

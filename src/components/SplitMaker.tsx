@@ -1,5 +1,5 @@
 import type { ChangeEvent, ReactNode } from "react";
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { IoMdInformationCircleOutline } from "react-icons/io";
 import { useSearchParams } from "react-router-dom";
 import type { CategoryDefinition } from "../asset/hollowknight/categories/category-directory.json.d";
@@ -87,8 +87,10 @@ export default function SplitMaker(): ReactNode {
     }
   };
 
+  const importInputRef = useRef<HTMLInputElement>(null);
+
   const onImportButton = (): void => {
-    document.getElementById("import-input")?.click();
+    importInputRef.current?.click();
   };
 
   const onImport = onImportGenerator({ game, modalAPI, setConfigInput });
@@ -129,13 +131,14 @@ export default function SplitMaker(): ReactNode {
         <h2>Input Configuration</h2>
         <div className="output-container">
           <div className="row">
-            <input id="import-input" onChange={onImport} type="file" />
+            <input onChange={onImport} ref={importInputRef} type="file" />
             <ArrowButton
               id="import-button"
               onClick={onImportButton}
               text="Import Splits"
             />
             <ArrowButton
+              disabled={splitOutputIsLoading}
               id="submit-button"
               // needs to be a promise for Generate to work
               onClick={onSubmit}
