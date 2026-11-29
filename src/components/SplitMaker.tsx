@@ -1,15 +1,14 @@
 import type { ChangeEvent, ReactNode } from "react";
-import { lazy, Suspense, useCallback, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { IoMdInformationCircleOutline } from "react-icons/io";
 import { useSearchParams } from "react-router-dom";
 import type { CategoryDefinition } from "../asset/hollowknight/categories/category-directory.json.d";
-import { useCurrentGame } from "../hooks";
+import { useCurrentGame, useModal } from "../hooks";
 import { getCategoryDirectory } from "../lib/categories";
 import type { Config } from "../lib/lss";
 import ArrowButton from "./ArrowButton";
 import EditorLoading from "./EditorLoading";
 import { LABELS } from "./labels";
-import type { ModalState } from "./Modal";
 import Modal from "./Modal";
 import ShareButton from "./ShareButton";
 import {
@@ -48,19 +47,7 @@ export default function SplitMaker(): ReactNode {
   const [splitConfig, setSplitConfig] = useState<Config | null>(null);
   const [downloadButtonsDisabled, setDownloadButtonsDisabled] = useState(false);
   const [includeIcons, setIncludeIcons] = useState(true);
-  const [modal, setModal] = useState<ModalState | null>(null);
-
-  const closeModal = useCallback((): void => {
-    setModal(null);
-  }, []);
-
-  const showError = useCallback((title: string, message: string): void => {
-    setModal({ kind: "alert", message, title, variant: "error" });
-  }, []);
-
-  const showInfo = useCallback((title: string, message: string): void => {
-    setModal({ kind: "alert", message, title, variant: "info" });
-  }, []);
+  const modalAPI = useModal();
 
   const onSplitOutputChange = (value: string | undefined): void => {
     setSplitOutput(value ?? "");
@@ -69,10 +56,8 @@ export default function SplitMaker(): ReactNode {
   const onShare = onShareGenerator({
     configInput,
     game,
-    setModal,
+    modalAPI,
     setSearchParams,
-    showError,
-    showInfo,
   });
 
   // Called only by the editor
@@ -104,16 +89,16 @@ export default function SplitMaker(): ReactNode {
     document.getElementById("import-input")?.click();
   };
 
-  const onImport = onImportGenerator({ game, setConfigInput, showError });
+  const onImport = onImportGenerator({ game, modalAPI, setConfigInput });
 
   const onSubmit = onSubmitGenerator({
     configInput,
     game,
     includeIcons,
+    modalAPI,
     setSplitConfig,
     setSplitOutput,
     setSplitOutputIsLoading,
-    showError,
   });
 
   const onDownload = onDownloadGenerator(splitOutput, configInput);
@@ -121,15 +106,15 @@ export default function SplitMaker(): ReactNode {
   const onDownloadILs = onDownloadILsGenerator({
     game,
     includeIcons,
+    modalAPI,
     setDownloadButtonsDisabled,
-    showError,
     splitConfig,
   });
 
   const onToggleAct1Start = onToggleAct1StartGenerator({
     configInput,
+    modalAPI,
     setConfigInput,
-    showError,
   });
 
   const toggleIconsOnChange = (e: ChangeEvent<HTMLInputElement>): void =>
@@ -137,7 +122,7 @@ export default function SplitMaker(): ReactNode {
 
   return (
     <div id="input-output">
-      <Modal modal={modal} onClose={closeModal} />
+      <Modal modal={modalAPI.modal} onClose={modalAPI.closeModal} />
       <div className="side" id="editor-section">
         <h2>Input Configuration</h2>
         <div className="output-container">

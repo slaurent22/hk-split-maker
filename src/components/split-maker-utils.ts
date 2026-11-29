@@ -6,6 +6,7 @@ import type { SetURLSearchParams } from "react-router-dom";
 import HKCategoryAnyPercent from "../asset/hollowknight/categories/any.json";
 import type { CategoryDefinition } from "../asset/hollowknight/categories/category-directory.json.d";
 import SSCategoryAnyPercent from "../asset/silksong/categories/any-bells.json";
+import type { ModalAPI } from "../hooks";
 import { getCategoryConfigJSON, getCategoryDirectory } from "../lib/categories";
 import type { Game } from "../lib/game-param";
 import type { Config } from "../lib/lss";
@@ -15,7 +16,6 @@ import {
   createSplitsXml,
   importSplitsXml,
 } from "../lib/lss";
-import type { ModalState } from "./Modal";
 
 export function tryParseConfig(configInput: string): Config | null {
   try {
@@ -42,30 +42,25 @@ export function getInitialConfig(
 interface OnShareOptions {
   configInput: string;
   game: Game;
-  setModal: Dispatch<SetStateAction<ModalState | null>>;
+  modalAPI: ModalAPI;
   setSearchParams: SetURLSearchParams;
-  showError: (title: string, message: string) => void;
-  showInfo: (title: string, message: string) => void;
 }
 
 export function onShareGenerator({
   configInput,
-  setModal,
-  showError,
+  modalAPI,
   setSearchParams,
-  showInfo,
   game,
 }: OnShareOptions): () => void {
   return (): void => {
-    setModal({
+    modalAPI.showConfirm({
       confirmLabel: "Proceed",
-      kind: "confirm",
       message:
         "This will create a disgusting URL. Only use for custom configurations. Proceed?",
       onConfirm: (): void => {
         const parsedConfig = tryParseConfig(configInput);
         if (!parsedConfig) {
-          showError("Invalid JSON", "Failed to parse config as JSON");
+          modalAPI.showError("Invalid JSON", "Failed to parse config as JSON");
           return;
         }
         const condensed = JSON.stringify(parsedConfig);
@@ -73,7 +68,7 @@ export function onShareGenerator({
           config: btoa(condensed),
           game,
         });
-        showInfo(
+        modalAPI.showInfo(
           "Share URL Ready",
           "Copy the URL from your browser's URL bar!",
         );
@@ -84,14 +79,14 @@ export function onShareGenerator({
 }
 interface OnImportOptions {
   game: Game;
+  modalAPI: ModalAPI;
   setConfigInput: Dispatch<SetStateAction<string>>;
-  showError: (title: string, message: string) => void;
 }
 
 export function onImportGenerator({
   game,
+  modalAPI,
   setConfigInput,
-  showError,
 }: OnImportOptions) {
   return (ce: ChangeEvent<HTMLInputElement>): void => {
     // file select
@@ -108,7 +103,7 @@ export function onImportGenerator({
           setConfigInput(JSON.stringify(jsonConfig, null, 4));
         } catch (e) {
           console.error(e);
-          showError(
+          modalAPI.showError(
             "Import Failed",
             "Failed to import splits. The error has been logged to console.error",
           );
@@ -161,31 +156,31 @@ interface OnSubmitOptions {
   configInput: string;
   game: Game;
   includeIcons: boolean;
+  modalAPI: ModalAPI;
   setSplitConfig: Dispatch<SetStateAction<Config | null>>;
   setSplitOutput: Dispatch<SetStateAction<string>>;
   setSplitOutputIsLoading: Dispatch<SetStateAction<boolean>>;
-  showError: (title: string, message: string) => void;
 }
 
 export function onSubmitGenerator({
   configInput,
   game,
-  showError,
-  setSplitConfig,
-  setSplitOutputIsLoading,
   includeIcons,
+  modalAPI,
+  setSplitConfig,
   setSplitOutput,
+  setSplitOutputIsLoading,
 }: OnSubmitOptions) {
   return async (): Promise<void> => {
     const configObject = tryParseConfig(configInput);
     if (!configObject) {
-      showError("Invalid JSON", "Failed to parse config as JSON");
+      modalAPI.showError("Invalid JSON", "Failed to parse config as JSON");
       return;
     }
 
     const { ok, message } = validateAutosplits(game, configObject);
     if (!ok) {
-      showError("Invalid Configuration", message);
+      modalAPI.showError("Invalid Configuration", message);
       return;
     }
 
@@ -204,7 +199,7 @@ export function onSubmitGenerator({
       output = await createSplitsXml(configObject, game, includeIcons);
     } catch (e) {
       console.error(e);
-      showError(
+      modalAPI.showError(
         "Generation Failed",
         "Failed to create splits. The error has been logged to console.error",
       );
@@ -238,9 +233,9 @@ interface LoadBuiltinOptions {
 export async function loadBuiltin({
   builtin,
   game,
+  setConfigInput,
   setConfigInputIsLoading,
   setShareButtonDisabled,
-  setConfigInput,
 }: LoadBuiltinOptions): Promise<(() => void) | undefined> {
   const categories = getCategoryDirectory(game);
   if (!(builtin && getCategoryDefinition(categories, builtin))) {
@@ -283,17 +278,17 @@ export function onDownloadGenerator(
 interface OnDownloadILsOptions {
   game: Game;
   includeIcons: boolean;
+  modalAPI: ModalAPI;
   setDownloadButtonsDisabled: Dispatch<SetStateAction<boolean>>;
-  showError: (title: string, message: string) => void;
   splitConfig: Config | null;
 }
 
 export function onDownloadILsGenerator({
-  setDownloadButtonsDisabled,
-  splitConfig,
   game,
   includeIcons,
-  showError,
+  modalAPI,
+  setDownloadButtonsDisabled,
+  splitConfig,
 }: OnDownloadILsOptions): () => Promise<void> {
   return async (): Promise<void> => {
     let output: Array<string> = [];
@@ -310,7 +305,7 @@ export function onDownloadILsGenerator({
       ));
     } catch (e) {
       console.error(e);
-      showError(
+      modalAPI.showError(
         "Export Failed",
         "Failed to create ILs pack. The error has been logged to console.error",
       );
@@ -332,7 +327,7 @@ export function onDownloadILsGenerator({
       })
       .catch((e) => {
         console.error(e);
-        showError(
+        modalAPI.showError(
           "Export Failed",
           "Failed to create ILs pack. The error has been logged to console.error",
         );
@@ -345,19 +340,19 @@ export function onDownloadILsGenerator({
 
 interface OnToggleAct1StartOptions {
   configInput: string;
+  modalAPI: ModalAPI;
   setConfigInput: Dispatch<SetStateAction<string>>;
-  showError: (title: string, message: string) => void;
 }
 
 export function onToggleAct1StartGenerator({
   configInput,
-  showError,
+  modalAPI,
   setConfigInput,
 }: OnToggleAct1StartOptions): () => void {
   return (): void => {
     const configObject = tryParseConfig(configInput);
     if (!configObject) {
-      showError("Invalid JSON", "Failed to parse config as JSON");
+      modalAPI.showError("Invalid JSON", "Failed to parse config as JSON");
       return;
     }
 
@@ -374,7 +369,7 @@ export function onToggleAct1StartGenerator({
       newConfig.splitIds[0] = "StartNewGame";
       delete newConfig.offset;
     } else {
-      showError(
+      modalAPI.showError(
         "Cannot Toggle Autosave Start",
         "Cannot toggle autosave start unless the first split is either StartNewGame or Act1Start",
       );
@@ -394,8 +389,8 @@ interface OnUserEditOptions {
 export function onUserEditGenerator({
   game,
   setConfigInput,
-  setShareButtonDisabled,
   setSearchParams,
+  setShareButtonDisabled,
 }: OnUserEditOptions) {
   return (value: string | undefined): void => {
     setConfigInput(value ?? "");
