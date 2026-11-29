@@ -7,7 +7,7 @@ import HKCategoryAnyPercent from "../asset/hollowknight/categories/any.json";
 import type { CategoryDefinition } from "../asset/hollowknight/categories/category-directory.json.d";
 import SSCategoryAnyPercent from "../asset/silksong/categories/any-bells.json";
 import type { ModalAPI } from "../hooks";
-import { getCategoryConfigJSON, getCategoryDirectory } from "../lib/categories";
+import { getCategoryConfigJSON } from "../lib/categories";
 import type { Game } from "../lib/game-param";
 import type { Config } from "../lib/lss";
 import {
@@ -224,6 +224,7 @@ export function getCategoryDefinition(
 
 interface LoadBuiltinOptions {
   builtin: string | undefined;
+  categories: Record<string, Array<CategoryDefinition>>;
   game: Game;
   setConfigInput: Dispatch<SetStateAction<string>>;
   setConfigInputIsLoading: Dispatch<SetStateAction<boolean>>;
@@ -232,12 +233,12 @@ interface LoadBuiltinOptions {
 
 export function loadBuiltin({
   builtin,
+  categories,
   game,
   setConfigInput,
   setConfigInputIsLoading,
   setShareButtonDisabled,
 }: LoadBuiltinOptions): (() => void) | undefined {
-  const categories = getCategoryDirectory(game);
   if (!(builtin && getCategoryDefinition(categories, builtin))) {
     return;
   }

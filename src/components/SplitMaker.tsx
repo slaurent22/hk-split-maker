@@ -34,7 +34,7 @@ export default function SplitMaker(): ReactNode {
   const game = useCurrentGame();
   const [searchParams, setSearchParams] = useSearchParams();
   const builtin = searchParams.get("builtin") ?? undefined;
-  const initialConfig = getInitialConfig(game, searchParams);
+  const [initialConfig] = useState(() => getInitialConfig(game, searchParams));
   const [configInput, setConfigInput] = useState(
     JSON.stringify(initialConfig, null, 4),
   );
@@ -72,12 +72,13 @@ export default function SplitMaker(): ReactNode {
     () =>
       loadBuiltin({
         builtin,
+        categories,
         game,
         setConfigInput,
         setConfigInputIsLoading,
         setShareButtonDisabled,
       }),
-    [builtin, game],
+    [builtin, categories, game],
   );
 
   const onCategorySelect = (newValue: CategoryDefinition | null): void => {
