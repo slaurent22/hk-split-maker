@@ -84,6 +84,13 @@ interface OnImportOptions {
   setConfigInput: Dispatch<SetStateAction<string>>;
 }
 
+function pauseOnMainMenuMissing(game: Game, config: Config): boolean {
+  if (game === "hollowknight") {
+    return config.pauseOnMainMenu === undefined;
+  }
+  return config.pauseOnFileSelect === undefined;
+}
+
 export function onImportGenerator({
   game,
   modalAPI,
@@ -101,7 +108,30 @@ export function onImportGenerator({
       if (typeof fileContents === "string") {
         try {
           const jsonConfig = importSplitsXml(fileContents, game);
-          setConfigInput(JSON.stringify(jsonConfig, null, 4));
+          if (pauseOnMainMenuMissing(game, jsonConfig)) {
+            modalAPI.showConfirm({
+              cancelLabel: "No",
+              confirmLabel: "Yes",
+              message:
+                "Would you like to enable the pause on main menu setting?",
+              onCancel: () => {
+                setConfigInput(JSON.stringify(jsonConfig, null, 4));
+                modalAPI.closeModal();
+              },
+              onConfirm: () => {
+                if (game === "hollowknight") {
+                  jsonConfig.pauseOnMainMenu = true;
+                } else {
+                  jsonConfig.pauseOnFileSelect = true;
+                }
+                setConfigInput(JSON.stringify(jsonConfig, null, 4));
+                modalAPI.closeModal();
+              },
+              title: "Pause on Main Menu Missing",
+            });
+          } else {
+            setConfigInput(JSON.stringify(jsonConfig, null, 4));
+          }
         } catch (e) {
           console.error(e);
           modalAPI.showError(

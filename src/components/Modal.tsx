@@ -12,9 +12,11 @@ export type ModalState =
       variant: "error" | "info";
     }
   | {
+      cancelLabel?: string;
       confirmLabel: string;
       kind: "confirm";
       message: string;
+      onCancel?: () => void;
       onConfirm: () => void;
       title: string;
     };
@@ -83,10 +85,12 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
             <>
               <HKSMButton
                 id="modal-cancel-button"
-                onClick={onClose}
+                onClick={modal.onCancel ?? onClose}
                 ref={primaryButtonRef}
               >
-                <span className="button-text">Cancel</span>
+                <span className="button-text">
+                  {modal.cancelLabel ?? "Cancel"}
+                </span>
               </HKSMButton>
               <HKSMButton
                 className="modal-confirm-button"
