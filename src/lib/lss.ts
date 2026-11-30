@@ -1,10 +1,22 @@
-import type { Document, Element, Node } from "@xmldom/xmldom";
+import type { Element } from "@xmldom/xmldom";
 import { DOMParser } from "@xmldom/xmldom";
-import xml from "xml";
 import type { Game } from "../lib/game-param";
 import { createLiveSplitIconData } from "./image-util";
 import { splitsFunctions } from "./splits";
 import type { SplitDefinition } from "./splits-shared";
+import type { XmlNode } from "./xml";
+import {
+  boolParse,
+  boolParseStrict,
+  boolRepr,
+  CdataStore,
+  el,
+  findByAttr,
+  getTextContent,
+  getTextContentByTagName,
+  serializeXml,
+  textEl,
+} from "./xml";
 
 export interface Config {
   categoryName: string;
@@ -46,22 +58,6 @@ interface ParsedSplitId {
   subsplit: boolean;
 }
 
-function findByAttr(
-  root: Element | Document,
-  attr: string,
-  value: string,
-  tag = "*",
-): Element | null {
-  const all = root.getElementsByTagName(tag);
-  for (let i = 0; i < all.length; i++) {
-    const el = all.item(i);
-    if (el && el.getAttribute(attr) === value) {
-      return el;
-    }
-  }
-  return null;
-}
-
 const DEFAULT_OFFSET = "00:00:00";
 
 export const SUB_SPLIT_RE = /-(?<name>.+)/u;
@@ -94,71 +90,50 @@ export function buildSplitsFileName(splitsConfig: Config | null): string {
   return `${filename}${suffix}`;
 }
 
-function boolRepr(bool: boolean): "True" | "False" {
-  return bool ? "True" : "False";
+function getSegmentNode(
+  name: string,
+  cdata: CdataStore,
+  iconData?: string,
+): XmlNode {
+  const iconNode = iconData
+    ? textEl("Icon", cdata.add(iconData))
+    : textEl("Icon", "");
+  return el("Segment", [
+    textEl("Name", name),
+    iconNode,
+    el("SplitTimes", [el("SplitTime", [], { name: "Personal Best" })]),
+    textEl("BestSegmentTime", ""),
+    textEl("SegmentHistory", ""),
+  ]);
 }
 
-function boolParse(boolStr: string): boolean {
-  return boolStr === "True";
+function getVariableNode(name: string, value: string): XmlNode {
+  return textEl("Variable", value, { name });
 }
 
-function boolParseStrict(boolStr: string): boolean | undefined {
-  switch (boolStr) {
-    case "True":
-      return true;
-    case "False":
-      return false;
-    default:
-      return;
-  }
-}
-
-function getSegmentNode(name: string, iconData?: string): xml.XmlObject {
-  const iconNode: xml.XmlObject = {
-    Icon: iconData ? { _cdata: iconData } : "",
-  };
-  return {
-    Segment: [
-      { Name: name },
-      iconNode,
-      { SplitTimes: [{ SplitTime: { _attr: { name: "Personal Best" } } }] },
-      { BestSegmentTime: "" },
-      { SegmentHistory: "" },
-    ],
-  };
-}
-
-function getVariableNode(name: string, value: string): xml.XmlObject {
-  return {
-    Variable: [{ _attr: { name } }, value],
-  };
-}
-
-function getVariablesNode(config: Config): xml.XmlObject {
-  const variablesNode = { Variables: [] as Array<xml.XmlObject> };
+function getVariablesNode(config: Config): XmlNode {
+  const variableNodes: Array<XmlNode> = [];
 
   if (config.variables) {
     for (const [key, value] of Object.entries(config.variables)) {
-      variablesNode.Variables.push(getVariableNode(key, value));
+      variableNodes.push(getVariableNode(key, value));
     }
   }
 
-  return variablesNode;
+  return el("Variables", variableNodes);
 }
 
-function getMetadataNode(config: Config): xml.XmlObject {
-  const platformAttr = { _attr: { usesEmulator: boolRepr(false) } };
+function getMetadataNode(config: Config): XmlNode {
+  const platformAttrs = { usesEmulator: boolRepr(false) };
   const platformNode = config.variables?.platform
-    ? { Platform: [platformAttr, config.variables.platform] }
-    : { Platform: platformAttr };
+    ? textEl("Platform", config.variables.platform, platformAttrs)
+    : el("Platform", [], platformAttrs);
 
-  return {
-    Metadata: [
-      { Run: { _attr: { id: "" } } },
-      platformNode,
-      getVariablesNode(config),
-    ],
-  };
+  return el("Metadata", [
+    el("Run", [], { id: "" }),
+    platformNode,
+    getVariablesNode(config),
+  ]);
 }
 
 function isAutosplitIdSubsplit(autosplitId: string): {
@@ -175,15 +150,13 @@ function isAutosplitIdSubsplit(autosplitId: string): {
   return { autosplitId, subsplit: false };
 }
 
-const SILKSONG_SCRIPT_NAME_NODE = {
-  Setting: {
-    _attr: {
-      id: "script_name",
-      type: "string",
-      value: "silksong_autosplit_wasm",
-    },
-  },
-};
+function silksongScriptNameNode(): XmlNode {
+  return el("Setting", [], {
+    id: "script_name",
+    type: "string",
+    value: "silksong_autosplit_wasm",
+  });
+}
 
 function variablesAllGlitches(
   variables: Record<string, string> | undefined,
@@ -200,18 +173,18 @@ function variablesAllGlitches(
 function hkPauseOnMainMenuNodes(
   pauseOnMainMenu: boolean | undefined,
   variables: Record<string, string> | undefined,
-): Array<xml.XmlObject> {
+): Array<XmlNode> {
   let pauseOnMainMenuMut = pauseOnMainMenu;
   pauseOnMainMenuMut ??= !variablesAllGlitches(variables);
 
-  return [{ PauseOnMainMenu: boolRepr(pauseOnMainMenuMut) }];
+  return [textEl("PauseOnMainMenu", boolRepr(pauseOnMainMenuMut))];
 }
 
 // <Setting id="pause_on_file_select" type="bool">False</Setting>
 function silksongPauseOnFileSelectNodes(
   pauseOnFileSelect: boolean | undefined,
   variables: Record<string, string> | undefined,
-): Array<xml.XmlObject> {
+): Array<XmlNode> {
   let pauseOnFileSelectMut = pauseOnFileSelect;
   if (pauseOnFileSelectMut === undefined && variablesAllGlitches(variables)) {
     pauseOnFileSelectMut = false;
@@ -221,17 +194,10 @@ function silksongPauseOnFileSelectNodes(
     return [];
   }
   return [
-    {
-      Setting: [
-        {
-          _attr: {
-            id: "pause_on_file_select",
-            type: "bool",
-          },
-        },
-        boolRepr(pauseOnFileSelectMut),
-      ],
-    },
+    textEl("Setting", boolRepr(pauseOnFileSelectMut), {
+      id: "pause_on_file_select",
+      type: "bool",
+    }),
   ];
 }
 
@@ -342,6 +308,8 @@ export async function createSplitsXml(
     );
   }
 
+  const cdata = new CdataStore();
+
   const segments = parsedSplitIds.map(({ subsplit, name, iconId }) => {
     const iconURL = allIconURLs.get(iconId);
     let icon = "";
@@ -349,7 +317,7 @@ export async function createSplitsXml(
       icon = liveSplitIconData.get(iconURL) ?? "";
     }
     const namePrefix = subsplit ? "-" : "";
-    return getSegmentNode(`${namePrefix}${name}`, icon);
+    return getSegmentNode(`${namePrefix}${name}`, cdata, icon);
   });
 
   if (!endTriggeringAutosplit) {
@@ -361,51 +329,44 @@ export async function createSplitsXml(
         icon = liveSplitIconData.get(url) ?? "";
       }
     }
-    segments.push(getSegmentNode(endingSplitName, icon));
+    segments.push(getSegmentNode(endingSplitName, cdata, icon));
   }
 
   const autosplits = autosplitIds.map((splitId) => {
     const { autosplitId } = isAutosplitIdSubsplit(splitId);
-    return { Split: autosplitId };
+    return textEl("Split", autosplitId);
   });
 
   const silksongAutosplits = autosplitIds.map((splitId) => {
     const { autosplitId } = isAutosplitIdSubsplit(splitId);
-    return { Setting: [{ _attr: { type: "string", value: autosplitId } }] };
+    return el("Setting", [], { type: "string", value: autosplitId });
   });
 
-  let autosplitterSettings: Array<xml.XmlObject>;
+  let autosplitterSettings: Array<XmlNode>;
   switch (game) {
     case "hollowknight":
       autosplitterSettings = [
-        { Ordered: boolRepr(ordered) },
-        { AutosplitEndRuns: boolRepr(endTriggeringAutosplit) },
-        { AutosplitStartRuns: config.startTriggeringAutosplit ?? "" },
+        textEl("Ordered", boolRepr(ordered)),
+        textEl("AutosplitEndRuns", boolRepr(endTriggeringAutosplit)),
+        textEl("AutosplitStartRuns", config.startTriggeringAutosplit ?? ""),
         ...hkPauseOnMainMenuNodes(
           config.pauseOnMainMenu ?? config.pauseOnFileSelect,
           config.variables,
         ),
-        { Splits: autosplits },
+        el("Splits", autosplits),
       ];
       break;
     case "silksong": {
       autosplitterSettings = [
-        { Version: "1.0" },
-        {
-          CustomSettings: [
-            SILKSONG_SCRIPT_NAME_NODE,
-            ...silksongPauseOnFileSelectNodes(
-              config.pauseOnFileSelect,
-              config.variables,
-            ),
-            {
-              Setting: [
-                { _attr: { id: "splits", type: "list" } },
-                ...silksongAutosplits,
-              ],
-            },
-          ],
-        },
+        textEl("Version", "1.0"),
+        el("CustomSettings", [
+          silksongScriptNameNode(),
+          ...silksongPauseOnFileSelectNodes(
+            config.pauseOnFileSelect,
+            config.variables,
+          ),
+          el("Setting", silksongAutosplits, { id: "splits", type: "list" }),
+        ]),
       ];
       break;
     }
@@ -413,26 +374,23 @@ export async function createSplitsXml(
       throw new Error(`Invalid game ${game}`);
   }
 
-  return xml(
-    {
-      Run: [
-        { _attr: { version: "1.7.0" } },
-        { GameIcon: "" },
-        { GameName: gameName },
-        { CategoryName: categoryName },
-        getMetadataNode(config),
-        { Offset: offset ?? DEFAULT_OFFSET },
-        { AttemptCount: "0" },
-        { AttemptHistory: "" },
-        { Segments: segments },
-        { AutoSplitterSettings: autosplitterSettings },
-      ],
-    },
-    {
-      declaration: true,
-      indent: "  ",
-    },
+  const run = el(
+    "Run",
+    [
+      textEl("GameIcon", ""),
+      textEl("GameName", gameName),
+      textEl("CategoryName", categoryName),
+      getMetadataNode(config),
+      textEl("Offset", offset ?? DEFAULT_OFFSET),
+      textEl("AttemptCount", "0"),
+      textEl("AttemptHistory", ""),
+      el("Segments", segments),
+      el("AutoSplitterSettings", autosplitterSettings),
+    ],
+    { version: "1.7.0" },
   );
+
+  return serializeXml(run, cdata);
 }
 
 function transformNameOverrideForImport(
@@ -487,18 +445,6 @@ function computeNameOverrides(
     }
   }
   return hasNameOverrides ? nameOverrides : undefined;
-}
-
-function getTextContent(element: Element | Node): string {
-  return element.textContent?.trim() ?? "";
-}
-
-function getTextContentByTagName(
-  element: Element | Document,
-  tagName: string,
-): string {
-  const elementByTagName = element.getElementsByTagName(tagName)[0];
-  return elementByTagName ? getTextContent(elementByTagName) : "";
 }
 
 function parseHKAutoSplitterSettings(

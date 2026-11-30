@@ -29,14 +29,14 @@ describe("createSplitsXml", () => {
       );
       expect(splitsXml).toContain("<CategoryName>Category Name</CategoryName>");
       expect(splitsXml).toContain(
-        '<Setting type="string" value="StartNewGame">',
+        '<Setting type="string" value="StartNewGame"/>',
       );
-      expect(splitsXml).toContain('<Setting type="string" value="BenchAny">');
+      expect(splitsXml).toContain('<Setting type="string" value="BenchAny"/>');
       expect(splitsXml).toContain(
-        '<Setting type="string" value="GainedCurse">',
+        '<Setting type="string" value="GainedCurse"/>',
       );
       expect(splitsXml).toContain(
-        '<Setting type="string" value="PlayerDeath">',
+        '<Setting type="string" value="PlayerDeath"/>',
       );
     });
   });
