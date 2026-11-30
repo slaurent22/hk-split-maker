@@ -3,12 +3,16 @@ import { importSplitsXml } from "../src/lib/lss";
 import hk_custom_offset_lss from "./fixtures/hk_custom_offset.lss?raw";
 import hk_path_of_pain_lss from "./fixtures/hk_path_of_pain.lss?raw";
 import hk_pause_on_main_menu_false_lss from "./fixtures/hk_pause_on_main_menu_false.lss?raw";
+import hk_pause_on_main_menu_missing_1_lss from "./fixtures/hk_pause_on_main_menu_missing_1.lss?raw";
+import hk_pause_on_main_menu_missing_2_lss from "./fixtures/hk_pause_on_main_menu_missing_2.lss?raw";
 import hk_vanilla_lss from "./fixtures/hk_vanilla.lss?raw";
 import ss_custom_name_lss from "./fixtures/ss_custom_name.lss?raw";
 import ss_custom_offset_lss from "./fixtures/ss_custom_offset.lss?raw";
 import ss_no_autosplitter_lss from "./fixtures/ss_no_autosplitter.lss?raw";
 import ss_no_category_name_lss from "./fixtures/ss_no_category_name.lss?raw";
 import ss_pause_on_file_select_false_lss from "./fixtures/ss_pause_on_file_select_false.lss?raw";
+import ss_pause_on_file_select_missing_1_lss from "./fixtures/ss_pause_on_file_select_missing_1.lss?raw";
+import ss_pause_on_file_select_missing_2_lss from "./fixtures/ss_pause_on_file_select_missing_2.lss?raw";
 import ss_repeating_splitid_lss from "./fixtures/ss_repeating_splitid.lss?raw";
 import ss_subsplits_lss from "./fixtures/ss_subsplits.lss?raw";
 import ss_vanilla_lss from "./fixtures/ss_vanilla.lss?raw";
@@ -56,6 +60,22 @@ describe("importSplitsXml", () => {
         "hollowknight",
       );
       expect(config.pauseOnMainMenu).toBe(false);
+    });
+
+    test("should import hk splits with PauseOnMainMenu missing", () => {
+      const config = importSplitsXml(
+        hk_pause_on_main_menu_false_lss,
+        "hollowknight",
+      );
+      expect(config.pauseOnMainMenu).toBe(false);
+    });
+
+    test.each([
+      [hk_pause_on_main_menu_missing_1_lss],
+      [hk_pause_on_main_menu_missing_2_lss],
+    ])("should import hk splits with PauseOnMainMenu missing", (lss) => {
+      const config = importSplitsXml(lss, "hollowknight");
+      expect(config.pauseOnMainMenu).toBe(undefined);
     });
   });
   describe("silksong", () => {
@@ -125,5 +145,16 @@ describe("importSplitsXml", () => {
       );
       expect(config.pauseOnFileSelect).toBe(false);
     });
+
+    test.each([
+      [ss_pause_on_file_select_missing_1_lss],
+      [ss_pause_on_file_select_missing_2_lss],
+    ])(
+      "should import silksong splits with pause_on_file_select missing",
+      (lss) => {
+        const config = importSplitsXml(lss, "silksong");
+        expect(config.pauseOnMainMenu).toBe(undefined);
+      },
+    );
   });
 });

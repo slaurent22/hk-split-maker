@@ -98,6 +98,21 @@ function boolRepr(bool: boolean): "True" | "False" {
   return bool ? "True" : "False";
 }
 
+function boolParse(boolStr: string): boolean {
+  return boolStr === "True";
+}
+
+function boolParseStrict(boolStr: string): boolean | undefined {
+  switch (boolStr) {
+    case "True":
+      return true;
+    case "False":
+      return false;
+    default:
+      return;
+  }
+}
+
 function getSegmentNode(name: string, iconData?: string): xml.XmlObject {
   const iconNode: xml.XmlObject = {
     Icon: iconData ? { _cdata: iconData } : "",
@@ -214,7 +229,7 @@ function silksongPauseOnFileSelectNodes(
             type: "bool",
           },
         },
-        pauseOnFileSelectMut ? "True" : "False",
+        boolRepr(pauseOnFileSelectMut),
       ],
     },
   ];
@@ -453,23 +468,17 @@ function parseHKAutoSplitterSettings(
     autoSplitterSettings.getElementsByTagName("CustomSettings")[0];
   if (xmlDocSplits) {
     // Default autosplitter
-    const autosplitEndRuns = getTextContentByTagName(
-      autoSplitterSettings,
-      "AutosplitEndRuns",
+    const endTriggeringAutosplit = boolParse(
+      getTextContentByTagName(autoSplitterSettings, "AutosplitEndRuns"),
     );
-    const orderedStr = getTextContentByTagName(autoSplitterSettings, "Ordered");
+    const ordered = boolParse(
+      getTextContentByTagName(autoSplitterSettings, "Ordered"),
+    );
     const autoStart =
       getTextContentByTagName(autoSplitterSettings, "AutosplitStartRuns") ?? "";
-    const pauseOnMainMenuStr = getTextContentByTagName(
-      autoSplitterSettings,
-      "PauseOnMainMenu",
+    const pauseOnMainMenu = boolParseStrict(
+      getTextContentByTagName(autoSplitterSettings, "PauseOnMainMenu"),
     );
-    let pauseOnMainMenu: boolean | undefined;
-    if (pauseOnMainMenuStr === "True") {
-      pauseOnMainMenu = true;
-    } else if (pauseOnMainMenuStr === "False") {
-      pauseOnMainMenu = false;
-    }
     // autosplitIds vs splitIds: autosplitIds do not contain "-" for subsplits, splitIds can
     const autosplitIds: Array<string> = [];
     for (const c of xmlDocSplits.childNodes) {
@@ -478,11 +487,10 @@ function parseHKAutoSplitterSettings(
         autosplitIds.push(autosplitId);
       }
     }
-    const endTriggeringAutosplit = autosplitEndRuns === "True";
     return {
       autosplitIds,
       endTriggeringAutosplit,
-      ordered: orderedStr === "True",
+      ordered,
       pauseOnMainMenu,
       startTriggeringAutosplit: autoStart.length > 0 ? autoStart : undefined,
     };
@@ -510,12 +518,7 @@ function parseHKAutoSplitterSettings(
     );
     let pauseOnMainMenu: boolean | undefined;
     if (xmlDocPauseOnMainMenu) {
-      const pauseOnMainMenuStr = getTextContent(xmlDocPauseOnMainMenu);
-      if (pauseOnMainMenuStr === "True") {
-        pauseOnMainMenu = true;
-      } else if (pauseOnMainMenuStr === "False") {
-        pauseOnMainMenu = false;
-      }
+      pauseOnMainMenu = boolParseStrict(getTextContent(xmlDocPauseOnMainMenu));
     }
     return {
       autosplitIds: autostartsplitIds.slice(1),
@@ -553,12 +556,9 @@ function parseSSAutoSplitterSettings(
   );
   let pauseOnFileSelect: boolean | undefined;
   if (xmlDocPauseOnFileSelect) {
-    const pauseOnFileSelectStr = getTextContent(xmlDocPauseOnFileSelect);
-    if (pauseOnFileSelectStr === "True") {
-      pauseOnFileSelect = true;
-    } else if (pauseOnFileSelectStr === "False") {
-      pauseOnFileSelect = false;
-    }
+    pauseOnFileSelect = boolParseStrict(
+      getTextContent(xmlDocPauseOnFileSelect),
+    );
   }
   return { autosplitIds, pauseOnFileSelect };
 }
