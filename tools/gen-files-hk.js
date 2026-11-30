@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync } from "fs";
 
 const FILE = {
   EVERY: "./src/asset/hollowknight/categories/every.json",
-  SPLITS_INPUT: "./src/asset/hollowknight/splits.txt",
+  SPLITS_INPUT: "./tools/hk-splits.txt",
   SPLITS_OUTPUT: "./src/asset/hollowknight/splits.json",
   ICONS: "./src/asset/hollowknight/icons/icons.ts",
 };

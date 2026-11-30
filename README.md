@@ -59,7 +59,7 @@ Other linting and formatting scripts are available in `package.json`.
 ### Adding New and Updated Autosplits for Hollow Knight
 
 1. Copy the contents of `public enum SplitName` from
-   [HollowKnightSplitSettings.cs](https://github.com/ShootMe/LiveSplit.HollowKnight/blob/master/HollowKnightSplitSettings.cs) into [splits.txt](./src/asset/hollowknight/splits.txt).
+   [HollowKnightSplitSettings.cs](https://github.com/ShootMe/LiveSplit.HollowKnight/blob/master/HollowKnightSplitSettings.cs) into [hk-splits.txt](./tools/hk-splits.txt).
 2. Remove the commented-out lines. At this point, `git diff` should only list the new (or updated) autosplits.
 3. Update [gen-files-hk.js](./tools/gen-files-hk.js) to ensure each new autosplit is mapped to an icon. Optionally, add new icons to the [icons/](./src/asset/hollowknight/icons) directory.
 4. Run `npm run gen-files-hk` to regenerate the core files from these updates.

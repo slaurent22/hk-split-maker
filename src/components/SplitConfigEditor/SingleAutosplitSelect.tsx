@@ -1,10 +1,12 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
 import { useCurrentGame } from "../../hooks";
-import { parseSplitsDefinitions as hollowKnightParseSplitsDefinitions } from "../../lib/hollowknight-splits";
 import type { Config } from "../../lib/lss";
 import { SUB_SPLIT_RE } from "../../lib/lss";
-import { parseSplitsDefinitions as silksongParseSplitsDefinitions } from "../../lib/silksong-splits";
+import {
+  hkParseSplitsDefinitions,
+  ssParseSplitsDefinitions,
+} from "../../lib/splits";
 import AddAutosplit from "./AddAutosplit";
 import DeleteAutosplit from "./DeleteAutosplit";
 import MoveAnchor from "./MoveAnchor";
@@ -13,8 +15,8 @@ import SplitSelect from "./SplitSelect";
 import SubsplitIndicator from "./SubsplitIndicator";
 import ToggleSubsplit from "./ToggleSubsplit";
 
-const hkSplitDefinitions = hollowKnightParseSplitsDefinitions();
-const ssSplitDefinitions = silksongParseSplitsDefinitions();
+const hkSplitDefinitions = hkParseSplitsDefinitions();
+const ssSplitDefinitions = ssParseSplitsDefinitions();
 
 type SplitOptionWithSubsplit = SplitOption & {
   subsplit: boolean;

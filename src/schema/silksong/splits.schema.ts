@@ -1,4 +1,4 @@
-import { parseSplitsDefinitions } from "../../lib/silksong-splits";
+import { ssParseSplitsDefinitions } from "../../lib/splits";
 import type { SplitDefinition } from "../../lib/splits-shared";
 import type {
   SchemaOverridePropItem,
@@ -6,7 +6,7 @@ import type {
 } from "../../types/schema.d";
 import SplitConfigSchemaSource from "./splits.schema.json";
 
-const SPLITS: Array<SplitDefinition> = [...parseSplitsDefinitions().values()];
+const SPLITS: Array<SplitDefinition> = [...ssParseSplitsDefinitions().values()];
 
 const SPLITS_SCHEMA = SPLITS.map(
   ({ description: title, tooltip: description, id }) => ({

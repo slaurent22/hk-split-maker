@@ -15,8 +15,8 @@ const VIDEO_URL: Record<Game, { href: string; text: string }> = {
 
 const SPLITS_LINK: Record<Game, { href: string; text: string }> = {
   hollowknight: {
-    href: "https://github.com/slaurent22/hk-split-maker/blob/main/src/asset/hollowknight/splits.txt",
-    text: "splits.txt",
+    href: "https://github.com/slaurent22/hk-split-maker/blob/main/src/asset/hollowknight/splits.json",
+    text: "splits.json",
   },
   silksong: {
     href: "https://github.com/slaurent22/hk-split-maker/blob/main/src/asset/silksong/splits.json",

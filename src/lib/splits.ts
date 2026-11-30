@@ -1,9 +1,11 @@
 import memoize from "memoize";
 import HKIcons from "../asset/hollowknight/icons/icons";
+import HKSplits from "../asset/hollowknight/splits.json";
 import SSIcons from "../asset/silksong/icons/icons";
+import SSSplits from "../asset/silksong/splits.json";
 import type { Game } from "../lib/game-param";
-import { parseSplitsDefinitions as hkParseSplitsDefinitions } from "./hollowknight-splits";
-import { parseSplitsDefinitions as ssParseSplitsDefinitions } from "./silksong-splits";
+import { getNameAndGroup as hkGetNameAndGroup } from "./hollowknight-splits";
+import { getNameAndGroup as ssGetNameAndGroup } from "./silksong-splits";
 import type { SplitDefinition } from "./splits-shared";
 
 function getIconURLs(icons: Record<string, string>): Map<string, string> {
@@ -59,6 +61,40 @@ const hkGetSelectOptionGroups = memoize(() =>
 );
 const ssGetSelectOptionGroups = memoize(() =>
   getSelectOptionGroups(ssParseSplitsDefinitions()),
+);
+
+interface SplitsJSONEntry {
+  description: string;
+  key: string;
+  tooltip: string;
+}
+function parseSplitsDefinitions(
+  splits: Array<SplitsJSONEntry>,
+  getNameAndGroup: (
+    entry: Pick<SplitDefinition, "description" | "id">,
+  ) => [name: string, group: string],
+): Map<string, SplitDefinition> {
+  const splitDefinitions = new Map<string, SplitDefinition>();
+  for (const { description, key, tooltip } of splits) {
+    const id = key;
+    const [name, group] = getNameAndGroup({ description, id });
+    splitDefinitions.set(id, {
+      description,
+      group,
+      id,
+      name,
+      tooltip: tooltip.replace("\\n", ".\n"),
+    });
+  }
+
+  return splitDefinitions;
+}
+
+export const hkParseSplitsDefinitions = memoize(() =>
+  parseSplitsDefinitions(HKSplits, hkGetNameAndGroup),
+);
+export const ssParseSplitsDefinitions = memoize(() =>
+  parseSplitsDefinitions(SSSplits, ssGetNameAndGroup),
 );
 
 export interface SplitsFunctions {
