@@ -1,5 +1,5 @@
-import type { SplitDefinition } from "../../lib/silksong-splits";
 import { parseSplitsDefinitions } from "../../lib/silksong-splits";
+import type { SplitDefinition } from "../../lib/splits-shared";
 import type {
   SchemaOverridePropItem,
   SchemaPropertyOptions,

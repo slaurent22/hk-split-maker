@@ -1,5 +1,5 @@
-import Icons from "../asset/hollowknight/icons/icons";
 import splits from "../asset/hollowknight/splits.txt?raw";
+import type { SplitDefinition } from "./splits-shared";
 
 const SPLITS_DEFINITIONS_REGEXP =
   /\[Description\("(?<description>.+)"\), ToolTip\("(?<tooltip>.+)"\)\]\s+(?<id>\w+),/gu;
@@ -8,21 +8,6 @@ export const DESCRIPTION_NAME_REGEXP = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
 const DREAM_NAIL_REGEXP = /Dream Nail/u;
 
 let splitDefinitions: Map<string, SplitDefinition> | null = null;
-let groupedSplitDefinitions: Map<string, Array<SplitDefinition>> | null = null;
-
-interface SelectOptionGroup {
-  label: string;
-  options: Array<{ value: string; label: string; tooltip: string }>;
-}
-let selectOptionGroups: Array<SelectOptionGroup> | null = null;
-
-export interface SplitDefinition {
-  description: string;
-  group: string;
-  id: string;
-  name: string;
-  tooltip: string;
-}
 
 function getNameAndGroup({
   description,
@@ -216,48 +201,4 @@ export function parseSplitsDefinitions(): Map<string, SplitDefinition> {
   }
 
   return splitDefinitions;
-}
-
-function getGroupedSplitDefinitions(): Map<string, Array<SplitDefinition>> {
-  if (groupedSplitDefinitions) {
-    return groupedSplitDefinitions;
-  }
-  const splitDefs = parseSplitsDefinitions();
-  groupedSplitDefinitions = new Map<string, Array<SplitDefinition>>();
-  for (const split of splitDefs.values()) {
-    if (!groupedSplitDefinitions.has(split.group)) {
-      groupedSplitDefinitions.set(split.group, []);
-    }
-    const group = groupedSplitDefinitions.get(
-      split.group,
-    ) as Array<SplitDefinition>;
-    group.push(split);
-  }
-  return groupedSplitDefinitions;
-}
-
-export function getSelectOptionGroups(): Array<SelectOptionGroup> {
-  if (selectOptionGroups) {
-    return selectOptionGroups;
-  }
-  const groupedSplits = getGroupedSplitDefinitions();
-  selectOptionGroups = [...groupedSplits].map(([groupName, splitDefs]) =>
-    Object.freeze({
-      label: groupName,
-      options: splitDefs.map((split) => ({
-        label: split.description,
-        tooltip: split.tooltip,
-        value: split.id,
-      })),
-    }),
-  );
-  return selectOptionGroups;
-}
-
-export function getIconURLs(): Map<string, string> {
-  const result = new Map<string, string>();
-  for (const [key, url] of Object.entries(Icons)) {
-    result.set(key, url);
-  }
-  return result;
 }

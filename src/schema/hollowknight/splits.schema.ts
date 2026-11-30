@@ -1,5 +1,5 @@
-import type { SplitDefinition } from "../../lib/hollowknight-splits";
 import { parseSplitsDefinitions } from "../../lib/hollowknight-splits";
+import type { SplitDefinition } from "../../lib/splits-shared";
 import type {
   SchemaOverridePropItem,
   SchemaPropertyOptions,
