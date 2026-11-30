@@ -1,3 +1,4 @@
+import memoize from "memoize";
 import HKIcons from "../asset/hollowknight/icons/icons";
 import SSIcons from "../asset/silksong/icons/icons";
 import type { Game } from "../lib/game-param";
@@ -13,13 +14,8 @@ function getIconURLs(icons: Record<string, string>): Map<string, string> {
   return result;
 }
 
-function hkGetIconURLs(): Map<string, string> {
-  return getIconURLs(HKIcons);
-}
-
-function ssGetIconURLs(): Map<string, string> {
-  return getIconURLs(SSIcons);
-}
+const hkGetIconURLs = memoize((): Map<string, string> => getIconURLs(HKIcons));
+const ssGetIconURLs = memoize((): Map<string, string> => getIconURLs(SSIcons));
 
 function getGroupedSplitDefinitions(
   splitDefinitions: Map<string, SplitDefinition>,
@@ -58,26 +54,12 @@ function getSelectOptionGroups(
   );
 }
 
-let cached_hkGetSelectOptionGroups: Array<SelectOptionGroup>;
-let cached_ssGetSelectOptionGroups: Array<SelectOptionGroup>;
-
-function hkGetSelectOptionGroups(): Array<SelectOptionGroup> {
-  if (!cached_hkGetSelectOptionGroups) {
-    cached_hkGetSelectOptionGroups = getSelectOptionGroups(
-      hkParseSplitsDefinitions(),
-    );
-  }
-  return cached_hkGetSelectOptionGroups;
-}
-
-function ssGetSelectOptionGroups(): Array<SelectOptionGroup> {
-  if (!cached_ssGetSelectOptionGroups) {
-    cached_ssGetSelectOptionGroups = getSelectOptionGroups(
-      ssParseSplitsDefinitions(),
-    );
-  }
-  return cached_ssGetSelectOptionGroups;
-}
+const hkGetSelectOptionGroups = memoize(() =>
+  getSelectOptionGroups(hkParseSplitsDefinitions()),
+);
+const ssGetSelectOptionGroups = memoize(() =>
+  getSelectOptionGroups(ssParseSplitsDefinitions()),
+);
 
 export interface SplitsFunctions {
   getIconURLs: () => Map<string, string>;

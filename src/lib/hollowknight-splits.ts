@@ -1,3 +1,4 @@
+import memoize from "memoize";
 import splits from "../asset/hollowknight/splits.txt?raw";
 import type { SplitDefinition } from "./splits-shared";
 
@@ -6,8 +7,6 @@ const SPLITS_DEFINITIONS_REGEXP =
 export const DESCRIPTION_NAME_REGEXP = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
 
 const DREAM_NAIL_REGEXP = /Dream Nail/u;
-
-let splitDefinitions: Map<string, SplitDefinition> | null = null;
 
 function getNameAndGroup({
   description,
@@ -178,12 +177,9 @@ function getNameAndGroup({
   return [name, qualifier];
 }
 
-export function parseSplitsDefinitions(): Map<string, SplitDefinition> {
-  if (splitDefinitions) {
-    return splitDefinitions;
-  }
+function parseSplitsDefinitionsImpl(): Map<string, SplitDefinition> {
   const matches = splits.matchAll(SPLITS_DEFINITIONS_REGEXP);
-  splitDefinitions = new Map<string, SplitDefinition>();
+  const splitDefinitions = new Map<string, SplitDefinition>();
   for (const match of matches) {
     if (!match.groups) {
       throw new Error("RegExp match must have groups");
@@ -202,3 +198,5 @@ export function parseSplitsDefinitions(): Map<string, SplitDefinition> {
 
   return splitDefinitions;
 }
+
+export const parseSplitsDefinitions = memoize(parseSplitsDefinitionsImpl);

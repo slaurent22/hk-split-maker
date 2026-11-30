@@ -1,9 +1,8 @@
+import memoize from "memoize";
 import splits from "../asset/silksong/splits.json";
 import type { SplitDefinition } from "./splits-shared";
 
 export const DESCRIPTION_NAME_REGEXP = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
-
-let splitDefinitions: Map<string, SplitDefinition> | null = null;
 
 function getNameAndGroup({
   description,
@@ -79,11 +78,8 @@ function getNameAndGroup({
   return [name, qualifier];
 }
 
-export function parseSplitsDefinitions(): Map<string, SplitDefinition> {
-  if (splitDefinitions) {
-    return splitDefinitions;
-  }
-  splitDefinitions = new Map<string, SplitDefinition>();
+function parseSplitsDefinitionsImpl(): Map<string, SplitDefinition> {
+  const splitDefinitions = new Map<string, SplitDefinition>();
   for (const { description, key, tooltip } of splits) {
     const id = key;
     const [name, group] = getNameAndGroup({ description, id });
@@ -98,3 +94,5 @@ export function parseSplitsDefinitions(): Map<string, SplitDefinition> {
 
   return splitDefinitions;
 }
+
+export const parseSplitsDefinitions = memoize(parseSplitsDefinitionsImpl);
