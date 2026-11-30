@@ -23,6 +23,7 @@ export type XmlNode = Record<string, unknown>;
 const ATTR_PREFIX = "@_";
 const ATTR_GROUP_KEY = ":@";
 const TEXT_KEY = "#text";
+const CDATA_KEY = "__cdata";
 
 export function el(
   name: string,
@@ -50,37 +51,15 @@ export function textEl(
   return el(name, value === "" ? [] : [{ [TEXT_KEY]: value }], attrs);
 }
 
-/**
- * fast-xml-builder indents CDATA sections it emits, which would put
- * whitespace inside <Icon>. Instead, CDATA payloads are swapped for inert
- * placeholder text while building and spliced back in as raw CDATA afterwards.
- */
-export class CdataStore {
-  private readonly values: Array<string> = [];
-
-  /** Returns the text to put in the tree in place of the CDATA section. */
-  add(data: string): string {
-    this.values.push(data);
-    return `__CDATA_PLACEHOLDER_${this.values.length - 1}__`;
-  }
-
-  apply(xmlStr: string): string {
-    return xmlStr.replace(
-      /__CDATA_PLACEHOLDER_(?<index>\d+)__/gu,
-      (match, index: string) => {
-        const data = this.values[Number(index)];
-        if (data === undefined) {
-          return match;
-        }
-        return `<![CDATA[${data.replace(/\]\]>/gu, "]]]]><![CDATA[>")}]]>`;
-      },
-    );
-  }
+/** An element containing a CDATA section. An empty string produces an empty tag. */
+export function cdataEl(name: string, data: string): XmlNode {
+  return el(name, data === "" ? [] : [{ [CDATA_KEY]: [{ [TEXT_KEY]: data }] }]);
 }
 
-export function serializeXml(root: XmlNode, cdata: CdataStore): string {
+export function serializeXml(root: XmlNode): string {
   const builder = new XMLBuilder({
     attributeNamePrefix: ATTR_PREFIX,
+    cdataPropName: CDATA_KEY,
     format: true,
     ignoreAttributes: false,
     indentBy: "  ",
@@ -88,8 +67,11 @@ export function serializeXml(root: XmlNode, cdata: CdataStore): string {
     suppressEmptyNode: true,
     textNodeName: TEXT_KEY,
   });
-  const body = (builder.build([root]) as string).trim();
-  return `<?xml version="1.0" encoding="UTF-8"?>\n${cdata.apply(body)}`;
+  const body = (builder.build([root]) as string)
+    .trim()
+    // the builder indents the closing tag onto its own line after CDATA
+    .replace(/(?<end>\]\]>)\s+(?=<\/)/gu, "$<end>");
+  return `<?xml version="1.0" encoding="UTF-8"?>\n${body}`;
 }
 
 export function boolRepr(bool: boolean): "True" | "False" {

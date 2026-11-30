@@ -9,7 +9,7 @@ import {
   boolParse,
   boolParseStrict,
   boolRepr,
-  CdataStore,
+  cdataEl,
   el,
   findByAttr,
   getTextContent,
@@ -90,17 +90,10 @@ export function buildSplitsFileName(splitsConfig: Config | null): string {
   return `${filename}${suffix}`;
 }
 
-function getSegmentNode(
-  name: string,
-  cdata: CdataStore,
-  iconData?: string,
-): XmlNode {
-  const iconNode = iconData
-    ? textEl("Icon", cdata.add(iconData))
-    : textEl("Icon", "");
+function getSegmentNode(name: string, iconData = ""): XmlNode {
   return el("Segment", [
     textEl("Name", name),
-    iconNode,
+    cdataEl("Icon", iconData),
     el("SplitTimes", [el("SplitTime", [], { name: "Personal Best" })]),
     textEl("BestSegmentTime", ""),
     textEl("SegmentHistory", ""),
@@ -308,8 +301,6 @@ export async function createSplitsXml(
     );
   }
 
-  const cdata = new CdataStore();
-
   const segments = parsedSplitIds.map(({ subsplit, name, iconId }) => {
     const iconURL = allIconURLs.get(iconId);
     let icon = "";
@@ -317,7 +308,7 @@ export async function createSplitsXml(
       icon = liveSplitIconData.get(iconURL) ?? "";
     }
     const namePrefix = subsplit ? "-" : "";
-    return getSegmentNode(`${namePrefix}${name}`, cdata, icon);
+    return getSegmentNode(`${namePrefix}${name}`, icon);
   });
 
   if (!endTriggeringAutosplit) {
@@ -329,7 +320,7 @@ export async function createSplitsXml(
         icon = liveSplitIconData.get(url) ?? "";
       }
     }
-    segments.push(getSegmentNode(endingSplitName, cdata, icon));
+    segments.push(getSegmentNode(endingSplitName, icon));
   }
 
   const autosplits = autosplitIds.map((splitId) => {
@@ -390,7 +381,7 @@ export async function createSplitsXml(
     { version: "1.7.0" },
   );
 
-  return serializeXml(run, cdata);
+  return serializeXml(run);
 }
 
 function transformNameOverrideForImport(
