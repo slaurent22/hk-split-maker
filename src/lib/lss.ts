@@ -448,6 +448,47 @@ function transformNameOverrideForImport(
   return nameOverride;
 }
 
+function computeNameOverrides(
+  uniqueAutosplitIds: Set<string>,
+  parsedSplitIds: Array<ParsedSplitId>,
+  splitDefinitions: Map<string, SplitDefinition>,
+): Record<string, string | Array<string>> | undefined {
+  let hasNameOverrides = false;
+  const nameOverrides: Record<string, string | Array<string>> = {};
+  for (const uniqueAutosplitId of uniqueAutosplitIds) {
+    const splitNames = parsedSplitIds
+      .filter(({ autosplitId }) => autosplitId === uniqueAutosplitId)
+      .map(({ name }) => name);
+    const splitDefinition = splitDefinitions.get(uniqueAutosplitId);
+    if (
+      splitDefinition &&
+      splitNames.every(
+        (aName) => aName === "" || aName === splitDefinition.name,
+      )
+    ) {
+      // do nothing
+    } else if (splitNames.length === 1) {
+      nameOverrides[uniqueAutosplitId] = transformNameOverrideForImport(
+        splitNames[0],
+        splitDefinition,
+      );
+      hasNameOverrides = true;
+    } else {
+      const splitNameOverrides = [...splitNames];
+      for (const [index, splitNameOverride] of splitNameOverrides.entries()) {
+        splitNameOverrides[index] = transformNameOverrideForImport(
+          splitNameOverride,
+          splitDefinition,
+        );
+      }
+
+      nameOverrides[uniqueAutosplitId] = splitNameOverrides;
+      hasNameOverrides = true;
+    }
+  }
+  return hasNameOverrides ? nameOverrides : undefined;
+}
+
 function getTextContent(element: Element | Node): string {
   return element.textContent?.trim() ?? "";
 }
@@ -657,43 +698,17 @@ function importHKSplitsXml(str: string): Config {
   );
   const { parseSplitsDefinitions } = splitsFunctions("hollowknight");
   const splitDefinitions = parseSplitsDefinitions();
-  const potentialNameOverrides: Record<string, string | Array<string>> = {};
-  let hasNameOverrides = false;
-  for (const uniqueAutosplitId of uniqueAutosplitIds) {
-    const splitNames = parsedSplitIds
-      .filter(({ autosplitId }) => autosplitId === uniqueAutosplitId)
-      .map(({ name }) => name);
-    const splitDefinition = splitDefinitions.get(uniqueAutosplitId);
-    if (
-      splitDefinition &&
-      splitNames.every(
-        (aName) => aName === "" || aName === splitDefinition.name,
-      )
-    ) {
-      // do nothing
-    } else if (splitNames.length === 1) {
-      potentialNameOverrides[uniqueAutosplitId] =
-        transformNameOverrideForImport(splitNames[0], splitDefinition);
-      hasNameOverrides = true;
-    } else {
-      const nameOverrides = [...splitNames];
-      for (const [index, nameOverride] of nameOverrides.entries()) {
-        nameOverrides[index] = transformNameOverrideForImport(
-          nameOverride,
-          splitDefinition,
-        );
-      }
-
-      potentialNameOverrides[uniqueAutosplitId] = nameOverrides;
-      hasNameOverrides = true;
-    }
-  }
+  const names = computeNameOverrides(
+    uniqueAutosplitIds,
+    parsedSplitIds,
+    splitDefinitions,
+  );
   // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
   let config: Config = {
     categoryName,
     startTriggeringAutosplit,
     splitIds,
-    names: hasNameOverrides ? potentialNameOverrides : undefined,
+    names,
     endTriggeringAutosplit,
     endingSplit: endName.length > 0 ? { name: endName } : undefined,
     gameName,
@@ -793,42 +808,16 @@ function importSSSplitsXml(str: string): Config {
   );
   const { parseSplitsDefinitions } = splitsFunctions("silksong");
   const splitDefinitions = parseSplitsDefinitions();
-  const potentialNameOverrides: Record<string, string | Array<string>> = {};
-  let hasNameOverrides = false;
-  for (const uniqueAutosplitId of uniqueAutosplitIds) {
-    const splitNames = parsedSplitIds
-      .filter(({ autosplitId }) => autosplitId === uniqueAutosplitId)
-      .map(({ name }) => name);
-    const splitDefinition = splitDefinitions.get(uniqueAutosplitId);
-    if (
-      splitDefinition &&
-      splitNames.every(
-        (aName) => aName === "" || aName === splitDefinition.name,
-      )
-    ) {
-      // do nothing
-    } else if (splitNames.length === 1) {
-      potentialNameOverrides[uniqueAutosplitId] =
-        transformNameOverrideForImport(splitNames[0], splitDefinition);
-      hasNameOverrides = true;
-    } else {
-      const nameOverrides = [...splitNames];
-      for (const [index, nameOverride] of nameOverrides.entries()) {
-        nameOverrides[index] = transformNameOverrideForImport(
-          nameOverride,
-          splitDefinition,
-        );
-      }
-
-      potentialNameOverrides[uniqueAutosplitId] = nameOverrides;
-      hasNameOverrides = true;
-    }
-  }
+  const names = computeNameOverrides(
+    uniqueAutosplitIds,
+    parsedSplitIds,
+    splitDefinitions,
+  );
   // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
   let config: Config = {
     categoryName,
     splitIds,
-    names: hasNameOverrides ? potentialNameOverrides : undefined,
+    names,
     endingSplit: endName.length > 0 ? { name: endName } : undefined,
     gameName,
     variables: hasVariables ? potentialVariables : undefined,
