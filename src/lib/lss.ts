@@ -581,6 +581,28 @@ function findAutoSplitterSettings(xmlDoc: Document): Element {
   throw new Error("Failed to import splits: missing AutoSplitterSettings");
 }
 
+// segmentOffset = 1 for silksong (start trigger has no segment)
+function applySegmentNames(
+  segments: ArrayLike<Element>,
+  parsed: Array<ParsedSplitId>,
+  segmentOffset: number,
+): string {
+  const count = parsed.length - segmentOffset;
+  let endName = "";
+  for (let i = 0; i < segments.length; i++) {
+    const raw = getTextContentByTagName(segments[i], "Name") ?? "";
+    if (i < count) {
+      const target = parsed[i + segmentOffset];
+      target.subsplit = raw.startsWith("-");
+      target.name = target.subsplit ? raw.slice(1) : raw;
+    } else if (i === count) {
+      // endingSplit cannot be a subsplit
+      endName = raw;
+    }
+  }
+  return endName;
+}
+
 function importHKSplitsXml(str: string): Config {
   // xml parse
   const parser = new DOMParser();
@@ -614,23 +636,7 @@ function importHKSplitsXml(str: string): Config {
   // Segments Segment Name -> names, endingSplit name
   const xmlDocSegments0 = xmlDoc.getElementsByTagName("Segments")[0];
   const segments = xmlDocSegments0?.getElementsByTagName("Segment") || [];
-  // subsplitNames vs names: names do not contain "-" for subsplits, subsplitNames can
-  let endName = "";
-  for (let i = 0; i < segments.length; i++) {
-    const subsegmentName = getTextContentByTagName(segments[i], "Name") ?? "";
-    if (i < parsedSplitIds.length) {
-      if (subsegmentName.startsWith("-")) {
-        parsedSplitIds[i].subsplit = true;
-        parsedSplitIds[i].name = subsegmentName.slice(1);
-      } else {
-        parsedSplitIds[i].subsplit = false;
-        parsedSplitIds[i].name = subsegmentName;
-      }
-    } else if (i === parsedSplitIds.length) {
-      // endingSplit cannot be a subsplit
-      endName = subsegmentName;
-    }
-  }
+  const endName = applySegmentNames(segments, parsedSplitIds, 0);
   // Deal with "-" subsplit markers
   const splitIds: Array<string> = parsedSplitIds.map(
     ({ autosplitId, subsplit }) => {
@@ -692,24 +698,7 @@ function importSSSplitsXml(str: string): Config {
   // Segments Segment Name -> names, endingSplit name
   const xmlDocSegments0 = xmlDoc.getElementsByTagName("Segments")[0];
   const segments = xmlDocSegments0?.getElementsByTagName("Segment") || [];
-  // subsplitNames vs names: names do not contain "-" for subsplits, subsplitNames can
-  let endName = "";
-  for (let i = 0; i < segments.length; i++) {
-    const subsegmentName = getTextContentByTagName(segments[i], "Name") || "";
-    if (i < parsedSplitIds.length) {
-      // segments are offset by one because start trigger is in list
-      if (subsegmentName.startsWith("-")) {
-        parsedSplitIds[i + 1].subsplit = true;
-        parsedSplitIds[i + 1].name = subsegmentName.slice(1);
-      } else {
-        parsedSplitIds[i + 1].subsplit = false;
-        parsedSplitIds[i + 1].name = subsegmentName;
-      }
-    } else if (i === parsedSplitIds.length) {
-      // endingSplit cannot be a subsplit
-      endName = subsegmentName;
-    }
-  }
+  const endName = applySegmentNames(segments, parsedSplitIds, 1);
   // Deal with "-" subsplit markers
   const splitIds: Array<string> = parsedSplitIds.map(
     ({ autosplitId, subsplit }) => {
