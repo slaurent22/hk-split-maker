@@ -37,17 +37,21 @@ export interface Config {
   variables?: Record<string, string>;
 }
 
-interface ParsedHKAutoSplitterSettings {
+interface CommonParsedAutoSplitterSettings {
   // autosplitIds vs splitIds: autosplitIds do not contain "-" for subsplits, splitIds can
   autosplitIds: Array<string>;
+}
+
+interface ParsedHKAutoSplitterSettings
+  extends CommonParsedAutoSplitterSettings {
   endTriggeringAutosplit: boolean;
   ordered?: boolean;
   pauseOnMainMenu: boolean | undefined;
   startTriggeringAutosplit?: string;
 }
 
-interface ParsedSSAutosplitterSettings {
-  autosplitIds: Array<string>;
+interface ParsedSSAutosplitterSettings
+  extends CommonParsedAutoSplitterSettings {
   pauseOnFileSelect: boolean | undefined;
 }
 
@@ -603,133 +607,124 @@ function applySegmentNames(
   return endName;
 }
 
-function importHKSplitsXml(str: string): Config {
-  // xml parse
-  const parser = new DOMParser();
-  const xmlDoc = parser.parseFromString(str, "text/xml");
-  // GameName, CategoryName -> gameName, categoryName
+type CommonImportFields = Pick<
+  Config,
+  | "categoryName"
+  | "gameName"
+  | "splitIds"
+  | "names"
+  | "endingSplit"
+  | "variables"
+>;
+
+interface ImportSpec<S extends CommonParsedAutoSplitterSettings> {
+  buildConfig: (common: CommonImportFields, settings: S) => Config;
+  defaultCategoryName: string;
+  defaultGameName: string;
+  game: Game;
+  parseSettings: (settings: Element) => S;
+  // 1 when the first autosplit is a start trigger with no segment of its own
+  segmentOffset: number;
+}
+
+function importSplitsXmlCommon<S extends CommonParsedAutoSplitterSettings>(
+  str: string,
+  spec: ImportSpec<S>,
+): Config {
+  const xmlDoc = new DOMParser().parseFromString(str, "text/xml");
   const gameName =
-    getTextContentByTagName(xmlDoc, "GameName") ?? "Hollow Knight";
-  const categoryName = getTextContentByTagName(xmlDoc, "CategoryName") ?? "";
+    getTextContentByTagName(xmlDoc, "GameName") || spec.defaultGameName;
+  const categoryName =
+    getTextContentByTagName(xmlDoc, "CategoryName") || spec.defaultCategoryName;
   const offset = getTextContentByTagName(xmlDoc, "Offset");
   const variables = parseVariables(xmlDoc);
-  const autoSplitterSettings = findAutoSplitterSettings(xmlDoc);
-  const {
-    ordered,
-    startTriggeringAutosplit,
-    autosplitIds,
-    endTriggeringAutosplit,
-    pauseOnMainMenu,
-  } = parseHKAutoSplitterSettings(autoSplitterSettings);
-  if (!ordered) {
-    throw new Error("Failed to import splits: Ordered must be True to import");
-  }
+  const settings = spec.parseSettings(findAutoSplitterSettings(xmlDoc));
+
   // autosplitIds vs splitIds: autosplitIds do not contain "-" for subsplits, splitIds can
-  const parsedSplitIds: Array<ParsedSplitId> = autosplitIds.map(
-    (autosplitId) => ({
-      autosplitId,
-      iconId: "",
-      name: "",
-      subsplit: false,
-    }),
+  const parsedSplitIds: Array<ParsedSplitId> = settings.autosplitIds.map(
+    (autosplitId) => ({ autosplitId, iconId: "", name: "", subsplit: false }),
   );
-  // Segments Segment Name -> names, endingSplit name
-  const xmlDocSegments0 = xmlDoc.getElementsByTagName("Segments")[0];
-  const segments = xmlDocSegments0?.getElementsByTagName("Segment") || [];
-  const endName = applySegmentNames(segments, parsedSplitIds, 0);
-  // Deal with "-" subsplit markers
-  const splitIds: Array<string> = parsedSplitIds.map(
-    ({ autosplitId, subsplit }) => {
-      const namePrefix = subsplit ? "-" : "";
-      return `${namePrefix}${autosplitId}`;
-    },
-  );
-  const uniqueAutosplitIds: Set<string> = new Set(
-    parsedSplitIds.map(({ autosplitId }) => autosplitId),
-  );
-  const { parseSplitsDefinitions } = splitsFunctions("hollowknight");
-  const splitDefinitions = parseSplitsDefinitions();
-  const names = computeNameOverrides(
-    uniqueAutosplitIds,
+  const segments =
+    xmlDoc
+      .getElementsByTagName("Segments")[0]
+      ?.getElementsByTagName("Segment") ?? [];
+  const endName = applySegmentNames(
+    segments,
     parsedSplitIds,
-    splitDefinitions,
+    spec.segmentOffset,
   );
-  // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
-  let config: Config = {
-    categoryName,
-    startTriggeringAutosplit,
-    splitIds,
-    names,
-    endTriggeringAutosplit,
-    endingSplit: endName.length > 0 ? { name: endName } : undefined,
-    gameName,
-    variables,
-    pauseOnMainMenu,
-  };
-  if (offset && offset !== DEFAULT_OFFSET) {
-    config = { offset, ...config };
-  }
-  return config;
+
+  const splitIds = parsedSplitIds.map(({ autosplitId, subsplit }) =>
+    subsplit ? `-${autosplitId}` : autosplitId,
+  );
+  const names = computeNameOverrides(
+    new Set(parsedSplitIds.map(({ autosplitId }) => autosplitId)),
+    parsedSplitIds,
+    splitsFunctions(spec.game).parseSplitsDefinitions(),
+  );
+
+  const config = spec.buildConfig(
+    {
+      categoryName,
+      endingSplit: endName.length > 0 ? { name: endName } : undefined,
+      gameName,
+      names,
+      splitIds,
+      variables,
+    },
+    settings,
+  );
+  return offset && offset !== DEFAULT_OFFSET ? { offset, ...config } : config;
+}
+
+function importHKSplitsXml(str: string): Config {
+  return importSplitsXmlCommon<ParsedHKAutoSplitterSettings>(str, {
+    // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
+    buildConfig: (c: CommonImportFields, s: ParsedHKAutoSplitterSettings) => ({
+      categoryName: c.categoryName,
+      startTriggeringAutosplit: s.startTriggeringAutosplit,
+      splitIds: c.splitIds,
+      names: c.names,
+      endTriggeringAutosplit: s.endTriggeringAutosplit,
+      endingSplit: c.endingSplit,
+      gameName: c.gameName,
+      variables: c.variables,
+      pauseOnMainMenu: s.pauseOnMainMenu,
+    }),
+    defaultCategoryName: "",
+    defaultGameName: "Hollow Knight",
+    game: "hollowknight",
+    parseSettings: (element: Element): ParsedHKAutoSplitterSettings => {
+      const settings = parseHKAutoSplitterSettings(element);
+      if (!settings.ordered) {
+        throw new Error(
+          "Failed to import splits: Ordered must be True to import",
+        );
+      }
+      return settings;
+    },
+    segmentOffset: 0,
+  });
 }
 
 function importSSSplitsXml(str: string): Config {
-  // xml parse
-  const parser = new DOMParser();
-  const xmlDoc = parser.parseFromString(str, "text/xml");
-  // GameName, CategoryName -> gameName, categoryName
-  const gameName =
-    getTextContentByTagName(xmlDoc, "GameName") || "Hollow Knight: Silksong";
-  const categoryName =
-    getTextContentByTagName(xmlDoc, "CategoryName") || "Any%";
-  const offset = getTextContentByTagName(xmlDoc, "Offset") || DEFAULT_OFFSET;
-  const variables = parseVariables(xmlDoc);
-  const autoSplitterSettings = findAutoSplitterSettings(xmlDoc);
-  const { autosplitIds, pauseOnFileSelect } =
-    parseSSAutoSplitterSettings(autoSplitterSettings);
-  // autosplitIds vs splitIds: autosplitIds do not contain "-" for subsplits, splitIds can
-  const parsedSplitIds: Array<ParsedSplitId> = autosplitIds.map(
-    (autosplitId) => ({
-      autosplitId,
-      iconId: "",
-      name: "",
-      subsplit: false,
+  return importSplitsXmlCommon<ParsedSSAutosplitterSettings>(str, {
+    // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
+    buildConfig: (c: CommonImportFields, s: ParsedSSAutosplitterSettings) => ({
+      categoryName: c.categoryName,
+      splitIds: c.splitIds,
+      names: c.names,
+      endingSplit: c.endingSplit,
+      gameName: c.gameName,
+      variables: c.variables,
+      pauseOnFileSelect: s.pauseOnFileSelect,
     }),
-  );
-  // Segments Segment Name -> names, endingSplit name
-  const xmlDocSegments0 = xmlDoc.getElementsByTagName("Segments")[0];
-  const segments = xmlDocSegments0?.getElementsByTagName("Segment") || [];
-  const endName = applySegmentNames(segments, parsedSplitIds, 1);
-  // Deal with "-" subsplit markers
-  const splitIds: Array<string> = parsedSplitIds.map(
-    ({ autosplitId, subsplit }) => {
-      const namePrefix = subsplit ? "-" : "";
-      return `${namePrefix}${autosplitId}`;
-    },
-  );
-  const uniqueAutosplitIds: Set<string> = new Set(
-    parsedSplitIds.map(({ autosplitId }) => autosplitId),
-  );
-  const { parseSplitsDefinitions } = splitsFunctions("silksong");
-  const splitDefinitions = parseSplitsDefinitions();
-  const names = computeNameOverrides(
-    uniqueAutosplitIds,
-    parsedSplitIds,
-    splitDefinitions,
-  );
-  // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
-  let config: Config = {
-    categoryName,
-    splitIds,
-    names,
-    endingSplit: endName.length > 0 ? { name: endName } : undefined,
-    gameName,
-    variables,
-    pauseOnFileSelect,
-  };
-  if (offset && offset !== DEFAULT_OFFSET) {
-    config = { offset, ...config };
-  }
-  return config;
+    defaultCategoryName: "Any%",
+    defaultGameName: "Hollow Knight: Silksong",
+    game: "silksong",
+    parseSettings: parseSSAutoSplitterSettings,
+    segmentOffset: 1,
+  });
 }
 
 export function importSplitsXml(str: string, game: Game): Config {
