@@ -88,3 +88,11 @@ This site is deployed to AWS Amplify with its build settings defined in [amplify
 You can see the current list of feature ideas in the [GitHub
 issues](https://github.com/slaurent22/hk-split-maker/issues). More ideas are
 welcome!
+
+## On Generative AI Coding
+
+In my daily life, I am a professional software engineer.
+Generative AI coding tools like Claude Code have completely taken over, transforming the way I do my job.
+I recognize the harm that generative AI has done, but I think small doses of AI help on a personal project can be healthy.
+I allow contributions to be aided with such AI tools, and I have used AI tools myself for small parts of this project.
+That said, I do not want the site to turn into AI slop. All design should have a human touch, and all AI code should be thoroughly understood and tested.
