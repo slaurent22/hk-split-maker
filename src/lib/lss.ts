@@ -558,6 +558,29 @@ function parseVariables(xmlDoc: Document): Record<string, string> | undefined {
   return Object.keys(vars).length > 0 ? vars : undefined;
 }
 
+function findAutoSplitterSettings(xmlDoc: Document): Element {
+  const direct = xmlDoc.getElementsByTagName("AutoSplitterSettings")[0];
+  if (direct) {
+    return direct;
+  }
+  const components =
+    xmlDoc
+      .getElementsByTagName("Components")[0]
+      ?.getElementsByTagName("Component") ?? [];
+  for (const c of components) {
+    if (
+      getTextContentByTagName(c, "Path") ===
+      "LiveSplit.AutoSplittingRuntime.dll"
+    ) {
+      const settings = c.getElementsByTagName("Settings")[0];
+      if (settings) {
+        return settings;
+      }
+    }
+  }
+  throw new Error("Failed to import splits: missing AutoSplitterSettings");
+}
+
 function importHKSplitsXml(str: string): Config {
   // xml parse
   const parser = new DOMParser();
@@ -568,26 +591,7 @@ function importHKSplitsXml(str: string): Config {
   const categoryName = getTextContentByTagName(xmlDoc, "CategoryName") ?? "";
   const offset = getTextContentByTagName(xmlDoc, "Offset");
   const variables = parseVariables(xmlDoc);
-  // AutoSplitterSettings -> startTriggeringAutosplit, splitIds, endTriggeringAutosplit
-  let autoSplitterSettings = xmlDoc.getElementsByTagName(
-    "AutoSplitterSettings",
-  )[0];
-  if (!autoSplitterSettings) {
-    const xmlDocComponents0 = xmlDoc.getElementsByTagName("Components")[0];
-    const xmlDocComponents =
-      xmlDocComponents0?.getElementsByTagName("Component") || [];
-    for (const xmlDocComponent of xmlDocComponents) {
-      const path = getTextContentByTagName(xmlDocComponent, "Path");
-      if (path === "LiveSplit.AutoSplittingRuntime.dll") {
-        autoSplitterSettings =
-          xmlDocComponent.getElementsByTagName("Settings")[0];
-        break;
-      }
-    }
-    if (!autoSplitterSettings) {
-      throw new Error("Failed to import splits: missing AutoSplitterSettings");
-    }
-  }
+  const autoSplitterSettings = findAutoSplitterSettings(xmlDoc);
   const {
     ordered,
     startTriggeringAutosplit,
@@ -673,25 +677,7 @@ function importSSSplitsXml(str: string): Config {
     getTextContentByTagName(xmlDoc, "CategoryName") || "Any%";
   const offset = getTextContentByTagName(xmlDoc, "Offset") || DEFAULT_OFFSET;
   const variables = parseVariables(xmlDoc);
-  let autoSplitterSettings = xmlDoc.getElementsByTagName(
-    "AutoSplitterSettings",
-  )[0];
-  if (!autoSplitterSettings) {
-    const xmlDocComponents0 = xmlDoc.getElementsByTagName("Components")[0];
-    const xmlDocComponents =
-      xmlDocComponents0?.getElementsByTagName("Component") || [];
-    for (const xmlDocComponent of xmlDocComponents) {
-      const path = getTextContentByTagName(xmlDocComponent, "Path");
-      if (path === "LiveSplit.AutoSplittingRuntime.dll") {
-        autoSplitterSettings =
-          xmlDocComponent.getElementsByTagName("Settings")[0];
-        break;
-      }
-    }
-    if (!autoSplitterSettings) {
-      throw new Error("Failed to import splits: missing AutoSplitterSettings");
-    }
-  }
+  const autoSplitterSettings = findAutoSplitterSettings(xmlDoc);
   const { autosplitIds, pauseOnFileSelect } =
     parseSSAutoSplitterSettings(autoSplitterSettings);
   // autosplitIds vs splitIds: autosplitIds do not contain "-" for subsplits, splitIds can
