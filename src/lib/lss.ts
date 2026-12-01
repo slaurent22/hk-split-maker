@@ -1,4 +1,4 @@
-import type { Element } from "@xmldom/xmldom";
+import type { Document, Element } from "@xmldom/xmldom";
 import { DOMParser } from "@xmldom/xmldom";
 import type { Game } from "../lib/game-param";
 import { createLiveSplitIconData } from "./image-util";
@@ -541,6 +541,23 @@ function parseSSAutoSplitterSettings(
   return { autosplitIds, pauseOnFileSelect };
 }
 
+function parseVariables(xmlDoc: Document): Record<string, string> | undefined {
+  const nodes = xmlDoc
+    .getElementsByTagName("Variables")[0]
+    ?.getElementsByTagName("Variable");
+  if (!nodes) {
+    return undefined;
+  }
+  const vars: Record<string, string> = {};
+  for (const node of nodes) {
+    const name = node.getAttribute("name");
+    if (name) {
+      vars[name] = getTextContent(node) ?? "";
+    }
+  }
+  return Object.keys(vars).length > 0 ? vars : undefined;
+}
+
 function importHKSplitsXml(str: string): Config {
   // xml parse
   const parser = new DOMParser();
@@ -550,20 +567,7 @@ function importHKSplitsXml(str: string): Config {
     getTextContentByTagName(xmlDoc, "GameName") ?? "Hollow Knight";
   const categoryName = getTextContentByTagName(xmlDoc, "CategoryName") ?? "";
   const offset = getTextContentByTagName(xmlDoc, "Offset");
-  // Metadata Variables -> variables
-  const xmlDocVariables0 = xmlDoc.getElementsByTagName("Variables")[0];
-  const xmlDocVariables = xmlDocVariables0?.getElementsByTagName("Variable");
-  const potentialVariables: Record<string, string> = {};
-  let hasVariables = false;
-  if (xmlDocVariables && xmlDocVariables.length > 0) {
-    for (const xmlDocVariable of xmlDocVariables) {
-      const variableName = xmlDocVariable.getAttribute("name");
-      if (variableName) {
-        potentialVariables[variableName] = getTextContent(xmlDocVariable) ?? "";
-        hasVariables = true;
-      }
-    }
-  }
+  const variables = parseVariables(xmlDoc);
   // AutoSplitterSettings -> startTriggeringAutosplit, splitIds, endTriggeringAutosplit
   let autoSplitterSettings = xmlDoc.getElementsByTagName(
     "AutoSplitterSettings",
@@ -649,7 +653,7 @@ function importHKSplitsXml(str: string): Config {
     endTriggeringAutosplit,
     endingSplit: endName.length > 0 ? { name: endName } : undefined,
     gameName,
-    variables: hasVariables ? potentialVariables : undefined,
+    variables,
     pauseOnMainMenu,
   };
   if (offset && offset !== DEFAULT_OFFSET) {
@@ -668,20 +672,7 @@ function importSSSplitsXml(str: string): Config {
   const categoryName =
     getTextContentByTagName(xmlDoc, "CategoryName") || "Any%";
   const offset = getTextContentByTagName(xmlDoc, "Offset") || DEFAULT_OFFSET;
-  // Metadata Variables -> variables
-  const xmlDocVariables0 = xmlDoc.getElementsByTagName("Variables")[0];
-  const xmlDocVariables = xmlDocVariables0?.getElementsByTagName("Variable");
-  const potentialVariables: Record<string, string> = {};
-  let hasVariables = false;
-  if (xmlDocVariables && xmlDocVariables.length > 0) {
-    for (const xmlDocVariable of xmlDocVariables) {
-      const variableName = xmlDocVariable.getAttribute("name");
-      if (variableName) {
-        potentialVariables[variableName] = getTextContent(xmlDocVariable) || "";
-        hasVariables = true;
-      }
-    }
-  }
+  const variables = parseVariables(xmlDoc);
   let autoSplitterSettings = xmlDoc.getElementsByTagName(
     "AutoSplitterSettings",
   )[0];
@@ -757,7 +748,7 @@ function importSSSplitsXml(str: string): Config {
     names,
     endingSplit: endName.length > 0 ? { name: endName } : undefined,
     gameName,
-    variables: hasVariables ? potentialVariables : undefined,
+    variables,
     pauseOnFileSelect,
   };
   if (offset && offset !== DEFAULT_OFFSET) {
