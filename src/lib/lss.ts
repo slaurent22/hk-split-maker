@@ -198,6 +198,44 @@ function silksongPauseOnFileSelectNodes(
   ];
 }
 
+function pickOverride(
+  override: string | Array<string> | undefined,
+  occurrence: number,
+): string | undefined {
+  return typeof override === "string" ? override : override?.[occurrence];
+}
+
+function parseSplitIds(
+  splitIds: Array<string>,
+  splitDefinitions: Map<string, SplitDefinition>,
+  names: Config["names"],
+  icons: Config["icons"],
+): Array<ParsedSplitId> {
+  const seen = new Map<string, number>();
+  return splitIds.map((splitId) => {
+    const { subsplit, autosplitId } = isAutosplitIdSubsplit(splitId);
+    const definition = splitDefinitions.get(autosplitId);
+    if (!definition) {
+      throw new Error(
+        `Failed to find a definition for split id ${autosplitId}`,
+      );
+    }
+
+    const occurrence = seen.get(autosplitId) ?? 0;
+    seen.set(autosplitId, occurrence + 1);
+
+    let name = definition.name;
+    const nameTemplate = pickOverride(names?.[autosplitId], occurrence);
+    if (nameTemplate) {
+      name = nameTemplate.replaceAll("%s", definition.name);
+    }
+    const iconId =
+      pickOverride(icons?.[autosplitId], occurrence) ?? autosplitId;
+
+    return { autosplitId, iconId, name, subsplit };
+  });
+}
+
 export async function createSplitsXml(
   config: Config,
   game: Game,
@@ -226,57 +264,12 @@ export async function createSplitsXml(
   const iconURLsToFetch = new Set<string>();
   const liveSplitIconData = new Map<string, string>();
 
-  const splitIdCount = new Map<string, number>();
-  const parsedSplitIds: Array<ParsedSplitId> = splitIds.map((splitId) => {
-    let name = "";
-
-    const { subsplit, autosplitId } = isAutosplitIdSubsplit(splitId);
-
-    const splitDefinition = splitDefinitions.get(autosplitId);
-    if (!splitDefinition) {
-      throw new Error(
-        `Failed to find a definition for split id ${autosplitId}`,
-      );
-    }
-
-    if (!splitIdCount.has(autosplitId)) {
-      splitIdCount.set(autosplitId, 0);
-    }
-    const currentSplitIdCount = splitIdCount.get(autosplitId) as number;
-
-    const nameOverride = names?.[autosplitId];
-    if (nameOverride) {
-      let nameTemplate: string;
-      if (typeof nameOverride === "string") {
-        nameTemplate = nameOverride;
-      } else {
-        nameTemplate = nameOverride[currentSplitIdCount];
-      }
-      if (nameTemplate) {
-        name = nameTemplate.replace(/%s/gu, splitDefinition.name);
-      }
-    }
-
-    if (!name) {
-      name = splitDefinition.name;
-    }
-
-    let iconId = autosplitId;
-    const iconOverride = icons?.[autosplitId];
-    if (typeof iconOverride === "string") {
-      iconId = iconOverride;
-    } else if (iconOverride?.length) {
-      iconId = iconOverride[currentSplitIdCount];
-    }
-
-    splitIdCount.set(autosplitId, 1 + currentSplitIdCount);
-    return {
-      autosplitId,
-      iconId,
-      name,
-      subsplit,
-    };
-  });
+  const parsedSplitIds = parseSplitIds(
+    splitIds,
+    splitDefinitions,
+    names,
+    icons,
+  );
 
   if (includeIcons) {
     for (const { iconId } of parsedSplitIds) {
