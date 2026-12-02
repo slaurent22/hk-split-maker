@@ -7,21 +7,21 @@ const FILE = {
   SPLITS_OUTPUT: "./src/asset/hollowknight/splits.json",
 };
 
-const SPLITS_DEFINITIONS_REGEXP =
+const SPLITS_DEFINITIONS_REGEX =
   /\[Description\("(?<description>.+)"\), ToolTip\("(?<tooltip>.+)"\)\]\s+(?<id>\w+),/gu;
-const DESCRIPTION_NAME_REGEXP = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
+const DESCRIPTION_NAME_REGEX = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
 
-const MR_MUSHROOM_REGEXP = /MrMushroom./u;
-const TREE_REGEXP = /Tree.+/u;
-const BOSS_ESSENCE_REGEXP = /(?<name>.+)Essence/u;
-const ESSENCE_COUNT_REGEXP = /Essence\d\d\d\d{0,1}/u;
-const PANTHEON_BOSS_REGEXP = /(?<name>.+)P/u;
+const MR_MUSHROOM_REGEX = /MrMushroom./u;
+const TREE_REGEX = /Tree.+/u;
+const BOSS_ESSENCE_REGEX = /(?<name>.+)Essence/u;
+const ESSENCE_COUNT_REGEX = /Essence\d\d\d\d{0,1}/u;
+const PANTHEON_BOSS_REGEX = /(?<name>.+)P/u;
 
 // TODO: figure out good way to have tools and web share common code
 
-function generateJSON() {
+function generateJSON(): void {
   const splits = readFileSync(FILE.SPLITS_INPUT, { encoding: "utf8" });
-  const matches = splits.matchAll(SPLITS_DEFINITIONS_REGEXP);
+  const matches = splits.matchAll(SPLITS_DEFINITIONS_REGEX);
   const jsonEntries = [...matches].map((match) => {
     if (!match.groups) {
       throw new Error("RegExp match must have groups");
@@ -38,8 +38,12 @@ function generateJSON() {
   writeFileSync(FILE.SPLITS_OUTPUT, output);
 }
 
-function getNameAndGroup({ description }) {
-  const match = DESCRIPTION_NAME_REGEXP.exec(description);
+function getNameAndGroup({
+  description,
+}: {
+  description: string;
+}): [name: string, qualifier: string] {
+  const match = DESCRIPTION_NAME_REGEX.exec(description);
   let name = description;
   let qualifier = "Other";
 
@@ -50,9 +54,14 @@ function getNameAndGroup({ description }) {
   return [name, qualifier];
 }
 
-function parseSplitsDefinitions() {
-  const splits = JSON.parse(readFileSync(FILE.SPLITS_OUTPUT));
-  const splitDefinitions = new Map();
+interface ParsedSplit {
+  id: string;
+  qualifier: string;
+}
+
+function parseSplitsDefinitions(): Map<string, ParsedSplit> {
+  const splits = JSON.parse(readFileSync(FILE.SPLITS_OUTPUT, "utf8"));
+  const splitDefinitions = new Map<string, ParsedSplit>();
   for (const { description, key } of splits) {
     const id = key;
     const [, qualifier] = getNameAndGroup({ description });
@@ -65,7 +74,7 @@ function parseSplitsDefinitions() {
   return splitDefinitions;
 }
 
-function createEvery(parsedSplits) {
+function createEvery(parsedSplits: Array<ParsedSplit>): void {
   // biome-ignore assist/source/useSortedKeys: maintain output order for every.json
   const every = {
     categoryName: "EVERY AUTOSPLIT",
@@ -77,7 +86,7 @@ function createEvery(parsedSplits) {
   writeFileSync(FILE.EVERY, output);
 }
 
-const NEW_ID_MAP = {
+const NEW_ID_MAP: Record<string, string> = {
   AllUnbreakables: "UnbreakableStrength",
   BlackKnight: "WatcherKnights",
   CrystalGuardian: "CrystalGuardian1",
@@ -128,7 +137,7 @@ const NEW_ID_MAP = {
 };
 
 // biome-ignore lint/complexity/noExcessiveCognitiveComplexity: intentional
-function getUrl(id, qualifier) {
+function getUrl(id: string, qualifier: string): string {
   switch (id) {
     case "BronzeEnd":
       return getUrl("ColosseumBronze", "Trial");
@@ -174,21 +183,31 @@ function getUrl(id, qualifier) {
   }
 
   if (qualifier === "Essence") {
-    const boss = id.match(BOSS_ESSENCE_REGEXP);
+    const boss = BOSS_ESSENCE_REGEX.exec(id);
     if (boss) {
-      return getUrl(boss.groups.name, "Boss");
+      if (boss.groups?.name) {
+        return getUrl(boss.groups?.name, "Boss");
+      }
+      throw new Error(
+        `id:${id} was not parsed by the regex ${BOSS_ESSENCE_REGEX} correctly, update your regex`,
+      );
     }
 
-    const count = id.match(ESSENCE_COUNT_REGEXP);
+    const count = ESSENCE_COUNT_REGEX.exec(id);
     if (count) {
       return getUrl("DreamGate", "Skill");
     }
   }
 
   if (qualifier === "Pantheon") {
-    const match = id.match(PANTHEON_BOSS_REGEXP);
+    const match = PANTHEON_BOSS_REGEX.exec(id);
     if (match) {
-      return getUrl(match.groups.name, "Boss");
+      if (match.groups?.name) {
+        return getUrl(match.groups.name, "Boss");
+      }
+      throw new Error(
+        `id:${id} was not parsed by the regex ${PANTHEON_BOSS_REGEX} correctly, update your regex`,
+      );
     }
   }
   if (qualifier === "Boss") {
@@ -753,11 +772,11 @@ function getUrl(id, qualifier) {
     return getUrl("WhitePalace", "Area");
   }
 
-  if (MR_MUSHROOM_REGEXP.test(id)) {
+  if (MR_MUSHROOM_REGEX.test(id)) {
     return getUrl("MrMushroom", "NPC");
   }
 
-  if (TREE_REGEXP.test(id)) {
+  if (TREE_REGEX.test(id)) {
     return getUrl("WhisperingRoot", "Misc");
   }
 
@@ -785,7 +804,7 @@ function getUrl(id, qualifier) {
   return `./${qualifier}/${newId}.png`;
 }
 
-function createIconImports(parsedSplits) {
+function createIconImports(parsedSplits: Array<ParsedSplit>): void {
   let output =
     "// biome-ignore-all lint: auto-generated\n// biome-ignore-all assist: auto-generated\n// biome-ignore-all format: auto-generated\n/* THIS FILE IS AUTOMATICALLY GENERATED */\n";
   for (const { id, qualifier } of parsedSplits) {
@@ -812,7 +831,7 @@ function createIconImports(parsedSplits) {
 }
 
 generateJSON();
-const Splits = [...parseSplitsDefinitions().values()];
+const Splits: Array<ParsedSplit> = [...parseSplitsDefinitions().values()];
 
 createEvery(Splits);
 createIconImports(Splits);

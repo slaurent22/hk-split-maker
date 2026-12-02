@@ -1,14 +1,14 @@
 import type { SplitDefinition } from "./splits-shared";
 
-export const DESCRIPTION_NAME_REGEXP = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
+export const DESCRIPTION_NAME_REGEX = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
 
-const DREAM_NAIL_REGEXP = /Dream Nail/u;
+const DREAM_NAIL_REGEX = /Dream Nail/u;
 
 export function getNameAndGroup({
   description,
   id,
 }: Pick<SplitDefinition, "description" | "id">): [string, string] {
-  const match = DESCRIPTION_NAME_REGEXP.exec(description);
+  const match = DESCRIPTION_NAME_REGEX.exec(description);
   let name = description;
   let qualifier = "Other";
 
@@ -153,7 +153,7 @@ export function getNameAndGroup({
     case "Mini Boss":
       return [name, "Enemy"];
     case "Obtain":
-      if (DREAM_NAIL_REGEXP.test(name)) {
+      if (DREAM_NAIL_REGEX.test(name)) {
         return [name, "Essence"];
       }
       return [name, "Item"];

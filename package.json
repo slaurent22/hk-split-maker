@@ -13,8 +13,8 @@
         "check-all": "npm run biome-check && npm run typecheck && npm run build && npm run test",
         "format": "biome check --write --linter-enabled=false",
         "format-check": "biome check --linter-enabled=false",
-        "gen-files-hk": "node tools/gen-files-hk.js",
-        "gen-files-ss": "node tools/gen-files-ss.js",
+        "gen-files-hk": "tsx tools/gen-files-hk.ts",
+        "gen-files-ss": "tsx tools/gen-files-ss.ts",
         "postinstall": "husky install",
         "lint": "biome check --formatter-enabled=false --assist-enabled=false",
         "lintfix": "biome check --write --formatter-enabled=false --assist-enabled=false",
@@ -64,6 +64,7 @@
         "@vitest/ui": "^5.1.2",
         "husky": "^7.0.4",
         "lint-staged": "^12.3.7",
+        "tsx": "^4.23.15",
         "typescript": "^7.0.2",
         "vite": "^8.3.8",
         "vitest": "^5.1.1"

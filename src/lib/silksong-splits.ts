@@ -1,12 +1,12 @@
 import type { SplitDefinition } from "./splits-shared";
 
-export const DESCRIPTION_NAME_REGEXP = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
+export const DESCRIPTION_NAME_REGEX = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
 
 export function getNameAndGroup({
   description,
   id,
 }: Pick<SplitDefinition, "description" | "id">): [string, string] {
-  const match = DESCRIPTION_NAME_REGEXP.exec(description);
+  const match = DESCRIPTION_NAME_REGEX.exec(description);
   let name = description;
   let qualifier = "Other";
 
