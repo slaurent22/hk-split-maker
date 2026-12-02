@@ -21,18 +21,18 @@ function createEvery(parsedSplits: Array<ParsedSplit>): void {
 
 const NEW_ID_MAP: Record<string, string> = {};
 
-function getUrl(qualifier: string, id: string): string {
+function getUrl(id: string, qualifier: string): string {
   if (qualifier === "Upgrade") {
     switch (id) {
       // Eva
       case "HunterCrestEvo1":
-        return getUrl("Crest", "HunterCrestEvo1");
+        return getUrl("HunterCrestEvo1", "Crest");
       case "VesticrestYellowSlot":
-        return getUrl("Crest", "VesticrestYellowSlot");
+        return getUrl("VesticrestYellowSlot", "Crest");
       case "VesticrestBlueSlot":
-        return getUrl("Crest", "VesticrestBlueSlot");
+        return getUrl("VesticrestBlueSlot", "Crest");
       case "HunterCrestEvo2":
-        return getUrl("Crest", "HunterCrestEvo2");
+        return getUrl("HunterCrestEvo2", "Crest");
       default:
         break;
     }
@@ -45,22 +45,22 @@ function getUrl(qualifier: string, id: string): string {
     case "AnyTransition":
     case "Act1Start":
     case "TransitionExcludingDiscontinuities":
-      return getUrl("Misc", "Hornet");
+      return getUrl("Hornet", "Misc");
     case "BenchAny":
     case "BenchHalfwayHome":
     case "BenchChoralChambersBelowDining":
-      return getUrl("Misc", "Bench");
+      return getUrl("Bench", "Misc");
 
     // Menu
     case "Menu":
     case "TrailsEndMenu":
-      return getUrl("Item", "Map");
+      return getUrl("Map", "Item");
     case "MenuNeedolinMemory":
-      return getUrl("Skill", "Needolin");
+      return getUrl("Needolin", "Skill");
     case "VaultkeepersMelodyMenu":
-      return getUrl("Melody", "VaultkeepersMelody");
+      return getUrl("VaultkeepersMelody", "Melody");
     case "ConductorsMelodyMenu":
-      return getUrl("Melody", "ConductorsMelody");
+      return getUrl("ConductorsMelody", "Melody");
 
     // Bell
     case "MarrowBell":
@@ -69,7 +69,7 @@ function getUrl(qualifier: string, id: string): string {
     case "ShellwoodBell":
     case "BellhartBell":
     case "SongclaveBell":
-      return getUrl("Misc", "Bell");
+      return getUrl("Bell", "Misc");
 
     // Mask Shard
     case "MaskShard1":
@@ -88,14 +88,14 @@ function getUrl(qualifier: string, id: string): string {
     case "MaskShard18":
     case "MaskShard19":
     case "OnObtainMaskShard":
-      return getUrl("Item", "MaskShard");
+      return getUrl("MaskShard", "Item");
 
     case "Mask1":
     case "Mask2":
     case "Mask3":
     case "Mask4":
     case "Mask5":
-      return getUrl("Item", "Mask");
+      return getUrl("Mask", "Item");
 
     // Spool Fragment
     case "SpoolFragment1":
@@ -108,7 +108,7 @@ function getUrl(qualifier: string, id: string): string {
     case "SpoolFragment15":
     case "SpoolFragment17":
     case "OnObtainSpoolFragment":
-      return getUrl("Item", "SpoolFragment");
+      return getUrl("SpoolFragment", "Item");
 
     case "Spool1":
     case "Spool2":
@@ -119,324 +119,324 @@ function getUrl(qualifier: string, id: string): string {
     case "Spool7":
     case "Spool8":
     case "Spool9":
-      return getUrl("Item", "Spool");
+      return getUrl("Spool", "Item");
 
     // Item
     case "BoneBottomSimpleKey":
     case "SinnersRoadSimpleKey":
     case "JubilanaSimpleKey":
     case "KarakSimpleKeyExit":
-      return getUrl("Item", "SimpleKey");
+      return getUrl("SimpleKey", "Item");
 
     case "ToolPouch1":
     case "ToolPouch2":
     case "ToolPouch3":
     case "ToolPouch4":
-      return getUrl("Item", "ToolPouch");
+      return getUrl("ToolPouch", "Item");
 
     case "CraftingKit1":
     case "CraftingKit2":
     case "CraftingKit3":
     case "CraftingKit4":
-      return getUrl("Item", "CraftingKit");
+      return getUrl("CraftingKit", "Item");
 
     case "GreatTasteReward":
-      return getUrl("Item", "PaleOil");
+      return getUrl("PaleOil", "Item");
 
     case "OnObtainCogheartPiece":
-      return getUrl("Collectable", "CogheartPiece1");
+      return getUrl("CogheartPiece1", "Collectable");
     case "OnObtainMemoryLocket":
-      return getUrl("Item", "MemoryLocket");
+      return getUrl("MemoryLocket", "Item");
     case "OnObtainCraftmetal":
-      return getUrl("Item", "Craftmetal");
+      return getUrl("Craftmetal", "Item");
     case "PaleOil1":
     case "PaleOil2":
     case "PaleOil3":
-      return getUrl("Item", "PaleOil");
+      return getUrl("PaleOil", "Item");
 
     case "StraightPinTrans":
-      return getUrl("Tool", "StraightPin");
+      return getUrl("StraightPin", "Tool");
     case "PimpilloTrans":
-      return getUrl("Tool", "Pimpillo");
+      return getUrl("Pimpillo", "Tool");
 
     case "TwistedBudTrans":
-      return getUrl("Collectable", "TwistedBud");
+      return getUrl("TwistedBud", "Collectable");
 
     // Skill Transition
     case "SilkSpearTrans":
-      return getUrl("Skill", "SilkSpear");
+      return getUrl("SilkSpear", "Skill");
     case "SwiftStepTrans":
-      return getUrl("Skill", "SwiftStep");
+      return getUrl("SwiftStep", "Skill");
     case "DriftersCloakTrans":
-      return getUrl("Skill", "DriftersCloak");
+      return getUrl("DriftersCloak", "Skill");
     case "ClingGripTrans":
-      return getUrl("Skill", "ClingGrip");
+      return getUrl("ClingGrip", "Skill");
     case "ClawlineTrans":
-      return getUrl("Skill", "Clawline");
+      return getUrl("Clawline", "Skill");
     case "SharpdartTrans":
-      return getUrl("Skill", "Sharpdart");
+      return getUrl("Sharpdart", "Skill");
     case "ThreadStormTrans":
-      return getUrl("Skill", "ThreadStorm");
+      return getUrl("ThreadStorm", "Skill");
     case "CrossStitchTrans":
-      return getUrl("Skill", "CrossStitch");
+      return getUrl("CrossStitch", "Skill");
     case "RuneRageTrans":
-      return getUrl("Skill", "RuneRage");
+      return getUrl("RuneRage", "Skill");
     case "PaleNailsTrans":
-      return getUrl("Skill", "PaleNails");
+      return getUrl("PaleNails", "Skill");
     case "NeedleStrikeTrans":
-      return getUrl("Skill", "NeedleStrike");
+      return getUrl("NeedleStrike", "Skill");
     case "SylphsongTrans":
-      return getUrl("Skill", "Sylphsong");
+      return getUrl("Sylphsong", "Skill");
     case "PostClawlineArenaTrans":
-      return getUrl("Skill", "Clawline");
+      return getUrl("Clawline", "Skill");
     case "FaydownCloakTrans":
-      return getUrl("Skill", "FaydownCloak");
+      return getUrl("FaydownCloak", "Skill");
     case "SilkSoarTrans":
-      return getUrl("Skill", "SilkSoar");
+      return getUrl("SilkSoar", "Skill");
 
     // Crest Transition
     case "ReaperCrestTrans":
-      return getUrl("Crest", "ReaperCrest");
+      return getUrl("ReaperCrest", "Crest");
     case "WandererCrestTrans":
-      return getUrl("Crest", "WandererCrest");
+      return getUrl("WandererCrest", "Crest");
     case "BeastCrestTrans":
-      return getUrl("Crest", "BeastCrest");
+      return getUrl("BeastCrest", "Crest");
     case "ArchitectCrestTrans":
-      return getUrl("Crest", "ArchitectCrest");
+      return getUrl("ArchitectCrest", "Crest");
     case "ShamanCrestTrans":
-      return getUrl("Crest", "ShamanCrest");
+      return getUrl("ShamanCrest", "Crest");
     case "WitchCrestTrans":
-      return getUrl("Crest", "WitchCrest");
+      return getUrl("WitchCrest", "Crest");
 
     // Area Transition
     case "EnterGreymoor":
-      return getUrl("Enemy", "Craw");
+      return getUrl("Craw", "Enemy");
     case "EnterMist":
     case "LeaveMist":
     case "MistCrossing":
-      return getUrl("Enemy", "Wraith");
+      return getUrl("Wraith", "Enemy");
     case "EnterHighHalls":
-      return getUrl("Enemy", "Minister");
+      return getUrl("Minister", "Enemy");
     case "EnterHighHallsArena":
-      return getUrl("Enemy", "Maestro");
+      return getUrl("Maestro", "Enemy");
     case "EnterWormways":
-      return getUrl("Enemy", "Grom");
+      return getUrl("Grom", "Enemy");
     case "EnterShellwood":
-      return getUrl("Enemy", "Phacia");
+      return getUrl("Phacia", "Enemy");
     case "EnterBellhart":
-      return getUrl("Enemy", "Furm");
+      return getUrl("Furm", "Enemy");
     case "EnterFarFields":
-      return getUrl("Enemy", "Fertid");
+      return getUrl("Fertid", "Enemy");
     case "EnterHuntersMarch":
-      return getUrl("Enemy", "Skarrlid");
+      return getUrl("Skarrlid", "Enemy");
     case "EnterBilewater":
-      return getUrl("Enemy", "Stilkin");
+      return getUrl("Stilkin", "Enemy");
     case "EnterMosshome":
-      return getUrl("Enemy", "OvergrownPilgrim");
+      return getUrl("OvergrownPilgrim", "Enemy");
     case "EnterBlastedSteps":
-      return getUrl("Enemy", "Judge");
+      return getUrl("Judge", "Enemy");
     case "EnterSinnersRoad":
-      return getUrl("Enemy", "Muckroach");
+      return getUrl("Muckroach", "Enemy");
     case "EnterExhaustOrgan":
-      return getUrl("Boss", "Phantom");
+      return getUrl("Phantom", "Boss");
     case "EnterMemorium":
-      return getUrl("Enemy", "Rhinogrund");
+      return getUrl("Rhinogrund", "Enemy");
     case "EnterUpperWormways":
-      return getUrl("Enemy", "Gromling");
+      return getUrl("Gromling", "Enemy");
     case "HuntersMarchPostMiddleArenaTransition":
-      return getUrl("Enemy", "SkarrScout");
+      return getUrl("SkarrScout", "Enemy");
     case "EnterBoneBottom":
-      return getUrl("NPC", "Pebb");
+      return getUrl("Pebb", "NPC");
     case "EnterGrandGate":
-      return getUrl("Event", "Act2Started");
+      return getUrl("Act2Started", "Event");
     case "EnterWhisperingVaults":
-      return getUrl("Enemy", "Lampbearer");
+      return getUrl("Lampbearer", "Enemy");
     case "EnterPutrifiedDucts":
-      return getUrl("Enemy", "Barnak");
+      return getUrl("Barnak", "Enemy");
     case "EnterTheSlab":
-      return getUrl("Enemy", "Wardenfly");
+      return getUrl("Wardenfly", "Enemy");
     case "EnterMountFay":
-      return getUrl("Enemy", "Driftlin");
+      return getUrl("Driftlin", "Enemy");
     case "EnterBrightvein":
-      return getUrl("Enemy", "Mnemonord");
+      return getUrl("Mnemonord", "Enemy");
     case "DivingBellAbyssTrans":
-      return getUrl("Item", "DivingBellKey");
+      return getUrl("DivingBellKey", "Item");
     case "EnterAbyss":
-      return getUrl("Enemy", "ShadowCreeper");
+      return getUrl("ShadowCreeper", "Enemy");
     case "LastDiveTrans":
-      return getUrl("Event", "LastDive");
+      return getUrl("LastDive", "Event");
     case "EnterWispThicket":
-      return getUrl("Enemy", "Wisp");
+      return getUrl("Wisp", "Enemy");
     case "UpperMountFayTrans":
-      return getUrl("Enemy", "Mnemonid");
+      return getUrl("Mnemonid", "Enemy");
     case "EnterWeavenestAtla":
-      return getUrl("Enemy", "ServitorIgnim");
+      return getUrl("ServitorIgnim", "Enemy");
     case "EnterHalfwayHome":
-      return getUrl("NPC", "Creige");
+      return getUrl("Creige", "NPC");
     case "EnterHalfwayHomeBasement":
-      return getUrl("Enemy", "SkarrStalker");
+      return getUrl("SkarrStalker", "Enemy");
     case "EnterSongclave":
-      return getUrl("NPC", "Caretaker");
+      return getUrl("Caretaker", "NPC");
     case "EnterWhiteward":
     case "SeenWhiteward":
-      return getUrl("Enemy", "Surgeon");
+      return getUrl("Surgeon", "Enemy");
     case "PostWhitewardElevatorTrans":
-      return getUrl("Enemy", "Mortician");
+      return getUrl("Mortician", "Enemy");
     case "EnterSandsOfKarak":
-      return getUrl("Enemy", "Crustcrawler");
+      return getUrl("Crustcrawler", "Enemy");
     case "EnterVoltnest":
-      return getUrl("Boss", "Voltvyrm");
+      return getUrl("Voltvyrm", "Boss");
     case "EnterRedMemory":
-      return getUrl("NPC", "ShamanSeeker");
+      return getUrl("ShamanSeeker", "NPC");
     case "EnterDestroyedCogworks":
-      return getUrl("Misc", "ShiningCog");
+      return getUrl("ShiningCog", "Misc");
     case "WardenflyCaptureTrans":
-      return getUrl("Enemy", "Wardenfly");
+      return getUrl("Wardenfly", "Enemy");
     case "EnterCogworkCore":
-      return getUrl("Enemy", "CogworkChoirbug");
+      return getUrl("CogworkChoirbug", "Enemy");
     case "BellwayTrans":
-      return getUrl("Misc", "Bellway");
+      return getUrl("Bellway", "Misc");
     case "EnterTheCradle":
-      return getUrl("Boss", "Lace");
+      return getUrl("Lace", "Boss");
     case "VentricaTrans":
-      return getUrl("Misc", "Ventrica");
+      return getUrl("Ventrica", "Misc");
     case "ReverseAbyssEscapeTrans":
-      return getUrl("Event", "Act3Started");
+      return getUrl("Act3Started", "Event");
     case "EnterChoralChambers":
-      return getUrl("Enemy", "ChoirFlyer");
+      return getUrl("ChoirFlyer", "Enemy");
     case "EnterCrawCourtroom":
-      return getUrl("Enemy", "SquatcrawJuror");
+      return getUrl("SquatcrawJuror", "Enemy");
     case "EnterSprintmasterCave":
-      return getUrl("NPC", "SprintmasterSwift");
+      return getUrl("SprintmasterSwift", "NPC");
     case "EnterDeepDocks":
-      return getUrl("Enemy", "FlintstoneFlyer");
+      return getUrl("FlintstoneFlyer", "Enemy");
     case "EnterUnderworks":
-      return getUrl("Enemy", "Underworker");
+      return getUrl("Underworker", "Enemy");
 
     // Boss Transition/Encountered
     case "MossMotherTrans":
-      return getUrl("Boss", "MossMother");
+      return getUrl("MossMother", "Boss");
     case "BellBeastTrans":
     case "BellBeastArenaExit":
-      return getUrl("Boss", "BellBeast");
+      return getUrl("BellBeast", "Boss");
     case "Lace1Trans":
-      return getUrl("Boss", "Lace");
+      return getUrl("Lace", "Boss");
     case "MoorwingTrans":
-      return getUrl("Boss", "Moorwing");
+      return getUrl("Moorwing", "Boss");
     case "TrobbioTrans":
-      return getUrl("Boss", "Trobbio");
+      return getUrl("Trobbio", "Boss");
     case "EnterLastJudge":
-      return getUrl("Boss", "LastJudge");
+      return getUrl("LastJudge", "Boss");
     case "EnterNylethMemory":
-      return getUrl("Boss", "Nyleth");
+      return getUrl("Nyleth", "Boss");
     case "EnterKhannMemory":
-      return getUrl("Boss", "CrustKingKhann");
+      return getUrl("CrustKingKhann", "Boss");
     case "EnterKarmelitaMemory":
-      return getUrl("Boss", "SkarrsingerKarmelita");
+      return getUrl("SkarrsingerKarmelita", "Boss");
     case "EnterVerdaniaMemory":
-      return getUrl("Enemy", "LeafGlider");
+      return getUrl("LeafGlider", "Enemy");
     case "EnterSeth":
-      return getUrl("Boss", "Seth");
+      return getUrl("Seth", "Boss");
     case "EnterBellEater":
-      return getUrl("Boss", "BellEater");
+      return getUrl("BellEater", "Boss");
     case "EnterVerdaniaCastle":
-      return getUrl("Boss", "CloverDancers");
+      return getUrl("CloverDancers", "Boss");
     case "GurrTheOutcastEncountered":
-      return getUrl("Boss", "GurrTheOutcast");
+      return getUrl("GurrTheOutcast", "Boss");
     case "EnterFirstSinner":
     case "FirstSinnerEncountered":
     case "FirstSinnerArenaExit":
-      return getUrl("Boss", "FirstSinner");
+      return getUrl("FirstSinner", "Boss");
     case "LostLaceEncountered":
-      return getUrl("Boss", "LostLace");
+      return getUrl("LostLace", "Boss");
     case "EnterFatherOfTheFlame":
-      return getUrl("Boss", "FatherOfTheFlame");
+      return getUrl("FatherOfTheFlame", "Boss");
     case "LastJudgeEncountered":
-      return getUrl("Boss", "LastJudge");
+      return getUrl("LastJudge", "Boss");
     case "EnterCogworkDancers":
     case "CogworkDancersEncountered":
-      return getUrl("Boss", "CogworkDancers");
+      return getUrl("CogworkDancers", "Boss");
     case "TheUnravelledEncountered":
     case "TheUnravelledArenaExit":
-      return getUrl("Boss", "TheUnravelled");
+      return getUrl("TheUnravelled", "Boss");
     case "EnterGreatConchflies":
     case "GreatConchfliesTrans":
-      return getUrl("Boss", "GreatConchflies");
+      return getUrl("GreatConchflies", "Boss");
     case "PhantomTrans":
-      return getUrl("Boss", "Phantom");
+      return getUrl("Phantom", "Boss");
     case "RagingConchflyTrans":
-      return getUrl("Boss", "GreatConchflies");
+      return getUrl("GreatConchflies", "Boss");
     case "EnterSecondSentinel":
     case "SecondSentinelBossEncountered":
-      return getUrl("Boss", "SecondSentinel");
+      return getUrl("SecondSentinel", "Boss");
     case "NylethEncountered":
-      return getUrl("Boss", "Nyleth");
+      return getUrl("Nyleth", "Boss");
     case "KhannEncountered":
-      return getUrl("Boss", "CrustKingKhann");
+      return getUrl("CrustKingKhann", "Boss");
     case "CloverDancersEncountered":
-      return getUrl("Boss", "CloverDancers");
+      return getUrl("CloverDancers", "Boss");
     case "PostLace2ArenaTrans":
-      return getUrl("Boss", "Lace");
+      return getUrl("Lace", "Boss");
     case "WidowEncountered":
-      return getUrl("Boss", "Widow");
+      return getUrl("Widow", "Boss");
     case "PlasmifiedZangoEncountered":
-      return getUrl("Boss", "PlasmifiedZango");
+      return getUrl("PlasmifiedZango", "Boss");
     case "SisterSplinterEncountered":
     case "SisterSplinterTrans":
-      return getUrl("Boss", "SisterSplinter");
+      return getUrl("SisterSplinter", "Boss");
     case "TrobbioEncountered":
-      return getUrl("Boss", "Trobbio");
+      return getUrl("Trobbio", "Boss");
     case "TormentedTrobbioEncountered":
     case "TormentedTrobbioTrans":
-      return getUrl("Boss", "TormentedTrobbio");
+      return getUrl("TormentedTrobbio", "Boss");
     case "EnterLace2":
-      return getUrl("Boss", "Lace");
+      return getUrl("Lace", "Boss");
     case "PalestagTrans":
-      return getUrl("Boss", "Palestag");
+      return getUrl("Palestag", "Boss");
     case "ForebrothersTrans":
-      return getUrl("Boss", "Forebrothers");
+      return getUrl("Forebrothers", "Boss");
 
     // Melody Transition
     case "VaultkeepersMelodyTrans":
-      return getUrl("Melody", "VaultkeepersMelody");
+      return getUrl("VaultkeepersMelody", "Melody");
     case "ArchitectsMelodyTrans":
-      return getUrl("Melody", "ArchitectsMelody");
+      return getUrl("ArchitectsMelody", "Melody");
     case "ConductorsMelodyTrans":
-      return getUrl("Melody", "ConductorsMelody");
+      return getUrl("ConductorsMelody", "Melody");
 
     // Mini Boss
     case "WhisperingVaultsArena":
-      return getUrl("Enemy", "Vaultkeeper");
+      return getUrl("Vaultkeeper", "Enemy");
     case "HighHallsArena":
     case "HighHallsArenaExit":
-      return getUrl("Enemy", "ChoirClapper");
+      return getUrl("ChoirClapper", "Enemy");
     case "DestroyedCogworksVoidArena":
-      return getUrl("Enemy", "Undercrank");
+      return getUrl("Undercrank", "Enemy");
     case "Skarrgard2":
     case "Skarrgard3":
-      return getUrl("Enemy", "Skarrgard");
+      return getUrl("Skarrgard", "Enemy");
 
     // Needle Upgrade
     case "NeedleUpgrade1":
-      return getUrl("Item", "Needle1");
+      return getUrl("Needle1", "Item");
     case "NeedleUpgrade2":
-      return getUrl("Item", "Needle2");
+      return getUrl("Needle2", "Item");
     case "NeedleUpgrade3":
-      return getUrl("Item", "Needle3");
+      return getUrl("Needle3", "Item");
     case "NeedleUpgrade4":
-      return getUrl("Item", "Needle4");
+      return getUrl("Needle4", "Item");
 
     // Boss
     case "Lace1":
     case "Lace2":
-      return getUrl("Boss", "Lace");
+      return getUrl("Lace", "Boss");
     case "SavageBeastfly1":
     case "SavageBeastfly2":
-      return getUrl("Boss", "SavageBeastfly");
+      return getUrl("SavageBeastfly", "Boss");
     case "SkullTyrant1":
-      return getUrl("Boss", "SkullTyrant");
+      return getUrl("SkullTyrant", "Boss");
     case "RagingConchfly":
-      return getUrl("Boss", "GreatConchflies");
+      return getUrl("GreatConchflies", "Boss");
 
     // Flea
     case "SavedFleaHuntersMarch":
@@ -466,19 +466,19 @@ function getUrl(qualifier: string, id: string): string {
     case "SavedFleaChoralChambersCage":
     case "SavedFleaUnderworksCauldron":
     case "SavedFleaUnderworksWispThicket":
-      return getUrl("Misc", "Flea");
+      return getUrl("Flea", "Misc");
     case "SavedFleaGiantFlea":
-      return getUrl("Misc", "GiantFlea");
+      return getUrl("GiantFlea", "Misc");
     case "SavedFleaVog":
-      return getUrl("Misc", "Vog");
+      return getUrl("Vog", "Misc");
     case "SavedFleaKratt":
-      return getUrl("Misc", "Kratt");
+      return getUrl("Kratt", "Misc");
 
     case "SeenFleatopiaEmpty":
     case "CaravanTroupeGreymoor":
     case "CaravanTroupeBlastedSteps":
     case "CaravanTroupeFleatopia":
-      return getUrl("NPC", "Mooshka");
+      return getUrl("Mooshka", "NPC");
 
     // Bellway
     case "PutrifiedDuctsStation":
@@ -491,7 +491,7 @@ function getUrl(qualifier: string, id: string): string {
     case "SlabStation":
     case "BilewaterStation":
     case "ShellwoodStation":
-      return getUrl("Misc", "Bellway");
+      return getUrl("Bellway", "Misc");
 
     // Ventrica
     case "ChoralChambersTube":
@@ -500,7 +500,7 @@ function getUrl(qualifier: string, id: string): string {
     case "HighHallsTube":
     case "SongclaveTube":
     case "MemoriumTube":
-      return getUrl("Misc", "Ventrica");
+      return getUrl("Ventrica", "Misc");
 
     // NPCs
     case "SeenShakraBonebottom":
@@ -518,82 +518,82 @@ function getUrl(qualifier: string, id: string): string {
     case "SeenShakraBilewater":
     case "SeenShakraSandsOfKarak":
     case "ShakraMapBuyout":
-      return getUrl("NPC", "Shakra");
+      return getUrl("Shakra", "NPC");
 
     case "MetJubilanaEnclave":
     case "JubilanaRescuedMemorium":
     case "JubilanaRescuedChoralChambers":
-      return getUrl("NPC", "Jubilana");
+      return getUrl("Jubilana", "NPC");
 
     case "MetShermaEnclave":
     case "ShermaReturned":
-      return getUrl("NPC", "Sherma");
+      return getUrl("Sherma", "NPC");
 
     case "UnlockedPrinceCage":
     case "GreenPrinceInVerdania":
-      return getUrl("NPC", "GreenPrince");
+      return getUrl("GreenPrince", "NPC");
 
     case "BellhouseKeyConversation":
-      return getUrl("Item", "BellhomeKey");
+      return getUrl("BellhomeKey", "Item");
     case "PavoTimePassed":
-      return getUrl("NPC", "Pavo");
+      return getUrl("Pavo", "NPC");
 
     case "BallowMoved":
-      return getUrl("NPC", "Ballow");
+      return getUrl("Ballow", "NPC");
 
     case "MetMergwin":
-      return getUrl("NPC", "Mergwin");
+      return getUrl("Mergwin", "NPC");
 
     case "YarnabySlap":
-      return getUrl("NPC", "Yarnaby");
+      return getUrl("Yarnaby", "NPC");
 
     // Events
     case "VerdaniaOrbsCollected":
-      return getUrl("Enemy", "Verdanir");
+      return getUrl("Verdanir", "Enemy");
     case "SoldRelic":
-      return getUrl("NPC", "Scrounge");
+      return getUrl("Scrounge", "NPC");
     case "SilkAndSoulOffered":
-      return getUrl("Misc", "Wayfarer");
+      return getUrl("Wayfarer", "Misc");
     case "SoulSnareReady":
-      return getUrl("Event", "SilkAndSoul");
+      return getUrl("SilkAndSoul", "Event");
     case "AbyssEscape":
-      return getUrl("Event", "Act3Started");
+      return getUrl("Act3Started", "Event");
     case "VerdaniaLakeFountainOrbs":
-      return getUrl("Enemy", "Nuphar");
+      return getUrl("Nuphar", "Enemy");
     case "CurseCrest":
     case "GainedCurse":
-      return getUrl("Event", "Cursed");
+      return getUrl("Cursed", "Event");
     case "TrailsEndTrans":
-      return getUrl("NPC", "Shakra");
+      return getUrl("Shakra", "NPC");
     case "DeliveredCouriersRasher":
-      return getUrl("Item", "CouriersRasher");
+      return getUrl("CouriersRasher", "Item");
     case "CogheartPiece3":
-      return getUrl("Item", "Cogheart");
+      return getUrl("Cogheart", "Item");
     case "SecondSentinelAwoken":
-      return getUrl("Item", "Cogheart");
+      return getUrl("Cogheart", "Item");
     case "FleaFestivalBegin":
-      return getUrl("Misc", "FleaCaravan");
+      return getUrl("FleaCaravan", "Misc");
     case "FleaFestivalEnd":
-      return getUrl("Item", "PaleOil");
+      return getUrl("PaleOil", "Item");
     case "MaggotsRemoved":
-      return getUrl("Enemy", "Muckmaggot");
+      return getUrl("Muckmaggot", "Enemy");
 
     // Hearts and Memories
     case "HeartNyleth":
-      return getUrl("Item", "PollenHeart");
+      return getUrl("PollenHeart", "Item");
     case "HeartKhann":
-      return getUrl("Item", "EncrustedHeart");
+      return getUrl("EncrustedHeart", "Item");
     case "HeartKarmelita":
-      return getUrl("Item", "HuntersHeart");
+      return getUrl("HuntersHeart", "Item");
     case "HeartClover":
-      return getUrl("Item", "ConjoinedHeart");
+      return getUrl("ConjoinedHeart", "Item");
     case "RedMemory":
-      return getUrl("Item", "Everbloom");
+      return getUrl("Everbloom", "Item");
 
     // Ending
     case "EndingSplit":
     case "EndingA":
-      return getUrl("Boss", "GrandMotherSilk");
+      return getUrl("GrandMotherSilk", "Boss");
     default:
       break;
   }
@@ -605,7 +605,7 @@ function getUrl(qualifier: string, id: string): string {
 function createIconImports(parsedSplits: Array<ParsedSplit>): void {
   let output = ICON_IMPORT_BASE;
   for (const { id, qualifier } of parsedSplits) {
-    output += `import ${id} from "${getUrl(qualifier, id)}";\n`;
+    output += `import ${id} from "${getUrl(id, qualifier)}";\n`;
   }
 
   // non-split icons
