@@ -1,7 +1,11 @@
 import { writeFileSync } from "node:fs";
 import splits from "../src/asset/silksong/splits.json" with { type: "json" };
 import type { ParsedSplit } from "./gen-files-utils.ts";
-import { ICON_IMPORT_BASE, parseSplitsDefinitions } from "./gen-files-utils.ts";
+import {
+  createIconExports,
+  createIconImportsBase,
+  parseSplitsDefinitions,
+} from "./gen-files-utils.ts";
 
 const FILE = {
   EVERY: "./src/asset/silksong/categories/every.json",
@@ -603,22 +607,13 @@ function getUrl(id: string, qualifier: string): string {
 }
 
 function createIconImports(parsedSplits: Array<ParsedSplit>): void {
-  let output = ICON_IMPORT_BASE;
-  for (const { id, qualifier } of parsedSplits) {
-    output += `import ${id} from "${getUrl(id, qualifier)}";\n`;
-  }
+  let output = createIconImportsBase(parsedSplits, getUrl);
 
   // non-split icons
   output += `import LostLace from "./Boss/LostLace.png";\n`;
   output += `import HunterCrest from "./Crest/HunterCrest.png";\n`;
 
-  output += "export default {\n";
-  for (const { id } of parsedSplits) {
-    output += `  ${id},\n`;
-  }
-  output += "  LostLace,\n";
-  output += "  HunterCrest,\n";
-  output += "};\n";
+  output += createIconExports(parsedSplits, ["LostLace", "HunterCrest"]);
 
   writeFileSync(FILE.ICONS, output);
 }

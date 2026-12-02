@@ -1,6 +1,10 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import type { ParsedSplit } from "./gen-files-utils.ts";
-import { ICON_IMPORT_BASE, parseSplitsDefinitions } from "./gen-files-utils.ts";
+import {
+  createIconExports,
+  createIconImportsBase,
+  parseSplitsDefinitions,
+} from "./gen-files-utils.ts";
 
 const FILE = {
   EVERY: "./src/asset/hollowknight/categories/every.json",
@@ -770,24 +774,18 @@ function getUrl(id: string, qualifier: string): string {
 }
 
 function createIconImports(parsedSplits: Array<ParsedSplit>): void {
-  let output = ICON_IMPORT_BASE;
-  for (const { id, qualifier } of parsedSplits) {
-    output += `import ${id} from "${getUrl(id, qualifier)}";\n`;
-  }
+  let output = createIconImportsBase(parsedSplits, getUrl);
 
   // non-split icons
   output += `import TheHollowKnight from "./Achievement/TheHollowKnight.png";\n`;
   output += `import SealedSiblings from "./Achievement/SealedSiblings.png";\n`;
   output += `import DreamNoMore from "./Achievement/DreamNoMore.png";\n`;
 
-  output += "export default {\n";
-  for (const { id } of parsedSplits) {
-    output += `  ${id},\n`;
-  }
-  output += "  TheHollowKnight,\n";
-  output += "  SealedSiblings,\n";
-  output += "  DreamNoMore,\n";
-  output += "};\n";
+  output += createIconExports(parsedSplits, [
+    "TheHollowKnight",
+    "SealedSiblings",
+    "DreamNoMore",
+  ]);
 
   writeFileSync(FILE.ICONS, output);
 }
