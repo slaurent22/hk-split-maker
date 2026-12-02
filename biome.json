@@ -208,7 +208,6 @@
                 "noUselessNestedTernary": "error",
                 "noUselessParameterPropertyAssignment": "error",
                 "noUselessQualifier": "error",
-                "noUselessRecursion": "error",
                 "noUselessSplice": "error",
                 "noUselessSpread": "error",
                 "noUselessTypeAssertion": "error",

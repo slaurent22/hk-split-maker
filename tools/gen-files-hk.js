@@ -1,6 +1,4 @@
-// biome-ignore-all lint: reason
-
-import { readFileSync, writeFileSync } from "fs";
+import { readFileSync, writeFileSync } from "node:fs";
 
 const FILE = {
   EVERY: "./src/asset/hollowknight/categories/every.json",
@@ -10,8 +8,14 @@ const FILE = {
 };
 
 const SPLITS_DEFINITIONS_REGEXP =
-  /\[Description\("(?<description>.+)"\), ToolTip\("(?<tooltip>.+)"\)\]\s+(?<id>\w+),/g;
-const DESCRIPTION_NAME_REGEXP = /(?<name>.+)\s+\((?<qualifier>.+)\)/;
+  /\[Description\("(?<description>.+)"\), ToolTip\("(?<tooltip>.+)"\)\]\s+(?<id>\w+),/gu;
+const DESCRIPTION_NAME_REGEXP = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
+
+const MR_MUSHROOM_REGEXP = /MrMushroom./u;
+const TREE_REGEXP = /Tree.+/u;
+const BOSS_ESSENCE_REGEXP = /(?<name>.+)Essence/u;
+const ESSENCE_COUNT_REGEXP = /Essence\d\d\d\d{0,1}/u;
+const PANTHEON_BOSS_REGEXP = /(?<name>.+)P/u;
 
 // TODO: figure out good way to have tools and web share common code
 
@@ -30,7 +34,7 @@ function generateJSON() {
       tooltip,
     };
   });
-  const output = JSON.stringify(jsonEntries, null, 4) + "\n";
+  const output = `${JSON.stringify(jsonEntries, null, 4)}\n`;
   writeFileSync(FILE.SPLITS_OUTPUT, output);
 }
 
@@ -39,7 +43,7 @@ function getNameAndGroup({ description }) {
   let name = description;
   let qualifier = "Other";
 
-  if (match && match.groups) {
+  if (match?.groups) {
     ({ name, qualifier } = match.groups);
   }
 
@@ -49,9 +53,9 @@ function getNameAndGroup({ description }) {
 function parseSplitsDefinitions() {
   const splits = JSON.parse(readFileSync(FILE.SPLITS_OUTPUT));
   const splitDefinitions = new Map();
-  for (const { description, key, tooltip } of splits) {
+  for (const { description, key } of splits) {
     const id = key;
-    const [name, qualifier] = getNameAndGroup({ description });
+    const [, qualifier] = getNameAndGroup({ description });
     splitDefinitions.set(id, {
       id,
       qualifier,
@@ -61,15 +65,15 @@ function parseSplitsDefinitions() {
   return splitDefinitions;
 }
 
-function createEvery(Splits) {
+function createEvery(parsedSplits) {
   // biome-ignore assist/source/useSortedKeys: maintain output order for every.json
   const every = {
     categoryName: "EVERY AUTOSPLIT",
-    splitIds: Splits.map(({ id }) => id),
+    splitIds: parsedSplits.map(({ id }) => id),
     endTriggeringAutosplit: false,
     gameName: "Hollow Knight Category Extensions",
   };
-  const output = JSON.stringify(every, null, 4) + "\n";
+  const output = `${JSON.stringify(every, null, 4)}\n`;
   writeFileSync(FILE.EVERY, output);
 }
 
@@ -123,6 +127,7 @@ const NEW_ID_MAP = {
   VesselFragment8: "VesselFragment1",
 };
 
+// biome-ignore lint/complexity/noExcessiveCognitiveComplexity: intentional
 function getUrl(id, qualifier) {
   switch (id) {
     case "BronzeEnd":
@@ -131,6 +136,8 @@ function getUrl(id, qualifier) {
       return getUrl("ColosseumSilver", "Trial");
     case "GoldEnd":
       return getUrl("ColosseumGold", "Trial");
+    default:
+      break;
   }
 
   if (id === "DungDefenderIdol" || id === "GladeIdol") {
@@ -144,6 +151,8 @@ function getUrl(id, qualifier) {
         return getUrl("ManualSplit", "Misc");
       case "StartPantheon":
         return getUrl("Godhome", "Area");
+      default:
+        break;
     }
   }
 
@@ -159,23 +168,25 @@ function getUrl(id, qualifier) {
       case "EndingE":
       case "RadianceP":
         return getUrl("RadianceBoss", "Boss");
+      default:
+        break;
     }
   }
 
   if (qualifier === "Essence") {
-    const boss = id.match(/(?<name>.+)Essence/);
+    const boss = id.match(BOSS_ESSENCE_REGEXP);
     if (boss) {
       return getUrl(boss.groups.name, "Boss");
     }
 
-    const count = id.match(/Essence\d\d\d\d{0,1}/);
+    const count = id.match(ESSENCE_COUNT_REGEXP);
     if (count) {
       return getUrl("DreamGate", "Skill");
     }
   }
 
   if (qualifier === "Pantheon") {
-    const match = id.match(/(?<name>.+)P/);
+    const match = id.match(PANTHEON_BOSS_REGEXP);
     if (match) {
       return getUrl(match.groups.name, "Boss");
     }
@@ -189,6 +200,8 @@ function getUrl(id, qualifier) {
         return getUrl("SoulMaster", "Boss");
       case "UumuuEncountered":
         return getUrl("Uumuu", "Boss");
+      default:
+        break;
     }
   }
 
@@ -218,6 +231,8 @@ function getUrl(id, qualifier) {
       case "mapRestingGrounds":
       case "mapAbyss":
         return getUrl("Map", "Misc");
+      default:
+        break;
     }
   }
 
@@ -287,6 +302,8 @@ function getUrl(id, qualifier) {
       case "VesselFragSeer":
       case "VesselFragFountain":
         return getUrl("VesselFragment1", "Fragment");
+      default:
+        break;
     }
   }
 
@@ -361,6 +378,8 @@ function getUrl(id, qualifier) {
         return getUrl("Stinky", "Misc");
       case "PathOfPainRoom4DDark":
         return getUrl("Wingmould", "Enemy");
+      default:
+        break;
     }
   }
 
@@ -386,6 +405,8 @@ function getUrl(id, qualifier) {
         return getUrl("SoulAndShade", "Achievement");
       case "Pantheon5":
         return getUrl("EmbraceTheVoid", "Achievement");
+      default:
+        break;
     }
   }
 
@@ -393,6 +414,8 @@ function getUrl(id, qualifier) {
     switch (id) {
       case "PathOfPain":
         return getUrl("SealOfBinding", "Item");
+      default:
+        break;
     }
   }
 
@@ -438,6 +461,8 @@ function getUrl(id, qualifier) {
       case "Mimic4":
       case "Mimic5":
         return getUrl("Mimic", "Enemy");
+      default:
+        break;
     }
   }
 
@@ -489,6 +514,8 @@ function getUrl(id, qualifier) {
         return getUrl("Wingmould", "Enemy");
       case "WhitePalaceSecretRoom":
         return getUrl("Kingsmould", "Enemy");
+      default:
+        break;
     }
   }
 
@@ -643,6 +670,8 @@ function getUrl(id, qualifier) {
         return getUrl("SalubrasBlessing", "Item");
       case "SpireBenchExit":
         return getUrl("Bench", "Misc");
+      default:
+        break;
     }
   }
 
@@ -676,6 +705,8 @@ function getUrl(id, qualifier) {
         return getUrl("Monomon", "Dreamer");
       case "MenuIsmasTear":
         return getUrl("IsmasTear", "Skill");
+      default:
+        break;
     }
   }
 
@@ -693,6 +724,8 @@ function getUrl(id, qualifier) {
       case "givenWhiteLadyFlower":
       case "givenEmilitiaFlower":
         return getUrl("DelicateFlower", "Item");
+      default:
+        break;
     }
   }
 
@@ -720,11 +753,11 @@ function getUrl(id, qualifier) {
     return getUrl("WhitePalace", "Area");
   }
 
-  if (id.match(/MrMushroom./)) {
+  if (MR_MUSHROOM_REGEXP.test(id)) {
     return getUrl("MrMushroom", "NPC");
   }
 
-  if (id.match(/Tree.+/)) {
+  if (TREE_REGEXP.test(id)) {
     return getUrl("WhisperingRoot", "Misc");
   }
 
@@ -740,6 +773,8 @@ function getUrl(id, qualifier) {
         return getUrl("Lurien", "Dreamer");
       case "MonomonDreamer":
         return getUrl("Monomon", "Dreamer");
+      default:
+        break;
     }
   }
 
@@ -750,10 +785,10 @@ function getUrl(id, qualifier) {
   return `./${qualifier}/${newId}.png`;
 }
 
-function createIconImports(Splits) {
+function createIconImports(parsedSplits) {
   let output =
-    "// biome-ignore-all lint: reason\n// biome-ignore-all assist: reason\n// biome-ignore-all format: reason\n/* THIS FILE IS AUTOMATICALLY GENERATED */\n";
-  for (const { id, qualifier } of Splits) {
+    "// biome-ignore-all lint: auto-generated\n// biome-ignore-all assist: auto-generated\n// biome-ignore-all format: auto-generated\n/* THIS FILE IS AUTOMATICALLY GENERATED */\n";
+  for (const { id, qualifier } of parsedSplits) {
     output += `import ${id} from "${getUrl(id, qualifier)}";\n`;
   }
 
@@ -764,12 +799,12 @@ function createIconImports(Splits) {
 
   // console.log(output);
   output += "export default {\n";
-  for (const { id } of Splits) {
+  for (const { id } of parsedSplits) {
     output += `  ${id},\n`;
   }
-  output += `  TheHollowKnight,\n`;
-  output += `  SealedSiblings,\n`;
-  output += `  DreamNoMore,\n`;
+  output += "  TheHollowKnight,\n";
+  output += "  SealedSiblings,\n";
+  output += "  DreamNoMore,\n";
   output += "};\n";
 
   // console.log(output);
