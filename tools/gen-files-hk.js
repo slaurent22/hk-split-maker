@@ -1,18 +1,16 @@
 // biome-ignore-all lint: reason
-// biome-ignore-all assist: reason
-// biome-ignore-all format: reason
 
 import { readFileSync, writeFileSync } from "fs";
 
 const FILE = {
   EVERY: "./src/asset/hollowknight/categories/every.json",
+  ICONS: "./src/asset/hollowknight/icons/icons.ts",
   SPLITS_INPUT: "./tools/hk-splits.txt",
   SPLITS_OUTPUT: "./src/asset/hollowknight/splits.json",
-  ICONS: "./src/asset/hollowknight/icons/icons.ts",
 };
 
 const SPLITS_DEFINITIONS_REGEXP =
-    /\[Description\("(?<description>.+)"\), ToolTip\("(?<tooltip>.+)"\)\]\s+(?<id>\w+),/g;
+  /\[Description\("(?<description>.+)"\), ToolTip\("(?<tooltip>.+)"\)\]\s+(?<id>\w+),/g;
 const DESCRIPTION_NAME_REGEXP = /(?<name>.+)\s+\((?<qualifier>.+)\)/;
 
 // TODO: figure out good way to have tools and web share common code
@@ -20,7 +18,7 @@ const DESCRIPTION_NAME_REGEXP = /(?<name>.+)\s+\((?<qualifier>.+)\)/;
 function generateJSON() {
   const splits = readFileSync(FILE.SPLITS_INPUT, { encoding: "utf8" });
   const matches = splits.matchAll(SPLITS_DEFINITIONS_REGEXP);
-  const jsonEntries = [...matches].map(match => {
+  const jsonEntries = [...matches].map((match) => {
     if (!match.groups) {
       throw new Error("RegExp match must have groups");
     }
@@ -29,8 +27,8 @@ function generateJSON() {
     return {
       description,
       key,
-      tooltip
-    }
+      tooltip,
+    };
   });
   const output = JSON.stringify(jsonEntries, null, 4) + "\n";
   writeFileSync(FILE.SPLITS_OUTPUT, output);
@@ -64,6 +62,7 @@ function parseSplitsDefinitions() {
 }
 
 function createEvery(Splits) {
+  // biome-ignore assist/source/useSortedKeys: maintain output order for every.json
   const every = {
     categoryName: "EVERY AUTOSPLIT",
     splitIds: Splits.map(({ id }) => id),
@@ -75,21 +74,46 @@ function createEvery(Splits) {
 }
 
 const NEW_ID_MAP = {
+  AllUnbreakables: "UnbreakableStrength",
+  BlackKnight: "WatcherKnights",
+  CrystalGuardian: "CrystalGuardian1",
+  CrystalGuardian2: "CrystalGuardian1",
+  Dreamer1: "Dreamer",
+  Dreamer2: "Dreamer",
+  Dreamer3: "Dreamer",
+  ElegantKeyShoptimised: "ElegantKey",
+  EnragedGuardian: "CrystalGuardian1",
+  FailedChampion: "FalseKnight",
+  FailedKnight: "FalseKnight",
+  GodhomeLoreRoom: "GodhomeBench",
+  GreyPrince: "GreyPrinceZote",
   HasDelicateFlower: "DelicateFlower",
-  PaleLurkerKey: "SimpleKey",
+  Hegemol: "Herrah",
+  Hornet2: "Hornet1",
+  KilledOblobbles: "Oblobbles",
+  LostKin: "BrokenVessel",
+  ManualSplit: "Knight",
   Mask2: "Mask1",
   Mask3: "Mask1",
   Mask4: "Mask1",
   Mask5: "Mask1",
   MaskFragment5: "MaskFragment1",
-  MaskFragment9: "MaskFragment1",
-  MaskFragment13: "MaskFragment1",
   MaskFragment6: "MaskFragment2",
-  MaskFragment10: "MaskFragment2",
-  MaskFragment14: "MaskFragment2",
   MaskFragment7: "MaskFragment3",
+  MaskFragment9: "MaskFragment1",
+  MaskFragment10: "MaskFragment2",
   MaskFragment11: "MaskFragment3",
+  MaskFragment13: "MaskFragment1",
+  MaskFragment14: "MaskFragment2",
   MaskFragment15: "MaskFragment3",
+  MegaMossCharger: "MassiveMossCharger",
+  OnDefeatGPZ: "GreyPrinceZote",
+  OnDefeatWhiteDefender: "WhiteDefender",
+  OroMatoNailBros: "MatoOroNailBros",
+  PaleLurkerKey: "SimpleKey",
+  SlySimpleKey: "SimpleKey",
+  SoulTyrant: "SoulMaster",
+  SoulTyrantEssenceWithSanctumGrub: "SoulTyrantEssence",
   Vessel2: "Vessel1",
   Vessel3: "Vessel1",
   VesselFragment2: "VesselFragment1",
@@ -97,31 +121,6 @@ const NEW_ID_MAP = {
   VesselFragment5: "VesselFragment1",
   VesselFragment7: "VesselFragment1",
   VesselFragment8: "VesselFragment1",
-  CrystalGuardian: "CrystalGuardian1",
-  CrystalGuardian2: "CrystalGuardian1",
-  EnragedGuardian: "CrystalGuardian1",
-  GreyPrince: "GreyPrinceZote",
-  Hornet2: "Hornet1",
-  FailedKnight: "FalseKnight",
-  FailedChampion: "FalseKnight",
-  LostKin: "BrokenVessel",
-  BlackKnight: "WatcherKnights",
-  SoulTyrant: "SoulMaster",
-  MegaMossCharger: "MassiveMossCharger",
-  OroMatoNailBros: "MatoOroNailBros",
-  Dreamer1: "Dreamer",
-  Dreamer2: "Dreamer",
-  Dreamer3: "Dreamer",
-  Hegemol: "Herrah",
-  ElegantKeyShoptimised: "ElegantKey",
-  SlySimpleKey: "SimpleKey",
-  KilledOblobbles: "Oblobbles",
-  ManualSplit: "Knight",
-  AllUnbreakables: "UnbreakableStrength",
-  SoulTyrantEssenceWithSanctumGrub: "SoulTyrantEssence",
-  GodhomeLoreRoom: "GodhomeBench",
-  OnDefeatGPZ: "GreyPrinceZote",
-  OnDefeatWhiteDefender: "WhiteDefender",
 };
 
 function getUrl(id, qualifier) {

@@ -1,6 +1,4 @@
 // biome-ignore-all lint: reason
-// biome-ignore-all assist: reason
-// biome-ignore-all format: reason
 
 import { writeFileSync } from "fs";
 import splits from "../src/asset/silksong/splits.json" with { type: "json" };
@@ -38,6 +36,7 @@ function parseSplitsDefinitions() {
 }
 
 function createEvery(Splits) {
+  // biome-ignore assist/source/useSortedKeys: maintain output order for every.json
   const every = {
     categoryName: "EVERY AUTOSPLIT",
     splitIds: ["StartNewGame", ...Splits.map(({ id }) => id)],
@@ -649,7 +648,6 @@ function createIconImports(Splits) {
   // console.log(output);
   writeFileSync(FILE.ICONS, output);
 }
-
 
 const Splits = [...parseSplitsDefinitions().values()];
 createEvery(Splits);
