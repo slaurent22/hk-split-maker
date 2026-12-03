@@ -1,10 +1,11 @@
-import { writeFileSync } from "node:fs";
+import { writeFile } from "node:fs/promises";
 import splits from "../src/asset/silksong/splits.json" with { type: "json" };
 import type { ParsedSplit } from "./gen-files-utils.ts";
 import {
   createIconExports,
   createIconImportsBase,
   parseSplitsDefinitions,
+  writeJSON,
 } from "./gen-files-utils.ts";
 
 const FILE = {
@@ -12,15 +13,14 @@ const FILE = {
   ICONS: "./src/asset/silksong/icons/icons.ts",
 };
 
-function createEvery(parsedSplits: Array<ParsedSplit>): void {
+async function createEvery(parsedSplits: Array<ParsedSplit>): Promise<void> {
   // biome-ignore assist/source/useSortedKeys: maintain output order for every.json
   const every = {
     categoryName: "EVERY AUTOSPLIT",
     splitIds: ["StartNewGame", ...parsedSplits.map(({ id }) => id)],
     gameName: "Hollow Knight: Silksong Category Extensions",
   };
-  const output = `${JSON.stringify(every, null, 4)}\n`;
-  writeFileSync(FILE.EVERY, output);
+  await writeJSON(FILE.EVERY, every);
 }
 
 const NEW_ID_MAP: Record<string, string> = {};
@@ -606,7 +606,9 @@ function getUrl(id: string, qualifier: string): string {
   return `./${qualifier}/${newId}.png`;
 }
 
-function createIconImports(parsedSplits: Array<ParsedSplit>): void {
+async function createIconImports(
+  parsedSplits: Array<ParsedSplit>,
+): Promise<void> {
   let output = createIconImportsBase(parsedSplits, getUrl);
 
   // non-split icons
@@ -615,9 +617,17 @@ function createIconImports(parsedSplits: Array<ParsedSplit>): void {
 
   output += createIconExports(parsedSplits, ["LostLace", "HunterCrest"]);
 
-  writeFileSync(FILE.ICONS, output);
+  await writeFile(FILE.ICONS, output);
 }
 
-const Splits: Array<ParsedSplit> = [...parseSplitsDefinitions(splits).values()];
-createEvery(Splits);
-createIconImports(Splits);
+async function main(): Promise<void> {
+  const parsedSplits: Array<ParsedSplit> = [
+    ...parseSplitsDefinitions(splits).values(),
+  ];
+  await Promise.all([
+    createEvery(parsedSplits),
+    createIconImports(parsedSplits),
+  ]);
+}
+
+await main();

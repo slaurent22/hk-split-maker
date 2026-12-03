@@ -1,9 +1,11 @@
-import { readFileSync, writeFileSync } from "node:fs";
-import type { ParsedSplit } from "./gen-files-utils.ts";
+import { readFile, writeFile } from "node:fs/promises";
+import type { ParsedSplit, SplitsSource } from "./gen-files-utils.ts";
 import {
   createIconExports,
   createIconImportsBase,
   parseSplitsDefinitions,
+  readJSON,
+  writeJSON,
 } from "./gen-files-utils.ts";
 
 const FILE = {
@@ -22,10 +24,8 @@ const BOSS_ESSENCE_REGEX = /(?<name>.+)Essence/u;
 const ESSENCE_COUNT_REGEX = /Essence\d\d\d\d{0,1}/u;
 const PANTHEON_BOSS_REGEX = /(?<name>.+)P/u;
 
-// TODO: figure out good way to have tools and web share common code
-
-function generateJSON(): void {
-  const splits = readFileSync(FILE.SPLITS_INPUT, { encoding: "utf8" });
+async function generateJSON(): Promise<void> {
+  const splits = await readFile(FILE.SPLITS_INPUT, { encoding: "utf8" });
   const matches = splits.matchAll(SPLITS_DEFINITIONS_REGEX);
   const jsonEntries = [...matches].map((match) => {
     if (!match.groups) {
@@ -39,11 +39,10 @@ function generateJSON(): void {
       tooltip,
     };
   });
-  const output = `${JSON.stringify(jsonEntries, null, 4)}\n`;
-  writeFileSync(FILE.SPLITS_OUTPUT, output);
+  await writeJSON(FILE.SPLITS_OUTPUT, jsonEntries);
 }
 
-function createEvery(parsedSplits: Array<ParsedSplit>): void {
+async function createEvery(parsedSplits: Array<ParsedSplit>): Promise<void> {
   // biome-ignore assist/source/useSortedKeys: maintain output order for every.json
   const every = {
     categoryName: "EVERY AUTOSPLIT",
@@ -51,8 +50,7 @@ function createEvery(parsedSplits: Array<ParsedSplit>): void {
     endTriggeringAutosplit: false,
     gameName: "Hollow Knight Category Extensions",
   };
-  const output = `${JSON.stringify(every, null, 4)}\n`;
-  writeFileSync(FILE.EVERY, output);
+  await writeJSON(FILE.EVERY, every);
 }
 
 const NEW_ID_MAP: Record<string, string> = {
@@ -773,7 +771,9 @@ function getUrl(id: string, qualifier: string): string {
   return `./${qualifier}/${newId}.png`;
 }
 
-function createIconImports(parsedSplits: Array<ParsedSplit>): void {
+async function createIconImports(
+  parsedSplits: Array<ParsedSplit>,
+): Promise<void> {
   let output = createIconImportsBase(parsedSplits, getUrl);
 
   // non-split icons
@@ -787,12 +787,19 @@ function createIconImports(parsedSplits: Array<ParsedSplit>): void {
     "DreamNoMore",
   ]);
 
-  writeFileSync(FILE.ICONS, output);
+  await writeFile(FILE.ICONS, output);
 }
 
-generateJSON();
-const splits = JSON.parse(readFileSync(FILE.SPLITS_OUTPUT, "utf8"));
-const Splits: Array<ParsedSplit> = [...parseSplitsDefinitions(splits).values()];
+async function main(): Promise<void> {
+  await generateJSON();
+  const splits = await readJSON<SplitsSource>(FILE.SPLITS_OUTPUT);
+  const parsedSplits: Array<ParsedSplit> = [
+    ...parseSplitsDefinitions(splits).values(),
+  ];
+  await Promise.all([
+    createEvery(parsedSplits),
+    createIconImports(parsedSplits),
+  ]);
+}
 
-createEvery(Splits);
-createIconImports(Splits);
+await main();
