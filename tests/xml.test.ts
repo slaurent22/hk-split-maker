@@ -1,6 +1,6 @@
-import type { Document } from "@xmldom/xmldom";
+import type { Document, Element } from "@xmldom/xmldom";
 import { DOMParser } from "@xmldom/xmldom";
-import { describe, expect, test } from "vitest";
+import { assert, describe, expect, test } from "vitest";
 
 import {
   boolParse,
@@ -24,15 +24,15 @@ function parse(xml: string): Document {
 describe("el", () => {
   test("creates a node keyed by name with its children", () => {
     const child = { b: [] };
-    expect(el("a", [child])).toEqual({ a: [child] });
+    expect(el("a", [child])).toStrictEqual({ a: [child] });
   });
 
   test("defaults to no children", () => {
-    expect(el("a")).toEqual({ a: [] });
+    expect(el("a")).toStrictEqual({ a: [] });
   });
 
   test("stores attributes under the ':@' group with the '@_' prefix", () => {
-    expect(el("a", [], { id: "1", name: "x" })).toEqual({
+    expect(el("a", [], { id: "1", name: "x" })).toStrictEqual({
       ":@": { "@_id": "1", "@_name": "x" },
       a: [],
     });
@@ -46,26 +46,26 @@ describe("el", () => {
 
 describe("textEl", () => {
   test("wraps the value in a #text child", () => {
-    expect(textEl("a", "hello")).toEqual({ a: [{ "#text": "hello" }] });
+    expect(textEl("a", "hello")).toStrictEqual({ a: [{ "#text": "hello" }] });
   });
 
   test("produces no children for an empty string", () => {
-    expect(textEl("a", "")).toEqual({ a: [] });
+    expect(textEl("a", "")).toStrictEqual({ a: [] });
   });
 
   test("keeps whitespace-only values", () => {
-    expect(textEl("a", " ")).toEqual({ a: [{ "#text": " " }] });
+    expect(textEl("a", " ")).toStrictEqual({ a: [{ "#text": " " }] });
   });
 
   test("passes attributes through", () => {
-    expect(textEl("a", "v", { k: "1" })).toEqual({
+    expect(textEl("a", "v", { k: "1" })).toStrictEqual({
       ":@": { "@_k": "1" },
       a: [{ "#text": "v" }],
     });
   });
 
   test("keeps attributes on an empty element", () => {
-    expect(textEl("a", "", { k: "1" })).toEqual({
+    expect(textEl("a", "", { k: "1" })).toStrictEqual({
       ":@": { "@_k": "1" },
       a: [],
     });
@@ -74,13 +74,13 @@ describe("textEl", () => {
 
 describe("cdataEl", () => {
   test("wraps the data in a __cdata child", () => {
-    expect(cdataEl("a", "<b/>")).toEqual({
+    expect(cdataEl("a", "<b/>")).toStrictEqual({
       a: [{ __cdata: [{ "#text": "<b/>" }] }],
     });
   });
 
   test("produces no children for an empty string", () => {
-    expect(cdataEl("a", "")).toEqual({ a: [] });
+    expect(cdataEl("a", "")).toStrictEqual({ a: [] });
   });
 });
 
@@ -160,7 +160,7 @@ describe("serializeXml", () => {
     });
   });
 
-  describe("CDATA", () => {
+  describe("cDATA", () => {
     test("renders CDATA unescaped", () => {
       expect(serializeXml(cdataEl("c", "<b>hi</b> & more"))).toBe(
         `${DECLARATION}<c><![CDATA[<b>hi</b> & more]]></c>`,
@@ -314,9 +314,9 @@ describe("findByAttr", () => {
 
   test("accepts an Element as the search root and excludes outside nodes", () => {
     const b = findByAttr(doc, "id", "2");
-    expect(b).not.toBeNull();
-    expect(findByAttr(b!, "id", "3")?.tagName).toBe("c");
-    expect(findByAttr(b!, "id", "1")).toBeNull();
+    assert(b);
+    expect(findByAttr(b, "id", "3")?.tagName).toBe("c");
+    expect(findByAttr(b, "id", "1")).toBeNull();
   });
 });
 
@@ -324,7 +324,7 @@ describe("getTextContent", () => {
   const doc = parse(
     "<root><a>  padded \n</a><b/><c>x<d> y </d>z</c><e>   </e></root>",
   );
-  const get = (tag: string) => doc.getElementsByTagName(tag)[0]!;
+  const get = (tag: string): Element => doc.getElementsByTagName(tag)[0];
 
   test("trims surrounding whitespace", () => {
     expect(getTextContent(get("a"))).toBe("padded");
@@ -343,7 +343,9 @@ describe("getTextContent", () => {
   });
 
   test("works on text nodes", () => {
-    expect(getTextContent(get("a").firstChild!)).toBe("padded");
+    const aChild = get("a").firstChild;
+    assert(aChild);
+    expect(getTextContent(aChild)).toBe("padded");
   });
 
   test("returns an empty string when textContent is null", () => {
@@ -370,12 +372,12 @@ describe("getTextContentByTagName", () => {
 
   test("finds descendants, not just direct children", () => {
     expect(getTextContentByTagName(doc, "inner")).toBe("deep");
-    const wrap = doc.getElementsByTagName("wrap")[0]!;
+    const wrap = doc.getElementsByTagName("wrap")[0];
     expect(getTextContentByTagName(wrap, "inner")).toBe("deep");
   });
 
   test("scopes the search to the given element", () => {
-    const wrap = doc.getElementsByTagName("wrap")[0]!;
+    const wrap = doc.getElementsByTagName("wrap")[0];
     expect(getTextContentByTagName(wrap, "name")).toBe("");
   });
 });
