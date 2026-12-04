@@ -620,7 +620,7 @@ async function createIconImports(
   await writeFile(FILE.ICONS, output);
 }
 
-async function main(): Promise<void> {
+export async function genFilesSS(): Promise<void> {
   const parsedSplits: Array<ParsedSplit> = [
     ...parseSplitsDefinitions(splits).values(),
   ];
@@ -629,5 +629,3 @@ async function main(): Promise<void> {
     createIconImports(parsedSplits),
   ]);
 }
-
-await main();

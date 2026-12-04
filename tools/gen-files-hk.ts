@@ -790,7 +790,7 @@ async function createIconImports(
   await writeFile(FILE.ICONS, output);
 }
 
-async function main(): Promise<void> {
+export async function genFilesHK(): Promise<void> {
   await generateJSON();
   const splits = await readJSON<SplitsSource>(FILE.SPLITS_OUTPUT);
   const parsedSplits: Array<ParsedSplit> = [
@@ -801,5 +801,3 @@ async function main(): Promise<void> {
     createIconImports(parsedSplits),
   ]);
 }
-
-await main();
