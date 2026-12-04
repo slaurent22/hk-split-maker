@@ -113,10 +113,17 @@ export function getTextContent(
   return trim ? text.trim() : text;
 }
 
+export function getOptionalTextContentByTagName(
+  element: Element | Document,
+  tagName: string,
+): string | undefined {
+  const found = element.getElementsByTagName(tagName)[0];
+  return found ? getTextContent(found) : undefined;
+}
+
 export function getTextContentByTagName(
   element: Element | Document,
   tagName: string,
 ): string {
-  const elementByTagName = element.getElementsByTagName(tagName)[0];
-  return elementByTagName ? getTextContent(elementByTagName) : "";
+  return getOptionalTextContentByTagName(element, tagName) ?? "";
 }

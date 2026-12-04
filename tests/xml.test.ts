@@ -9,6 +9,7 @@ import {
   cdataEl,
   el,
   findByAttr,
+  getOptionalTextContentByTagName,
   getTextContent,
   getTextContentByTagName,
   serializeXml,
@@ -397,5 +398,34 @@ describe("getTextContentByTagName", () => {
   test("scopes the search to the given element", () => {
     const wrap = doc.getElementsByTagName("wrap")[0];
     expect(getTextContentByTagName(wrap, "name")).toBe("");
+  });
+});
+
+describe("getOptionalTextContentByTagName", () => {
+  const doc = parse(
+    "<root><name> first </name><name>second</name><empty/><wrap><inner>deep</inner></wrap></root>",
+  );
+
+  test("returns the trimmed text of the first matching element", () => {
+    expect(getOptionalTextContentByTagName(doc, "name")).toBe("first");
+  });
+
+  test("returns undefined when no element matches", () => {
+    expect(getOptionalTextContentByTagName(doc, "nope")).toBe(undefined);
+  });
+
+  test("returns an empty string for an empty element", () => {
+    expect(getOptionalTextContentByTagName(doc, "empty")).toBe("");
+  });
+
+  test("finds descendants, not just direct children", () => {
+    expect(getOptionalTextContentByTagName(doc, "inner")).toBe("deep");
+    const wrap = doc.getElementsByTagName("wrap")[0];
+    expect(getOptionalTextContentByTagName(wrap, "inner")).toBe("deep");
+  });
+
+  test("scopes the search to the given element", () => {
+    const wrap = doc.getElementsByTagName("wrap")[0];
+    expect(getOptionalTextContentByTagName(wrap, "name")).toBe(undefined);
   });
 });
