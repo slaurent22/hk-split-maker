@@ -41,6 +41,25 @@ export function findByAttr(
   return null;
 }
 
+/**
+ * Builds an element node in fast-xml-builder's "preserve order" format, which
+ * is what `serializeXml` feeds to the builder.
+ *
+ * - The element is `{ [name]: children }`, where `children` is an ordered
+ *   array of nodes. Order is preserved, so repeated tag names are fine.
+ * - Attributes live in a sibling `":@"` key on the same node, with each
+ *   attribute name prefixed by `"@_"`. The group is omitted when `attrs` is
+ *   undefined or empty.
+ * - Attribute values are used as given. Callers must stringify them first
+ *   (e.g. `boolRepr(flag)` for booleans).
+ *
+ * @example
+ * el("list", [textEl("b", "1"), textEl("a", "2")], { id: "x" });
+ * // {
+ * //   list: [{ b: [{ "#text": "1" }] }, { a: [{ "#text": "2" }] }],
+ * //   ":@": { "@_id": "x" },
+ * // }
+ */
 export function el(
   name: string,
   children: Array<XmlNode> = [],
