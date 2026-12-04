@@ -90,16 +90,6 @@ describe("createLiveSplitIconData", () => {
     );
   });
 
-  test("sends a Content-Type: text/xml request header (current behavior)", async () => {
-    const fetchSpy = mockFetchWith(new Response(new Uint8Array([1])));
-
-    await createLiveSplitIconData("https://example.com/icon.png");
-
-    const init = fetchSpy.mock.calls[0][1] as RequestInit;
-    const headers = init.headers as Headers;
-    expect(headers.get("Content-Type")).toStrictEqual("text/xml");
-  });
-
   test("throws with status and statusText when the response is not ok", async () => {
     mockFetchWith(new Response(null, { status: 404, statusText: "Not Found" }));
 

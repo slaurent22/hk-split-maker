@@ -1,8 +1,5 @@
 async function fetchAsArrayBuffer(imageUrl: string): Promise<ArrayBuffer> {
-  const headers = new Headers({
-    "Content-Type": "text/xml",
-  });
-  const response = await fetch(imageUrl, { headers });
+  const response = await fetch(imageUrl);
   if (!response.ok) {
     throw new Error(`ERROR ${response.status}: ${response.statusText}`);
   }
