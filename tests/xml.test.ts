@@ -344,6 +344,10 @@ describe("getTextContent", () => {
     expect(getTextContent(get("a"))).toBe("padded");
   });
 
+  test("doesn't trim surrounding whitespace if trim=false is specified", () => {
+    expect(getTextContent(get("a"), { trim: false })).toBe("  padded \n");
+  });
+
   test("returns an empty string for an empty element", () => {
     expect(getTextContent(get("b"))).toBe("");
   });

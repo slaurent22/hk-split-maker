@@ -105,8 +105,12 @@ export function boolParseStrict(boolStr: string): boolean | undefined {
   }
 }
 
-export function getTextContent(element: Element | Node): string {
-  return element.textContent?.trim() ?? "";
+export function getTextContent(
+  element: Element | Node,
+  { trim = true }: { trim?: boolean } = {},
+): string {
+  const text = element.textContent ?? "";
+  return trim ? text.trim() : text;
 }
 
 export function getTextContentByTagName(
