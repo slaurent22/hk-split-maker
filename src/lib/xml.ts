@@ -12,6 +12,17 @@ const ATTR_GROUP_KEY = ":@";
 const TEXT_KEY = "#text";
 const CDATA_KEY = "__cdata";
 
+const builder = new XMLBuilder({
+  attributeNamePrefix: ATTR_PREFIX,
+  cdataPropName: CDATA_KEY,
+  format: true,
+  ignoreAttributes: false,
+  indentBy: "  ",
+  preserveOrder: true,
+  suppressEmptyNode: true,
+  textNodeName: TEXT_KEY,
+});
+
 export function findByAttr(
   root: Element | Document,
   attr: string,
@@ -69,16 +80,6 @@ export function cdataEl(
 }
 
 export function serializeXml(root: XmlNode): string {
-  const builder = new XMLBuilder({
-    attributeNamePrefix: ATTR_PREFIX,
-    cdataPropName: CDATA_KEY,
-    format: true,
-    ignoreAttributes: false,
-    indentBy: "  ",
-    preserveOrder: true,
-    suppressEmptyNode: true,
-    textNodeName: TEXT_KEY,
-  });
   const body = (builder.build([root]) as string)
     .trim()
     // the builder indents the closing tag onto its own line after CDATA
