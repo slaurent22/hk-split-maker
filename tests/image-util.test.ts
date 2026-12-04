@@ -142,16 +142,20 @@ describe("createLiveSplitIconData", () => {
     expect(payload).toStrictEqual(expectedBase64([0, 2, ...html]));
   });
 
-  // KNOWN BUG: toBase64 spreads the whole array into String.fromCharCode, which
-  // overflows the engine's max argument count on large inputs. Once you fix it,
-  // this test will fail; replace it with an assertion that the large image
-  // encodes correctly (same pattern as the 50,000-byte test above).
-  test("throws RangeError on very large images (current behavior, known bug)", async () => {
-    const bytes = new Uint8Array(2_000_000).fill(7);
+  test("handles a very large image (2,000,000 bytes)", async () => {
+    const bytes = Uint8Array.from({ length: 2_000_000 }, (_, i) => i % 256);
     mockFetchWith(new Response(bytes));
 
-    await expect(
-      createLiveSplitIconData("https://example.com/huge.png"),
-    ).rejects.toBeInstanceOf(RangeError);
+    const result = await createLiveSplitIconData(
+      "https://example.com/huge.png",
+    );
+
+    const expected = new Uint8Array(bytes.length + 2);
+    expected[0] = 0;
+    expected[1] = 2;
+    expected.set(bytes, 2);
+
+    const payload = result.slice(LIVESPLIT_FORMAT_HEADER.length);
+    expect(payload).toStrictEqual(expectedBase64(expected));
   });
 });

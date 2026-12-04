@@ -19,8 +19,13 @@ function prependByteSeparator(bytes: Uint8Array): Uint8Array {
   return new Uint8Array(byteArray);
 }
 
-function toBase64(uint8Array: Uint8Array): string {
-  return btoa(String.fromCharCode(...uint8Array));
+function toBase64(bytes: Uint8Array): string {
+  let binary = "";
+  const chunkSize = 0x8000;
+  for (let i = 0; i < bytes.length; i += chunkSize) {
+    binary += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
+  }
+  return btoa(binary);
 }
 
 export async function createLiveSplitIconData(
