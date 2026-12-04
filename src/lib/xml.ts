@@ -1,6 +1,17 @@
 import type { Document, Element, Node } from "@xmldom/xmldom";
 import XMLBuilder from "fast-xml-builder";
 
+export type XmlAttributes = Record<string, string>;
+export type XmlNode = Record<
+  string,
+  Array<XmlNode> | string | XmlAttributes | undefined
+>;
+
+const ATTR_PREFIX = "@_";
+const ATTR_GROUP_KEY = ":@";
+const TEXT_KEY = "#text";
+const CDATA_KEY = "__cdata";
+
 export function findByAttr(
   root: Element | Document,
   attr: string,
@@ -8,22 +19,16 @@ export function findByAttr(
   tag = "*",
 ): Element | null {
   const all = root.getElementsByTagName(tag);
-  for (let i = 0; i < all.length; i++) {
+  // LiveNodeList<Element> might walk the list on every .length read, so cache it
+  const length = all.length;
+  for (let i = 0; i < length; i++) {
     const element = all.item(i);
-    if (element && element.getAttribute(attr) === value) {
+    if (element?.getAttribute(attr) === value) {
       return element;
     }
   }
   return null;
 }
-
-export type XmlAttributes = Record<string, string>;
-export type XmlNode = Record<string, unknown>;
-
-const ATTR_PREFIX = "@_";
-const ATTR_GROUP_KEY = ":@";
-const TEXT_KEY = "#text";
-const CDATA_KEY = "__cdata";
 
 export function el(
   name: string,
@@ -51,9 +56,16 @@ export function textEl(
   return el(name, value === "" ? [] : [{ [TEXT_KEY]: value }], attrs);
 }
 
-/** An element containing a CDATA section. An empty string produces an empty tag. */
-export function cdataEl(name: string, data: string): XmlNode {
-  return el(name, data === "" ? [] : [{ [CDATA_KEY]: [{ [TEXT_KEY]: data }] }]);
+export function cdataEl(
+  name: string,
+  data: string,
+  attrs?: XmlAttributes,
+): XmlNode {
+  return el(
+    name,
+    data === "" ? [] : [{ [CDATA_KEY]: [{ [TEXT_KEY]: data }] }],
+    attrs,
+  );
 }
 
 export function serializeXml(root: XmlNode): string {
@@ -78,8 +90,8 @@ export function boolRepr(bool: boolean): "True" | "False" {
   return bool ? "True" : "False";
 }
 
-export function boolParse(boolStr: string): boolean {
-  return boolStr === "True";
+export function boolParse(str: string): boolean {
+  return boolParseStrict(str) ?? false;
 }
 
 export function boolParseStrict(boolStr: string): boolean | undefined {

@@ -82,6 +82,20 @@ describe("cdataEl", () => {
   test("produces no children for an empty string", () => {
     expect(cdataEl("a", "")).toStrictEqual({ a: [] });
   });
+
+  test("passes attributes through", () => {
+    expect(cdataEl("a", "<b/>", { k: "1" })).toStrictEqual({
+      ":@": { "@_k": "1" },
+      a: [{ __cdata: [{ "#text": "<b/>" }] }],
+    });
+  });
+
+  test("keeps attributes on an empty element", () => {
+    expect(cdataEl("a", "", { k: "1" })).toStrictEqual({
+      ":@": { "@_k": "1" },
+      a: [],
+    });
+  });
 });
 
 describe("serializeXml", () => {
