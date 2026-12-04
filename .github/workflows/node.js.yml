@@ -25,3 +25,14 @@ jobs:
       - run: npm run typecheck
       - run: npm run test
       - run: npm run build
+      - name: Verify generated files are up to date
+        run: |
+          npm run gen-files
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::Generated files are out of date. Run 'npm run gen-files' and commit the changes."
+            git status --short
+            git --no-pager diff
+            exit 1
+          else
+            echo "✅ Generated files are up to date."
+          fi
