@@ -7,6 +7,7 @@
         "BellBeastArenaExit",
         "EnterHuntersMarch",
         "-SavedFleaHuntersMarch",
+        "-HuntersMarchPostMiddleArenaTransition",
         "-SeenShakraHuntersMarch",
         "-SavedFleaDeepDocksSprint",
         "SwiftStepTrans",
@@ -67,6 +68,7 @@
         "-SeenShakraSandsOfKarak",
         "-SavedFleaBlastedSteps",
         "Menu",
+        "-SeenWhiteward",
         "Menu",
         "Menu",
         "Menu",
@@ -131,6 +133,7 @@
         "EndingSplit"
     ],
     "names": {
+        "HuntersMarchPostMiddleArenaTransition": "Hunters March Arena",
         "SavedFleaMarrow": "[2U] %s",
         "EnterShellwood": ["%s", "Bellvein Exit"],
         "EnterFarFields": "[1U] %s",
@@ -138,7 +141,7 @@
         "Menu": [
             "Druid's Eye SQ",
             "[2U] Needle 2 SQ",
-            "Beast Shard SQ",
+            "Karak SQ",
             "Whiteward Seen SQ",
             "Save Sherma SQ",
             "Vaultkeeper SQ",
@@ -155,8 +158,9 @@
         ],
         "EnterChoralChambers": "Pale Oil Exit",
         "EnterWeavenestAtla": "[2D] %s",
-        "GrandBellwayTube": "[1U %s]",
+        "GrandBellwayTube": "[1U] %s",
         "EnterBlastedSteps": "[2U] %s",
+        "SeenWhiteward": "Whiteward Seen",
         "EnterHalfwayHome": "[4U] %s",
         "EnterBellhart": "Courier Start",
         "BellwayTrans": "[4D] Courier End",
