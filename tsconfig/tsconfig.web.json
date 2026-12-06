@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "allowArbitraryExtensions": true,
+        "jsx": "react-jsx",
+        "lib": ["ES2023", "DOM"],
+        "module": "esnext",
+        "moduleResolution": "bundler"
+    },
+    "extends": "./tsconfig.base.json"
+}

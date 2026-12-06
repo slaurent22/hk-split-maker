@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "lib": ["ES2023"],
+        "module": "nodenext",
+        "tsBuildInfoFile": "../node_modules/.tmp/tsconfig.node.tsbuildinfo",
+        "types": ["node"]
+    },
+    "extends": "./tsconfig.base.json",
+    "include": ["../*.ts", "../tools"]
+}
