@@ -25,14 +25,22 @@ interface CatContent {
   variables: Record<string, string>;
 }
 
-export function getCategoryDirectory(
-  game: Game,
-): Record<string, Array<CategoryDefinition>> {
-  return game === "hollowknight" ? HKCategoryDirectory : SSCategoryDirectory;
+export type CategoryDirectory = Record<string, Array<CategoryDefinition>>;
+
+const categoryDirectories: Record<Game, CategoryDirectory> = {
+  hollowknight: HKCategoryDirectory,
+  silksong: SSCategoryDirectory,
+};
+
+export function getCategoryDirectory(game: Game): CategoryDirectory {
+  return categoryDirectories[game];
 }
 
 const categoryModules = import.meta.glob<CatContent>(
-  ["../asset/*/categories/*.json"],
+  [
+    "../asset/*/categories/*.json",
+    "!../asset/*/categories/category-directory.json",
+  ],
   { import: "default" },
 );
 

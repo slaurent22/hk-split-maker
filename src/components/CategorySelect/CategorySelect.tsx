@@ -2,7 +2,10 @@ import type { ReactNode } from "react";
 import { useCallback } from "react";
 import type { SingleValue } from "react-select";
 import { createFilter } from "react-select";
-import type { CategoryDefinition } from "../../lib/categories";
+import type {
+  CategoryDefinition,
+  CategoryDirectory,
+} from "../../lib/categories";
 import BaseSelect from "../BaseSelect";
 import CategorySelectOption from "./CategorySelectOption";
 import CategorySelectSelectContainer from "./CategorySelectSelectContainer";
@@ -11,7 +14,7 @@ import type { CategoryOption } from "./category-select-util";
 import { defToOption, filterConfig, optionToDef } from "./category-select-util";
 
 interface Props {
-  data?: Record<string, Array<CategoryDefinition>>;
+  data?: CategoryDirectory;
   defaultValue: CategoryDefinition | null;
   disabled: boolean;
   id: string;

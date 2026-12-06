@@ -7,7 +7,10 @@ import type { SetURLSearchParams } from "react-router-dom";
 import HKCategoryAnyPercent from "../../asset/hollowknight/categories/any.json";
 import SSCategoryAnyPercent from "../../asset/silksong/categories/any-bells.json";
 import type { ModalAPI } from "../../hooks";
-import type { CategoryDefinition } from "../../lib/categories";
+import type {
+  CategoryDefinition,
+  CategoryDirectory,
+} from "../../lib/categories";
 import { getCategoryConfigJSON } from "../../lib/categories";
 import type { Game } from "../../lib/game-param";
 import type { Config } from "../../lib/lss";
@@ -240,7 +243,7 @@ export function onSubmitGenerator({
 }
 
 export function getCategoryDefinition(
-  categories: Record<string, Array<CategoryDefinition>>,
+  categories: CategoryDirectory,
   targetCategoryName: string,
 ): CategoryDefinition | undefined {
   return Object.values(categories)
@@ -250,7 +253,7 @@ export function getCategoryDefinition(
 
 interface LoadBuiltinOptions {
   builtin: string | undefined;
-  categories: Record<string, Array<CategoryDefinition>>;
+  categories: CategoryDirectory;
   game: Game;
   setConfigInput: Dispatch<SetStateAction<string>>;
   setConfigInputIsLoading: Dispatch<SetStateAction<boolean>>;
