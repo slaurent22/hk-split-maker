@@ -14,7 +14,7 @@ export function parseGameParam(value: string | null): Game | null {
 export function startupNavigator(
   searchParams: URLSearchParams,
   hash: string,
-): { newParams: URLSearchParams; shouldNavigate: boolean } {
+): { newHash: string; newParams: URLSearchParams; shouldNavigate: boolean } {
   const newParams = new URLSearchParams(searchParams);
   let shouldNavigate = false;
   const gameParam = parseGameParam(searchParams.get("game"));
@@ -22,12 +22,15 @@ export function startupNavigator(
     newParams.set("game", DEFAULT_GAME);
     shouldNavigate = true;
   }
-  if (!searchParams.has("builtin") && hash) {
+  let newHash = hash;
+  if (!searchParams.has("builtin") && hash && hash.length > 1) {
     // legacy #category links should redirect to the ?builtin=category
     newParams.set("builtin", hash.slice(1));
+    newHash = "";
     shouldNavigate = true;
   }
   return {
+    newHash,
     newParams,
     shouldNavigate,
   };

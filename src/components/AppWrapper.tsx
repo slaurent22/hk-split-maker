@@ -1,20 +1,20 @@
-import type { ReactNode } from "react";
+import type { PropsWithChildren, ReactNode } from "react";
 import { Navigate, useLocation, useSearchParams } from "react-router-dom";
 import { startupNavigator } from "../lib/game-param";
 
-interface Props {
-  children: ReactNode;
-}
-
-export default function AppWrapper({ children }: Props): ReactNode {
+export default function AppWrapper({ children }: PropsWithChildren): ReactNode {
   const [searchParams] = useSearchParams();
   const { hash, pathname } = useLocation();
 
-  const { newParams, shouldNavigate } = startupNavigator(searchParams, hash);
-  const search = `?${newParams.toString()}`;
+  const { newHash, newParams, shouldNavigate } = startupNavigator(
+    searchParams,
+    hash,
+  );
+  const qs = newParams.toString();
+  const search = qs ? `?${qs}` : "";
 
   if (shouldNavigate) {
-    return <Navigate replace={true} to={{ hash, pathname, search }} />;
+    return <Navigate replace={true} to={{ hash: newHash, pathname, search }} />;
   }
 
   return <>{children}</>;
