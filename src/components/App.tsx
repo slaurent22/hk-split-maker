@@ -4,17 +4,20 @@ import { Tab, TabList, TabPanel, Tabs } from "react-tabs";
 import { useCurrentGame } from "../hooks";
 import type { Game } from "../lib/game-param";
 import AlertBanner from "./AlertBanner";
-import Footer from "./Footer";
+import GamePanel from "./GamePanel";
 import Header from "./Header";
-import Instructions from "./Instructions";
-import SplitMaker from "./SplitMaker";
+
+const GAMES: Array<{ id: Game; label: string }> = [
+  { id: "hollowknight", label: "Hollow Knight" },
+  { id: "silksong", label: "Silksong" },
+];
 
 export default function App(): ReactNode {
   const currentGame = useCurrentGame();
-  let selectedIndex = 0;
-  if (currentGame === "silksong") {
-    selectedIndex = 1;
-  }
+  const selectedIndex = Math.max(
+    0,
+    GAMES.findIndex((g) => g.id === currentGame),
+  );
 
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -27,12 +30,7 @@ export default function App(): ReactNode {
   };
 
   const onTabSelect = (index: number): void => {
-    if (index === 0) {
-      switchGame("hollowknight");
-    }
-    if (index === 1) {
-      switchGame("silksong");
-    }
+    switchGame(GAMES[index].id);
   };
 
   return (
@@ -45,19 +43,15 @@ export default function App(): ReactNode {
         selectedIndex={selectedIndex}
       >
         <TabList>
-          <Tab>Hollow Knight</Tab>
-          <Tab>Silksong</Tab>
+          {GAMES.map((g) => (
+            <Tab key={g.id}>{g.label}</Tab>
+          ))}
         </TabList>
-        <TabPanel>
-          <Instructions />
-          <SplitMaker />
-          <Footer />
-        </TabPanel>
-        <TabPanel>
-          <Instructions />
-          <SplitMaker />
-          <Footer />
-        </TabPanel>
+        {GAMES.map((g) => (
+          <TabPanel key={g.id}>
+            <GamePanel />
+          </TabPanel>
+        ))}
       </Tabs>
     </div>
   );
