@@ -18,9 +18,11 @@ const AppRoot = lazy(async () => {
   };
 });
 
-const root = document.createElement("div");
-document.body.appendChild(root);
-createRoot(root).render(
+const container = document.getElementById("root");
+if (!container) {
+  throw new Error("Root element not found");
+}
+createRoot(container).render(
   <React.StrictMode>
     <BrowserRouter>
       <Suspense fallback={<Loader />}>
