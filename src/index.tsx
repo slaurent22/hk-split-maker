@@ -1,7 +1,6 @@
 import { lazy, StrictMode, Suspense } from "react";
 import { createRoot } from "react-dom/client";
 import { ErrorBoundary } from "react-error-boundary";
-import { BrowserRouter } from "react-router-dom";
 import "./index.css";
 import ErrorFallback from "./components/ErrorFallback";
 import Loader from "./components/Loader";
@@ -14,12 +13,10 @@ if (!container) {
 }
 createRoot(container).render(
   <StrictMode>
-    <BrowserRouter>
-      <ErrorBoundary fallback={<ErrorFallback />}>
-        <Suspense fallback={<Loader />}>
-          <AppRoot />
-        </Suspense>
-      </ErrorBoundary>
-    </BrowserRouter>
+    <ErrorBoundary fallback={<ErrorFallback />}>
+      <Suspense fallback={<Loader />}>
+        <AppRoot />
+      </Suspense>
+    </ErrorBoundary>
   </StrictMode>,
 );
