@@ -1,4 +1,4 @@
-import type { CategoryDefinition } from "../../asset/hollowknight/categories/category-directory.json.d";
+import type { CategoryDefinition } from "../../lib/categories";
 
 export interface CategoryOption {
   data?: {

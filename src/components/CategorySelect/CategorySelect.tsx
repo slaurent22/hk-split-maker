@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { useCallback } from "react";
 import type { SingleValue } from "react-select";
 import { createFilter } from "react-select";
-import type { CategoryDefinition } from "../../asset/hollowknight/categories/category-directory.json.d";
+import type { CategoryDefinition } from "../../lib/categories";
 import BaseSelect from "../BaseSelect";
 import CategorySelectOption from "./CategorySelectOption";
 import CategorySelectSelectContainer from "./CategorySelectSelectContainer";

@@ -4,9 +4,17 @@
   Not entirely true in terms of LiveSplit naming, but close enough.
 */
 import HKCategoryDirectory from "../asset/hollowknight/categories/category-directory.json";
-import type { CategoryDefinition } from "../asset/hollowknight/categories/category-directory.json.d";
 import SSCategoryDirectory from "../asset/silksong/categories/category-directory.json";
 import type { Game } from "../lib/game-param";
+
+export interface CategoryDefinition {
+  data?: {
+    routeNotesURL?: string;
+    searchTerms?: Array<string>;
+  };
+  displayName: string;
+  fileName: string;
+}
 
 interface CatContent {
   categoryName: string;
