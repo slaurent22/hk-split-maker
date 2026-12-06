@@ -1,8 +1,7 @@
-export type Game = "hollowknight" | "silksong";
-
 export const DEFAULT_GAME: Game = "hollowknight";
+export const VALID_GAMES = ["hollowknight", "silksong"] as const;
 
-const VALID_GAMES: ReadonlyArray<Game> = ["hollowknight", "silksong"];
+export type Game = (typeof VALID_GAMES)[number];
 
 /**
  * Returns the game named by a `game` search param, or null if it is missing
