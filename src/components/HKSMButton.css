@@ -20,6 +20,10 @@ button.hksm-button {
   }
 }
 
+button.hksm-button:focus-visible {
+  background: var(--color-light-accent);
+}
+
 button.hksm-button[disabled] {
   color: grey;
   cursor: default;
