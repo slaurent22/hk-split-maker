@@ -27,9 +27,14 @@ export default function ArrowButton({
       id={id}
       onClick={onClick}
     >
-      <img alt="decorative arrow" className="arrow" src={arrow} />
+      <img alt="" aria-hidden={true} className="arrow" src={arrow} />
       <span className="button-text">{text}</span>
-      <img alt="decorative arrow" className="arrow arrow-right" src={arrow} />
+      <img
+        alt=""
+        aria-hidden={true}
+        className="arrow arrow-right"
+        src={arrow}
+      />
     </HKSMButton>
   );
 }
