@@ -15,7 +15,7 @@ export default function ShareButton({
   disabled,
 }: Props): ReactNode {
   return (
-    <HKSMButton disabled={disabled ?? false} id={id} onClick={onClick}>
+    <HKSMButton disabled={disabled} id={id} onClick={onClick}>
       <span className="button-text">Share</span>
       <TiArrowForwardOutline aria-hidden={true} size="1.5em" />
     </HKSMButton>

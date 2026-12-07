@@ -27,7 +27,7 @@ export default function HKSMButton({
   return (
     <button
       className={classNames(CSS_CLASS.HKSM_BUTTON, className)}
-      disabled={disabled ?? false}
+      disabled={disabled}
       id={id}
       onClick={onClick}
       ref={ref}

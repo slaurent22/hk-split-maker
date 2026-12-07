@@ -23,7 +23,7 @@ export default function ArrowButton({
   return (
     <HKSMButton
       className={classNames("arrow-button", className)}
-      disabled={disabled ?? false}
+      disabled={disabled}
       id={id}
       onClick={onClick}
     >
