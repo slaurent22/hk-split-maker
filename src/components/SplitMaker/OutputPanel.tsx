@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { lazy, Suspense } from "react";
-import DownloadButton from "../DownloadButton";
+import DownloadButton from "../Buttons/DownloadButton";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
 
