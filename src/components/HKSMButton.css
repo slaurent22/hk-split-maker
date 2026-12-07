@@ -14,8 +14,10 @@ button.hksm-button {
   border-radius: 3px;
 }
 
-button.hksm-button:hover {
-  border-color: grey;
+@media (hover: hover) {
+  button.hksm-button:enabled:hover {
+    background: var(--color-light-accent);
+  }
 }
 
 button.hksm-button[disabled] {
