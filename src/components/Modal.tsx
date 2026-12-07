@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { useEffect, useId, useRef } from "react";
-import ButtonText from "./ButtonText";
-import HKSMButton from "./HKSMButton";
+import ButtonText from "./Buttons/ButtonText";
+import HKSMButton from "./Buttons/HKSMButton";
 import "./Modal.css";
 
 export type ModalState =

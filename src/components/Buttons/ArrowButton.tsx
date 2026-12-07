@@ -1,6 +1,6 @@
 import classNames from "classnames";
 import type { ReactNode, Ref } from "react";
-import arrow from "../asset/image/arrow.png";
+import arrow from "../../asset/image/arrow.png";
 import ButtonText from "./ButtonText";
 import HKSMButton from "./HKSMButton";
 import "./ArrowButton.css";

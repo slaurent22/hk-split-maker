@@ -6,10 +6,10 @@ import type { ModalAPI } from "../../hooks";
 import type { CategoryDefinition } from "../../lib/categories";
 import { getCategoryDirectory } from "../../lib/categories";
 import type { Game } from "../../lib/game-param";
-import ArrowButton from "../ArrowButton";
+import ArrowButton from "../Buttons/ArrowButton";
+import ShareButton from "../Buttons/ShareButton";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
-import ShareButton from "../ShareButton";
 import {
   getCategoryDefinition,
   loadBuiltin,
