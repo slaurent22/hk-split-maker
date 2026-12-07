@@ -23,7 +23,3 @@ button.hksm-button[disabled] {
   cursor: default;
   border-color: grey;
 }
-
-button.download-button {
-  margin-left: 0;
-}
