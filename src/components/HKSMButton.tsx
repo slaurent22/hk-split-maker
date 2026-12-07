@@ -2,11 +2,6 @@ import classNames from "classnames";
 import type { ReactNode, Ref } from "react";
 import "./HKSMButton.css";
 
-export const CSS_CLASS = {
-  DOWNLOAD_BUTTON: "download-button",
-  HKSM_BUTTON: "hksm-button",
-};
-
 interface Props {
   children: ReactNode;
   className?: string;
@@ -26,7 +21,7 @@ export default function HKSMButton({
 }: Props): ReactNode {
   return (
     <button
-      className={classNames(CSS_CLASS.HKSM_BUTTON, className)}
+      className={classNames("hksm-button", className)}
       disabled={disabled}
       id={id}
       onClick={onClick}

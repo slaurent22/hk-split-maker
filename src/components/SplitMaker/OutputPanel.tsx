@@ -1,8 +1,7 @@
 import type { ReactNode } from "react";
 import { lazy, Suspense } from "react";
-import ArrowButton from "../ArrowButton";
+import DownloadButton from "../DownloadButton";
 import EditorLoading from "../EditorLoading";
-import { CSS_CLASS as HKSM_BUTTON_CSS_CLASS } from "../HKSMButton";
 import { LABELS } from "../labels";
 
 const SplitOutputEditor = lazy(() => import("../SplitOutputEditor"));
@@ -32,15 +31,13 @@ export default function OutputPanel({
       <h2>Output Splits File</h2>
       <div className="output-container">
         <div className="row">
-          <ArrowButton
-            className={HKSM_BUTTON_CSS_CLASS.DOWNLOAD_BUTTON}
+          <DownloadButton
             disabled={downloadDisabled}
             id="download-splits-button"
             onClick={onDownload}
             text="Download"
           />
-          <ArrowButton
-            className={HKSM_BUTTON_CSS_CLASS.DOWNLOAD_BUTTON}
+          <DownloadButton
             disabled={downloadDisabled}
             id="download-ils-button"
             onClick={onDownloadILs}
