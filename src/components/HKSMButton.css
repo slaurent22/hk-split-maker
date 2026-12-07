@@ -18,10 +18,6 @@ button.hksm-button:hover {
   border-color: grey;
 }
 
-button.hksm-button .button-text {
-  margin: 0 8px;
-}
-
 button.hksm-button[disabled] {
   color: grey;
   cursor: default;
