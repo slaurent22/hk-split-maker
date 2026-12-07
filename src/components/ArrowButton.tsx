@@ -27,6 +27,7 @@ export default function ArrowButton({
       id={id}
       onClick={onClick}
     >
+      {/* Base image points left, so first arrow points left. */}
       <img alt="" aria-hidden={true} className="arrow" src={arrow} />
       <ButtonText>{text}</ButtonText>
       <img
