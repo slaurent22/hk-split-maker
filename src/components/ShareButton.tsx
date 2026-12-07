@@ -17,7 +17,7 @@ export default function ShareButton({
   return (
     <HKSMButton disabled={disabled ?? false} id={id} onClick={onClick}>
       <span className="button-text">Share</span>
-      <TiArrowForwardOutline size="1.5em" />
+      <TiArrowForwardOutline aria-hidden={true} size="1.5em" />
     </HKSMButton>
   );
 }
