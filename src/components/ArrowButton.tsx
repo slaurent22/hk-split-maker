@@ -1,5 +1,5 @@
 import classNames from "classnames";
-import type { ReactNode } from "react";
+import type { ReactNode, Ref } from "react";
 import arrow from "../asset/image/arrow.png";
 import ButtonText from "./ButtonText";
 import HKSMButton from "./HKSMButton";
@@ -10,6 +10,7 @@ interface Props {
   disabled?: boolean;
   id: string;
   onClick: () => void;
+  ref?: Ref<HTMLButtonElement>;
   text: string;
 }
 
@@ -18,6 +19,7 @@ export default function ArrowButton({
   disabled,
   id,
   onClick,
+  ref,
   text,
 }: Props): ReactNode {
   return (
@@ -26,6 +28,7 @@ export default function ArrowButton({
       disabled={disabled}
       id={id}
       onClick={onClick}
+      ref={ref}
     >
       {/* Base image points left, so first arrow points left. */}
       <img alt="" aria-hidden={true} className="arrow" src={arrow} />

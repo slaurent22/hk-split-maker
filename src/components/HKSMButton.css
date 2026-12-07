@@ -9,19 +9,26 @@ button.hksm-button {
   font-variant: small-caps;
   color: white;
   cursor: pointer;
-  background: none;
+  background-color: transparent;
   border: 1px solid white;
   border-radius: 3px;
+  transition: background-color 0.15s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button.hksm-button {
+    transition: none;
+  }
 }
 
 @media (hover: hover) {
   button.hksm-button:enabled:hover {
-    background: var(--color-light-accent);
+    background-color: var(--color-light-accent);
   }
 }
 
 button.hksm-button:focus-visible {
-  background: var(--color-light-accent);
+  background-color: var(--color-light-accent);
 }
 
 button.hksm-button[disabled] {
