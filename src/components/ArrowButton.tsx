@@ -1,9 +1,9 @@
 import classNames from "classnames";
 import type { ReactNode } from "react";
 import arrow from "../asset/image/arrow.png";
+import ButtonText from "./ButtonText";
 import HKSMButton from "./HKSMButton";
 import "./ArrowButton.css";
-import "./HKSMButton.css";
 
 interface Props {
   className?: string;
@@ -28,7 +28,7 @@ export default function ArrowButton({
       onClick={onClick}
     >
       <img alt="" aria-hidden={true} className="arrow" src={arrow} />
-      <span className="button-text">{text}</span>
+      <ButtonText>{text}</ButtonText>
       <img
         alt=""
         aria-hidden={true}

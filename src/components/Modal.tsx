@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { useEffect, useId, useRef } from "react";
+import ButtonText from "./ButtonText";
 import HKSMButton from "./HKSMButton";
-import "./HKSMButton.css";
 import "./Modal.css";
 
 export type ModalState =
@@ -88,16 +88,14 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
                 onClick={modal.onCancel ?? onClose}
                 ref={primaryButtonRef}
               >
-                <span className="button-text">
-                  {modal.cancelLabel ?? "Cancel"}
-                </span>
+                <ButtonText>{modal.cancelLabel ?? "Cancel"}</ButtonText>
               </HKSMButton>
               <HKSMButton
                 className="modal-confirm-button"
                 id="modal-confirm-button"
                 onClick={modal.onConfirm}
               >
-                <span className="button-text">{modal.confirmLabel}</span>
+                <ButtonText>{modal.confirmLabel}</ButtonText>
               </HKSMButton>
             </>
           ) : (
@@ -107,7 +105,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
               onClick={onClose}
               ref={primaryButtonRef}
             >
-              <span className="button-text">OK</span>
+              <ButtonText>OK</ButtonText>
             </HKSMButton>
           )}
         </div>

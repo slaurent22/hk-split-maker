@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { TiArrowForwardOutline } from "react-icons/ti";
+import ButtonText from "./ButtonText";
 import HKSMButton from "./HKSMButton";
-import "./HKSMButton.css";
 
 interface Props {
   disabled?: boolean;
@@ -16,7 +16,7 @@ export default function ShareButton({
 }: Props): ReactNode {
   return (
     <HKSMButton disabled={disabled} id={id} onClick={onClick}>
-      <span className="button-text">Share</span>
+      <ButtonText>Share</ButtonText>
       <TiArrowForwardOutline aria-hidden={true} size="1.5em" />
     </HKSMButton>
   );
