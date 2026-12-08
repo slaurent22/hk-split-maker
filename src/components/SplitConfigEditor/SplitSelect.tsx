@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { useCallback, useMemo } from "react";
+import { IoMdInformationCircleOutline } from "react-icons/io";
 import type {
   CSSObjectWithLabel,
   GroupBase,
@@ -30,21 +31,27 @@ function SplitSelectOption<
   IsMulti extends boolean = false,
   Group extends GroupBase<SplitOption> = GroupBase<SplitOption>,
 >({ children, ...rest }: OptionProps<SplitOption, IsMulti, Group>): ReactNode {
+  const { tooltip, value } = rest.data;
   return (
-    <Tooltip content={rest.data.tooltip}>
-      <components.Option {...rest}>
-        {children}
-        <span
-          style={{
-            float: "right",
-            fontFamily: "monospace",
-            fontSize: "14px",
-          }}
-        >
-          {rest.data.value}
+    <components.Option {...rest}>
+      <div style={{ alignItems: "center", display: "flex", gap: "8px" }}>
+        <span style={{ flex: 1 }}>{children}</span>
+        <span style={{ fontFamily: "monospace", fontSize: "14px" }}>
+          {value}
         </span>
-      </components.Option>
-    </Tooltip>
+        {tooltip ? (
+          <Tooltip content={tooltip}>
+            <span
+              aria-label={tooltip}
+              role="img"
+              style={{ cursor: "help", display: "inline-flex" }}
+            >
+              <IoMdInformationCircleOutline size="1.2em" />
+            </span>
+          </Tooltip>
+        ) : null}
+      </div>
+    </components.Option>
   );
 }
 

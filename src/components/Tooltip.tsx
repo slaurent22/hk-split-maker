@@ -7,6 +7,7 @@ interface Props {
   children: ReactElement;
   content: string;
 }
+
 export default function Tooltip({ children, content }: Props): ReactNode {
   const id = useId();
   const childWithProps = cloneElement(children, {
@@ -17,7 +18,7 @@ export default function Tooltip({ children, content }: Props): ReactNode {
   return (
     <>
       {childWithProps}
-      <ReactTooltip id={id} />
+      <ReactTooltip id={id} positionStrategy="fixed" />
     </>
   );
 }
