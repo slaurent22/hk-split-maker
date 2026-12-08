@@ -86,13 +86,12 @@ function createCustomStyles<
   };
 }
 
+// invert color theme for a dark mode
 function customTheme(theme: Theme): Theme {
   return {
     ...theme,
     colors: {
       ...theme.colors,
-      danger: theme.colors.danger,
-      dangerLight: theme.colors.dangerLight,
       neutral0: theme.colors.neutral80,
       neutral5: theme.colors.neutral70,
       neutral10: theme.colors.neutral60,
@@ -108,9 +107,6 @@ function customTheme(theme: Theme): Theme {
       primary25: theme.colors.primary,
       primary50: theme.colors.primary75,
       primary75: theme.colors.primary50,
-    },
-    spacing: {
-      ...theme.spacing,
     },
   };
 }
