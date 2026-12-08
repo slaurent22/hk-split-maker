@@ -129,12 +129,10 @@ export default function InputPanel({
         <Suspense fallback={<div>Loading category select...</div>}>
           <CategorySelect
             data={categories}
-            defaultValue={
-              getCategoryDefinition(categories, builtin ?? "") ?? null
-            }
             disabled={splitOutputIsLoading}
             id="categories"
             onChange={onCategorySelect}
+            value={getCategoryDefinition(categories, builtin ?? "") ?? null}
           />
         </Suspense>
         <div>
