@@ -6,6 +6,7 @@ import type {
   GroupBase,
   OptionProps,
   PropsValue,
+  SelectComponentsConfig,
   SingleValue,
 } from "react-select";
 import { components } from "react-select";
@@ -55,6 +56,12 @@ function SplitSelectOption<
   );
 }
 
+const BAES_SELECT_COMPONENTS: SelectComponentsConfig<
+  SplitOption,
+  false,
+  GroupBase<SplitOption>
+> = { Option: SplitSelectOption };
+
 export default function SplitSelect({
   controlStyleOverrides,
   disabled,
@@ -73,7 +80,7 @@ export default function SplitSelect({
   );
   return (
     <BaseSelect<SplitOption>
-      components={{ Option: SplitSelectOption }}
+      components={BAES_SELECT_COMPONENTS}
       controlStyleOverrides={controlStyleOverrides}
       id={id}
       isDisabled={disabled}
