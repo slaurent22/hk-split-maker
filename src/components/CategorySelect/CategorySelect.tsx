@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { useCallback } from "react";
+import { useCallback, useMemo } from "react";
 import type { SingleValue } from "react-select";
 import { createFilter } from "react-select";
 import type {
@@ -33,16 +33,21 @@ export default function CategorySelect({
       onChange(newValue ? optionToDef(newValue) : null),
     [onChange],
   );
+
+  const optGroups = useMemo(
+    () =>
+      data
+        ? Object.entries(data).map(([groupName, groupEntries]) => ({
+            label: groupName,
+            options: groupEntries.map(defToOption),
+          }))
+        : [],
+    [data],
+  );
+
   if (!data) {
     return <BaseSelect id={id} />;
   }
-  const optGroups = Object.entries(data).map(([groupName, groupEntries]) => {
-    const options = groupEntries.map(defToOption);
-    return {
-      label: groupName,
-      options,
-    };
-  });
 
   return (
     <BaseSelect<CategoryOption>
