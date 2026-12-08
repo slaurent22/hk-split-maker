@@ -50,6 +50,7 @@ function useSplitOption(splitId: string): SplitOptionWithSubsplit | undefined {
 
 interface Props {
   disabled: boolean;
+  id: string;
   index: number;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
@@ -58,6 +59,7 @@ interface Props {
 
 export default function SingleAutosplitSelect({
   disabled,
+  id,
   index,
   onChange,
   parsedConfig,
@@ -93,6 +95,7 @@ export default function SingleAutosplitSelect({
         <SplitSelect
           controlStyleOverrides={{ margin: "8px 8px 8px 8px" }}
           disabled={disabled}
+          id={id}
           onChange={splitSelectOnChange}
           value={value}
         />
