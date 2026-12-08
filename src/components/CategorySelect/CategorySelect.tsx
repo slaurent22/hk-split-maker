@@ -14,7 +14,7 @@ import type { CategoryOption } from "./category-select-util";
 import { defToOption, filterConfig, optionToDef } from "./category-select-util";
 
 interface Props {
-  data?: CategoryDirectory;
+  data: CategoryDirectory;
   defaultValue: CategoryDefinition | null;
   disabled: boolean;
   id: string;
@@ -36,18 +36,12 @@ export default function CategorySelect({
 
   const optGroups = useMemo(
     () =>
-      data
-        ? Object.entries(data).map(([groupName, groupEntries]) => ({
-            label: groupName,
-            options: groupEntries.map(defToOption),
-          }))
-        : [],
+      Object.entries(data).map(([groupName, groupEntries]) => ({
+        label: groupName,
+        options: groupEntries.map(defToOption),
+      })),
     [data],
   );
-
-  if (!data) {
-    return <BaseSelect id={id} />;
-  }
 
   return (
     <BaseSelect<CategoryOption>
