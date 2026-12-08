@@ -20,7 +20,7 @@ interface Props {
   value?: PropsValue<SplitOption>;
 }
 
-const BAES_SELECT_COMPONENTS: SelectComponentsConfig<
+const SPLIT_SELECT_COMPONENTS: SelectComponentsConfig<
   SplitOption,
   false,
   GroupBase<SplitOption>
@@ -44,7 +44,7 @@ export default function SplitSelect({
   );
   return (
     <BaseSelect<SplitOption>
-      components={BAES_SELECT_COMPONENTS}
+      components={SPLIT_SELECT_COMPONENTS}
       controlStyleOverrides={controlStyleOverrides}
       id={id}
       isDisabled={disabled}
