@@ -10,8 +10,8 @@ import {
 import AddAutosplit from "./AddAutosplit";
 import DeleteAutosplit from "./DeleteAutosplit";
 import MoveAnchor from "./MoveAnchor";
-import type { SplitOption } from "./SplitSelect";
 import SplitSelect from "./SplitSelect";
+import type { SplitOption } from "./SplitSelectOption";
 import SubsplitIndicator from "./SubsplitIndicator";
 import ToggleSubsplit from "./ToggleSubsplit";
 
