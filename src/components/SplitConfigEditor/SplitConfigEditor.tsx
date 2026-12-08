@@ -101,7 +101,11 @@ export default function SplitConfigEditor(props: Props): ReactNode {
       </TabList>
 
       <TabPanel>
-        <SplitSelect disabled={disabled} onChange={onChangeSplitSelect} />
+        <SplitSelect
+          disabled={disabled}
+          id={`split-select-${game}`}
+          onChange={onChangeSplitSelect}
+        />
         <div className="hk-split-maker-monaco-editor">
           {props.isLoading ? (
             <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
@@ -129,6 +133,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
             {parsedConfig.splitIds.map((splitId, index) => (
               <SingleAutosplitSelect
                 disabled={disabled}
+                id={`single-autosplit-select-${index}`}
                 index={index}
                 // biome-ignore lint/suspicious/noArrayIndexKey: designing a robust unique-key system for this list is too complicated for now
                 key={index}

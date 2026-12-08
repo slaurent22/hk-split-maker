@@ -21,6 +21,7 @@ export interface SplitOption {
 interface Props {
   controlStyleOverrides?: CSSObjectWithLabel;
   disabled?: boolean;
+  id: string;
   onChange: (newValue: SplitOption | null) => void;
   value?: PropsValue<SplitOption>;
 }
@@ -50,6 +51,7 @@ function SplitSelectOption<
 export default function SplitSelect({
   controlStyleOverrides,
   disabled,
+  id,
   onChange,
   value,
 }: Props): ReactNode {
@@ -66,7 +68,7 @@ export default function SplitSelect({
     <BaseSelect<SplitOption>
       components={{ Option: SplitSelectOption }}
       controlStyleOverrides={controlStyleOverrides}
-      id="id"
+      id={id}
       isDisabled={disabled}
       onChange={baseSelectOnChange}
       options={options}
