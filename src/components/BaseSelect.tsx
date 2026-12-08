@@ -129,23 +129,30 @@ function customTheme(theme: Theme): Theme {
   };
 }
 
+type BaseSelectProps<
+  Option,
+  IsMulti extends boolean,
+  Group extends GroupBase<Option>,
+> = Omit<Props<Option, IsMulti, Group>, "onMenuOpen" | "styles" | "theme"> & {
+  controlStyleOverrides?: CSSObjectWithLabel;
+};
+
 export default function BaseSelect<
   Option,
   IsMulti extends boolean = false,
   Group extends GroupBase<Option> = GroupBase<Option>,
->(
-  props: Props<Option, IsMulti, Group> & {
-    controlStyleOverrides?: CSSObjectWithLabel;
-  },
-): ReactNode {
+>({
+  controlStyleOverrides,
+  ...selectProps
+}: BaseSelectProps<Option, IsMulti, Group>): ReactNode {
   return (
     <Select
-      onMenuOpen={createOnMenuOpen(props.classNamePrefix ?? "BaseSelect")}
+      {...selectProps}
+      onMenuOpen={createOnMenuOpen(selectProps.classNamePrefix ?? "BaseSelect")}
       styles={createCustomStyles<Option, IsMulti, Group>({
-        controlStyleOverrides: props.controlStyleOverrides,
+        controlStyleOverrides,
       })}
       theme={customTheme}
-      {...props}
     />
   );
 }
