@@ -8,21 +8,7 @@ import type {
   Theme,
 } from "react-select";
 import Select from "react-select";
-
-function createOnMenuOpen(classNamePrefix: string) {
-  // https://stackoverflow.com/a/66710895
-  // workaround for scrolling to selected item
-  return (): void => {
-    setTimeout(() => {
-      const selectedEl = document.getElementsByClassName(
-        `${classNamePrefix}__option--is-selected`,
-      )[0];
-      if (selectedEl) {
-        selectedEl.scrollIntoView({ block: "center" });
-      }
-    }, 15);
-  };
-}
+import ScrollToSelectedMenuList from "./ScrollToSelectedMenuList";
 
 type GroupColor =
   | "#06080f"
@@ -133,7 +119,7 @@ type BaseSelectProps<
   Option,
   IsMulti extends boolean,
   Group extends GroupBase<Option>,
-> = Omit<Props<Option, IsMulti, Group>, "onMenuOpen" | "styles" | "theme"> & {
+> = Omit<Props<Option, IsMulti, Group>, "styles" | "theme"> & {
   controlStyleOverrides?: CSSObjectWithLabel;
 };
 
@@ -148,7 +134,10 @@ export default function BaseSelect<
   return (
     <Select
       {...selectProps}
-      onMenuOpen={createOnMenuOpen(selectProps.classNamePrefix ?? "BaseSelect")}
+      components={{
+        MenuList: ScrollToSelectedMenuList,
+        ...selectProps.components,
+      }}
       styles={createCustomStyles<Option, IsMulti, Group>({
         controlStyleOverrides,
       })}
