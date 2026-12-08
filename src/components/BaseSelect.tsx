@@ -10,31 +10,14 @@ import type {
 import Select from "react-select";
 import ScrollToSelectedMenuList from "./ScrollToSelectedMenuList";
 
-type GroupColor =
-  | "#06080f"
-  | "#091d66"
-  | "#040e33"
-  | "#061f78"
-  | "#071752"
-  | "";
-
 // https://coolors.co/06080f-091d66-040e33-061f78-071752
-function getGroupColor(section: string): GroupColor {
-  switch (section) {
-    case "Main":
-      return "#06080f";
-    case "Glitched":
-      return "#091d66";
-    case "Individual Level":
-      return "#040e33";
-    case "Mods":
-      return "#061f78";
-    case "Category Extensions":
-      return "#071752";
-    default:
-      return "";
-  }
-}
+const GROUP_COLORS: Record<string, string | undefined> = {
+  "Category Extensions": "#071752",
+  Glitched: "#091d66",
+  "Individual Level": "#040e33",
+  Main: "#06080f",
+  Mods: "#061f78",
+};
 
 function createCustomStyles<
   Option,
@@ -66,7 +49,7 @@ function createCustomStyles<
       state: GroupProps<Option, IsMulti, Group>,
     ): CSSObjectWithLabel => ({
       ...provided,
-      backgroundColor: getGroupColor(state.data.label ?? ""),
+      backgroundColor: GROUP_COLORS[state.data.label ?? ""],
     }),
     groupHeading: (provided: CSSObjectWithLabel): CSSObjectWithLabel => ({
       ...provided,
@@ -75,7 +58,7 @@ function createCustomStyles<
       fontSize: "18px",
       fontWeight: "bold",
     }),
-    menu: (provided: CSSObjectWithLabel) => ({
+    menu: (provided: CSSObjectWithLabel): CSSObjectWithLabel => ({
       ...provided,
       zIndex: 5,
     }),
