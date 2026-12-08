@@ -1,6 +1,18 @@
 import type { ReactElement, ReactNode } from "react";
-import { cloneElement, useId } from "react";
+import { cloneElement } from "react";
 import { Tooltip as ReactTooltip } from "react-tooltip";
+
+const TOOLTIP_ID = "hksm-tooltip";
+
+export function TooltipHost(): ReactNode {
+  return (
+    <ReactTooltip
+      id={TOOLTIP_ID}
+      positionStrategy="fixed"
+      style={{ zIndex: 10 }}
+    />
+  );
+}
 
 interface Props {
   // biome-ignore lint/style/noRestrictedTypes: needs to be a proper element to clone and attach props
@@ -9,16 +21,8 @@ interface Props {
 }
 
 export default function Tooltip({ children, content }: Props): ReactNode {
-  const id = useId();
-  const childWithProps = cloneElement(children, {
+  return cloneElement(children, {
     "data-tooltip-content": content,
-    "data-tooltip-id": id,
+    "data-tooltip-id": TOOLTIP_ID,
   });
-
-  return (
-    <>
-      {childWithProps}
-      <ReactTooltip id={id} positionStrategy="fixed" />
-    </>
-  );
 }

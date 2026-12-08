@@ -2,6 +2,7 @@ import type { PropsWithChildren, ReactNode } from "react";
 import { useState } from "react";
 import { Navigate, useLocation, useSearchParams } from "react-router-dom";
 import { startupNavigator } from "../lib/game-param";
+import { TooltipHost } from "./Tooltip";
 
 export default function AppWrapper({ children }: PropsWithChildren): ReactNode {
   const [searchParams] = useSearchParams();
@@ -23,5 +24,10 @@ export default function AppWrapper({ children }: PropsWithChildren): ReactNode {
     setStartupDone(true); // URL is clean; never check again
   }
 
-  return <>{children}</>;
+  return (
+    <>
+      <TooltipHost />
+      {children}
+    </>
+  );
 }
