@@ -11,21 +11,26 @@
         "GreymoorBell",
         "MoorwingTrans",
         "ClingGripTrans",
+        "-WidowEncountered",
         "Widow",
-        "ShellwoodBell",
+        "EnterBellhart",
+        "EnterBlastedSteps",
+        "-LastJudgeEncountered",
         "Act2Started",
-        "ManualSplit",
-        "CogworkDancers",
-        "WhisperingVaultsArena",
+        "EnterCogworkDancers",
+        "-CogworkDancers",
+        "EnterCogworkCore",
+        "EnterWhisperingVaults",
         "TrobbioTrans",
-        "Clawline",
+        "PostClawlineArenaTrans",
         "TwistedBud",
         "GainedCurse",
-        "ManualSplit",
+        "EnterHalfwayHome",
+        "Menu",
         "YarnabySlap"
     ],
     "names": {
-        "ManualSplit": ["Grindle Slap (Manual)", "Nuu Slap (Manual)"]
+        "Menu": "Steel Spines SQ"
     },
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {
