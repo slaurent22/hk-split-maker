@@ -7,6 +7,7 @@ export default defineConfig({
       include: ["src/**/*.ts"], // change ts to {ts, tsx} if and when we test tsx files
     },
     environment: "node",
+    exclude: ["e2e/**"],
     sequence: {
       concurrent: true,
     },
