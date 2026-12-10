@@ -31,6 +31,9 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
   const messageId = useId();
   const primaryButtonRef = useRef<HTMLButtonElement | null>(null);
 
+  const dismiss =
+    modal?.kind === "confirm" ? (modal.onCancel ?? onClose) : onClose;
+
   useEffect(() => {
     if (!modal) {
       return;
@@ -40,7 +43,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
 
     const handleKeyDown = (event: KeyboardEvent): void => {
       if (event.key === "Escape") {
-        onClose();
+        dismiss();
       }
     };
 
@@ -48,7 +51,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
     return (): void => {
       globalThis.removeEventListener("keydown", handleKeyDown);
     };
-  }, [modal, onClose]);
+  }, [modal, dismiss]);
 
   if (!modal) {
     return null;
@@ -61,7 +64,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
       <button
         aria-label="Close modal"
         className="modal-backdrop"
-        onClick={onClose}
+        onClick={dismiss}
         tabIndex={-1}
         type="button"
       />
@@ -85,7 +88,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
             <>
               <HKSMButton
                 id="modal-cancel-button"
-                onClick={modal.onCancel ?? onClose}
+                onClick={dismiss}
                 ref={primaryButtonRef}
               >
                 <ButtonText>{modal.cancelLabel ?? "Cancel"}</ButtonText>
