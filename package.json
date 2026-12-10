@@ -18,6 +18,7 @@
         "lint": "biome check --formatter-enabled=false --assist-enabled=false",
         "lintfix": "biome check --write --formatter-enabled=false --assist-enabled=false",
         "playwright": "playwright test",
+        "playwright:install": "playwright install --with-deps",
         "playwright:ui": "playwright test --ui",
         "serve": "vite",
         "test": "vitest run",

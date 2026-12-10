@@ -4,5 +4,5 @@
         "types": ["node", "vite/client"]
     },
     "extends": "./tsconfig.web.json",
-    "include": ["../tests"]
+    "include": ["../tests", "../e2e"]
 }

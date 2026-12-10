@@ -20,12 +20,11 @@ jobs:
           persist-credentials: true
 
       - uses: ./.github/actions/common-node-setup
-      - name: Install Playwright Browsers
-        run: npx playwright install --with-deps
 
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run test
+      - run: npm run playwright:install
       - run: npm run playwright
       - run: npm run build
       - name: Verify generated files are up to date
