@@ -85,6 +85,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
   }
 
   const isError = modal.kind === "alert" && modal.variant === "error";
+  const role = isError || modal.kind === "confirm" ? "alertdialog" : undefined;
 
   return (
     // biome-ignore lint/a11y/useKeyWithClickEvents: keyboard dismissal is handled by the native "cancel" event (Escape); the click handler only covers the backdrop.
@@ -95,6 +96,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
       onCancel={handleCancel}
       onClick={handleBackdropClick}
       ref={dialogRef}
+      role={role}
     >
       <div className="modal-content">
         <h2 className="modal-title" id={titleId}>
