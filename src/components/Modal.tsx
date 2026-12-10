@@ -72,13 +72,18 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
         : null;
 
     dialog.showModal();
-    primaryButtonRef.current?.focus();
 
     return (): void => {
       dialog.close();
       previouslyFocused?.focus();
     };
   }, [isOpen]);
+
+  useEffect(() => {
+    if (modal) {
+      primaryButtonRef.current?.focus();
+    }
+  }, [modal]);
 
   if (!modal) {
     return null;
