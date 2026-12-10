@@ -1,5 +1,5 @@
-import type { ReactNode } from "react";
-import { useEffect, useId, useRef } from "react";
+import type { MouseEvent, ReactNode, SyntheticEvent } from "react";
+import { useCallback, useEffect, useId, useRef } from "react";
 import ButtonText from "./Buttons/ButtonText";
 import HKSMButton from "./Buttons/HKSMButton";
 import "./Modal.css";
@@ -29,33 +29,56 @@ interface Props {
 export default function Modal({ modal, onClose }: Props): ReactNode {
   const titleId = useId();
   const messageId = useId();
+  const dialogRef = useRef<HTMLDialogElement | null>(null);
   const primaryButtonRef = useRef<HTMLButtonElement | null>(null);
 
-  const dismiss =
-    modal?.kind === "confirm" ? (modal.onCancel ?? onClose) : onClose;
+  const isOpen = modal !== null;
+  const onCancel = modal?.kind === "confirm" ? modal.onCancel : undefined;
+
+  const dismiss = useCallback((): void => {
+    (onCancel ?? onClose)();
+  }, [onCancel, onClose]);
+
+  // Escape fires the native "cancel" event on a modal <dialog>. Prevent the
+  // browser from closing it itself so React state stays the source of truth.
+  const handleCancel = useCallback(
+    (event: SyntheticEvent<HTMLDialogElement>): void => {
+      event.preventDefault();
+      dismiss();
+    },
+    [dismiss],
+  );
+
+  // The dialog fills its own box, so a click whose target is the <dialog>
+  // itself (not its content) can only be a click on the ::backdrop.
+  const handleBackdropClick = useCallback(
+    (event: MouseEvent<HTMLDialogElement>): void => {
+      if (event.target === event.currentTarget) {
+        dismiss();
+      }
+    },
+    [dismiss],
+  );
 
   useEffect(() => {
-    if (modal) {
-      primaryButtonRef.current?.focus();
-    }
-  }, [modal]);
-
-  useEffect(() => {
-    if (!modal) {
+    const dialog = dialogRef.current;
+    if (!(isOpen && dialog)) {
       return;
     }
 
-    const handleKeyDown = (event: KeyboardEvent): void => {
-      if (event.key === "Escape") {
-        dismiss();
-      }
-    };
+    const previouslyFocused =
+      document.activeElement instanceof HTMLElement
+        ? document.activeElement
+        : null;
 
-    globalThis.addEventListener("keydown", handleKeyDown);
+    dialog.showModal();
+    primaryButtonRef.current?.focus();
+
     return (): void => {
-      globalThis.removeEventListener("keydown", handleKeyDown);
+      dialog.close();
+      previouslyFocused?.focus();
     };
-  }, [modal, dismiss]);
+  }, [isOpen]);
 
   if (!modal) {
     return null;
@@ -64,23 +87,16 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
   const isError = modal.kind === "alert" && modal.variant === "error";
 
   return (
-    <div className="modal-overlay">
-      <button
-        aria-label="Close modal"
-        className="modal-backdrop"
-        onClick={dismiss}
-        tabIndex={-1}
-        type="button"
-      />
-      <div
-        aria-describedby={messageId}
-        aria-labelledby={titleId}
-        aria-modal="true"
-        className={
-          isError ? "modal-dialog modal-dialog--error" : "modal-dialog"
-        }
-        role="dialog"
-      >
+    // biome-ignore lint/a11y/useKeyWithClickEvents: keyboard dismissal is handled by the native "cancel" event (Escape); the click handler only covers the backdrop.
+    <dialog
+      aria-describedby={messageId}
+      aria-labelledby={titleId}
+      className={isError ? "modal-dialog modal-dialog--error" : "modal-dialog"}
+      onCancel={handleCancel}
+      onClick={handleBackdropClick}
+      ref={dialogRef}
+    >
+      <div className="modal-content">
         <h2 className="modal-title" id={titleId}>
           {modal.title}
         </h2>
@@ -117,6 +133,6 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
           )}
         </div>
       </div>
-    </div>
+    </dialog>
   );
 }
