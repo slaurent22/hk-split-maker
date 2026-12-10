@@ -1,30 +1,9 @@
-.modal-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 1000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 16px;
-}
-
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  padding: 0;
-  margin: 0;
-  cursor: default;
-  background-color: var(--color-backdrop);
-  border: none;
-}
-
 .modal-dialog {
-  position: relative;
-  z-index: 1;
   box-sizing: border-box;
-  width: 100%;
-  max-width: 460px;
-  padding: 20px 24px;
+  width: min(460px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 0;
+  overflow-y: auto;
   color: var(--color-text);
   background-color: var(--color-bg);
   border: 1px solid var(--color-border);
@@ -33,13 +12,22 @@
   box-shadow: 0 8px 32px var(--color-shadow);
 }
 
+.modal-dialog::backdrop {
+  background-color: var(--color-backdrop);
+}
+
 .modal-dialog--error {
   border-top-color: var(--color-error);
+}
+
+.modal-content {
+  padding: 20px 24px;
 }
 
 .modal-title {
   margin-top: 0;
   margin-bottom: 12px;
+  text-align: center;
 }
 
 .modal-message {

@@ -1,5 +1,5 @@
-import type { ReactNode } from "react";
-import { useEffect, useId, useRef } from "react";
+import type { MouseEvent, ReactNode, SyntheticEvent } from "react";
+import { useCallback, useEffect, useId, useRef } from "react";
 import ButtonText from "./Buttons/ButtonText";
 import HKSMButton from "./Buttons/HKSMButton";
 import "./Modal.css";
@@ -29,51 +29,81 @@ interface Props {
 export default function Modal({ modal, onClose }: Props): ReactNode {
   const titleId = useId();
   const messageId = useId();
+  const dialogRef = useRef<HTMLDialogElement | null>(null);
   const primaryButtonRef = useRef<HTMLButtonElement | null>(null);
 
+  const isOpen = modal !== null;
+  const onCancel = modal?.kind === "confirm" ? modal.onCancel : undefined;
+
+  const dismiss = useCallback((): void => {
+    (onCancel ?? onClose)();
+  }, [onCancel, onClose]);
+
+  // Escape fires the native "cancel" event on a modal <dialog>. Prevent the
+  // browser from closing it itself so React state stays the source of truth.
+  const handleCancel = useCallback(
+    (event: SyntheticEvent<HTMLDialogElement>): void => {
+      event.preventDefault();
+      dismiss();
+    },
+    [dismiss],
+  );
+
+  // The dialog fills its own box, so a click whose target is the <dialog>
+  // itself (not its content) can only be a click on the ::backdrop.
+  const handleBackdropClick = useCallback(
+    (event: MouseEvent<HTMLDialogElement>): void => {
+      if (event.target === event.currentTarget) {
+        dismiss();
+      }
+    },
+    [dismiss],
+  );
+
   useEffect(() => {
-    if (!modal) {
+    const dialog = dialogRef.current;
+    if (!(isOpen && dialog)) {
       return;
     }
 
-    primaryButtonRef.current?.focus();
+    const previouslyFocused =
+      document.activeElement instanceof HTMLElement
+        ? document.activeElement
+        : null;
 
-    const handleKeyDown = (event: KeyboardEvent): void => {
-      if (event.key === "Escape") {
-        onClose();
-      }
-    };
+    dialog.showModal();
 
-    globalThis.addEventListener("keydown", handleKeyDown);
     return (): void => {
-      globalThis.removeEventListener("keydown", handleKeyDown);
+      dialog.close();
+      previouslyFocused?.focus();
     };
-  }, [modal, onClose]);
+  }, [isOpen]);
+
+  useEffect(() => {
+    if (modal) {
+      primaryButtonRef.current?.focus();
+    }
+  }, [modal]);
 
   if (!modal) {
     return null;
   }
 
   const isError = modal.kind === "alert" && modal.variant === "error";
+  const role = isError || modal.kind === "confirm" ? "alertdialog" : undefined;
 
   return (
-    <div className="modal-overlay">
-      <button
-        aria-label="Close modal"
-        className="modal-backdrop"
-        onClick={onClose}
-        tabIndex={-1}
-        type="button"
-      />
-      <div
-        aria-describedby={messageId}
-        aria-labelledby={titleId}
-        aria-modal="true"
-        className={
-          isError ? "modal-dialog modal-dialog--error" : "modal-dialog"
-        }
-        role="dialog"
-      >
+    // biome-ignore lint/a11y/useKeyWithClickEvents: keyboard dismissal is handled by the native "cancel" event (Escape); the click handler only covers the backdrop.
+    <dialog
+      aria-describedby={messageId}
+      aria-labelledby={titleId}
+      className={isError ? "modal-dialog modal-dialog--error" : "modal-dialog"}
+      onCancel={handleCancel}
+      onClick={handleBackdropClick}
+      ref={dialogRef}
+      role={role}
+    >
+      <div className="modal-content">
         <h2 className="modal-title" id={titleId}>
           {modal.title}
         </h2>
@@ -85,7 +115,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
             <>
               <HKSMButton
                 id="modal-cancel-button"
-                onClick={modal.onCancel ?? onClose}
+                onClick={dismiss}
                 ref={primaryButtonRef}
               >
                 <ButtonText>{modal.cancelLabel ?? "Cancel"}</ButtonText>
@@ -110,6 +140,6 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
           )}
         </div>
       </div>
-    </div>
+    </dialog>
   );
 }
