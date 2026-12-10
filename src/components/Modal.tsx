@@ -35,11 +35,15 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
     modal?.kind === "confirm" ? (modal.onCancel ?? onClose) : onClose;
 
   useEffect(() => {
+    if (modal) {
+      primaryButtonRef.current?.focus();
+    }
+  }, [modal]);
+
+  useEffect(() => {
     if (!modal) {
       return;
     }
-
-    primaryButtonRef.current?.focus();
 
     const handleKeyDown = (event: KeyboardEvent): void => {
       if (event.key === "Escape") {
