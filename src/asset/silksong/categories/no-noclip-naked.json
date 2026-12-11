@@ -1,0 +1,24 @@
+{
+    "categoryName": "No Noclip Naked%",
+    "splitIds": [
+        "StartNewGame",
+        "EnterBoneBottom",
+        "ClingGripTrans",
+        "Menu",
+        "WardenflyCaptureTrans",
+        "Menu",
+        "Menu",
+        "EnterTheCradle",
+        "EndingSplit"
+    ],
+    "names": {
+        "Menu": ["Swift Step", "Bench Storage", "Grand Bellway"],
+        "WardenflyCaptureTrans": "Get Slabbed",
+        "EndingSplit": "No Noclip Naked%"
+    },
+    "gameName": "Hollow Knight: Silksong",
+    "variables": {
+        "Patch": "1.0.28561"
+    },
+    "pauseOnFileSelect": false
+}

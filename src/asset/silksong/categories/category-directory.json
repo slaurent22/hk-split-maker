@@ -263,6 +263,13 @@
             "data": {}
         },
         {
+            "fileName": "no-noclip-naked",
+            "displayName": "No Noclip Naked%",
+            "data": {
+                "routeNotesURL": "https://docs.google.com/document/d/1zSvPVAEop7RhA-DDy4ZWrD4fyQ6s9EEm1GR8-M0FD8I"
+            }
+        },
+        {
             "fileName": "twisted-ag",
             "displayName": "Twisted% (All Glitches)",
             "data": {}
