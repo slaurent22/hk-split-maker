@@ -21,7 +21,7 @@ export default function HKSMButton({
 }: Props): ReactNode {
   return (
     <button
-      className={classNames("hksm-button", className)}
+      className={classNames("hksm-button small-caps", className)}
       disabled={disabled}
       id={id}
       onClick={onClick}

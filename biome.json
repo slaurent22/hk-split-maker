@@ -22,6 +22,11 @@
             "!src/external-lib/**"
         ]
     },
+    "css": {
+        "parser": {
+            "tailwindDirectives": true
+        }
+    },
     "files": { "includes": ["**", "!!**/dist"] },
     "formatter": {
         "attributePosition": "auto",

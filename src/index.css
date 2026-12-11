@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 :root {
   --color-accent: #00b0f4;
   --color-backdrop: #000000b3;
@@ -10,10 +12,28 @@
   --color-light-accent: #ffffff1f;
 }
 
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/asset/fonts/PlayfairDisplay-VariableFont_wght") format("woff2");
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer utilities {
+  .small-caps {
+    font-variant-caps: small-caps;
+  }
+}
+
 body {
   margin: 0;
   color: var(--color-text);
   background-color: var(--color-bg);
+  @apply font-serif;
 }
 
 #app {
