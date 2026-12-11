@@ -2,50 +2,37 @@
     "Main": [
         {
             "fileName": "blank",
-            "displayName": "Blank Template",
-            "data": {}
+            "displayName": "Blank Template"
         },
         {
             "fileName": "106",
             "displayName": "106% TE",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/106%25%20TE.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/106%25%20TE.md"
         },
         {
             "fileName": "107-comsob",
             "displayName": "107% AB (comsob splits)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/107.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/107.md"
         },
         {
             "fileName": "107-everything",
             "displayName": "107% AB (all splits)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/107.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/107.md"
         },
         {
             "fileName": "112-comsob-late-fury",
             "displayName": "112% APB (comsob splits)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/112.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/112.md"
         },
         {
             "fileName": "112-everything-late-fury",
             "displayName": "112% APB (all splits)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/112.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/112.md"
         },
         {
             "fileName": "all-achievements",
             "displayName": "All Achievements",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Achievements.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Achievements.md"
         },
         {
             "fileName": "all-bosses-base-game",
@@ -62,16 +49,12 @@
         {
             "fileName": "all-bosses-lifeblood",
             "displayName": "All Bosses (Lifeblood)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Bosses%20(Lifeblood).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Bosses%20(Lifeblood).md"
         },
         {
             "fileName": "all-skills",
             "displayName": "All Skills",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills.md"
         },
         {
             "fileName": "all-skills-fury",
@@ -80,86 +63,59 @@
         {
             "fileName": "all-skills-old-route",
             "displayName": "All Skills (Old Route)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(Old%20Route).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(Old%20Route).md"
         },
         {
             "fileName": "all-skills-1432plus",
             "displayName": "All Skills (1.4.3.2+)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(1.4.3.2%2B).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(1.4.3.2%2B).md"
         },
         {
             "fileName": "all-skills-emilitia",
             "displayName": "All Skills (Emilitia)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(Emilitia).md",
-                "searchTerms": ["Eternal"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(Emilitia).md",
+            "searchTerms": ["Eternal"]
         },
         {
             "fileName": "any",
             "displayName": "Any% (1.2.2.1)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1).md"
         },
         {
             "fileName": "any-shade-soul",
             "displayName": "Any% (1.2.2.1 Shade Soul)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1%20Shade%20Soul).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1%20Shade%20Soul).md"
         },
         {
             "fileName": "any-fury",
             "displayName": "Any% (1.2.2.1 Fury/iBaldur)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1%20Fury%EF%BC%8FiBaldur).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1%20Fury%EF%BC%8FiBaldur).md"
         },
         {
             "fileName": "any-1432plus",
             "displayName": "Any% (1.4.3.2+ QGA)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.4.3.2%2B%20QGA).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.4.3.2%2B%20QGA).md"
         },
         {
             "fileName": "any-1432plus-shade-soul",
             "displayName": "Any% (1.4.3.2+ Shade Soul)",
-            "data": {
-                "routeNotesURL": "https://www.speedrun.com/hollowknight/guide/p2d5f"
-            }
+            "routeNotesURL": "https://www.speedrun.com/hollowknight/guide/p2d5f"
         },
         {
             "fileName": "any-1432plus-spore",
             "displayName": "Any% (1.4.3.2+ Spore Shroom/Deepnest)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.4.3.2%2B%20Spore%20Shroom%EF%BC%8FDeepnest).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.4.3.2%2B%20Spore%20Shroom%EF%BC%8FDeepnest).md"
         },
         {
             "fileName": "any-1432plus-isma",
             "displayName": "Any% (1.4.3.2+ Isma's Tear)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.4.3.2%2B%20Isma's%20Tear).md",
-                "searchTerms": [
-                    "stallball",
-                    "slopeball",
-                    "magalore",
-                    "mag isma"
-                ]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.4.3.2%2B%20Isma's%20Tear).md",
+            "searchTerms": ["stallball", "slopeball", "magalore", "mag isma"]
         },
         {
             "fileName": "any-ss",
             "displayName": "Any% Steel Soul",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20Steel%20Soul.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20Steel%20Soul.md"
         },
         {
             "fileName": "any-blossom",
@@ -172,23 +128,17 @@
         {
             "fileName": "low",
             "displayName": "Low%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Low%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Low%25.md"
         },
         {
             "fileName": "low-1432plus",
             "displayName": "Low% (1.4.3.2+)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Low%251432Plus.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Low%251432Plus.md"
         },
         {
             "fileName": "te",
             "displayName": "True Ending",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/True%20Ending.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/True%20Ending.md"
         },
         {
             "fileName": "te-fury",
@@ -197,10 +147,8 @@
         {
             "fileName": "te-1432plus",
             "displayName": "True Ending (1.4.3.2+ SCSB)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/True%20Ending%20(1.4.3.2%2B%20SCSB).md",
-                "searchTerms": ["soul catcher", "steady body"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/True%20Ending%20(1.4.3.2%2B%20SCSB).md",
+            "searchTerms": ["soul catcher", "steady body"]
         },
         {
             "fileName": "te-flukamoth",
@@ -211,18 +159,14 @@
         {
             "fileName": "112-ag",
             "displayName": "112% APB (All Glitches)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/112%25%20APB%20(All%20Glitches).md",
-                "searchTerms": ["112", "ag"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/112%25%20APB%20(All%20Glitches).md",
+            "searchTerms": ["112", "ag"]
         },
         {
             "fileName": "all-skills-ag",
             "displayName": "All Skills (All Glitches)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(All%20Glitches).md",
-                "searchTerms": ["ag"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(All%20Glitches).md",
+            "searchTerms": ["ag"]
         },
         {
             "fileName": "all-bosses-hidden-dreams-nmms",
@@ -235,72 +179,52 @@
         {
             "fileName": "any-ag",
             "displayName": "Any% (All Glitches)",
-            "data": {
-                "searchTerms": ["ag"]
-            }
+            "searchTerms": ["ag"]
         },
         {
             "fileName": "any-nmms",
             "displayName": "Any% (No Main Menu Storage)",
-            "data": {
-                "searchTerms": ["nmms"]
-            }
+            "searchTerms": ["nmms"]
         },
         {
             "fileName": "any-nmms-1028",
             "displayName": "Any% (NMMS 1.0.2.8)",
-            "data": {
-                "searchTerms": ["no main menu storage"]
-            }
+            "searchTerms": ["no main menu storage"]
         },
         {
             "fileName": "any-nmms-no-hornet-dupe",
             "displayName": "Any% (NMMS No Hornet Dupe)",
-            "data": {
-                "searchTerms": ["no main menu storage"]
-            }
+            "searchTerms": ["no main menu storage"]
         },
         {
             "fileName": "any-nmms-steel-soul",
             "displayName": "Any% (NMMS Steel Soul)",
-            "data": {
-                "searchTerms": ["no main menu storage"]
-            }
+            "searchTerms": ["no main menu storage"]
         },
         {
             "fileName": "low-ag",
             "displayName": "Low% (All Glitches)",
-            "data": {
-                "searchTerms": ["low", "ag"]
-            }
+            "searchTerms": ["low", "ag"]
         },
         {
             "fileName": "low-nmms",
             "displayName": "Low% (No Main Menu Storage)",
-            "data": {
-                "searchTerms": ["low", "nmms"]
-            }
+            "searchTerms": ["low", "nmms"]
         },
         {
             "fileName": "te-ag",
             "displayName": "True Ending (All Glitches)",
-            "data": {
-                "searchTerms": ["te", "ag"]
-            }
+            "searchTerms": ["te", "ag"]
         },
         {
             "fileName": "te-ag-dupeless",
             "displayName": "True Ending (All Glitches, Dupeless)",
-            "data": {
-                "searchTerms": ["te", "ag"]
-            }
+            "searchTerms": ["te", "ag"]
         },
         {
             "fileName": "te-nmms",
             "displayName": "True Ending (No Main Menu Storage)",
-            "data": {
-                "searchTerms": ["te", "nmms"]
-            }
+            "searchTerms": ["te", "nmms"]
         }
     ],
     "Individual Level": [
@@ -371,53 +295,39 @@
         {
             "fileName": "room-timer",
             "displayName": "Room Timer",
-            "data": {
-                "searchTerms": ["Abyss Climb"]
-            }
+            "searchTerms": ["Abyss Climb"]
         }
     ],
     "Mods": [
         {
             "fileName": "all-geo-rocks",
             "displayName": "All Geo Rocks",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Geo%20Rocks.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Geo%20Rocks.md"
         },
         {
             "fileName": "fc-as-te",
             "displayName": "Forgotten Corners AS TE",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Forgotten%20Corners%20AS%20TE.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Forgotten%20Corners%20AS%20TE.md"
         },
         {
             "fileName": "grass",
             "displayName": "Grass%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Grass%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Grass%25.md"
         },
         {
             "fileName": "kronk",
             "displayName": "Kronk%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Kronk%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Kronk%25.md"
         },
         {
             "fileName": "myla-flower",
             "displayName": "Myla Flower",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla%20Flower.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla%20Flower.md"
         },
         {
             "fileName": "low-ab",
             "displayName": "Low% All Bindings",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Low%25%20All%20Bindings.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Low%25%20All%20Bindings.md"
         },
         {
             "fileName": "rando-te",
@@ -432,23 +342,17 @@
         {
             "fileName": "0geo",
             "displayName": "0 Geo",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/0%20Geo.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/0%20Geo.md"
         },
         {
             "fileName": "3vf-kings-station",
             "displayName": "3 Vessel Fragments (King's Station)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/3%20Vessel%20Fragments%20(King's%20Station).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/3%20Vessel%20Fragments%20(King's%20Station).md"
         },
         {
             "fileName": "3vf-stag-nest",
             "displayName": "3 Vessel Fragments (Stag Nest)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/3%20Vessel%20Fragments%20(Stag%20Nest).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/3%20Vessel%20Fragments%20(Stag%20Nest).md"
         },
         {
             "fileName": "worldsoul",
@@ -457,145 +361,105 @@
         {
             "fileName": "4ms",
             "displayName": "4 Mask Shards",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/4%20Mask%20Shards.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/4%20Mask%20Shards.md"
         },
         {
             "fileName": "4ms-0geo",
             "displayName": "4 Mask Shards 0 Geo",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/4%20Mask%20Shards%200%20Geo.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/4%20Mask%20Shards%200%20Geo.md"
         },
         {
             "fileName": "8ms",
             "displayName": "8 Mask Shards",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/8%20Mask%20Shards.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/8%20Mask%20Shards.md"
         },
         {
             "fileName": "8ms-fc-stag",
             "displayName": "8 Mask Shards (FC Stag Route)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/8%20Mask%20Shards%20(FC%20Stag%20Route).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/8%20Mask%20Shards%20(FC%20Stag%20Route).md"
         },
         {
             "fileName": "12ms",
             "displayName": "12 Mask Shards",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/12%20Mask%20Shards.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/12%20Mask%20Shards.md"
         },
         {
             "fileName": "16ms",
             "displayName": "16 Mask Shards",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/16%20Mask%20Shards.md",
-                "searchTerms": ["All", "Skulls"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/16%20Mask%20Shards.md",
+            "searchTerms": ["All", "Skulls"]
         },
         {
             "fileName": "5-mimics",
             "displayName": "5 Mimics",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/5%20Mimics.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/5%20Mimics.md"
         },
         {
             "fileName": "100-completion",
             "displayName": "100% Completion",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/100%25%20Completion.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/100%25%20Completion.md"
         },
         {
             "fileName": "agag",
             "displayName": "All Grubs All Glitches",
-            "data": {
-                "searchTerms": ["ag", "agag", "elegy"],
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Grubs%20All%20Glitches.md"
-            }
+            "searchTerms": ["ag", "agag", "elegy"],
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Grubs%20All%20Glitches.md"
         },
         {
             "fileName": "all-broken-charms",
             "displayName": "All Broken Charms",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Broken%20Charms.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Broken%20Charms.md"
         },
         {
             "fileName": "all-dream-bosses-1432plus",
             "displayName": "All Dream Bosses (1.4.3.2+, flukes)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Dream%20Bosses%20(1.4.3.2%2B%2C%20flukes).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Dream%20Bosses%20(1.4.3.2%2B%2C%20flukes).md"
         },
         {
             "fileName": "acn",
             "displayName": "All Charm Notches",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Charm%20Notches.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Charm%20Notches.md"
         },
         {
             "fileName": "acn-1221",
             "displayName": "All Charm Notches (1.2.2.1)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Charm%20Notches%20(1.2.2.1).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Charm%20Notches%20(1.2.2.1).md"
         },
         {
             "fileName": "acnnsc",
             "displayName": "ACN No Shop Charms",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/ACN%20No%20Shop%20Charms.md",
-                "searchTerms": ["All", "Notches"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/ACN%20No%20Shop%20Charms.md",
+            "searchTerms": ["All", "Notches"]
         },
         {
             "fileName": "acnkgpz",
             "displayName": "ACNKGPZ%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/ACNKGPZ%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/ACNKGPZ%25.md"
         },
         {
             "fileName": "all-geo-chests",
             "displayName": "All Geo Chests",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Geo%20Chests.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Geo%20Chests.md"
         },
         {
             "fileName": "all-hallownest-seals",
             "displayName": "All Hallownest Seals",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Hallownest%20Seals.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Hallownest%20Seals.md"
         },
         {
             "fileName": "all-keys",
             "displayName": "All Keys",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Keys.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Keys.md"
         },
         {
             "fileName": "all-kings-idols",
             "displayName": "All King's Idols",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20King's%20Idols.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20King's%20Idols.md"
         },
         {
             "fileName": "all-stag-stations",
             "displayName": "All Stag Stations",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Stag%20Stations.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Stag%20Stations.md"
         },
         {
             "fileName": "all-unbreakable-charms",
@@ -608,53 +472,41 @@
         {
             "fileName": "all-wanderers-journals",
             "displayName": "All Wanderer's Journals",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Wanderer's%20Journals.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Wanderer's%20Journals.md"
         },
         {
             "fileName": "all-whispering-roots",
             "displayName": "All Whispering Roots",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Whispering%20Roots.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Whispering%20Roots.md"
         },
         {
             "fileName": "a1uba",
             "displayName": "A1uba%",
-            "data": {
-                "searchTerms": ["Aluba"]
-            }
+            "searchTerms": ["Aluba"]
         },
         {
             "fileName": "al2ba",
             "displayName": "Al2ba%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Al2ba%25.md",
-                "searchTerms": ["Aluba"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Al2ba%25.md",
+            "searchTerms": ["Aluba"]
         },
         {
             "fileName": "cartographer",
             "displayName": "Cartographer",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Cartographer.md",
-                "searchTerms": [
-                    "Dapper",
-                    "Mapper",
-                    "all",
-                    "maps",
-                    "Cornifer",
-                    "Iselda"
-                ]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Cartographer.md",
+            "searchTerms": [
+                "Dapper",
+                "Mapper",
+                "all",
+                "maps",
+                "Cornifer",
+                "Iselda"
+            ]
         },
         {
             "fileName": "clawless-shade-cloak",
             "displayName": "Clawless Shade Cloak (CSC)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Clawless%20Shade%20Cloak%20(CSC).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Clawless%20Shade%20Cloak%20(CSC).md"
         },
         {
             "fileName": "eat-me-too",
@@ -663,32 +515,24 @@
         {
             "fileName": "elderbug",
             "displayName": "Elderbug%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Elderbug%25.md",
-                "searchTerms": ["Delicate", "Flower"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Elderbug%25.md",
+            "searchTerms": ["Delicate", "Flower"]
         },
         {
             "fileName": "elegy",
             "displayName": "Elegy%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Elegy%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Elegy%25.md"
         },
         {
             "fileName": "elegy-dashmaster",
             "displayName": "Elegy% (Dashmaster)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Elegy_Dashmaster.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Elegy_Dashmaster.md"
         },
         {
             "fileName": "empty-hall",
             "displayName": "Empty Hall",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Empty%20Hall.md",
-                "searchTerms": ["Godhome", "Gods"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Empty%20Hall.md",
+            "searchTerms": ["Godhome", "Gods"]
         },
         {
             "fileName": "egg",
@@ -705,66 +549,50 @@
         {
             "fileName": "eternal-ordeal-1mg",
             "displayName": "Eternal Ordeal% 1mg",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Eternal%20Ordeal%25%201mg.md",
-                "searchTerms": ["Zote"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Eternal%20Ordeal%25%201mg.md",
+            "searchTerms": ["Zote"]
         },
         {
             "fileName": "fool-1221",
             "displayName": "Fool% (1.2.2.1)",
-            "data": {
-                "routeNotesURL": "https://youtu.be/dQw4w9WgXcQ"
-            }
+            "routeNotesURL": "https://youtu.be/dQw4w9WgXcQ"
         },
         {
             "fileName": "ggg",
             "displayName": "Gaslight, Gatekeep, Girlboss",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Gaslight%2C%20Gatekeep%2C%20Girlboss.md",
-                "searchTerms": [
-                    "City Crest",
-                    "Nightmare Lantern",
-                    "Eternal Emilitia"
-                ]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Gaslight%2C%20Gatekeep%2C%20Girlboss.md",
+            "searchTerms": [
+                "City Crest",
+                "Nightmare Lantern",
+                "Eternal Emilitia"
+            ]
         },
         {
             "fileName": "grubsong",
             "displayName": "Grubsong%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Grubsong%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Grubsong%25.md"
         },
         {
             "fileName": "florist",
             "displayName": "Florist",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Florist.md",
-                "searchTerms": ["Delicate", "Flower"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Florist.md",
+            "searchTerms": ["Delicate", "Flower"]
         },
         {
             "fileName": "ghostbusters",
             "displayName": "Ghostbusters",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Ghostbusters.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Ghostbusters.md"
         },
         {
             "fileName": "gpz",
             "displayName": "GPZ%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/GPZ%25.md",
-                "searchTerms": ["Zote"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/GPZ%25.md",
+            "searchTerms": ["Zote"]
         },
         {
             "fileName": "great-hopper",
             "displayName": "Great Hopper%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Great%20Hopper%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Great%20Hopper%25.md"
         },
         {
             "fileName": "godhome",
@@ -773,9 +601,7 @@
         {
             "fileName": "happy-couple",
             "displayName": "Happy Couple",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Happy%20Couple.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Happy%20Couple.md"
         },
         {
             "fileName": "happy-couple-1221",
@@ -784,9 +610,7 @@
         {
             "fileName": "hiveblood",
             "displayName": "Hiveblood%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Hiveblood%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Hiveblood%25.md"
         },
         {
             "fileName": "lbc",
@@ -795,16 +619,12 @@
         {
             "fileName": "low-te-dropless",
             "displayName": "Low% True Ending Dropless",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Low%25%20True%20Ending%20Dropless.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Low%25%20True%20Ending%20Dropless.md"
         },
         {
             "fileName": "marissa-audience",
             "displayName": "Marissa Audience",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Marissa%20Audience.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Marissa%20Audience.md"
         },
         {
             "fileName": "marmu",
@@ -813,63 +633,46 @@
         {
             "fileName": "max-0-geo",
             "displayName": "Max% 0 Geo",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Max%25%200%20Geo.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Max%25%200%20Geo.md"
         },
         {
             "fileName": "mr-mushroom-ending",
             "displayName": "Mr. Mushroom Ending",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Mr.%20Mushroom%20Ending.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Mr.%20Mushroom%20Ending.md"
         },
         {
             "fileName": "myla",
             "displayName": "Myla%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla%25.md"
         },
         {
             "fileName": "mylas-revenge",
             "displayName": "Myla's Revenge",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla's%20Revenge.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla's%20Revenge.md"
         },
         {
             "fileName": "nice",
             "displayName": "Nice%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Nice%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Nice%25.md"
         },
         {
             "fileName": "nice-1221",
             "displayName": "Nice% (1.2.2.1)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Nice%25%20(1.2.2.1).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Nice%25%20(1.2.2.1).md"
         },
         {
             "fileName": "nkg",
             "displayName": "NKG%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/NKG%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/NKG%25.md"
         },
         {
             "fileName": "nkg-wings",
             "displayName": "NKG% (Wings)",
-            "data": {
-                "routeNotesURL": "https://pastebin.com/raw/zcpK8aL9"
-            }
+            "routeNotesURL": "https://pastebin.com/raw/zcpK8aL9"
         },
         {
             "fileName": "nkg-nmms",
-            "displayName": "NKG% (No Main Menu Storage)",
-            "data": {}
+            "displayName": "NKG% (No Main Menu Storage)"
         },
         {
             "fileName": "nmg",
@@ -878,110 +681,80 @@
         {
             "fileName": "nosk",
             "displayName": "Nosk%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Nosk%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Nosk%25.md"
         },
         {
             "fileName": "pop-percent",
             "displayName": "Path of Pain%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Path%20of%20Pain%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Path%20of%20Pain%25.md"
         },
         {
             "fileName": "pure-snail",
             "displayName": "Pure Snail",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Pure%20Snail.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Pure%20Snail.md"
         },
         {
             "fileName": "p5bo",
             "displayName": "Pantheon 5 Boss Order",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Pantheon%205%20Boss%20Order.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Pantheon%205%20Boss%20Order.md"
         },
         {
             "fileName": "p5bo-breaks",
             "displayName": "Pantheon 5 Boss Order (w/ breaks)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Pantheon%205%20Boss%20Order%20(w%EF%BC%8F%20breaks).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Pantheon%205%20Boss%20Order%20(w%EF%BC%8F%20breaks).md"
         },
         {
             "fileName": "round",
             "displayName": "Round%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Round%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Round%25.md"
         },
         {
             "fileName": "salubras-blessing",
             "displayName": "Salubra's Blessing%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Salubra's%20Blessing%25.md",
-                "searchTerms": ["Smooch"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Salubra's%20Blessing%25.md",
+            "searchTerms": ["Smooch"]
         },
         {
             "fileName": "sbaco",
             "displayName": "Salubra's Blessing% ACO",
-            "data": {
-                "searchTerms": ["Smooch", "Alphabetical Charm Order"]
-            }
+            "searchTerms": ["Smooch", "Alphabetical Charm Order"]
         },
         {
             "fileName": "sbcmo",
             "displayName": "Salubra's Blessing% CMO",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Salubra's%20Blessing%25%20CMO.md",
-                "searchTerms": ["Smooch", "Charm Menu Order"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Salubra's%20Blessing%25%20CMO.md",
+            "searchTerms": ["Smooch", "Charm Menu Order"]
         },
         {
             "fileName": "sbico",
             "displayName": "Salubra's Blessing% ICO",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Salubra's%20Blessing%25%20ICO.md",
-                "searchTerms": ["Smooch", "Intended Charm Order"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Salubra's%20Blessing%25%20ICO.md",
+            "searchTerms": ["Smooch", "Intended Charm Order"]
         },
         {
             "fileName": "save-myla",
             "displayName": "Save Myla (Dash Slash route)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Save%20Myla%20(Dash%20Slash%20route).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Save%20Myla%20(Dash%20Slash%20route).md"
         },
         {
             "fileName": "shriek",
             "displayName": "Shriek%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Shriek%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Shriek%25.md"
         },
         {
             "fileName": "stinky",
             "displayName": "Stinky% Comfy",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Stinky%25%20Comfy.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Stinky%25%20Comfy.md"
         },
         {
             "fileName": "spelless",
             "displayName": "Spelless",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Spelless.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Spelless.md"
         },
         {
             "fileName": "spelless-dreamshield",
             "displayName": "Spelless (Dreamshield)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Spelless%20(Dreamshield).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Spelless%20(Dreamshield).md"
         },
         {
             "fileName": "spelless-low",
@@ -990,23 +763,17 @@
         {
             "fileName": "spelless-te",
             "displayName": "Spelless True Ending",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Spelless%20True%20Ending.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Spelless%20True%20Ending.md"
         },
         {
             "fileName": "spelless-te-dreamshield",
             "displayName": "Spelless True Ending (Dreamshield)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Spelless%20True%20Ending%20(Dreamshield).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Spelless%20True%20Ending%20(Dreamshield).md"
         },
         {
             "fileName": "spinach",
             "displayName": "SPINACH%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/SPINACH%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/SPINACH%25.md"
         },
         {
             "fileName": "who-ag",
@@ -1023,31 +790,23 @@
         {
             "fileName": "who-cdash",
             "displayName": "Who% (Crystal Heart)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Who%25%20(Crystal%20Heart).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Who%25%20(Crystal%20Heart).md"
         },
         {
             "fileName": "who-wings",
             "displayName": "Who% (Monarch Wings)",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Who%25%20(Monarch%20Wings).md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Who%25%20(Monarch%20Wings).md"
         },
         {
             "fileName": "witness",
             "displayName": "Witness",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Witness.md",
-                "searchTerms": ["Quirrel"]
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Witness.md",
+            "searchTerms": ["Quirrel"]
         },
         {
             "fileName": "zote",
             "displayName": "Zote%",
-            "data": {
-                "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Zote%25.md"
-            }
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Zote%25.md"
         }
     ]
 }

@@ -8,12 +8,10 @@ import SSCategoryDirectory from "../asset/silksong/categories/category-directory
 import type { Game } from "../lib/game-param";
 
 export interface CategoryDefinition {
-  data?: {
-    routeNotesURL?: string;
-    searchTerms?: Array<string>;
-  };
   displayName: string;
   fileName: string;
+  routeNotesURL?: string;
+  searchTerms?: Array<string>;
 }
 
 interface CatContent {

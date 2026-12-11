@@ -27,25 +27,30 @@ export const filterConfig = {
 };
 
 export function defToOption({
-  fileName,
   displayName,
-  data,
+  fileName,
+  routeNotesURL,
+  searchTerms,
 }: CategoryDefinition): CategoryOption {
   return {
-    data,
+    data: {
+      routeNotesURL,
+      searchTerms,
+    },
     label: displayName,
     value: fileName,
   };
 }
 
 export function optionToDef({
-  value,
-  label,
   data,
+  label,
+  value,
 }: CategoryOption): CategoryDefinition {
   return {
-    data,
     displayName: label,
     fileName: value,
+    routeNotesURL: data?.routeNotesURL,
+    searchTerms: data?.searchTerms,
   };
 }

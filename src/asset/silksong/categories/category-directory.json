@@ -2,294 +2,219 @@
     "Main": [
         {
             "fileName": "blank",
-            "displayName": "Blank Template",
-            "data": {}
+            "displayName": "Blank Template"
         },
         {
             "fileName": "blank-act1start",
-            "displayName": "Blank Template (Act1Start)",
-            "data": {}
+            "displayName": "Blank Template (Act1Start)"
         },
         {
             "fileName": "100-bells-route",
             "displayName": "[outdated] 100% (LP Bells Route)",
-            "data": {
-                "routeNotesURL": "https://pastebin.com/raw/DKvsQWg9"
-            }
+            "routeNotesURL": "https://pastebin.com/raw/DKvsQWg9"
         },
         {
             "fileName": "100-lp-z7",
             "displayName": "100% (LP z7)",
-            "data": {
-                "routeNotesURL": "https://pastebin.com/raw/QFTZCNCw"
-            }
+            "routeNotesURL": "https://pastebin.com/raw/QFTZCNCw"
         },
         {
             "fileName": "100-mist-route",
             "displayName": "[outdated] 100% (LP Mist Route)",
-            "data": {
-                "routeNotesURL": "https://pastebin.com/raw/wXQeQpvW"
-            }
+            "routeNotesURL": "https://pastebin.com/raw/wXQeQpvW"
         },
         {
             "fileName": "100-jw",
             "displayName": "[outdated] 100% (JW Route)",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1bKXTu8ZtDbsMReaRgIrm2zAMZHon7sl8yN3AkbycfJM"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1bKXTu8ZtDbsMReaRgIrm2zAMZHon7sl8yN3AkbycfJM"
         },
         {
             "fileName": "100-monstah-39",
             "displayName": "[outdated] 100% (Monstah 3.9 Route)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1V7BrX1cs2nZ9F/route-v39?p=4KWVkAUB4ds"
-            }
+            "routeNotesURL": "https://app.milanote.com/1V7BrX1cs2nZ9F/route-v39?p=4KWVkAUB4ds"
         },
         {
             "fileName": "100-monstah-40",
             "displayName": "[outdated] 100% (Monstah 4.0 Route)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1V56Bk15t7HI6z?p=4KWVkAUB4ds"
-            }
+            "routeNotesURL": "https://app.milanote.com/1V56Bk15t7HI6z?p=4KWVkAUB4ds"
         },
         {
             "fileName": "100-monstah-50",
             "displayName": "[outdated] 100% (Monstah 5.0 Route)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1VeN2d1HkF2Hdw?p=4KWVkAUB4ds"
-            }
+            "routeNotesURL": "https://app.milanote.com/1VeN2d1HkF2Hdw?p=4KWVkAUB4ds"
         },
         {
             "fileName": "100-monstah-51",
             "displayName": "[outdated] 100% (Monstah 5.1 Route)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1UWRKC16EY1t7x?p=4KWVkAUB4ds"
-            }
+            "routeNotesURL": "https://app.milanote.com/1UWRKC16EY1t7x?p=4KWVkAUB4ds"
         },
         {
             "fileName": "100-monstah-60",
             "displayName": "[outdated] 100% (Monstah 6.0 Route)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1VQhxW1sbcJi3g?p=4KWVkAUB4ds"
-            }
+            "routeNotesURL": "https://app.milanote.com/1VQhxW1sbcJi3g?p=4KWVkAUB4ds"
         },
         {
             "fileName": "100-monstah-62",
             "displayName": "100% (Monstah 6.2 Route)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1Wu0KL12QxHseO?p=4KWVkAUB4ds"
-            }
+            "routeNotesURL": "https://app.milanote.com/1Wu0KL12QxHseO?p=4KWVkAUB4ds"
         },
         {
             "fileName": "100-monstah-z7",
             "displayName": "100% (Monstah z7 Route)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1WJd0Q1KzAYA4r/the-hundo-route?p=S3qQVRjwUiB"
-            }
+            "routeNotesURL": "https://app.milanote.com/1WJd0Q1KzAYA4r/the-hundo-route?p=S3qQVRjwUiB"
         },
         {
             "fileName": "100-troute",
             "displayName": "[outdated] 100% (tRoute)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1VwIKA1LVBKZdf?p=dJ9GRAcsEDO"
-            }
+            "routeNotesURL": "https://app.milanote.com/1VwIKA1LVBKZdf?p=dJ9GRAcsEDO"
         },
         {
             "fileName": "100-zroute-891",
             "displayName": "100% (zRoute 1.0.28891)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1WveEr1gD7FZ4H/100-mist-route-891?p=lxGFEERn8Hw"
-            }
+            "routeNotesURL": "https://app.milanote.com/1WveEr1gD7FZ4H/100-mist-route-891?p=lxGFEERn8Hw"
         },
         {
             "fileName": "100-ab-891",
             "displayName": "100% All Bosses (1.0.28891) (notes are for regular 100%)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1WveEr1gD7FZ4H/100-mist-route-891?p=lxGFEERn8Hw",
-                "searchTerms": ["100", "ab"]
-            }
+            "routeNotesURL": "https://app.milanote.com/1WveEr1gD7FZ4H/100-mist-route-891?p=lxGFEERn8Hw",
+            "searchTerms": ["100", "ab"]
         },
         {
             "fileName": "act1-judgement",
-            "displayName": "Act 1 Judgement",
-            "data": {}
+            "displayName": "Act 1 Judgement"
         },
         {
             "fileName": "act1-judgement-fleas",
-            "displayName": "Act 1 Judgement (Fleas)",
-            "data": {}
+            "displayName": "Act 1 Judgement (Fleas)"
         },
         {
             "fileName": "act1-sinner",
-            "displayName": "Act 1 Sinner",
-            "data": {}
+            "displayName": "Act 1 Sinner"
         },
         {
             "fileName": "all-bosses-lp",
             "displayName": "All Bosses (LP Blob Route)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1VQX1L1C8nMs0q?p=R1lE2KGJH9w"
-            }
+            "routeNotesURL": "https://app.milanote.com/1VQX1L1C8nMs0q?p=R1lE2KGJH9w"
         },
         {
             "fileName": "all-bosses-891",
             "displayName": "All Bosses (1.0.28891 Zodiam Route)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1VYas610p5qr0z?p=TfI2HEtmY7x"
-            }
+            "routeNotesURL": "https://app.milanote.com/1VYas610p5qr0z?p=TfI2HEtmY7x"
         },
         {
             "fileName": "all-act-one-bosses",
             "displayName": "All Act One Bosses",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1Nzk0IuUnTxfF_fWKozyHhh_zAtBB79OYSWqfKydPnf8"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1Nzk0IuUnTxfF_fWKozyHhh_zAtBB79OYSWqfKydPnf8"
         },
         {
             "fileName": "all-act-one-bosses-evo",
             "displayName": "All Act One Bosses (Evo)",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1_M_ulh_tY38vlINZfq0LF1KCo0U-p1yesrHw63ZYbXk"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1_M_ulh_tY38vlINZfq0LF1KCo0U-p1yesrHw63ZYbXk"
         },
         {
             "fileName": "all-act-two-bosses",
             "displayName": "All Act Two Bosses",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1WJo4g1yaTUL3d/bells-late-n2?p=oak1wwOTG1W"
-            }
+            "routeNotesURL": "https://app.milanote.com/1WJo4g1yaTUL3d/bells-late-n2?p=oak1wwOTG1W"
         },
         {
             "fileName": "all-act-two-bosses-mist",
             "displayName": "All Act Two Bosses (Mist Route)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1WsjCN1URPpAeA?p=dP2BnE8pNA6"
-            }
+            "routeNotesURL": "https://app.milanote.com/1WsjCN1URPpAeA?p=dP2BnE8pNA6"
         },
         {
             "fileName": "any-bells",
             "displayName": "Any% (Bells Route, Cloak)",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1OwFO5OSDMIZWn24Jm6f14QtfF7145Aom5T-exSffINI/edit?tab=t.gxdxsxf2j77q"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1OwFO5OSDMIZWn24Jm6f14QtfF7145Aom5T-exSffINI/edit?tab=t.gxdxsxf2j77q"
         },
         {
             "fileName": "any-fleas",
             "displayName": "Any% (Fleas Route, Cloakless)",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1yA3h72XDO3627Hs_8m6ag0cZPAH8-7jlGK4Xkduuskc"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1yA3h72XDO3627Hs_8m6ag0cZPAH8-7jlGK4Xkduuskc"
         },
         {
             "fileName": "any-key",
             "displayName": "Any% (Key Route, Cloakless)",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1rtaFWnCfjKbjCHEoIUKIjb5ehHPDT9IoKQPqUhGk50I"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1rtaFWnCfjKbjCHEoIUKIjb5ehHPDT9IoKQPqUhGk50I"
         },
         {
             "fileName": "any-mist",
             "displayName": "Any% (Mist Route, Cloak)",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1OwFO5OSDMIZWn24Jm6f14QtfF7145Aom5T-exSffINI/edit?tab=t.0"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1OwFO5OSDMIZWn24Jm6f14QtfF7145Aom5T-exSffINI/edit?tab=t.0"
         },
         {
             "fileName": "low",
             "displayName": "Low%",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1mwzi3iZh_tu0_E4a9ldDLk4e7XvYJrVvIaOJA1i_EJk"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1mwzi3iZh_tu0_E4a9ldDLk4e7XvYJrVvIaOJA1i_EJk"
         },
         {
             "fileName": "low-cloakless-widow",
             "displayName": "Low% Cloakless Widow",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/spreadsheets/d/1VOfmmYpoLeAgdwi3k9CmCxJAPYk3-bvNQb1vHiAwELw/edit?usp=sharing"
-            }
+            "routeNotesURL": "https://docs.google.com/spreadsheets/d/1VOfmmYpoLeAgdwi3k9CmCxJAPYk3-bvNQb1vHiAwELw/edit?usp=sharing"
         },
         {
             "fileName": "low-te",
             "displayName": "Low% True Ending",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1pjj0_ulWe_oGXX-I6Uj66r4qL8rMVpCLSeb74pWrJrU/edit?usp=sharing",
-                "searchTerms": ["low", "te"]
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1pjj0_ulWe_oGXX-I6Uj66r4qL8rMVpCLSeb74pWrJrU/edit?usp=sharing",
+            "searchTerms": ["low", "te"]
         },
         {
             "fileName": "te",
             "displayName": "True Ending",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1WbEZ11uqkHtUz/silksong-true-ending-lp?p=Ug6mw9f6KRi"
-            }
+            "routeNotesURL": "https://app.milanote.com/1WbEZ11uqkHtUz/silksong-true-ending-lp?p=Ug6mw9f6KRi"
         },
         {
             "fileName": "te-891",
             "displayName": "True Ending (1.0.28891 Voltpogos)",
-            "data": {
-                "routeNotesURL": "https://app.milanote.com/1X4gnD1wu2Ks9O?p=Ug6mw9f6KRi"
-            }
+            "routeNotesURL": "https://app.milanote.com/1X4gnD1wu2Ks9O?p=Ug6mw9f6KRi"
         }
     ],
     "Glitched": [
         {
             "fileName": "any-ag",
-            "displayName": "Any% (All Glitches, Cling Grip)",
-            "data": {}
+            "displayName": "Any% (All Glitches, Cling Grip)"
         },
         {
             "fileName": "any-ag-swift-step",
-            "displayName": "Any% (All Glitches, Swift Step)",
-            "data": {}
+            "displayName": "Any% (All Glitches, Swift Step)"
         },
         {
             "fileName": "low-ag",
-            "displayName": "Low% (All Glitches)",
-            "data": {}
+            "displayName": "Low% (All Glitches)"
         },
         {
             "fileName": "act1-judgement-ag",
-            "displayName": "Act 1 Judgement (All Glitches)",
-            "data": {}
+            "displayName": "Act 1 Judgement (All Glitches)"
         },
         {
             "fileName": "5-tools-ag",
-            "displayName": "5 Tools (All Glitches)",
-            "data": {}
+            "displayName": "5 Tools (All Glitches)"
         },
         {
             "fileName": "bath-ag",
-            "displayName": "Bath% (All Glitches)",
-            "data": {}
+            "displayName": "Bath% (All Glitches)"
         },
         {
             "fileName": "no-noclip-naked",
             "displayName": "No Noclip Naked%",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1zSvPVAEop7RhA-DDy4ZWrD4fyQ6s9EEm1GR8-M0FD8I"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1zSvPVAEop7RhA-DDy4ZWrD4fyQ6s9EEm1GR8-M0FD8I"
         },
         {
             "fileName": "twisted-ag",
-            "displayName": "Twisted% (All Glitches)",
-            "data": {}
+            "displayName": "Twisted% (All Glitches)"
         }
     ],
     "Individual Level": [
         {
             "fileName": "coral-tower",
-            "displayName": "Coral Tower",
-            "data": {}
+            "displayName": "Coral Tower"
         },
         {
             "fileName": "moss-grotto",
-            "displayName": "Moss Grotto",
-            "data": {}
+            "displayName": "Moss Grotto"
         },
         {
             "fileName": "room-timer",
-            "displayName": "Room Timer",
-            "data": {}
+            "displayName": "Room Timer"
         }
     ],
     "Mods": [],
@@ -297,198 +222,142 @@
         {
             "fileName": "2-spool-fragments",
             "displayName": "2 Spool Fragments",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/w5CwLHDD"
-            }
+            "routeNotesURL": "https://speedpastes.org/w5CwLHDD"
         },
         {
             "fileName": "3-memory-lockets",
             "displayName": "3 Memory Lockets",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/M9MtqJQn"
-            }
+            "routeNotesURL": "https://speedpastes.org/M9MtqJQn"
         },
         {
             "fileName": "4ms",
             "displayName": "4 Mask Shards",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/WC8JqVnP"
-            }
+            "routeNotesURL": "https://speedpastes.org/WC8JqVnP"
         },
         {
             "fileName": "4ms-no-bellway-route",
             "displayName": "4 Mask Shards (No Bellway Route)",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/ByYe7pDm"
-            }
+            "routeNotesURL": "https://speedpastes.org/ByYe7pDm"
         },
         {
             "fileName": "5-tools",
             "displayName": "5 Tools",
-            "data": {
-                "routeNotesURL": "https://pastebin.com/raw/KZJdr1D1"
-            }
+            "routeNotesURL": "https://pastebin.com/raw/KZJdr1D1"
         },
         {
             "fileName": "6-wishes",
             "displayName": "6 Wishes",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/VT5Jw8RG"
-            }
+            "routeNotesURL": "https://speedpastes.org/VT5Jw8RG"
         },
         {
             "fileName": "7-beast-shards-sprintmaster",
             "displayName": "7 Beast Shards (1.0.28891 Voltpogo Sprintmaster)",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1QXqL4n9DmE_EUQUe7wOeYA0uyW7U3rAxa61ivQGIvNQ/edit?usp=sharing"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1QXqL4n9DmE_EUQUe7wOeYA0uyW7U3rAxa61ivQGIvNQ/edit?usp=sharing"
         },
         {
             "fileName": "7-equips",
             "displayName": "7 Equips",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/4JwNXnLR"
-            }
+            "routeNotesURL": "https://speedpastes.org/4JwNXnLR"
         },
         {
             "fileName": "8-craftmetals",
             "displayName": "8 Craftmetals",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/gKDYYBTb"
-            }
+            "routeNotesURL": "https://speedpastes.org/gKDYYBTb"
         },
         {
             "fileName": "9-silkeaters",
             "displayName": "9 Silkeaters",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1SfFsfj9xjYMbKf4Ug5LaUjzaviD2qlGQA1LsOPZJsG0/edit?tab=t.9x10y4ja1dlj"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1SfFsfj9xjYMbKf4Ug5LaUjzaviD2qlGQA1LsOPZJsG0/edit?tab=t.9x10y4ja1dlj"
         },
         {
             "fileName": "10-achievements",
             "displayName": "10 Achievements",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/sM7ZCzYH"
-            }
+            "routeNotesURL": "https://speedpastes.org/sM7ZCzYH"
         },
         {
             "fileName": "11-keys",
             "displayName": "11 Keys",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/sQfEhTu5"
-            }
+            "routeNotesURL": "https://speedpastes.org/sQfEhTu5"
         },
         {
             "fileName": "16ms",
             "displayName": "16 Mask Shards",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1zPc_n5_IpXIZBBY3XqmBzDXio-MMs--pnU1FAWnOby0"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1zPc_n5_IpXIZBBY3XqmBzDXio-MMs--pnU1FAWnOby0"
         },
         {
             "fileName": "all-bellways-mist-wings",
             "displayName": "All Bellways (Mist Wings)",
-            "data": {
-                "routeNotesURL": "https://pastebin.com/raw/5JXJ1eeh"
-            }
+            "routeNotesURL": "https://pastebin.com/raw/5JXJ1eeh"
         },
         {
             "fileName": "all-bellways-bells",
             "displayName": "All Bellways (Bells)",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/pIWZGp3T"
-            }
+            "routeNotesURL": "https://speedpastes.org/pIWZGp3T"
         },
         {
             "fileName": "all-bellways-mist",
             "displayName": "All Bellways (Mist)",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/DIBdoaQd"
-            }
+            "routeNotesURL": "https://speedpastes.org/DIBdoaQd"
         },
         {
             "fileName": "awoo",
             "displayName": "Awoo%",
-            "data": {
-                "routeNotesURL": "https://pastebin.com/raw/bhUeUTUd"
-            }
+            "routeNotesURL": "https://pastebin.com/raw/bhUeUTUd"
         },
         {
             "fileName": "bath",
             "displayName": "Bath%",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/67pVQAcN"
-            }
+            "routeNotesURL": "https://speedpastes.org/67pVQAcN"
         },
         {
             "fileName": "beer-bottle",
             "displayName": "Beer Bottle%",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1fFSlz-ak-iD_2FXyIBMmwQUp6Z275E3vFTvWPrJ07jQ"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1fFSlz-ak-iD_2FXyIBMmwQUp6Z275E3vFTvWPrJ07jQ"
         },
         {
             "fileName": "beer-bottle-early-hm",
             "displayName": "Beer Bottle% (Early Hunter's March)",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/l4akx8AJ"
-            }
+            "routeNotesURL": "https://speedpastes.org/l4akx8AJ"
         },
         {
             "fileName": "dapper-slapper",
             "displayName": "Dapper Slapper",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1hQEoXQrS2OVUag-Yf6WBNgaEDLIqNk3_nA1oHEhYDOY/edit?tab=t.0"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1hQEoXQrS2OVUag-Yf6WBNgaEDLIqNk3_nA1oHEhYDOY/edit?tab=t.0"
         },
         {
             "fileName": "firewood",
             "displayName": "Firewood%",
-            "data": {
-                "routeNotesURL": "https://pastebin.com/raw/QWqAUnf5"
-            }
+            "routeNotesURL": "https://pastebin.com/raw/QWqAUnf5"
         },
         {
             "fileName": "glutton",
             "displayName": "Glutton%",
-            "data": {
-                "routeNotesURL": "https://docs.google.com/document/d/1OcP9vnVO7ziw5Vp6raPE25Iqc2eEieh7VDqc0da5DPU"
-            }
+            "routeNotesURL": "https://docs.google.com/document/d/1OcP9vnVO7ziw5Vp6raPE25Iqc2eEieh7VDqc0da5DPU"
         },
         {
             "fileName": "ordinal",
             "displayName": "Ordinal%",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/_q64foxH"
-            }
+            "routeNotesURL": "https://speedpastes.org/_q64foxH"
         },
         {
             "fileName": "slab-bellbeast",
             "displayName": "Slab% (Bellbeast)",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/1DeeqkeT"
-            }
+            "routeNotesURL": "https://speedpastes.org/1DeeqkeT"
         },
         {
             "fileName": "slab-jailed",
             "displayName": "Slab% (Jailed)",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/msqJSb8s"
-            }
+            "routeNotesURL": "https://speedpastes.org/msqJSb8s"
         },
         {
             "fileName": "sylphsong",
             "displayName": "Sylphsong%",
-            "data": {
-                "routeNotesURL": "https://pastebin.com/raw/PzWLD0k5"
-            }
+            "routeNotesURL": "https://pastebin.com/raw/PzWLD0k5"
         },
         {
             "fileName": "twisted",
             "displayName": "Twisted%",
-            "data": {
-                "routeNotesURL": "https://speedpastes.org/qP3ya9KQ"
-            }
+            "routeNotesURL": "https://speedpastes.org/qP3ya9KQ"
         }
     ]
 }
