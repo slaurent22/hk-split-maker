@@ -196,7 +196,7 @@
                 "noSinglePromiseInPromiseMethods": "error",
                 "noSubtractionComparison": "error",
                 "noThisOutsideOfClass": "error",
-                "noUndeclaredClasses": "error",
+                "noUndeclaredClasses": "off",
                 "noUndeclaredCustomProperties": "error",
                 "noUninvokedArrayCallback": "error",
                 "noUnmodifiedLoopCondition": "error",

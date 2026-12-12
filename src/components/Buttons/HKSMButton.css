@@ -7,7 +7,6 @@ button.hksm-button {
   font-weight: bold;
   color: white;
   cursor: pointer;
-  background-color: transparent;
   border: 1px solid white;
   border-radius: 3px;
   transition: background-color 0.15s;
@@ -17,16 +16,6 @@ button.hksm-button {
   button.hksm-button {
     transition: none;
   }
-}
-
-@media (hover: hover) {
-  button.hksm-button:enabled:hover {
-    background-color: var(--color-light-accent);
-  }
-}
-
-button.hksm-button:focus-visible {
-  background-color: var(--color-light-accent);
 }
 
 button.hksm-button[disabled] {

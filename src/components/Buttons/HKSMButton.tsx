@@ -21,7 +21,10 @@ export default function HKSMButton({
 }: Props): ReactNode {
   return (
     <button
-      className={classNames("hksm-button small-caps", className)}
+      className={classNames(
+        "hksm-button small-caps hover:bg-white/20 focus-visible:bg-white/20",
+        className,
+      )}
       disabled={disabled}
       id={id}
       onClick={onClick}
