@@ -36,10 +36,9 @@ a {
   @apply text-primary;
 }
 
-#logo {
-  width: 90%;
-  max-width: 600px;
-  height: auto;
+button,
+a {
+  @apply cursor-pointer;
 }
 
 #instructions {
