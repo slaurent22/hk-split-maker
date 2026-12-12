@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import logo from "../asset/image/logo.png";
 import { useModal } from "../hooks";
 import Button from "./Buttons/Button.tsx";
 import Modal from "./Modal.tsx";
@@ -27,10 +26,7 @@ export default function Header(): ReactNode {
   return (
     <div id="app">
       <Modal modal={modalAPI.modal} onClose={modalAPI.closeModal} />
-      <header className="flex justify-between w-full items-center">
-        <h1>
-          <img alt="HK Split Maker logo" id="logo" src={logo} />
-        </h1>
+      <header className="flex justify-end w-full items-center">
         <Button id="help" onClick={showHelpModal} type="ghost">
           Help
         </Button>

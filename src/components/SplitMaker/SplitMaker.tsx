@@ -4,7 +4,6 @@ import { useSearchParams } from "react-router-dom";
 import { useCurrentGame, useModal } from "../../hooks";
 import Modal from "../Modal";
 import InputPanel from "./InputPanel";
-import OutputPanel from "./OutputPanel";
 import { getInitialConfig, useSplitGeneration } from "./split-maker-utils";
 
 export default function SplitMaker(): ReactNode {
@@ -34,14 +33,6 @@ export default function SplitMaker(): ReactNode {
         onSubmit={generation.onSubmit}
         setConfigInput={setConfigInput}
         setIncludeIcons={setIncludeIcons}
-        splitOutputIsLoading={generation.splitOutputIsLoading}
-      />
-      <OutputPanel
-        downloadButtonsDisabled={generation.downloadButtonsDisabled}
-        onDownload={generation.onDownload}
-        onDownloadILs={generation.onDownloadILs}
-        onSplitOutputChange={generation.onSplitOutputChange}
-        splitOutput={generation.splitOutput}
         splitOutputIsLoading={generation.splitOutputIsLoading}
       />
     </div>

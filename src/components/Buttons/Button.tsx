@@ -25,7 +25,7 @@ export default function Button({
   return (
     <button
       className={classNames(
-        "bg-primary text-white rounded-sm px-4 py-3 text-lg small-caps h-fit hover:bg-primary-dark focus-visible:bg-primary-dark",
+        "bg-primary transition text-white rounded-sm px-4 py-2 text-xl small-caps h-fit hover:bg-primary-dark focus-visible:bg-primary-dark",
         className,
         size === "small" && "px-2 py-1 text-md",
         type === "secondary" &&

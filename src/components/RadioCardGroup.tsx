@@ -11,7 +11,7 @@ export interface RadioCardGroupProps {
   legend: string;
   name: string;
   onChange: (value: string) => void;
-  options: RadioCardOption[];
+  options: Array<RadioCardOption>;
   value: string;
 }
 
@@ -46,14 +46,14 @@ export default function RadioCardGroup({
               value={option.value}
             />
 
-            <span className="relative block size-32 rounded-lg border-2 border-white p-3 group-has-checked:border-primary-light group-has-focus-visible:outline-2 group-has-focus-visible:outline-offset-4 group-has-focus-visible:primary-light">
+            <span className="relative transition block size-28 rounded-lg border-2 border-white p-3 hover:bg-primary-light/30 group-has-checked:border-primary-light group-has-focus-visible:outline-2 group-has-focus-visible:outline-offset-4 group-has-focus-visible:primary-light">
               <img
                 alt=""
                 className="size-full object-cover"
                 src={option.imageSrc}
               />
 
-              <span className="absolute right-3 bottom-3 hidden size-8 place-items-center rounded-full border-2 border-primary-light text-primary-light group-has-checked:grid">
+              <span className="absolute right-1 bottom-1 hidden size-8 place-items-center rounded-full border-4 border-primary-light text-primary-light group-has-checked:grid">
                 <svg
                   aria-hidden="true"
                   className="size-4"

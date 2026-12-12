@@ -7,8 +7,10 @@ export default function App(): ReactNode {
   return (
     <div id="app">
       <AlertBanner />
-      <Header />
-      <GamePanel />
+      <div className="flex min-h-dvh flex-col px-8">
+        <Header />
+        <GamePanel />
+      </div>
     </div>
   );
 }
