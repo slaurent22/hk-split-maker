@@ -158,6 +158,11 @@
             "searchTerms": ["low", "te"]
         },
         {
+            "fileName": "sea-of-sorrow",
+            "displayName": "Sea of Sorrow",
+            "routeNotesURL": "https://docs.google.com/document/d/1V3V6VJwkC85lD2w3_zU9mqYHl2DE8_O4CROIe82nUjo/"
+        },
+        {
             "fileName": "te",
             "displayName": "True Ending",
             "routeNotesURL": "https://app.milanote.com/1WbEZ11uqkHtUz/silksong-true-ending-lp?p=Ug6mw9f6KRi"
