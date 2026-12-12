@@ -36,6 +36,11 @@ a {
   @apply text-primary;
 }
 
+button,
+a {
+  @apply cursor-pointer;
+}
+
 #logo {
   width: 90%;
   max-width: 600px;
