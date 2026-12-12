@@ -3,6 +3,7 @@ import { useCallback, useEffect, useId, useRef } from "react";
 import ButtonText from "./Buttons/ButtonText";
 import HKSMButton from "./Buttons/HKSMButton";
 import "./Modal.css";
+import classNames from "classnames";
 
 export type ModalState =
   | {
@@ -97,7 +98,10 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
     <dialog
       aria-describedby={messageId}
       aria-labelledby={titleId}
-      className={isError ? "modal-dialog modal-dialog--error" : "modal-dialog"}
+      className={classNames(
+        "modal-dialog text-white bg-primary-dark border border-white border-t-primary-light shadow-xl m-auto backdrop:bg-black/30",
+        isError && "border-t-red-400",
+      )}
       onCancel={handleCancel}
       onClick={handleBackdropClick}
       ref={dialogRef}
@@ -120,11 +124,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
               >
                 <ButtonText>{modal.cancelLabel ?? "Cancel"}</ButtonText>
               </HKSMButton>
-              <HKSMButton
-                className="modal-confirm-button"
-                id="modal-confirm-button"
-                onClick={modal.onConfirm}
-              >
+              <HKSMButton id="modal-confirm-button" onClick={modal.onConfirm}>
                 <ButtonText>{modal.confirmLabel}</ButtonText>
               </HKSMButton>
             </>

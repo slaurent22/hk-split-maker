@@ -4,20 +4,7 @@
   max-height: calc(100% - 32px);
   padding: 0;
   overflow-y: auto;
-  color: var(--color-text);
-  background-color: var(--color-bg);
-  border: 1px solid var(--color-border);
-  border-top: 4px solid var(--color-accent);
   border-radius: 4px;
-  box-shadow: 0 8px 32px var(--color-shadow);
-}
-
-.modal-dialog::backdrop {
-  background-color: var(--color-backdrop);
-}
-
-.modal-dialog--error {
-  border-top-color: var(--color-error);
 }
 
 .modal-content {
@@ -46,8 +33,4 @@
 
 .modal-actions .hksm-button {
   margin: 0;
-}
-
-.modal-confirm-button {
-  border-color: var(--color-accent);
 }

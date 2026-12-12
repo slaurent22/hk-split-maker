@@ -3,13 +3,10 @@ button.hksm-button {
   align-items: center;
   height: 38px;
   margin: 8px;
-  font-family: serif;
   font-size: 20px;
   font-weight: bold;
-  font-variant: small-caps;
   color: white;
   cursor: pointer;
-  background-color: transparent;
   border: 1px solid white;
   border-radius: 3px;
   transition: background-color 0.15s;
@@ -19,16 +16,6 @@ button.hksm-button {
   button.hksm-button {
     transition: none;
   }
-}
-
-@media (hover: hover) {
-  button.hksm-button:enabled:hover {
-    background-color: var(--color-light-accent);
-  }
-}
-
-button.hksm-button:focus-visible {
-  background-color: var(--color-light-accent);
 }
 
 button.hksm-button[disabled] {
