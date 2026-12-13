@@ -19,7 +19,9 @@ import {
   createILPack,
   createSplitsXml,
   importSplitsXml,
+  isAutosplitIdSubsplit,
 } from "../../lib/lss";
+import { splitsFunctions } from "../../lib/splits";
 
 export function tryParseConfig(configInput: string): Config | null {
   try {
@@ -151,13 +153,19 @@ export function onImportGenerator({
 type ValidateAutosplitsResults =
   | {
       message: string;
+      warning: false;
       ok: false;
     }
   | {
       message: null;
+      warning: false;
+      ok: true;
+    }
+  | {
+      message: string;
+      warning: true;
       ok: true;
     };
-
 export function validateAutosplits(
   game: Game,
   configObject: Config,
@@ -167,6 +175,7 @@ export function validateAutosplits(
       return {
         message: "For Hollow Knight, you need at least one autosplit.",
         ok: false,
+        warning: false,
       };
     }
   } else if (
@@ -177,12 +186,29 @@ export function validateAutosplits(
       message:
         "For Silksong, you need at least two autosplits. The first one is the start trigger, and subsequent ones are the segments.",
       ok: false,
+      warning: false,
+    };
+  }
+
+  const { parseSplitsDefinitions } = splitsFunctions(game);
+  const splitDefinitions = parseSplitsDefinitions();
+
+  const undefinedSplitIds = configObject.splitIds.filter((splitId) => {
+    const { autosplitId } = isAutosplitIdSubsplit(splitId);
+    return !splitDefinitions.has(autosplitId);
+  });
+  if (undefinedSplitIds.length > 0) {
+    return {
+      message: `One or more split ids are unknown: ${undefinedSplitIds.join(", ")}`,
+      ok: true,
+      warning: true,
     };
   }
 
   return {
     message: null,
     ok: true,
+    warning: false,
   };
 }
 
@@ -212,10 +238,13 @@ export function onSubmitGenerator({
       return;
     }
 
-    const { ok, message } = validateAutosplits(game, configObject);
+    const { ok, warning, message } = validateAutosplits(game, configObject);
     if (!ok) {
       modalAPI.showError("Invalid Configuration", message);
       return;
+    }
+    if (warning) {
+      modalAPI.showInfo("Possible problems with your config", message);
     }
 
     setSplitConfig(configObject);
