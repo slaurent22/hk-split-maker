@@ -8,7 +8,7 @@ import classNames from "classnames";
 export type ModalState =
   | {
       kind: "alert";
-      message: string;
+      message: ReactNode;
       title: string;
       variant: "error" | "info";
     }
@@ -16,7 +16,7 @@ export type ModalState =
       cancelLabel?: string;
       confirmLabel: string;
       kind: "confirm";
-      message: string;
+      message: ReactNode;
       onCancel?: () => void;
       onConfirm: () => void;
       title: string;
