@@ -96,32 +96,9 @@ export default function SplitConfigEditor(props: Props): ReactNode {
   return (
     <Tabs focusTabOnClick={false}>
       <TabList>
+        <Tab>UI</Tab>
         <Tab>JSON</Tab>
-        <Tab>UI (Beta)</Tab>
       </TabList>
-
-      <TabPanel>
-        <SplitSelect
-          disabled={disabled}
-          id={`split-select-${game}`}
-          onChange={onChangeSplitSelect}
-        />
-        <div className="hk-split-maker-monaco-editor">
-          {props.isLoading ? (
-            <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
-          ) : null}
-          {props.isGeneratingSplits ? (
-            <EditorLoading label={LABELS.GENERATING_SPLITS} />
-          ) : null}
-          <Suspense fallback={<EditorLoading label={LABELS.LOADING_EDITOR} />}>
-            <SplitConfigJsonEditor
-              onChange={onChange}
-              onMount={handleEditorDidMount}
-              value={props.value}
-            />
-          </Suspense>
-        </div>
-      </TabPanel>
       <TabPanel>
         {hasSplits(parsedConfig) ? (
           <ReactSortable
@@ -156,6 +133,28 @@ export default function SplitConfigEditor(props: Props): ReactNode {
             parsedConfig={parsedConfig}
           />
         )}
+      </TabPanel>
+      <TabPanel>
+        <SplitSelect
+          disabled={disabled}
+          id={`split-select-${game}`}
+          onChange={onChangeSplitSelect}
+        />
+        <div className="hk-split-maker-monaco-editor">
+          {props.isLoading ? (
+            <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
+          ) : null}
+          {props.isGeneratingSplits ? (
+            <EditorLoading label={LABELS.GENERATING_SPLITS} />
+          ) : null}
+          <Suspense fallback={<EditorLoading label={LABELS.LOADING_EDITOR} />}>
+            <SplitConfigJsonEditor
+              onChange={onChange}
+              onMount={handleEditorDidMount}
+              value={props.value}
+            />
+          </Suspense>
+        </div>
       </TabPanel>
     </Tabs>
   );

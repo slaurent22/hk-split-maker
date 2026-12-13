@@ -25,13 +25,13 @@ export default function Button({
   return (
     <button
       className={classNames(
-        "bg-primary transition text-white rounded-sm px-4 py-2 text-xl small-caps h-fit hover:bg-primary-dark focus-visible:bg-primary-dark",
+        "bg-primary disabled:opacity-30 transition text-white rounded-sm px-4 py-2 text-xl small-caps h-fit enabled:hover:bg-primary-dark focus-visible:bg-primary-dark",
         className,
         size === "small" && "px-2 py-1 text-md",
         type === "secondary" &&
           "bg-transparent border-2 border-primary text-primary-light",
         type === "ghost" &&
-          "bg-transparent hover:bg-white/20 focus-visible:bg-white/20",
+          "bg-transparent enabled:hover:bg-white/20 focus-visible:bg-white/20",
       )}
       disabled={disabled}
       id={id}
