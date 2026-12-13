@@ -133,7 +133,7 @@ function getMetadataNode(config: Config): XmlNode {
   ]);
 }
 
-function isAutosplitIdSubsplit(autosplitId: string): {
+export function isAutosplitIdSubsplit(autosplitId: string): {
   subsplit: boolean;
   autosplitId: string;
 } {
@@ -214,12 +214,13 @@ function parseSplitIds(
   const seen = new Map<string, number>();
   return splitIds.map((splitId) => {
     const { subsplit, autosplitId } = isAutosplitIdSubsplit(splitId);
-    const definition = splitDefinitions.get(autosplitId);
-    if (!definition) {
-      throw new Error(
-        `Failed to find a definition for split id ${autosplitId}`,
-      );
-    }
+    const definition = splitDefinitions.get(autosplitId) ?? {
+      description: autosplitId,
+      group: autosplitId,
+      id: autosplitId,
+      name: autosplitId,
+      tooltip: autosplitId,
+    };
 
     const occurrence = seen.get(autosplitId) ?? 0;
     seen.set(autosplitId, occurrence + 1);
