@@ -1,11 +1,12 @@
 import type { ReactNode } from "react";
-import { useModal } from "../hooks";
+import type { ModalAPI } from "../hooks";
 import Button from "./Buttons/Button.tsx";
-import Modal from "./Modal.tsx";
 
-export default function Header(): ReactNode {
-  const modalAPI = useModal();
+interface Props {
+  modalAPI: ModalAPI;
+}
 
+export default function Header({ modalAPI }: Props): ReactNode {
   const showHelpModal = (): void => {
     modalAPI.showInfo(
       "Hollow knight instructions",
@@ -25,7 +26,6 @@ export default function Header(): ReactNode {
 
   return (
     <div id="app">
-      <Modal modal={modalAPI.modal} onClose={modalAPI.closeModal} />
       <header className="flex justify-end w-full items-center">
         <Button id="help" onClick={showHelpModal} type="ghost">
           Help
