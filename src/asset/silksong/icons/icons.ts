@@ -253,6 +253,9 @@ import VesticrestBlueSlot from "./Crest/VesticrestBlueSlot.png";
 import HunterCrestEvo2 from "./Crest/HunterCrestEvo2.png";
 import Sylphsong from "./Skill/Sylphsong.png";
 import SylphsongTrans from "./Skill/Sylphsong.png";
+import SeafarerCrest from "./Crest/SeafarerCrest.png";
+import SeafarerCrestTrans from "./Crest/SeafarerCrest.png";
+import SeafarerCrestEvo from "./Crest/SeafarerCrestEvo.png";
 import SavedFleaHuntersMarch from "./Misc/Flea.png";
 import SavedFleaBellhart from "./Misc/Flea.png";
 import SavedFleaMarrow from "./Misc/Flea.png";
@@ -301,6 +304,8 @@ import HighHallsTube from "./Misc/Ventrica.png";
 import SongclaveTube from "./Misc/Ventrica.png";
 import MemoriumTube from "./Misc/Ventrica.png";
 import VentricaTrans from "./Misc/Ventrica.png";
+import BoatbugTrans from "./Misc/Boat.png";
+import SubmarineTrans from "./Misc/Submarine.png";
 import SeenShakraBonebottom from "./NPC/Shakra.png";
 import SeenShakraMarrow from "./NPC/Shakra.png";
 import SeenShakraDeepDocks from "./NPC/Shakra.png";
@@ -713,6 +718,9 @@ export default {
   HunterCrestEvo2,
   Sylphsong,
   SylphsongTrans,
+  SeafarerCrest,
+  SeafarerCrestTrans,
+  SeafarerCrestEvo,
   SavedFleaHuntersMarch,
   SavedFleaBellhart,
   SavedFleaMarrow,
@@ -761,6 +769,8 @@ export default {
   SongclaveTube,
   MemoriumTube,
   VentricaTrans,
+  BoatbugTrans,
+  SubmarineTrans,
   SeenShakraBonebottom,
   SeenShakraMarrow,
   SeenShakraDeepDocks,

@@ -28,7 +28,7 @@ const NEW_ID_MAP: Record<string, string> = {};
 function getUrl(id: string, qualifier: string): string {
   if (qualifier === "Upgrade") {
     switch (id) {
-      // Eva
+      // Crests
       case "HunterCrestEvo1":
         return getUrl("HunterCrestEvo1", "Crest");
       case "VesticrestYellowSlot":
@@ -37,6 +37,8 @@ function getUrl(id: string, qualifier: string): string {
         return getUrl("VesticrestBlueSlot", "Crest");
       case "HunterCrestEvo2":
         return getUrl("HunterCrestEvo2", "Crest");
+      case "SeafarerCrestEvo":
+        return getUrl("SeafarerCrestEvo", "Crest");
       default:
         break;
     }
@@ -211,6 +213,8 @@ function getUrl(id: string, qualifier: string): string {
       return getUrl("ShamanCrest", "Crest");
     case "WitchCrestTrans":
       return getUrl("WitchCrest", "Crest");
+    case "SeafarerCrestTrans":
+      return getUrl("SeafarerCrest", "Crest");
 
     // Area Transition
     case "EnterGreymoor":
@@ -316,6 +320,10 @@ function getUrl(id: string, qualifier: string): string {
       return getUrl("FlintstoneFlyer", "Enemy");
     case "EnterUnderworks":
       return getUrl("Underworker", "Enemy");
+    case "BoatbugTrans":
+      return getUrl("Boat", "Misc");
+    case "SubmarineTrans":
+      return getUrl("Submarine", "Misc");
 
     // Boss Transition/Encountered
     case "MossMotherTrans":
