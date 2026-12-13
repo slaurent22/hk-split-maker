@@ -1507,6 +1507,24 @@
     },
     {
         "alias": null,
+        "description": "Seafarer Crest (Crest)",
+        "key": "SeafarerCrest",
+        "tooltip": "Splits when the Seafarer Crest is unlocked"
+    },
+    {
+        "alias": null,
+        "description": "Seafarer Crest (Transition)",
+        "key": "SeafarerCrestTrans",
+        "tooltip": "Splits when leaving the room with the Seafarer Crest unlocked"
+    },
+    {
+        "alias": null,
+        "description": "Seafarer Crest Evolution (Upgrade)",
+        "key": "SeafarerCrestEvo",
+        "tooltip": "Splits when the Seafarer Crest is evolved"
+    },
+    {
+        "alias": null,
         "description": "Rescued Flea Hunter's March (Flea)",
         "key": "SavedFleaHuntersMarch",
         "tooltip": "Splits after rescuing flea in Ant_03"
@@ -1792,6 +1810,18 @@
         "description": "Ventrica Travel (Transition)",
         "key": "VentricaTrans",
         "tooltip": "Splits when traveling to another room using the Ventrica system"
+    },
+    {
+        "alias": null,
+        "description": "Boatbug Travel (Transition)",
+        "key": "BoatbugTrans",
+        "tooltip": "Splits when traveling to another island using Boatbug"
+    },
+    {
+        "alias": null,
+        "description": "Submarine Travel (Transition)",
+        "key": "SubmarineTrans",
+        "tooltip": "Splits when traveling to another island using the Submarine"
     },
     {
         "alias": null,

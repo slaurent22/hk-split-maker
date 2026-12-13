@@ -63,6 +63,7 @@ export function getNameAndGroup({
     case "TormentedTrobbioTrans":
     case "PalestagTrans":
     case "ForebrothersTrans":
+    case "SeafarerCrestTrans":
       return [`${name} Exit`, qualifier];
     case "PostClawlineArenaTrans":
       return ["Clawline Arena Exit", qualifier];
