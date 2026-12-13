@@ -1,118 +1,49 @@
-import type { ChangeEvent, Dispatch, ReactNode, SetStateAction } from "react";
-import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import type { Dispatch, ReactNode, SetStateAction } from "react";
+import { lazy, Suspense } from "react";
 import { IoMdInformationCircleOutline } from "react-icons/io";
-import { useSearchParams } from "react-router-dom";
 import type { ModalAPI } from "../../hooks";
-import type { CategoryDefinition } from "../../lib/categories";
-import { getCategoryDirectory } from "../../lib/categories";
 import type { Game } from "../../lib/game-param";
 import ArrowButton from "../Buttons/ArrowButton";
-import ShareButton from "../Buttons/ShareButton";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
-import {
-  getCategoryDefinition,
-  loadBuiltin,
-  onImportGenerator,
-  onShareGenerator,
-  onToggleAct1StartGenerator,
-  onUserEditGenerator,
-} from "./split-maker-utils";
+import { onToggleAct1StartGenerator } from "./split-maker-utils";
 
-const CategorySelect = lazy(() => import("../CategorySelect"));
 const SplitConfigEditor = lazy(
   () => import("../SplitConfigEditor/SplitConfigEditor"),
 );
 
 interface Props {
   configInput: string;
+  configInputIsLoading: boolean;
   game: Game;
-  includeIcons: boolean;
   modalAPI: ModalAPI;
   onSubmit: () => Promise<void>;
+  onUserEdit: (value: string | undefined) => void;
   setConfigInput: Dispatch<SetStateAction<string>>;
-  setIncludeIcons: Dispatch<SetStateAction<boolean>>;
   splitOutputIsLoading: boolean;
 }
 
 export default function InputPanel({
   configInput,
   game,
-  includeIcons,
   modalAPI,
   onSubmit,
   setConfigInput,
-  setIncludeIcons,
   splitOutputIsLoading,
+  configInputIsLoading,
+  onUserEdit,
 }: Props): ReactNode {
-  const [searchParams, setSearchParams] = useSearchParams();
-  const builtin = searchParams.get("builtin") ?? undefined;
-  const categories = getCategoryDirectory(game);
-  const [configInputIsLoading, setConfigInputIsLoading] = useState(false);
-  const [shareButtonDisabled, setShareButtonDisabled] = useState(true);
-  const importInputRef = useRef<HTMLInputElement>(null);
-
-  useEffect(
-    () =>
-      loadBuiltin({
-        builtin,
-        categories,
-        game,
-        setConfigInput,
-        setConfigInputIsLoading,
-        setShareButtonDisabled,
-      }),
-    [builtin, categories, game, setConfigInput],
-  );
-
-  const onCategorySelect = (newValue: CategoryDefinition | null): void => {
-    if (newValue) {
-      setSearchParams({ builtin: newValue.fileName, game });
-    }
-  };
-
-  const onShare = onShareGenerator({
-    configInput,
-    game,
-    modalAPI,
-    setSearchParams,
-  });
-
-  // Called only by the editor
-  const onUserEdit = onUserEditGenerator({
-    game,
-    setConfigInput,
-    setSearchParams,
-    setShareButtonDisabled,
-  });
-
-  const onImport = onImportGenerator({ game, modalAPI, setConfigInput });
-
   const onToggleAct1Start = onToggleAct1StartGenerator({
     configInput,
     modalAPI,
     setConfigInput,
   });
 
-  const onImportButton = (): void => {
-    importInputRef.current?.click();
-  };
-
-  const toggleIconsOnChange = (e: ChangeEvent<HTMLInputElement>): void =>
-    setIncludeIcons(e.target.checked);
-
   return (
     <div className="side" id="editor-section">
       <h2>Input Configuration</h2>
       <div className="output-container">
         <div className="row">
-          <input onChange={onImport} ref={importInputRef} type="file" />
-          <ArrowButton
-            disabled={splitOutputIsLoading}
-            id="import-button"
-            onClick={onImportButton}
-            text="Import Splits"
-          />
           <ArrowButton
             disabled={splitOutputIsLoading}
             id="submit-button"
@@ -120,30 +51,6 @@ export default function InputPanel({
             onClick={onSubmit}
             text="Generate"
           />
-          <ShareButton
-            disabled={shareButtonDisabled || splitOutputIsLoading}
-            id="share-button"
-            onClick={onShare}
-          />
-        </div>
-        <Suspense fallback={<div>Loading category select...</div>}>
-          <CategorySelect
-            data={categories}
-            disabled={splitOutputIsLoading}
-            id="categories"
-            onChange={onCategorySelect}
-            value={getCategoryDefinition(categories, builtin ?? "") ?? null}
-          />
-        </Suspense>
-        <div>
-          <input
-            checked={includeIcons}
-            disabled={splitOutputIsLoading}
-            id="generate-icons-toggle"
-            onChange={toggleIconsOnChange}
-            type="checkbox"
-          />
-          <label htmlFor="generate-icons-toggle">Include icons</label>
         </div>
         {game === "silksong" && (
           <div className="row" style={{ alignItems: "center" }}>

@@ -2,7 +2,8 @@
 
 @font-face {
   font-family: "Playfair Display";
-  src: url("/asset/fonts/PlayfairDisplay-VariableFont_wght") format("woff2");
+  src: url("./asset/fonts/PlayfairDisplay-VariableFont_wght.woff2")
+    format("woff2");
   font-style: normal;
   font-display: swap;
 }
@@ -38,7 +39,7 @@ a {
 
 button,
 a {
-  @apply cursor-pointer;
+  @apply cursor-pointer disabled:cursor-default;
 }
 
 #instructions {
