@@ -11,6 +11,7 @@
         "EnterGreymoor",
         "EnterShellwood",
         "ClingGripTrans",
+        "Widow",
         "EnterGreymoor",
         "EnterMist",
         "LeaveMist",
@@ -37,7 +38,7 @@
         "SubmarineTrans",
         "-Menu",
         "SubmarineTrans",
-        "SeafarerCrest",
+        "-SeafarerCrest",
         "SubmarineTrans",
         "SubmarineTrans",
         "-Menu",
@@ -51,7 +52,10 @@
         "SeafarerCrestEvo"
     ],
     "names": {
-        "EnterGreymoor": ["Exit Far Fields", "%s"],
+        "EnterGreymoor": [
+            "Exit Far Fields",
+            "%s"
+        ],
         "TransitionExcludingDiscontinuities": [
             "Enter DLC",
             "Enter Research Center",
