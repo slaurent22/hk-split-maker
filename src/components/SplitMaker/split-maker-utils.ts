@@ -1,6 +1,6 @@
+import { strToU8, zip } from "fflate";
 import { saveAs } from "file-saver";
 import JSON5 from "json5";
-import JSZip from "jszip";
 import type { ChangeEvent, Dispatch, SetStateAction } from "react";
 import { useState } from "react";
 import type { SetURLSearchParams } from "react-router-dom";
@@ -373,28 +373,23 @@ export function onDownloadILsGenerator({
       return;
     }
 
-    const zip = new JSZip();
+    const zipContents: Record<string, Uint8Array> = {};
     for (let i = 0; i < output.length; i++) {
-      zip.file(outputNames[i], output[i]);
+      zipContents[outputNames[i]] = strToU8(output[i]);
     }
 
-    // do not try to await zip.generateAsync, because React needs to re-render
-    // to use the effect of the above setDownloadILsDisabled
-    zip
-      .generateAsync({ type: "blob" })
-      .then((content) => {
-        saveAs(content, zipName);
-      })
-      .catch((e) => {
-        console.error(e);
+    zip(zipContents, (err, data) => {
+      if (err) {
+        console.error(err);
         modalAPI.showError(
           "Export Failed",
           "Failed to create ILs pack. The error has been logged to console.error",
         );
-      })
-      .finally(() => {
-        setDownloadButtonsDisabled(false);
-      });
+      } else {
+        saveAs(new Blob([data]), zipName);
+      }
+      setDownloadButtonsDisabled(false);
+    });
   };
 }
 
