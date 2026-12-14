@@ -84,11 +84,16 @@ export default function SplitConfigEditor(props: Props): ReactNode {
   const game = useCurrentGame();
 
   const sortableSetList = (items: Array<SplitIdItemInterface>): void => {
-    const newConfig = {
-      ...parsedConfig,
-      splitIds: items.map(({ splitId }) => splitId),
-    };
-    onChangeParsedConfig(newConfig);
+    const splitIds = items.map(({ splitId }) => splitId);
+    // ReactSortable also calls setList on mount, which is not a user edit
+    const unchanged =
+      splitIds.length === parsedConfig.splitIds?.length &&
+      splitIds.every((id, i) => id === parsedConfig.splitIds?.[i]);
+    if (unchanged) {
+      return;
+    }
+    // only invoke onChange if the order changed. Otherwise, merely opening the UI tab enables the Share button.
+    onChangeParsedConfig({ ...parsedConfig, splitIds });
   };
 
   const disabled = props.isLoading || props.isGeneratingSplits;
