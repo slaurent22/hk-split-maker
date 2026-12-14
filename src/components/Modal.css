@@ -1,10 +1,16 @@
 .modal-dialog {
   box-sizing: border-box;
-  width: min(460px, calc(100% - 32px));
   max-height: calc(100% - 32px);
   padding: 0;
   overflow-y: auto;
   border-radius: 4px;
+}
+
+.modal-size-default {
+  width: min(460px, calc(100% - 32px));
+}
+.modal-size-large {
+  width: min(720px, calc(100% - 32px));
 }
 
 .modal-content {

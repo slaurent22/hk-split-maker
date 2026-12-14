@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import type { ModalAPI } from "../hooks";
 import { useCurrentGame } from "../hooks";
+import type { ModalAPI } from "../hooks/useModal";
 import Footer from "./Footer";
 import SplitMaker from "./SplitMaker";
 
