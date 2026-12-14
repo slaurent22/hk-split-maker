@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@utility h-sidebar {
+  height: calc(100dvh - 6rem);
+}

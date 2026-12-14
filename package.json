@@ -9,6 +9,7 @@
     "scripts": {
         "biome": "biome check --write",
         "biome-check": "biome check",
+        "biome-unsafe": "biome check --write --unsafe",
         "build": "vite build",
         "check-all": "npm run biome-check && npm run typecheck && npm run build && npm run test && npm run playwright",
         "format": "biome check --write --linter-enabled=false",

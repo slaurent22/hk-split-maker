@@ -30,7 +30,7 @@ export default function RadioCardGroup({
   );
   return (
     <fieldset>
-      <legend className="text-xl text-white small-caps">{legend}</legend>
+      <legend className="small-caps text-xl text-white">{legend}</legend>
       <div className="flex flex-wrap gap-2">
         {options.map((option) => (
           <label
@@ -46,14 +46,14 @@ export default function RadioCardGroup({
               value={option.value}
             />
 
-            <span className="relative transition block size-28 rounded-lg border-2 border-white p-3 hover:bg-primary-light/30 group-has-checked:border-primary-light group-has-focus-visible:outline-2 group-has-focus-visible:outline-offset-4 group-has-focus-visible:primary-light">
+            <span className="hover:bg-primary-light/30 group-has-checked:border-primary-light group-has-focus-visible:primary-light relative block size-28 rounded-lg border-2 border-white p-3 transition group-has-focus-visible:outline-2 group-has-focus-visible:outline-offset-4">
               <img
                 alt=""
                 className="size-full object-cover"
                 src={option.imageSrc}
               />
 
-              <span className="absolute right-1 bottom-1 hidden size-8 place-items-center rounded-full border-4 border-primary-light text-primary-light group-has-checked:grid">
+              <span className="border-primary-light text-primary-light absolute right-1 bottom-1 hidden size-8 place-items-center rounded-full border-4 group-has-checked:grid">
                 <svg
                   aria-hidden="true"
                   className="size-4"
@@ -67,7 +67,7 @@ export default function RadioCardGroup({
               </span>
             </span>
 
-            <span className="font-serif text-md text-white">
+            <span className="text-md font-serif text-white">
               {option.label}
             </span>
           </label>
