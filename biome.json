@@ -263,6 +263,7 @@
                 "useSimplifiedBooleanReturn": "error",
                 "useSingleTopLevelHeading": "error",
                 "useStringStartsEndsWith": "error",
+                "useTailwindShorthandClasses": "error",
                 "useTopLevelDescribe": "error",
                 "useUnaryMinus": "error",
                 "useValidCharacterComparison": "error",
