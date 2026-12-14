@@ -1,36 +1,24 @@
+// Don't add a runtime import from "monaco-editor" (e.g. for Uri). It loads a
+// second copy of Monaco that overwrites the global one used by this editor.
+// Type-only imports are fine.
 import type { Monaco, OnChange, OnMount } from "@monaco-editor/react";
 import Editor, { useMonaco } from "@monaco-editor/react";
-import { Uri } from "monaco-editor";
 import type { ReactNode } from "react";
-import { useEffect } from "react";
+import { useCallback, useEffect } from "react";
 import { useCurrentGame } from "../hooks";
 import HKSplitConfigSchema from "../schema/hollowknight/splits.schema";
 import SSSplitConfigSchema from "../schema/silksong/splits.schema";
 import EditorLoading from "./EditorLoading";
 import { LABELS } from "./labels";
 
-function useHandleEditorWillMount(): [(monaco: Monaco) => void, Uri] {
-  const game = useCurrentGame();
-  const splitConfigSchema =
-    game === "hollowknight" ? HKSplitConfigSchema : SSSplitConfigSchema;
-  const { $id: schemaId } = splitConfigSchema;
+type SplitConfigSchema =
+  typeof HKSplitConfigSchema | typeof SSSplitConfigSchema;
 
-  const modelUri = Uri.parse(schemaId);
-  return [
-    function handleEditorWillMount(monaco: Monaco): void {
-      monaco.languages.json.jsonDefaults.setDiagnosticsOptions({
-        schemas: [
-          {
-            fileMatch: [modelUri.toString()],
-            schema: splitConfigSchema,
-            uri: schemaId,
-          },
-        ],
-        validate: true,
-      });
-    },
-    modelUri,
-  ];
+function configureSchema(monaco: Monaco, schema: SplitConfigSchema): void {
+  monaco.languages.json.jsonDefaults.setDiagnosticsOptions({
+    schemas: [{ fileMatch: [schema.$id], schema, uri: schema.$id }],
+    validate: true,
+  });
 }
 
 interface Props {
@@ -40,8 +28,18 @@ interface Props {
 }
 
 export default function SplitConfigJsonEditor(props: Props): ReactNode {
-  const [handleEditorWillMount, modelUri] = useHandleEditorWillMount();
+  const game = useCurrentGame();
+  const schema =
+    game === "hollowknight" ? HKSplitConfigSchema : SSSplitConfigSchema;
   const monaco = useMonaco();
+  // Keep this callback stable. The effect below calls setDiagnosticsOptions,
+  // which restarts the JSON worker. If this function is recreated on every render,
+  // that happens on every keystroke and suggestions stop appearing as you type
+  // (Ctrl+Space still works, so the breakage is easy to miss).
+  const handleEditorWillMount = useCallback(
+    (instance: Monaco): void => configureSchema(instance, schema),
+    [schema],
+  );
   useEffect(() => {
     if (monaco) {
       handleEditorWillMount(monaco);
@@ -60,7 +58,7 @@ export default function SplitConfigJsonEditor(props: Props): ReactNode {
           enabled: false,
         },
       }}
-      path={modelUri.toString()}
+      path={schema.$id}
       theme="vs-dark"
       value={props.value}
     />
