@@ -3,7 +3,7 @@ import { useCallback, useEffect, useId, useRef } from "react";
 import ButtonText from "./Buttons/ButtonText";
 import HKSMButton from "./Buttons/HKSMButton";
 import "./Modal.css";
-import classNames from "classnames";
+import { clsx } from "clsx";
 
 export type ModalState =
   | {
@@ -98,7 +98,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
     <dialog
       aria-describedby={messageId}
       aria-labelledby={titleId}
-      className={classNames(
+      className={clsx(
         "modal-dialog text-white bg-primary-dark border border-white border-t-primary-light shadow-xl m-auto backdrop:bg-black/30",
         isError && "border-t-red-400",
       )}

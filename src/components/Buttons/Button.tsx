@@ -1,4 +1,4 @@
-import classNames from "classnames";
+import { clsx } from "clsx";
 import type { ReactNode, Ref } from "react";
 import "./HKSMButton.css";
 
@@ -24,7 +24,7 @@ export default function Button({
 }: Props): ReactNode {
   return (
     <button
-      className={classNames(
+      className={clsx(
         "bg-primary disabled:opacity-30 transition text-white rounded-sm px-4 py-2 text-xl small-caps h-fit enabled:hover:bg-primary-dark focus-visible:bg-primary-dark",
         className,
         size === "small" && "px-2 py-1 text-md",
