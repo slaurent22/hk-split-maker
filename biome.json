@@ -198,6 +198,7 @@
                 "noTailwindArbitraryValue": "error",
                 "noTailwindConflictingClasses": "error",
                 "noTailwindLegacyImportant": "error",
+                "noTailwindLegacyUtilities": "error",
                 "noThisOutsideOfClass": "error",
                 "noUndeclaredClasses": "off",
                 "noUndeclaredCustomProperties": "error",
