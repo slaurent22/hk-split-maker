@@ -196,6 +196,7 @@
                 "noSinglePromiseInPromiseMethods": "error",
                 "noSubtractionComparison": "error",
                 "noTailwindArbitraryValue": "error",
+                "noTailwindConflictingClasses": "error",
                 "noThisOutsideOfClass": "error",
                 "noUndeclaredClasses": "off",
                 "noUndeclaredCustomProperties": "error",
