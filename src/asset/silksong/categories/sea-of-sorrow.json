@@ -52,10 +52,7 @@
         "SeafarerCrestEvo"
     ],
     "names": {
-        "EnterGreymoor": [
-            "Exit Far Fields",
-            "%s"
-        ],
+        "EnterGreymoor": ["Exit Far Fields", "%s"],
         "TransitionExcludingDiscontinuities": [
             "Enter DLC",
             "Enter Research Center",
