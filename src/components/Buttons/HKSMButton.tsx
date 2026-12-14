@@ -1,4 +1,4 @@
-import classNames from "classnames";
+import { clsx } from "clsx";
 import type { ReactNode, Ref } from "react";
 import "./HKSMButton.css";
 
@@ -21,7 +21,7 @@ export default function HKSMButton({
 }: Props): ReactNode {
   return (
     <button
-      className={classNames("hksm-button", className)}
+      className={clsx("hksm-button", className)}
       disabled={disabled}
       id={id}
       onClick={onClick}
