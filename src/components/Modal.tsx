@@ -11,6 +11,7 @@ export type ModalState =
       message: ReactNode;
       title: string;
       variant: "error" | "info";
+      size?: "default" | "large";
     }
   | {
       cancelLabel?: string;
@@ -20,6 +21,7 @@ export type ModalState =
       onCancel?: () => void;
       onConfirm: () => void;
       title: string;
+      size?: "default" | "large";
     };
 
 interface Props {
@@ -101,6 +103,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
       className={clsx(
         "modal-dialog bg-primary-dark border-t-primary-light m-auto border border-white text-white shadow-xl backdrop:bg-black/30",
         isError && "border-t-red-400",
+        modal.size === "large" ? "modal-size-large" : "modal-size-default",
       )}
       onCancel={handleCancel}
       onClick={handleBackdropClick}

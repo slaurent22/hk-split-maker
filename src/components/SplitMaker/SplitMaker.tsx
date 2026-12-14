@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import type { ModalAPI } from "../../hooks";
 import { useCurrentGame } from "../../hooks";
+import type { ModalAPI } from "../../hooks/useModal";
 import { getCategoryDirectory } from "../../lib/categories.ts";
 import Configuration from "./Configuration.tsx";
 import InputPanel from "./InputPanel";

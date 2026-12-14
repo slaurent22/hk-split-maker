@@ -6,7 +6,7 @@ import { useState } from "react";
 import type { SetURLSearchParams } from "react-router-dom";
 import HKCategoryAnyPercent from "../../asset/hollowknight/categories/any.json";
 import SSCategoryAnyPercent from "../../asset/silksong/categories/any-bells.json";
-import type { ModalAPI } from "../../hooks";
+import type { ModalAPI } from "../../hooks/useModal";
 import type {
   CategoryDefinition,
   CategoryDirectory,
@@ -66,7 +66,10 @@ export function onShareGenerator({
       onConfirm: (): void => {
         const parsedConfig = tryParseConfig(configInput);
         if (!parsedConfig) {
-          modalAPI.showError("Invalid JSON", "Failed to parse config as JSON");
+          modalAPI.showError({
+            message: "Failed to parse config as JSON",
+            title: "Invalid JSON",
+          });
           return;
         }
         const condensed = JSON.stringify(parsedConfig);
@@ -74,10 +77,10 @@ export function onShareGenerator({
           config: btoa(condensed),
           game,
         });
-        modalAPI.showInfo(
-          "Share URL Ready",
-          "Copy the URL from your browser's URL bar!",
-        );
+        modalAPI.showInfo({
+          message: "Copy the URL from your browser's URL bar!",
+          title: "Share URL Ready",
+        });
       },
       title: "Share Custom Configuration",
     });
@@ -139,10 +142,11 @@ export function onImportGenerator({
           }
         } catch (e) {
           console.error(e);
-          modalAPI.showError(
-            "Import Failed",
-            "Failed to import splits. The error has been logged to console.error",
-          );
+          modalAPI.showError({
+            message:
+              "Failed to import splits. The error has been logged to console.error",
+            title: "Import Failed",
+          });
         }
       }
     };
@@ -234,17 +238,23 @@ export function onSubmitGenerator({
   return async (): Promise<void> => {
     const configObject = tryParseConfig(configInput);
     if (!configObject) {
-      modalAPI.showError("Invalid JSON", "Failed to parse config as JSON");
+      modalAPI.showError({
+        message: "Failed to parse config as JSON",
+        title: "Invalid JSON",
+      });
       return;
     }
 
     const { ok, warning, message } = validateAutosplits(game, configObject);
     if (!ok) {
-      modalAPI.showError("Invalid Configuration", message);
+      modalAPI.showError({ message, title: "Invalid Configuration" });
       return;
     }
     if (warning) {
-      modalAPI.showInfo("Possible problems with your config", message);
+      modalAPI.showInfo({
+        message,
+        title: "Possible problems with your config",
+      });
     }
 
     setSplitConfig(configObject);
@@ -258,10 +268,11 @@ export function onSubmitGenerator({
       output = await createSplitsXml(configObject, game, includeIcons);
     } catch (e) {
       console.error(e);
-      modalAPI.showError(
-        "Generation Failed",
-        "Failed to create splits. The error has been logged to console.error",
-      );
+      modalAPI.showError({
+        message:
+          "Failed to create splits. The error has been logged to console.error",
+        title: "Generation Failed",
+      });
       return;
     } finally {
       setSplitOutputIsLoading(false);
@@ -365,10 +376,11 @@ export function onDownloadILsGenerator({
       ));
     } catch (e) {
       console.error(e);
-      modalAPI.showError(
-        "Export Failed",
-        "Failed to create ILs pack. The error has been logged to console.error",
-      );
+      modalAPI.showError({
+        message:
+          "Failed to create ILs pack. The error has been logged to console.error",
+        title: "Export Failed",
+      });
       setDownloadButtonsDisabled(false);
       return;
     }
@@ -381,10 +393,11 @@ export function onDownloadILsGenerator({
     zip(zipContents, (err, data) => {
       if (err) {
         console.error(err);
-        modalAPI.showError(
-          "Export Failed",
-          "Failed to create ILs pack. The error has been logged to console.error",
-        );
+        modalAPI.showError({
+          message:
+            "Failed to create ILs pack. The error has been logged to console.error",
+          title: "Export Failed",
+        });
       } else {
         saveAs(new Blob([data]), zipName);
       }
@@ -407,7 +420,10 @@ export function onToggleAct1StartGenerator({
   return (): void => {
     const configObject = tryParseConfig(configInput);
     if (!configObject) {
-      modalAPI.showError("Invalid JSON", "Failed to parse config as JSON");
+      modalAPI.showError({
+        message: "Failed to parse config as JSON",
+        title: "Invalid JSON",
+      });
       return;
     }
 
@@ -424,10 +440,11 @@ export function onToggleAct1StartGenerator({
       newConfig.splitIds[0] = "StartNewGame";
       delete newConfig.offset;
     } else {
-      modalAPI.showError(
-        "Cannot Toggle Autosave Start",
-        "Cannot toggle autosave start unless the first split is either StartNewGame or Act1Start",
-      );
+      modalAPI.showError({
+        message:
+          "Cannot toggle autosave start unless the first split is either StartNewGame or Act1Start",
+        title: "Cannot Toggle Autosave Start",
+      });
       return;
     }
 

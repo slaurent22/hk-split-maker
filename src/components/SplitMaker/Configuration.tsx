@@ -4,7 +4,7 @@ import { useSearchParams } from "react-router-dom";
 import hollowKnight from "../../asset/image/hollowknight.png";
 import logo from "../../asset/image/logo.png";
 import silksong from "../../asset/image/silksong.png";
-import type { ModalAPI } from "../../hooks";
+import type { ModalAPI } from "../../hooks/useModal";
 import type { CategoryDefinition } from "../../lib/categories.ts";
 import { getCategoryDirectory } from "../../lib/categories.ts";
 import type { Game } from "../../lib/game-param.ts";

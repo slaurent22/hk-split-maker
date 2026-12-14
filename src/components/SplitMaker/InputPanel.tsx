@@ -1,7 +1,7 @@
 import type { Dispatch, ReactNode, SetStateAction } from "react";
 import { lazy, Suspense } from "react";
 import { IoMdInformationCircleOutline } from "react-icons/io";
-import type { ModalAPI } from "../../hooks";
+import type { ModalAPI } from "../../hooks/useModal";
 import type { Game } from "../../lib/game-param";
 import ArrowButton from "../Buttons/ArrowButton";
 import EditorLoading from "../EditorLoading";

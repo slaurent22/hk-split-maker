@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { useState } from "react";
-import { useModal } from "../hooks";
+import { useModal } from "../hooks/useModal";
 import AlertBanner from "./AlertBanner";
 import GamePanel from "./GamePanel";
 import Header from "./Header";
