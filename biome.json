@@ -264,7 +264,10 @@
                 "useSingleTopLevelHeading": "error",
                 "useStringStartsEndsWith": "error",
                 "useTailwindShorthandClasses": "error",
-                "useTailwindSortedClasses": "error",
+                "useTailwindSortedClasses": {
+                    "fix": "safe",
+                    "level": "warn"
+                },
                 "useTopLevelDescribe": "error",
                 "useUnaryMinus": "error",
                 "useValidCharacterComparison": "error",
