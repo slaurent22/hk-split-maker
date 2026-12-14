@@ -197,6 +197,7 @@
                 "noSubtractionComparison": "error",
                 "noTailwindArbitraryValue": "error",
                 "noTailwindConflictingClasses": "error",
+                "noTailwindLegacyImportant": "error",
                 "noThisOutsideOfClass": "error",
                 "noUndeclaredClasses": "off",
                 "noUndeclaredCustomProperties": "error",
