@@ -54,8 +54,8 @@
         "sortablejs": "^1.15.7"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.9",
-        "@biomejs/runtime": "^2.6.9",
+        "@biomejs/biome": "^2.6.11",
+        "@biomejs/runtime": "^2.6.11",
         "@playwright/test": "^1.65.2",
         "@types/file-saver": "^2.0.2",
         "@types/node": "^24.19.4",
