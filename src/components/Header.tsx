@@ -1,12 +1,26 @@
 import type { ReactNode } from "react";
+import { useCurrentGame } from "../hooks";
 import type { ModalAPI } from "../hooks/useModal";
+import type { Game } from "../lib/game-param";
 import Button from "./Buttons/Button.tsx";
 
 interface Props {
   modalAPI: ModalAPI;
 }
 
-function HelpModalMessage(): ReactNode {
+const SPLITS_LINK: Record<Game, { href: string; text: string }> = {
+  hollowknight: {
+    href: "https://github.com/slaurent22/hk-split-maker/blob/main/src/asset/hollowknight/splits.json",
+    text: "splits.json",
+  },
+  silksong: {
+    href: "https://github.com/slaurent22/hk-split-maker/blob/main/src/asset/silksong/splits.json",
+    text: "splits.json",
+  },
+};
+
+function HelpModalMessage(props: { game: Game }): ReactNode {
+  const link = SPLITS_LINK[props.game];
   return (
     <div className="space-y-2 text-start">
       <p>
@@ -17,11 +31,14 @@ function HelpModalMessage(): ReactNode {
       <p>Detailed instructions for custom splits:</p>
       <ol className="list-inside list-decimal space-y-2">
         <li>
-          Find the splits you want to use from the splits.json file. For
-          example, if you want to split on "Mask Fragment 4 (Upgrade)" , then
-          use "Mask1" as the split id. As an easier alternative, use the "Add
-          autosplit" select box. You can type to search or scroll within it.
-          When you select an option, it will be added to the bottom of the
+          Find the splits you want to use from the{" "}
+          <a href={link.href} rel="noreferrer" target="_blank">
+            {link.text}
+          </a>{" "}
+          file. For example, if you want to split on "Mask Fragment 4 (Upgrade)"
+          , then use "Mask1" as the split id. As an easier alternative, use the
+          "Add autosplit" select box. You can type to search or scroll within
+          it. When you select an option, it will be added to the bottom of the
           "splitIds".
         </li>
         <li>
@@ -56,9 +73,11 @@ function HelpModalMessage(): ReactNode {
 }
 
 export default function Header({ modalAPI }: Props): ReactNode {
+  const game = useCurrentGame();
+
   const showHelpModal = (): void => {
     modalAPI.showInfo({
-      message: <HelpModalMessage />,
+      message: <HelpModalMessage game={game} />,
       size: "large",
       title: "Hollow knight instructions",
     });
