@@ -99,7 +99,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
       aria-describedby={messageId}
       aria-labelledby={titleId}
       className={clsx(
-        "modal-dialog text-white bg-primary-dark border border-white border-t-primary-light shadow-xl m-auto backdrop:bg-black/30",
+        "modal-dialog bg-primary-dark border-t-primary-light m-auto border border-white text-white shadow-xl backdrop:bg-black/30",
         isError && "border-t-red-400",
       )}
       onCancel={handleCancel}

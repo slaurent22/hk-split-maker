@@ -25,13 +25,13 @@ export default function Button({
   return (
     <button
       className={clsx(
-        "bg-primary disabled:opacity-30 transition text-white rounded-sm px-4 py-2 text-xl small-caps h-fit enabled:hover:bg-primary-dark focus-visible:bg-primary-dark",
+        "bg-primary small-caps enabled:hover:bg-primary-dark focus-visible:bg-primary-dark h-fit rounded-sm px-4 py-2 text-xl text-white transition disabled:opacity-30",
         className,
-        size === "small" && "px-2 py-1 text-md",
+        size === "small" && "text-md px-2 py-1",
         type === "secondary" &&
-          "bg-transparent border-2 border-primary text-primary-light",
+          "border-primary text-primary-light border-2 bg-transparent",
         type === "ghost" &&
-          "bg-transparent enabled:hover:bg-white/20 focus-visible:bg-white/20",
+          "bg-transparent focus-visible:bg-white/20 enabled:hover:bg-white/20",
       )}
       disabled={disabled}
       id={id}

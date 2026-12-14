@@ -77,7 +77,7 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
         shareButtonDisabled={shareButtonDisabled}
         splitOutputIsLoading={generation.splitOutputIsLoading}
       />
-      <div className="w-full bg-black/30 rounded-sm p-8">
+      <div className="w-full rounded-sm bg-black/30 p-8">
         <InputPanel
           configInput={configInput}
           configInputIsLoading={configInputIsLoading}

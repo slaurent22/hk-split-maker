@@ -11,7 +11,7 @@ export default function EditorLoading({
   return (
     <output
       aria-live="polite"
-      className="editor-loading-overlay text-white bg-black/50"
+      className="editor-loading-overlay bg-black/50 text-white"
     >
       <span
         aria-hidden="true"

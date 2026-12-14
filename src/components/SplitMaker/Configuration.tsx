@@ -99,11 +99,11 @@ export default function Configuration({
     setIncludeIcons(e.target.checked);
 
   return (
-    <div className="p-5 bg-black/40 w-2/5 rounded-sm flex flex-col justify-between gap-4 items-center sticky top-12 h-sidebar">
+    <div className="h-sidebar sticky top-12 flex w-2/5 flex-col items-center justify-between gap-4 rounded-sm bg-black/40 p-5">
       <h1>
         <img
           alt="HK Split Maker logo"
-          className="w-full h-auto"
+          className="h-auto w-full"
           id="logo"
           src={logo}
         />
@@ -116,7 +116,7 @@ export default function Configuration({
         value={game}
       />
 
-      <div className="flex gap-3 flex-col">
+      <div className="flex flex-col gap-3">
         <input onChange={onImport} ref={importInputRef} type="file" />
         <Button
           disabled={splitOutputIsLoading}

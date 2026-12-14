@@ -26,7 +26,7 @@ export default function Header({ modalAPI }: Props): ReactNode {
 
   return (
     <div id="app">
-      <header className="flex justify-end w-full items-center">
+      <header className="flex w-full items-center justify-end">
         <Button id="help" onClick={showHelpModal} type="ghost">
           Help
         </Button>
