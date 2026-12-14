@@ -15,9 +15,6 @@ export default function CategorySelectSingleValue<
     <components.SingleValue {...rest}>
       {children}
       {rest.data.value === "pop" && <SchyPicture />}
-      {rest.data.data?.routeNotesURL ? (
-        <em style={{ float: "right" }}>Route notes available</em>
-      ) : null}
     </components.SingleValue>
   );
 }

@@ -116,7 +116,7 @@ export default function Configuration({
         value={game}
       />
 
-      <div className="flex flex-col gap-3">
+      <div className="flex w-full flex-col gap-3">
         <input onChange={onImport} ref={importInputRef} type="file" />
         <Button
           disabled={splitOutputIsLoading}

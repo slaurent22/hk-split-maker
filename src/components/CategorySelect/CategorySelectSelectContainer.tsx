@@ -12,8 +12,10 @@ export default function CategorySelectSelectContainer<
 }: ContainerProps<CategoryOption, IsMulti, Group>): ReactNode {
   const selectedOption = rest.getValue()[0];
   return (
-    <components.SelectContainer {...rest}>
-      {children}
+    <>
+      <components.SelectContainer {...rest}>
+        {children}
+      </components.SelectContainer>
       {selectedOption?.data?.routeNotesURL ? (
         <a
           href={selectedOption.data.routeNotesURL}
@@ -24,6 +26,6 @@ export default function CategorySelectSelectContainer<
           Route Notes for {selectedOption.label}
         </a>
       ) : null}
-    </components.SelectContainer>
+    </>
   );
 }
