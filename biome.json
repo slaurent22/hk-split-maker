@@ -195,6 +195,7 @@
                 "noSharedBranchCode": "error",
                 "noSinglePromiseInPromiseMethods": "error",
                 "noSubtractionComparison": "error",
+                "noTailwindArbitraryValue": "error",
                 "noThisOutsideOfClass": "error",
                 "noUndeclaredClasses": "off",
                 "noUndeclaredCustomProperties": "error",

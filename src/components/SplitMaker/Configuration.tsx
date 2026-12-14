@@ -15,6 +15,7 @@ import {
   onImportGenerator,
   onShareGenerator,
 } from "./split-maker-utils.ts";
+import "./Configuration.css";
 
 const CategorySelect = lazy(() => import("../CategorySelect"));
 
@@ -98,7 +99,7 @@ export default function Configuration({
     setIncludeIcons(e.target.checked);
 
   return (
-    <div className="p-5 bg-black/40 w-[40%] rounded-sm flex flex-col justify-between gap-4 items-center sticky top-12 h-[calc(100dvh-6rem)] ">
+    <div className="p-5 bg-black/40 w-2/5 rounded-sm flex flex-col justify-between gap-4 items-center sticky top-12 h-sidebar">
       <h1>
         <img
           alt="HK Split Maker logo"
