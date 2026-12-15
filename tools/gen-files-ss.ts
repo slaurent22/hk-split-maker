@@ -324,6 +324,18 @@ function getUrl(id: string, qualifier: string): string {
       return getUrl("Boat", "Misc");
     case "SubmarineTrans":
       return getUrl("Submarine", "Misc");
+    case "EnterResearchBasement":
+      return getUrl("StalkingTokk", "Enemy");
+    case "EnterResearchLab":
+      return getUrl("CreepingTokk", "Enemy");
+    case "EnterDauntilus":
+      return getUrl("ScourerBosun", "Enemy");
+    case "DauntilusEscape":
+      return getUrl("ScourerHookswain", "Enemy");
+    case "EnterPharloomBay":
+      return getUrl("Groll", "Enemy");
+    case "EnterUpperPharloomBay":
+      return getUrl("Craftmetal", "Item");
 
     // Boss Transition/Encountered
     case "MossMotherTrans":
@@ -407,6 +419,12 @@ function getUrl(id: string, qualifier: string): string {
       return getUrl("Palestag", "Boss");
     case "ForebrothersTrans":
       return getUrl("Forebrothers", "Boss");
+    case "PlasmalaxEncountered":
+      return getUrl("Plasmalax", "Boss");
+    case "CaptainBluebloodEncountered":
+      return getUrl("CaptainBlueblood", "Boss");
+    case "AbershamTheInsatiableMenu":
+      return getUrl("AbershamTheInsatiable", "Boss");
 
     // Melody Transition
     case "VaultkeepersMelodyTrans":
@@ -589,6 +607,10 @@ function getUrl(id: string, qualifier: string): string {
       return getUrl("PaleOil", "Item");
     case "MaggotsRemoved":
       return getUrl("Muckmaggot", "Enemy");
+    case "UnlockSubmarine":
+      return getUrl("Voyager", "Achievement");
+    case "DestroyedDauntilusEngine":
+      return getUrl("ScourerCannoneer", "Enemy");
 
     // Hearts and Memories
     case "HeartNyleth":

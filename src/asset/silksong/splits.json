@@ -1825,6 +1825,78 @@
     },
     {
         "alias": null,
+        "description": "Unlock Submarine (Event)",
+        "key": "UnlockSubmarine",
+        "tooltip": "Splits when hitting the lever to unlock the submarine at Gamorga"
+    },
+    {
+        "alias": null,
+        "description": "Enter Research Basement (Transition)",
+        "key": "EnterResearchBasement",
+        "tooltip": "Splits when entering the basement unlocked by the researcher's key"
+    },
+    {
+        "alias": null,
+        "description": "Enter Research Lab (Transition)",
+        "key": "EnterResearchLab",
+        "tooltip": "Splits when entering the research lab on Gamorga"
+    },
+    {
+        "alias": null,
+        "description": "Plasmalax Encountered (Boss)",
+        "key": "PlasmalaxEncountered",
+        "tooltip": "Splits when encountering Plasmalax"
+    },
+    {
+        "alias": null,
+        "description": "Captain Blueblood Encountered (Boss)",
+        "key": "CaptainBluebloodEncountered",
+        "tooltip": "Splits when encountering Captain Blueblood at Hatchery Rock"
+    },
+    {
+        "alias": null,
+        "description": "Abersham the Insatiable (Boss)",
+        "key": "AbershamTheInsatiable",
+        "tooltip": "Splits when defeating Abersham the Insatiable at The Pillars"
+    },
+    {
+        "alias": null,
+        "description": "Abersham the Insatiable (Menu)",
+        "key": "AbershamTheInsatiableMenu",
+        "tooltip": "Splits on the main menu after defeating Abersham the Insatiable"
+    },
+    {
+        "alias": null,
+        "description": "Enter Dauntilus (Transition)",
+        "key": "EnterDauntilus",
+        "tooltip": "Splits when entering the Dauntilus"
+    },
+    {
+        "alias": null,
+        "description": "Destroyed Dauntilus Engine (Event)",
+        "key": "DestroyedDauntilusEngine",
+        "tooltip": "Splits when destroying the Dauntilus engine / starting the escape sequence"
+    },
+    {
+        "alias": null,
+        "description": "Dauntilus Escape (Transition)",
+        "key": "DauntilusEscape",
+        "tooltip": "Splits after escaping the Dauntilus"
+    },
+    {
+        "alias": null,
+        "description": "Enter Pharloom Bay (Transition)",
+        "key": "EnterPharloomBay",
+        "tooltip": "Splits when entering Pharloom Bay"
+    },
+    {
+        "alias": null,
+        "description": "Enter Upper Pharloom Bay (Transition)",
+        "key": "EnterUpperPharloomBay",
+        "tooltip": "Splits when entering through the Pale Lake Craftmetal shortcut"
+    },
+    {
+        "alias": null,
         "description": "Seen Shakra Bonebottom (NPC)",
         "key": "SeenShakraBonebottom",
         "tooltip": "Splits after seeing Shakra in Bonebottom"
@@ -2770,5 +2842,11 @@
         "description": "Seekers Soul (Collectable)",
         "key": "SeekersSoul",
         "tooltip": "Splits when player picks up the Seeker's Soul"
+    },
+    {
+        "alias": null,
+        "description": "Lodestone (Collectable)",
+        "key": "Lodestone",
+        "tooltip": "Splits when player picks up the Lodestone"
     }
 ]
