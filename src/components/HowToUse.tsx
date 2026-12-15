@@ -1,12 +1,10 @@
 import type { ReactNode } from "react";
+import { useCallback } from "react";
+import { LuCircleHelp } from "react-icons/lu";
 import { useCurrentGame } from "../hooks";
 import type { ModalAPI } from "../hooks/useModal";
 import type { Game } from "../lib/game-param";
-import Button from "./Buttons/Button.tsx";
-
-interface Props {
-  modalAPI: ModalAPI;
-}
+import Button from "./Buttons/Button";
 
 const SPLITS_LINK: Record<Game, { href: string; text: string }> = {
   hollowknight: {
@@ -72,24 +70,25 @@ function HelpModalMessage(props: { game: Game }): ReactNode {
   );
 }
 
-export default function Header({ modalAPI }: Props): ReactNode {
+interface Props {
+  modalAPI: ModalAPI;
+}
+
+export function HowToUse({ modalAPI }: Props): ReactNode {
   const game = useCurrentGame();
 
-  const showHelpModal = (): void => {
+  const showHelpModal = useCallback((): void => {
     modalAPI.showInfo({
       message: <HelpModalMessage game={game} />,
       size: "large",
       title: "Hollow knight instructions",
     });
-  };
+  }, [modalAPI, game]);
 
   return (
-    <div id="app">
-      <header className="flex w-full items-center justify-end">
-        <Button id="help" onClick={showHelpModal} type="ghost">
-          Help
-        </Button>
-      </header>
-    </div>
+    <Button id="help" onClick={showHelpModal} size="small" type="secondary">
+      <LuCircleHelp />
+      How to use
+    </Button>
   );
 }

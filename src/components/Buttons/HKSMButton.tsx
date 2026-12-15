@@ -1,6 +1,6 @@
-import { clsx } from "clsx";
 import type { ReactNode, Ref } from "react";
 import "./HKSMButton.css";
+import { cn } from "../../lib/cn";
 
 interface Props {
   children: ReactNode;
@@ -21,7 +21,7 @@ export default function HKSMButton({
 }: Props): ReactNode {
   return (
     <button
-      className={clsx(
+      className={cn(
         "hksm-button small-caps hover:bg-white/20 focus-visible:bg-white/20",
         className,
       )}

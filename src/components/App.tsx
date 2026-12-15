@@ -3,7 +3,6 @@ import { useState } from "react";
 import { useModal } from "../hooks/useModal";
 import AlertBanner from "./AlertBanner";
 import GamePanel from "./GamePanel";
-import Header from "./Header";
 import type { ModalState } from "./Modal";
 import Modal from "./Modal";
 
@@ -46,8 +45,7 @@ export default function App(): ReactNode {
         onClose={closeModal}
       />
       <AlertBanner />
-      <div className="flex min-h-dvh flex-col px-8">
-        <Header modalAPI={modalAPI} />
+      <div className="min-h-dvh px-8 py-12">
         <GamePanel modalAPI={modalAPI} />
       </div>
     </div>
