@@ -317,7 +317,7 @@ import EnterDauntilus from "./Enemy/ScourerBosun.png";
 import DestroyedDauntilusEngine from "./Enemy/ScourerCannoneer.png";
 import DauntilusEscape from "./Enemy/ScourerHookswain.png";
 import EnterPharloomBay from "./Wish/StrengthOfTheSea.png";
-import EnterUpperPharloomBay from "./Enemy/Groll.png";
+import EnterUpperPharloomBay from "./Misc/SeaOfSorrow.png";
 import SeenShakraBonebottom from "./NPC/Shakra.png";
 import SeenShakraMarrow from "./NPC/Shakra.png";
 import SeenShakraDeepDocks from "./NPC/Shakra.png";
