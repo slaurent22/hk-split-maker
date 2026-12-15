@@ -74,20 +74,20 @@ interface Props {
   modalAPI: ModalAPI;
 }
 
-export function HowToUse({ modalAPI }: Props): ReactNode {
+export default function HowToUse({ modalAPI }: Props): ReactNode {
   const game = useCurrentGame();
 
   const showHelpModal = useCallback((): void => {
     modalAPI.showInfo({
       message: <HelpModalMessage game={game} />,
       size: "large",
-      title: "Hollow knight instructions",
+      title: "HKSM instructions",
     });
   }, [modalAPI, game]);
 
   return (
     <Button id="help" onClick={showHelpModal} size="small" type="secondary">
-      <LuCircleHelp />
+      <LuCircleHelp aria-hidden="true" />
       How to use
     </Button>
   );

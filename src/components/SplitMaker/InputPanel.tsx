@@ -39,11 +39,58 @@ export default function InputPanel({
     setConfigInput,
   });
 
+  const onToggleAct1StartInfoClick = (): void => {
+    modalAPI.showInfo({
+      message: (
+        <div className="text-start">
+          <p>
+            This button toggles the starting split value between these two
+            options:
+            <ul className="list-inside list-disc">
+              <li>
+                <span className="font-semibold">Start New Game (Start)</span>{" "}
+                with <span className="font-semibold">0.000</span> timer start
+              </li>
+              <li>
+                <span className="font-semibold">Act 1 Start (Start)</span> with{" "}
+                <span className="font-semibold">21.760</span> timer start
+              </li>
+            </ul>
+          </p>
+
+          <a
+            className="underline"
+            href="https://www.speedrun.com/silksong/guides/5a1lq"
+            rel="noreferrer"
+            target="_blank"
+          >
+            Learn more about Autosave Start
+          </a>
+        </div>
+      ),
+      title: "Silksong Autosave Start",
+    });
+  };
+
   return (
     <div className="side" id="editor-section">
       <h2>Input Configuration</h2>
       <div className="output-container">
-        <div className="row">
+        <div className="flex flex-wrap justify-between gap-4">
+          {game === "silksong" && (
+            <div className="flex items-center gap-1">
+              <ArrowButton
+                disabled={splitOutputIsLoading}
+                id="toggle-act1-start"
+                onClick={onToggleAct1Start}
+                text="Toggle Autosave Start"
+              />
+              <button onClick={onToggleAct1StartInfoClick} type="button">
+                <span className="sr-only">Learn more</span>
+                <IoMdInformationCircleOutline size="1.5em" />
+              </button>
+            </div>
+          )}
           <ArrowButton
             disabled={splitOutputIsLoading}
             id="submit-button"
@@ -52,23 +99,7 @@ export default function InputPanel({
             text="Generate"
           />
         </div>
-        {game === "silksong" && (
-          <div className="row" style={{ alignItems: "center" }}>
-            <ArrowButton
-              disabled={splitOutputIsLoading}
-              id="toggle-act1-start"
-              onClick={onToggleAct1Start}
-              text="Toggle Autosave Start"
-            />
-            <a
-              href="https://www.speedrun.com/silksong/guides/5a1lq"
-              rel="noreferrer"
-              target="_blank"
-            >
-              <IoMdInformationCircleOutline size="1.5em" />
-            </a>
-          </div>
-        )}
+
         <Suspense
           fallback={
             <div className="hk-split-maker-monaco-editor">
