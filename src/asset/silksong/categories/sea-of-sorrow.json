@@ -24,7 +24,7 @@
         "FaydownCloakTrans",
         "EnterMemorium",
         "-SeenFleatopiaEmpty",
-        "TransitionExcludingDiscontinuities",
+        "EnterPharloomBay",
         "BoatbugTrans",
         "-Menu",
         "-BoatbugTrans",
@@ -32,7 +32,7 @@
         "-BoatbugTrans",
         "BoatbugTrans",
         "BoatbugTrans",
-        "TransitionExcludingDiscontinuities",
+        "EnterResearchLab",
         "SubmarineTrans",
         "-Menu",
         "SubmarineTrans",
@@ -46,18 +46,13 @@
         "-Menu",
         "SubmarineTrans",
         "SubmarineTrans",
-        "TransitionExcludingDiscontinuities",
-        "ManualSplit",
-        "ManualSplit",
+        "EnterDauntilus",
+        "DestroyedDauntilusEngine",
+        "DauntilusEscape",
         "SeafarerCrestEvo"
     ],
     "names": {
         "EnterGreymoor": ["Exit Far Fields", "%s"],
-        "TransitionExcludingDiscontinuities": [
-            "Enter DLC",
-            "Enter Research Center",
-            "Enter Bay Ship"
-        ],
         "BoatbugTrans": [
             "(30) Enter Clambite Cove",
             "Leave Clambite Cove",
@@ -82,10 +77,6 @@
             "[1D] Enter Drowned Depths",
             "[1U] Leave Drowned Depths",
             "[2D] Enter Bay Armada"
-        ],
-        "ManualSplit": [
-            "(Manual) Ship Escape Started",
-            "(Manual) Ship Escaped"
         ],
         "SeafarerCrestEvo": "Sea of Sorrow"
     },
