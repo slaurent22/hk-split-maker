@@ -1,6 +1,6 @@
-import { clsx } from "clsx";
 import type { ReactNode, Ref } from "react";
 import arrow from "../../asset/image/arrow.png";
+import { cn } from "../../lib/cn";
 import ButtonText from "./ButtonText";
 import HKSMButton from "./HKSMButton";
 import "./ArrowButton.css";
@@ -24,7 +24,7 @@ export default function ArrowButton({
 }: Props): ReactNode {
   return (
     <HKSMButton
-      className={clsx("arrow-button", className)}
+      className={cn("arrow-button", className)}
       disabled={disabled}
       id={id}
       onClick={onClick}

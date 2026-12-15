@@ -1,6 +1,6 @@
-import { clsx } from "clsx";
 import type { ReactNode, Ref } from "react";
 import "./HKSMButton.css";
+import { cn } from "../../lib/cn";
 
 interface Props {
   children: ReactNode;
@@ -24,10 +24,10 @@ export default function Button({
 }: Props): ReactNode {
   return (
     <button
-      className={clsx(
-        "bg-primary small-caps enabled:hover:bg-primary-dark focus-visible:bg-primary-dark h-fit rounded-sm px-4 py-2 text-xl text-white transition disabled:opacity-30",
+      className={cn(
+        "bg-primary small-caps enabled:hover:bg-primary-dark focus-visible:bg-primary-dark flex h-fit items-center gap-2 rounded-sm px-4 py-2 text-xl text-white transition disabled:opacity-30",
         className,
-        size === "small" && "text-md px-2 py-1",
+        size === "small" && "text-md gap-1 px-2 py-1",
         type === "secondary" &&
           "border-primary text-primary-light border-2 bg-transparent",
         type === "ghost" &&

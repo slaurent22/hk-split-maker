@@ -16,6 +16,8 @@ import {
   onShareGenerator,
 } from "./split-maker-utils.ts";
 import "./Configuration.css";
+import CommitMessage from "../CommitMessage.tsx";
+import { HowToUse } from "../HowToUse";
 
 const CategorySelect = lazy(() => import("../CategorySelect"));
 
@@ -99,7 +101,7 @@ export default function Configuration({
     setIncludeIcons(e.target.checked);
 
   return (
-    <div className="h-sidebar sticky top-12 flex w-2/5 flex-col items-center justify-between gap-4 rounded-sm bg-black/40 p-5">
+    <div className="h-sidebar sticky top-12 flex w-2/5 flex-col items-center gap-4 rounded-sm bg-black/40 p-5">
       <h1>
         <img
           alt="HK Split Maker logo"
@@ -108,6 +110,9 @@ export default function Configuration({
           src={logo}
         />
       </h1>
+
+      <HowToUse modalAPI={modalAPI} />
+
       <RadioCardGroup
         legend="Select game"
         name="game"
@@ -117,15 +122,6 @@ export default function Configuration({
       />
 
       <div className="flex w-full flex-col gap-3">
-        <input onChange={onImport} ref={importInputRef} type="file" />
-        <Button
-          disabled={splitOutputIsLoading}
-          id="import"
-          onClick={onImportButton}
-        >
-          Import splits
-        </Button>
-        <span>or...</span>
         <Suspense fallback={<div>Loading category select...</div>}>
           <CategorySelect
             data={categories}
@@ -135,6 +131,15 @@ export default function Configuration({
             value={getCategoryDefinition(categories, builtin ?? "") ?? null}
           />
         </Suspense>
+        <span>or...</span>
+        <input onChange={onImport} ref={importInputRef} type="file" />
+        <Button
+          disabled={splitOutputIsLoading}
+          id="import"
+          onClick={onImportButton}
+        >
+          Import splits
+        </Button>
       </div>
 
       <div>
@@ -167,6 +172,7 @@ export default function Configuration({
           Download ILs
         </Button>
       </div>
+      <CommitMessage />
     </div>
   );
 }

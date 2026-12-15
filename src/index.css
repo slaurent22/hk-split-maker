@@ -122,14 +122,6 @@ input[type="file"] {
   background-color: #010f1a;
 }
 
-.footer {
-  padding: 10px;
-  margin-top: 10px;
-  font-size: small;
-  color: white;
-  text-align: right;
-}
-
 .close-ab {
   float: right;
   padding: 0;

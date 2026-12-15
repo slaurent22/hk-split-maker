@@ -53,6 +53,7 @@
         "react-tabs": "^6.1.1",
         "react-tooltip": "^5.29.1",
         "sortablejs": "^1.15.7",
+        "tailwind-merge": "^3.7.3",
         "tailwindcss": "^4.3.5"
     },
     "devDependencies": {

@@ -3,7 +3,7 @@ import { useCallback, useEffect, useId, useRef } from "react";
 import ButtonText from "./Buttons/ButtonText";
 import HKSMButton from "./Buttons/HKSMButton";
 import "./Modal.css";
-import { clsx } from "clsx";
+import { cn } from "../lib/cn";
 
 export type ModalState =
   | {
@@ -100,7 +100,7 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
     <dialog
       aria-describedby={messageId}
       aria-labelledby={titleId}
-      className={clsx(
+      className={cn(
         "modal-dialog bg-primary-dark border-t-primary-light m-auto border border-white text-white shadow-xl backdrop:bg-black/30",
         isError && "border-t-red-400",
         modal.size === "large" ? "modal-size-large" : "modal-size-default",
