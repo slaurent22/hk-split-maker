@@ -333,9 +333,9 @@ function getUrl(id: string, qualifier: string): string {
     case "DauntilusEscape":
       return getUrl("ScourerHookswain", "Enemy");
     case "EnterPharloomBay":
-      return getUrl("Groll", "Enemy");
+      return getUrl("StrengthOfTheSea", "Wish");
     case "EnterUpperPharloomBay":
-      return getUrl("Craftmetal", "Item");
+      return getUrl("Groll", "Enemy");
 
     // Boss Transition/Encountered
     case "MossMotherTrans":
