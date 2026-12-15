@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { useCallback, useLayoutEffect, useRef } from "react";
+import { useCallback, useEffect, useRef } from "react";
 import type { GroupBase, MenuListProps } from "react-select";
 import { components } from "react-select";
 
@@ -11,7 +11,6 @@ export default function ScrollToSelectedMenuList<
   const { innerRef } = props;
   const listRef = useRef<HTMLDivElement | null>(null);
 
-  // react-select needs its own ref too, so forward to both
   const setRefs = useCallback(
     (el: HTMLDivElement | null): void => {
       listRef.current = el;
@@ -20,13 +19,21 @@ export default function ScrollToSelectedMenuList<
     [innerRef],
   );
 
-  useLayoutEffect(() => {
-    const list = listRef.current;
-    const selected = list?.querySelector<HTMLElement>('[aria-selected="true"]');
-    if (list && selected) {
-      list.scrollTop =
-        selected.offsetTop - list.clientHeight / 2 + selected.clientHeight / 2;
-    }
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      const list = listRef.current;
+      const selected = list?.querySelector<HTMLElement>(
+        '[aria-selected="true"]',
+      );
+      if (!(list && selected)) {
+        return;
+      }
+      const listRect = list.getBoundingClientRect();
+      const selRect = selected.getBoundingClientRect();
+      list.scrollTop +=
+        selRect.top - listRect.top - list.clientHeight / 2 + selRect.height / 2;
+    });
+    return (): void => cancelAnimationFrame(frame);
   }, []);
 
   return <components.MenuList {...props} innerRef={setRefs} />;
