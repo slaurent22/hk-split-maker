@@ -72,6 +72,7 @@ export function getNameAndGroup({
     case "HuntersMarchPostMiddleArenaTransition":
       return ["Hunter's March Arena Exit", qualifier];
     case "TrailsEndMenu":
+    case "AbershamTheInsatiableMenu":
       return [`${name} Menu`, qualifier];
   }
   return [name, qualifier];

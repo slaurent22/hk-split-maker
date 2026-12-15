@@ -306,6 +306,18 @@ import MemoriumTube from "./Misc/Ventrica.png";
 import VentricaTrans from "./Misc/Ventrica.png";
 import BoatbugTrans from "./Misc/Boat.png";
 import SubmarineTrans from "./Misc/Submarine.png";
+import UnlockSubmarine from "./Achievement/Voyager.png";
+import EnterResearchBasement from "./Enemy/StalkingTokk.png";
+import EnterResearchLab from "./Enemy/CreepingTokk.png";
+import PlasmalaxEncountered from "./Boss/Plasmalax.png";
+import CaptainBluebloodEncountered from "./Boss/CaptainBlueblood.png";
+import AbershamTheInsatiable from "./Boss/AbershamTheInsatiable.png";
+import AbershamTheInsatiableMenu from "./Boss/AbershamTheInsatiable.png";
+import EnterDauntilus from "./Enemy/ScourerBosun.png";
+import DestroyedDauntilusEngine from "./Enemy/ScourerCannoneer.png";
+import DauntilusEscape from "./Enemy/ScourerHookswain.png";
+import EnterPharloomBay from "./Enemy/Groll.png";
+import EnterUpperPharloomBay from "./Item/Craftmetal.png";
 import SeenShakraBonebottom from "./NPC/Shakra.png";
 import SeenShakraMarrow from "./NPC/Shakra.png";
 import SeenShakraDeepDocks from "./NPC/Shakra.png";
@@ -464,6 +476,7 @@ import SteelSpines from "./Collectable/SteelSpines.png";
 import MaidensSoul from "./Collectable/MaidensSoul.png";
 import HermitsSoul from "./Collectable/HermitsSoul.png";
 import SeekersSoul from "./Collectable/SeekersSoul.png";
+import Lodestone from "./Collectable/Lodestone.png";
 import LostLace from "./Boss/LostLace.png";
 import HunterCrest from "./Crest/HunterCrest.png";
 export default {
@@ -771,6 +784,18 @@ export default {
   VentricaTrans,
   BoatbugTrans,
   SubmarineTrans,
+  UnlockSubmarine,
+  EnterResearchBasement,
+  EnterResearchLab,
+  PlasmalaxEncountered,
+  CaptainBluebloodEncountered,
+  AbershamTheInsatiable,
+  AbershamTheInsatiableMenu,
+  EnterDauntilus,
+  DestroyedDauntilusEngine,
+  DauntilusEscape,
+  EnterPharloomBay,
+  EnterUpperPharloomBay,
   SeenShakraBonebottom,
   SeenShakraMarrow,
   SeenShakraDeepDocks,
@@ -929,6 +954,7 @@ export default {
   MaidensSoul,
   HermitsSoul,
   SeekersSoul,
+  Lodestone,
   LostLace,
   HunterCrest,
 };

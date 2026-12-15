@@ -306,6 +306,18 @@
         "VentricaTrans",
         "BoatbugTrans",
         "SubmarineTrans",
+        "UnlockSubmarine",
+        "EnterResearchBasement",
+        "EnterResearchLab",
+        "PlasmalaxEncountered",
+        "CaptainBluebloodEncountered",
+        "AbershamTheInsatiable",
+        "AbershamTheInsatiableMenu",
+        "EnterDauntilus",
+        "DestroyedDauntilusEngine",
+        "DauntilusEscape",
+        "EnterPharloomBay",
+        "EnterUpperPharloomBay",
         "SeenShakraBonebottom",
         "SeenShakraMarrow",
         "SeenShakraDeepDocks",
@@ -463,7 +475,8 @@
         "SteelSpines",
         "MaidensSoul",
         "HermitsSoul",
-        "SeekersSoul"
+        "SeekersSoul",
+        "Lodestone"
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions"
 }
