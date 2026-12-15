@@ -17,7 +17,7 @@ import {
 } from "./split-maker-utils.ts";
 import "./Configuration.css";
 import CommitMessage from "../CommitMessage.tsx";
-import { HowToUse } from "../HowToUse";
+import HowToUse from "../HowToUse";
 
 const CategorySelect = lazy(() => import("../CategorySelect"));
 
