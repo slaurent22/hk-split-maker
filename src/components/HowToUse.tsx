@@ -33,11 +33,11 @@ function HelpModalMessage(props: { game: Game }): ReactNode {
           <a href={link.href} rel="noreferrer" target="_blank">
             {link.text}
           </a>{" "}
-          file. For example, if you want to split on "Mask Fragment 4 (Upgrade)"
-          , then use "Mask1" as the split id. As an easier alternative, use the
-          "Add autosplit" select box. You can type to search or scroll within
-          it. When you select an option, it will be added to the bottom of the
-          "splitIds".
+          file. For example, if you want to split on "Mask Fragment 4
+          (Upgrade)", then use "Mask1" as the split id. As an easier
+          alternative, use the "Add autosplit" select box. You can type to
+          search or scroll within it. When you select an option, it will be
+          added to the bottom of the "splitIds".
         </li>
         <li>
           List your desired splits in the "splitIds" section of the
@@ -63,7 +63,7 @@ function HelpModalMessage(props: { game: Game }): ReactNode {
         </li>
         <li>
           Click "Download", and save the file to your computer. Open this file
-          in LiveSplit via right click ➡ Open Splits ➡ From File'
+          in LiveSplit via right click ➡ Open Splits ➡ From File
         </li>
       </ol>
     </div>
