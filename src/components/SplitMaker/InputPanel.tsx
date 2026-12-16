@@ -46,17 +46,17 @@ export default function InputPanel({
           <p>
             This button toggles the starting split value between these two
             options:
-            <ul className="list-inside list-disc">
-              <li>
-                <span className="font-semibold">Start New Game (Start)</span>{" "}
-                with <span className="font-semibold">0.000</span> timer start
-              </li>
-              <li>
-                <span className="font-semibold">Act 1 Start (Start)</span> with{" "}
-                <span className="font-semibold">21.760</span> timer start
-              </li>
-            </ul>
           </p>
+          <ul className="list-inside list-disc">
+            <li>
+              <span className="font-semibold">Start New Game (Start)</span> with{" "}
+              <span className="font-semibold">0.000</span> timer start
+            </li>
+            <li>
+              <span className="font-semibold">Act 1 Start (Start)</span> with{" "}
+              <span className="font-semibold">21.760</span> timer start
+            </li>
+          </ul>
 
           <a
             className="underline"

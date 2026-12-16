@@ -114,9 +114,9 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
         <h2 className="modal-title" id={titleId}>
           {modal.title}
         </h2>
-        <p className="modal-message" id={messageId}>
+        <div className="modal-message" id={messageId}>
           {modal.message}
-        </p>
+        </div>
         <div className="modal-actions">
           {modal.kind === "confirm" ? (
             <>
