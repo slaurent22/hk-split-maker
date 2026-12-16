@@ -34,7 +34,7 @@ h2 {
 }
 
 a {
-  @apply text-primary;
+  @apply text-primary-light underline;
 }
 
 button,

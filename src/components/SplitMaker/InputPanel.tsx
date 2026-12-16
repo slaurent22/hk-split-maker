@@ -59,7 +59,6 @@ export default function InputPanel({
           </ul>
 
           <a
-            className="underline"
             href="https://www.speedrun.com/silksong/guides/5a1lq"
             rel="noreferrer"
             target="_blank"

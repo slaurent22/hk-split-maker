@@ -14,9 +14,7 @@ const NOTICE: ModalState = {
     <>
       This is an in-progress redesign branch deployment, so functionality is
       impacted. For stable functionality, use the main site at{" "}
-      <a className="underline" href="https://hksplitmaker.com/">
-        https://hksplitmaker.com/
-      </a>
+      <a href="https://hksplitmaker.com/">https://hksplitmaker.com/</a>
     </>
   ),
   title: "Redesign preview",
