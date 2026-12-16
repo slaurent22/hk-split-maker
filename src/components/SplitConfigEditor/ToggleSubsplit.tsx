@@ -1,11 +1,13 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
-import { TiArrowMaximise, TiArrowMinimise } from "react-icons/ti";
+import { LuArrowLeftToLine, LuArrowRightToLine } from "react-icons/lu";
+import { cn } from "../../lib/cn.ts";
 import type { Config } from "../../lib/lss";
 import Tooltip from "../Tooltip";
 
 interface Props {
   index: number;
+  name: string;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
   subsplit?: boolean;
@@ -13,11 +15,12 @@ interface Props {
 
 export default function ToggleSubsplit({
   index,
+  name,
   subsplit,
   parsedConfig,
   onChange,
 }: Props): ReactNode {
-  const Component = subsplit ? TiArrowMaximise : TiArrowMinimise;
+  const Component = subsplit ? LuArrowLeftToLine : LuArrowRightToLine;
   const tooltip = subsplit ? "Convert to normal split" : "Convert to subsplit";
   const toggleOnClick = useCallback((): void => {
     if (!parsedConfig.splitIds) {
@@ -36,11 +39,18 @@ export default function ToggleSubsplit({
   }, [index, parsedConfig, onChange, subsplit]);
   return (
     <Tooltip content={tooltip}>
-      <Component
+      <button
+        aria-label={`Subsplit ${name}`}
+        aria-pressed={subsplit ?? false}
+        className={cn(
+          subsplit ? "ml-8" : "",
+          "rounded-full p-2 transition-all duration-200 hover:bg-white/30",
+        )}
         onClick={toggleOnClick}
-        size="1.5em"
-        style={{ cursor: "pointer" }}
-      />
+        type="button"
+      >
+        <Component aria-hidden={true} size="1em" />
+      </button>
     </Tooltip>
   );
 }

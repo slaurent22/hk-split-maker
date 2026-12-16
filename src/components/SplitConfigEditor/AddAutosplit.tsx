@@ -1,11 +1,12 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
-import { TiPlus } from "react-icons/ti";
+import { LuCirclePlus } from "react-icons/lu";
 import { useCurrentGame } from "../../hooks";
 import type { Config } from "../../lib/lss";
 
 interface Props {
   index: number;
+  name: string;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
 }
@@ -14,6 +15,7 @@ export default function AddAutosplit({
   parsedConfig,
   onChange,
   index,
+  name,
 }: Props): ReactNode {
   const game = useCurrentGame();
   const defaultSplit = game === "hollowknight" ? "AbyssShriek" : "SilkSpear";
@@ -31,9 +33,17 @@ export default function AddAutosplit({
     });
   }, [parsedConfig, index, onChange, defaultSplit]);
   return (
-    <div style={{ alignItems: "center", display: "flex" }}>
-      <TiPlus onClick={addOnChange} size="1em" style={{ cursor: "pointer" }} />
-      <span>Add autosplit</span>
+    <div className="flex w-full items-center gap-2">
+      <div className="bg-primary/40 h-0.5 w-full rounded-full" />
+      <button
+        aria-label={`Add split after ${name}`}
+        className="text-primary-light flex w-fit items-center transition-all hover:rotate-12"
+        onClick={addOnChange}
+        type="button"
+      >
+        <LuCirclePlus aria-hidden={true} size="1.5em" />
+      </button>
+      <div className="bg-primary/40 h-0.5 w-full rounded-full" />
     </div>
   );
 }

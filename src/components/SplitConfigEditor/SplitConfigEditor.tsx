@@ -7,18 +7,18 @@ import { ReactSortable } from "react-sortablejs";
 import { Tab, TabList, TabPanel, Tabs } from "react-tabs";
 import { useCurrentGame } from "../../hooks";
 import type { Config } from "../../lib/lss";
-import SplitSelect from "./SplitSelect";
-import type { SplitOption } from "./SplitSelectOption";
-import "react-tabs/style/react-tabs.css";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
 import AddFirstAutosplit from "./AddFirstAutosplit";
 import EndTriggeringAutosplit from "./EndTriggeringAutosplit";
 import SingleAutosplitSelect from "./SingleAutosplitSelect";
+import SplitSelect from "./SplitSelect";
+import type { SplitOption } from "./SplitSelectOption";
 
 const SplitConfigJsonEditor = lazy(() => import("../SplitConfigJsonEditor"));
 
 interface Props {
+  children?: ReactNode;
   isGeneratingSplits: boolean;
   isLoading: boolean;
   onChange: (value: string | undefined) => void;
@@ -100,67 +100,86 @@ export default function SplitConfigEditor(props: Props): ReactNode {
 
   return (
     <Tabs focusTabOnClick={false}>
-      <TabList>
-        <Tab>UI</Tab>
-        <Tab>JSON</Tab>
-      </TabList>
-      <TabPanel>
-        {hasSplits(parsedConfig) ? (
-          <ReactSortable
-            dragClass="autosplits-sortable-drag-class"
-            ghostClass="autosplits-sortable-ghost-class"
-            list={getItemInterfaceArr(parsedConfig.splitIds)}
-            setList={sortableSetList}
+      <TabList className="flex">
+        {["UI", "JSON"].map((label) => (
+          <Tab
+            className="bg-primary-dark hover:bg-primary-dark/70 w-36 cursor-pointer rounded-t-sm py-2 text-center text-lg aria-selected:bg-black/30"
+            key={label}
           >
-            {parsedConfig.splitIds.map((splitId, index) => (
-              <SingleAutosplitSelect
-                disabled={disabled}
-                id={`single-autosplit-select-${index}`}
-                index={index}
-                // biome-ignore lint/suspicious/noArrayIndexKey: designing a robust unique-key system for this list is too complicated for now
-                key={index}
-                onChange={onChangeParsedConfig}
-                parsedConfig={parsedConfig}
-                splitId={splitId}
-              />
-            ))}
-          </ReactSortable>
-        ) : (
-          <AddFirstAutosplit
-            onChange={onChangeParsedConfig}
-            parsedConfig={parsedConfig}
-          />
-        )}
-        {game === "hollowknight" && (
-          <EndTriggeringAutosplit
-            disabled={disabled}
-            onChange={onChangeParsedConfig}
-            parsedConfig={parsedConfig}
-          />
-        )}
-      </TabPanel>
-      <TabPanel>
-        <SplitSelect
-          disabled={disabled}
-          id={`split-select-${game}`}
-          onChange={onChangeSplitSelect}
-        />
-        <div className="hk-split-maker-monaco-editor">
-          {props.isLoading ? (
-            <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
-          ) : null}
-          {props.isGeneratingSplits ? (
-            <EditorLoading label={LABELS.GENERATING_SPLITS} />
-          ) : null}
-          <Suspense fallback={<EditorLoading label={LABELS.LOADING_EDITOR} />}>
-            <SplitConfigJsonEditor
-              onChange={onChange}
-              onMount={handleEditorDidMount}
-              value={props.value}
-            />
-          </Suspense>
+            {label}
+          </Tab>
+        ))}
+      </TabList>
+      <div className="rounded-sm rounded-tl-none bg-black/30 p-8">
+        <div className="flex items-baseline gap-3">
+          <h2>
+            <span className="text-2xl font-normal">List of splits</span>
+          </h2>
+          <span className="text-primary-light text-base font-bold">
+            total of {parsedConfig.splitIds?.length ?? 0} splits
+          </span>
         </div>
-      </TabPanel>
+        {props.children}
+        <TabPanel>
+          {hasSplits(parsedConfig) ? (
+            <ReactSortable
+              dragClass="bg-black/50"
+              ghostClass="bg-black/50"
+              list={getItemInterfaceArr(parsedConfig.splitIds)}
+              setList={sortableSetList}
+            >
+              {parsedConfig.splitIds.map((splitId, index) => (
+                <SingleAutosplitSelect
+                  disabled={disabled}
+                  id={`single-autosplit-select-${index}`}
+                  index={index}
+                  // biome-ignore lint/suspicious/noArrayIndexKey: designing a robust unique-key system for this list is too complicated for now
+                  key={index}
+                  onChange={onChangeParsedConfig}
+                  parsedConfig={parsedConfig}
+                  splitId={splitId}
+                />
+              ))}
+            </ReactSortable>
+          ) : (
+            <AddFirstAutosplit
+              onChange={onChangeParsedConfig}
+              parsedConfig={parsedConfig}
+            />
+          )}
+          {game === "hollowknight" && (
+            <EndTriggeringAutosplit
+              disabled={disabled}
+              onChange={onChangeParsedConfig}
+              parsedConfig={parsedConfig}
+            />
+          )}
+        </TabPanel>
+        <TabPanel>
+          <SplitSelect
+            disabled={disabled}
+            id={`split-select-${game}`}
+            onChange={onChangeSplitSelect}
+          />
+          <div className="hk-split-maker-monaco-editor">
+            {props.isLoading ? (
+              <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
+            ) : null}
+            {props.isGeneratingSplits ? (
+              <EditorLoading label={LABELS.GENERATING_SPLITS} />
+            ) : null}
+            <Suspense
+              fallback={<EditorLoading label={LABELS.LOADING_EDITOR} />}
+            >
+              <SplitConfigJsonEditor
+                onChange={onChange}
+                onMount={handleEditorDidMount}
+                value={props.value}
+              />
+            </Suspense>
+          </div>
+        </TabPanel>
+      </div>
     </Tabs>
   );
 }

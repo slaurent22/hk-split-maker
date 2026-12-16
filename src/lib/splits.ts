@@ -37,7 +37,13 @@ function getGroupedSplitDefinitions(
 
 interface SelectOptionGroup {
   label: string;
-  options: Array<{ value: string; label: string; tooltip: string }>;
+  options: Array<{
+    value: string;
+    label: string;
+    name: string;
+    group: string;
+    tooltip: string;
+  }>;
 }
 
 function getSelectOptionGroups(
@@ -48,7 +54,9 @@ function getSelectOptionGroups(
     Object.freeze({
       label: groupName,
       options: splitDefs.map((split) => ({
+        group: split.group,
         label: split.description,
+        name: split.name,
         tooltip: split.tooltip,
         value: split.id,
       })),
