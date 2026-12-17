@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { IoMdInformationCircleOutline } from "react-icons/io";
+import { LuInfo } from "react-icons/lu";
 import type { GroupBase, OptionProps } from "react-select";
 import { components } from "react-select";
 import Tooltip from "../Tooltip";
@@ -31,7 +31,7 @@ export default function SplitSelectOption<
               role="img"
               style={{ cursor: "help", display: "inline-flex" }}
             >
-              <IoMdInformationCircleOutline size="1.2em" />
+              <LuInfo size="1.2em" />
             </span>
           </Tooltip>
         ) : null}

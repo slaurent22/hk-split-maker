@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
-import { IoMdClose } from "react-icons/io";
+import { LuX } from "react-icons/lu";
 import type { Config } from "../../lib/lss";
 import Tooltip from "../Tooltip";
 
@@ -37,7 +37,7 @@ export default function DeleteAutosplit({
         onClick={deleteOnChange}
         type="button"
       >
-        <IoMdClose aria-hidden={true} size="1em" />
+        <LuX aria-hidden={true} size="1em" />
       </button>
     </Tooltip>
   );

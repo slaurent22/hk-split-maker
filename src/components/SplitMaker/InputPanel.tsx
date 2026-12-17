@@ -1,6 +1,6 @@
 import type { Dispatch, ReactNode, SetStateAction } from "react";
 import { lazy, Suspense } from "react";
-import { IoMdInformationCircleOutline } from "react-icons/io";
+import { LuInfo } from "react-icons/lu";
 import type { ModalAPI } from "../../hooks/useModal";
 import type { Game } from "../../lib/game-param";
 import ArrowButton from "../Buttons/ArrowButton";
@@ -96,7 +96,7 @@ export default function InputPanel({
               />
               <button onClick={onToggleAct1StartInfoClick} type="button">
                 <span className="sr-only">Learn more</span>
-                <IoMdInformationCircleOutline size="1.5em" />
+                <LuInfo size="1.5em" />
               </button>
             </div>
           )}

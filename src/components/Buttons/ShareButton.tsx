@@ -1,5 +1,5 @@
 import type { ReactNode, Ref } from "react";
-import { TiArrowForwardOutline } from "react-icons/ti";
+import { LuShare2 } from "react-icons/lu";
 import ButtonText from "./ButtonText";
 import HKSMButton from "./HKSMButton";
 
@@ -19,7 +19,7 @@ export default function ShareButton({
   return (
     <HKSMButton disabled={disabled} id={id} onClick={onClick} ref={ref}>
       <ButtonText>Share</ButtonText>
-      <TiArrowForwardOutline aria-hidden={true} size="1.5em" />
+      <LuShare2 aria-hidden={true} size="1.5em" />
     </HKSMButton>
   );
 }

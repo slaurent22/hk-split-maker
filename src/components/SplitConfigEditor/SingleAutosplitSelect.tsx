@@ -11,6 +11,7 @@ import {
 import Tooltip from "../Tooltip";
 import AddAutosplit from "./AddAutosplit";
 import DeleteAutosplit from "./DeleteAutosplit";
+import MoveAnchor from "./MoveAnchor";
 import SplitLabel from "./Splitlabel.tsx";
 import SplitSelect from "./SplitSelect";
 import type { SplitOption } from "./SplitSelectOption";
@@ -98,6 +99,7 @@ export default function SingleAutosplitSelect({
     <div>
       <div className="flex h-14 cursor-grab items-center justify-between gap-4">
         <div className="flex w-full items-center">
+          <MoveAnchor />
           <ToggleSubsplit
             index={index}
             name={name}
