@@ -3,7 +3,7 @@ frontend:
   phases:
     preBuild:
       commands:
-        - dnf install -y libatomic #node 26 requires this now
+        - sudo dnf install -y libatomic #node 26 requires this now
         - nvm install
         - nvm use # use version specified by .nvmrc
         - npm ci
