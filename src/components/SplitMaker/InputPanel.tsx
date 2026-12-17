@@ -72,9 +72,19 @@ export default function InputPanel({
   };
 
   return (
-    <div className="side" id="editor-section">
-      <h2>Input Configuration</h2>
-      <div className="output-container">
+    <Suspense
+      fallback={
+        <div className="hk-split-maker-monaco-editor">
+          <EditorLoading label={LABELS.LOADING_SPLIT_CONFIG_EDITOR} />
+        </div>
+      }
+    >
+      <SplitConfigEditor
+        isGeneratingSplits={splitOutputIsLoading}
+        isLoading={configInputIsLoading}
+        onChange={onUserEdit}
+        value={configInput}
+      >
         <div className="flex flex-wrap justify-between gap-4">
           {game === "silksong" && (
             <div className="flex items-center gap-1">
@@ -98,21 +108,7 @@ export default function InputPanel({
             text="Generate"
           />
         </div>
-        <Suspense
-          fallback={
-            <div className="hk-split-maker-monaco-editor">
-              <EditorLoading label={LABELS.LOADING_SPLIT_CONFIG_EDITOR} />
-            </div>
-          }
-        >
-          <SplitConfigEditor
-            isGeneratingSplits={splitOutputIsLoading}
-            isLoading={configInputIsLoading}
-            onChange={onUserEdit}
-            value={configInput}
-          />
-        </Suspense>
-      </div>
-    </div>
+      </SplitConfigEditor>
+    </Suspense>
   );
 }

@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
-import { useCallback } from "react";
+import { useCallback, useState } from "react";
+import { LuPencil } from "react-icons/lu";
 import { useCurrentGame } from "../../hooks";
 import type { Config } from "../../lib/lss";
 import { SUB_SPLIT_RE } from "../../lib/lss";
@@ -9,10 +10,9 @@ import {
 } from "../../lib/splits";
 import AddAutosplit from "./AddAutosplit";
 import DeleteAutosplit from "./DeleteAutosplit";
-import MoveAnchor from "./MoveAnchor";
+import SplitLabel from "./Splitlabel.tsx";
 import SplitSelect from "./SplitSelect";
 import type { SplitOption } from "./SplitSelectOption";
-import SubsplitIndicator from "./SubsplitIndicator";
 import ToggleSubsplit from "./ToggleSubsplit";
 
 const hkSplitDefinitions = hkParseSplitsDefinitions();
@@ -41,7 +41,9 @@ function useSplitOption(splitId: string): SplitOptionWithSubsplit | undefined {
     return undefined;
   }
   return {
+    group: split.group,
     label: split.description,
+    name: split.name,
     subsplit,
     tooltip: split.tooltip,
     value: split.id,
@@ -66,6 +68,7 @@ export default function SingleAutosplitSelect({
   splitId,
 }: Props): ReactNode {
   const value = useSplitOption(splitId);
+  const [isEditing, setIsEditing] = useState(false);
   const splitSelectOnChange = useCallback(
     (val: SplitOption | null): void => {
       if (!(parsedConfig.splitIds && val)) {
@@ -82,37 +85,60 @@ export default function SingleAutosplitSelect({
     },
     [index, onChange, parsedConfig, value],
   );
+  const name = value?.name ?? splitId;
+  const startEditing = (): void => setIsEditing(true);
+  const stopEditing = (): void => setIsEditing(false);
+  const onSelectChange = (val: SplitOption | null): void => {
+    splitSelectOnChange(val);
+    stopEditing();
+  };
+
   return (
     <div>
-      <div
-        style={{
-          alignItems: "center",
-          display: "flex",
-        }}
-      >
-        <MoveAnchor />
-        {value?.subsplit ? <SubsplitIndicator /> : null}
-        <SplitSelect
-          controlStyleOverrides={{ margin: "8px 8px 8px 8px" }}
-          disabled={disabled}
-          id={id}
-          onChange={splitSelectOnChange}
-          value={value}
-        />
+      <div className="flex h-14 cursor-grab items-center justify-between gap-4">
+        <div className="flex w-full items-center">
+          <ToggleSubsplit
+            index={index}
+            name={name}
+            onChange={onChange}
+            parsedConfig={parsedConfig}
+            subsplit={value?.subsplit}
+          />
+          {isEditing ? (
+            <SplitSelect
+              autoFocus={true}
+              defaultMenuIsOpen={true}
+              disabled={disabled}
+              id={id}
+              onBlur={stopEditing}
+              onChange={onSelectChange}
+              value={value}
+            />
+          ) : (
+            <div className="flex items-center gap-4">
+              <SplitLabel group={value?.group} name={name} />
+              <button
+                aria-label={`Edit ${name}`}
+                className="rounded-full p-2 transition-all duration-200 hover:bg-white/30"
+                disabled={disabled}
+                onClick={startEditing}
+                type="button"
+              >
+                <LuPencil />
+              </button>
+            </div>
+          )}
+        </div>
         <DeleteAutosplit
           index={index}
+          name={name}
           onChange={onChange}
           parsedConfig={parsedConfig}
-        />
-        <ToggleSubsplit
-          index={index}
-          onChange={onChange}
-          parsedConfig={parsedConfig}
-          subsplit={value?.subsplit}
         />
       </div>
       <AddAutosplit
         index={index}
+        name={name}
         onChange={onChange}
         parsedConfig={parsedConfig}
       />

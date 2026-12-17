@@ -1,17 +1,19 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
-import { TiDelete } from "react-icons/ti";
+import { IoMdClose } from "react-icons/io";
 import type { Config } from "../../lib/lss";
 import Tooltip from "../Tooltip";
 
 interface Props {
   index: number;
+  name: string;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
 }
 
 export default function DeleteAutosplit({
   index,
+  name,
   onChange,
   parsedConfig,
 }: Props): ReactNode {
@@ -29,11 +31,14 @@ export default function DeleteAutosplit({
   }, [index, onChange, parsedConfig]);
   return (
     <Tooltip content="Delete this autosplit">
-      <TiDelete
+      <button
+        aria-label={`Delete ${name}`}
+        className="rounded-full p-2 transition-all duration-200 hover:bg-white/30"
         onClick={deleteOnChange}
-        size="1.5em"
-        style={{ cursor: "pointer" }}
-      />
+        type="button"
+      >
+        <IoMdClose aria-hidden={true} size="1em" />
+      </button>
     </Tooltip>
   );
 }

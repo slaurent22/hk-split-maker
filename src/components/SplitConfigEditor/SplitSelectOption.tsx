@@ -5,7 +5,9 @@ import { components } from "react-select";
 import Tooltip from "../Tooltip";
 
 export interface SplitOption {
+  group: string;
   label: string;
+  name: string;
   tooltip: string;
   value: string;
 }
