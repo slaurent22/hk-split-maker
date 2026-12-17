@@ -98,7 +98,6 @@ export default function InputPanel({
             text="Generate"
           />
         </div>
-
         <Suspense
           fallback={
             <div className="hk-split-maker-monaco-editor">
