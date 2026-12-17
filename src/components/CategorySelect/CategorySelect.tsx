@@ -49,19 +49,24 @@ export default function CategorySelect({
   );
 
   return (
-    <BaseSelect<CategoryOption>
-      components={{
-        Option: CategorySelectOption,
-        SelectContainer: CategorySelectSelectContainer,
-        SingleValue: CategorySelectSingleValue,
-      }}
-      filterOption={createFilter(filterConfig)}
-      id={id}
-      isDisabled={disabled}
-      onChange={baseSelectOnChange}
-      options={optGroups}
-      placeholder="Pre-made Category: Select or type to search..."
-      value={selectedOption}
-    />
+    <div>
+      <label className="small-caps mb-2 text-white" htmlFor={id}>
+        Pre-made Category
+      </label>
+      <BaseSelect<CategoryOption>
+        components={{
+          Option: CategorySelectOption,
+          SelectContainer: CategorySelectSelectContainer,
+          SingleValue: CategorySelectSingleValue,
+        }}
+        filterOption={createFilter(filterConfig)}
+        id={id}
+        isDisabled={disabled}
+        onChange={baseSelectOnChange}
+        options={optGroups}
+        placeholder="Select or type to search..."
+        value={selectedOption}
+      />
+    </div>
   );
 }

@@ -203,7 +203,7 @@ function validateAutosplits(
   });
   if (undefinedSplitIds.length > 0) {
     return {
-      message: `One or more split ids are unknown: ${undefinedSplitIds.join(", ")}`,
+      message: `One or more split ids are unknown. Your .lss file is still downloaded but these autosplits might not work: ${undefinedSplitIds.join(", ")}`,
       ok: true,
       warning: true,
     };
@@ -235,20 +235,20 @@ function onSubmitGenerator({
   setSplitOutput,
   setSplitOutputIsLoading,
 }: OnSubmitOptions) {
-  return async (): Promise<void> => {
+  return async (): Promise<boolean> => {
     const configObject = tryParseConfig(configInput);
     if (!configObject) {
       modalAPI.showError({
         message: "Failed to parse config as JSON",
         title: "Invalid JSON",
       });
-      return;
+      return false;
     }
 
     const { ok, warning, message } = validateAutosplits(game, configObject);
     if (!ok) {
       modalAPI.showError({ message, title: "Invalid Configuration" });
-      return;
+      return false;
     }
     if (warning) {
       modalAPI.showInfo({
@@ -273,12 +273,13 @@ function onSubmitGenerator({
           "Failed to create splits. The error has been logged to console.error",
         title: "Generation Failed",
       });
-      return;
+      return false;
     } finally {
       setSplitOutputIsLoading(false);
     }
 
     setSplitOutput(output);
+    return true;
   };
 }
 
@@ -321,17 +322,20 @@ export function loadBuiltin({
     .then((json) => {
       if (!cancelled) {
         setConfigInput(json);
+        setShareButtonDisabled(false);
       }
     })
     .finally(() => {
       if (!cancelled) {
         setConfigInputIsLoading(false);
+        setShareButtonDisabled(false);
       }
     });
 
   return () => {
     cancelled = true;
     setConfigInputIsLoading(false);
+    setShareButtonDisabled(false);
   };
 }
 
@@ -483,7 +487,7 @@ interface Generation {
   onDownload: () => void;
   onDownloadILs: () => Promise<void>;
   onSplitOutputChange: (value: string | undefined) => void;
-  onSubmit: () => Promise<void>;
+  onSubmit: () => Promise<boolean>;
   splitOutput: string;
   splitOutputIsLoading: boolean;
 }

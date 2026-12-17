@@ -1,6 +1,6 @@
 import type { ChangeEvent, ReactNode } from "react";
 import { useCallback } from "react";
-import { LuCircleCheck } from "react-icons/lu";
+import { cn } from "../lib/cn";
 
 export interface RadioCardOption {
   imageSrc: string;
@@ -30,12 +30,15 @@ export default function RadioCardGroup({
     [onChange],
   );
   return (
-    <fieldset>
-      <legend className="small-caps text-xl text-white">{legend}</legend>
-      <div className="grid grid-cols-2 gap-2">
+    <fieldset className="w-full">
+      <legend className="small-caps text-white">{legend}</legend>
+      <div className="mt-1 flex items-center gap-2">
         {options.map((option) => (
           <label
-            className="group flex cursor-pointer flex-col items-center gap-2"
+            className={cn(
+              "group border-primary hover:bg-primary-dark flex cursor-pointer items-center gap-1 rounded-sm border px-2 py-1",
+              option.value === value && "bg-primary",
+            )}
             key={option.value}
           >
             <input
@@ -46,20 +49,8 @@ export default function RadioCardGroup({
               type="radio"
               value={option.value}
             />
-
-            <span className="hover:bg-primary-light/30 group-has-checked:border-primary-light group-has-focus-visible:outline-primary-light relative block size-16 rounded-lg border-2 border-white p-3 transition group-has-focus-visible:outline-2 group-has-focus-visible:outline-offset-4">
-              <img
-                alt=""
-                className="size-full object-cover"
-                src={option.imageSrc}
-              />
-
-              <LuCircleCheck className="text-primary-light absolute right-1 bottom-1 hidden size-5 group-has-checked:block" />
-            </span>
-
-            <span className="font-serif text-base text-white">
-              {option.label}
-            </span>
+            <img alt="" className="h-7 object-cover" src={option.imageSrc} />
+            <span className="font-medium">{option.label}</span>
           </label>
         ))}
       </div>

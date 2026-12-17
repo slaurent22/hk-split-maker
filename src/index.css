@@ -114,14 +114,6 @@ input[type="file"] {
   @apply bg-black/50;
 }
 
-.alert-banner {
-  padding: 10px;
-  padding-left: 10%;
-  margin-bottom: 10px;
-  color: white;
-  background-color: #010f1a;
-}
-
 .close-ab {
   float: right;
   padding: 0;

@@ -99,11 +99,11 @@ export default function SplitConfigEditor(props: Props): ReactNode {
   const disabled = props.isLoading || props.isGeneratingSplits;
 
   return (
-    <Tabs className="flex flex-1 flex-col" focusTabOnClick={false}>
-      <TabList className="flex gap-1">
+    <Tabs focusTabOnClick={false}>
+      <TabList className="flex gap-2">
         {["UI", "JSON"].map((label) => (
           <Tab
-            className="bg-primary-dark hover:bg-primary-dark/70 w-36 cursor-pointer rounded-t-sm py-2 text-center text-lg aria-selected:bg-black/30"
+            className="bg-primary-light/10 hover:bg-primary-dark/70 border-primary-light/20 w-36 cursor-pointer rounded-t-sm py-2 text-center text-lg aria-selected:bg-black/30"
             key={label}
           >
             {label}

@@ -16,6 +16,8 @@ import {
   onShareGenerator,
 } from "./split-maker-utils.ts";
 import "./Configuration.css";
+import { LuDownload, LuShare2 } from "react-icons/lu";
+import { useAlertBanner } from "../AlertBanner/AlertBannerContext";
 import CommitMessage from "../CommitMessage.tsx";
 import HowToUse from "../HowToUse";
 
@@ -36,12 +38,12 @@ const GAMES: Array<{ value: Game; label: string; imageSrc: string }> = [
 
 interface Props {
   configInput: string;
-  downloadDisabled: boolean;
   game: Game;
   includeIcons: boolean;
   modalAPI: ModalAPI;
   onDownload: () => void;
   onDownloadILs: () => Promise<void>;
+  onGenerate: () => Promise<boolean>;
   setConfigInput: Dispatch<SetStateAction<string>>;
   setIncludeIcons: Dispatch<SetStateAction<boolean>>;
   shareButtonDisabled: boolean;
@@ -59,9 +61,13 @@ export default function Configuration({
   shareButtonDisabled,
   onDownload,
   onDownloadILs,
-  downloadDisabled,
+  onGenerate,
 }: Props): ReactNode {
   const [searchParams, setSearchParams] = useSearchParams();
+  const {
+    isVisible: isAlertBannerVisible,
+    setIsVisible: setIsAlertBannerVisible,
+  } = useAlertBanner();
   const builtin = searchParams.get("builtin") ?? undefined;
   const importInputRef = useRef<HTMLInputElement>(null);
   const categories = getCategoryDirectory(game);
@@ -100,8 +106,28 @@ export default function Configuration({
   const toggleIconsOnChange = (e: ChangeEvent<HTMLInputElement>): void =>
     setIncludeIcons(e.target.checked);
 
+  const handleDownload = async (): Promise<void> => {
+    const isGenerateSuccessfull = await onGenerate();
+    if (!isGenerateSuccessfull) {
+      return;
+    }
+    onDownload();
+  };
+
+  const handleDownloadILs = async (): Promise<void> => {
+    const isGenerateSuccessfull = await onGenerate();
+    if (!isGenerateSuccessfull) {
+      return;
+    }
+    await onDownloadILs();
+  };
+
+  const onShowAlertBanner = (): void => {
+    setIsAlertBannerVisible(true);
+  };
+
   return (
-    <div className="h-sidebar sticky top-12 flex w-2/5 flex-col items-center gap-4 rounded-sm bg-black/40 p-5">
+    <div className="h-sidebar sticky top-6 flex w-2/5 flex-col items-center gap-4 rounded-sm bg-black/40 p-5">
       <h1>
         <img
           alt="HK Split Maker logo"
@@ -121,6 +147,8 @@ export default function Configuration({
         value={game}
       />
 
+      {/* <GameSelect game={game} /> */}
+
       <div className="flex w-full flex-col gap-3">
         <Suspense fallback={<div>Loading category select...</div>}>
           <CategorySelect
@@ -131,18 +159,21 @@ export default function Configuration({
             value={getCategoryDefinition(categories, builtin ?? "") ?? null}
           />
         </Suspense>
-        <span>or...</span>
+        <p className="mx-auto">or...</p>
         <input onChange={onImport} ref={importInputRef} type="file" />
         <Button
           disabled={splitOutputIsLoading}
           id="import"
           onClick={onImportButton}
+          size="small"
+          type="secondary"
         >
           Import splits
         </Button>
       </div>
 
-      <div>
+      <hr className="text-primary w-full" />
+      <div className="flex items-center gap-2">
         <input
           checked={includeIcons}
           disabled={splitOutputIsLoading}
@@ -150,29 +181,50 @@ export default function Configuration({
           onChange={toggleIconsOnChange}
           type="checkbox"
         />
-        <label htmlFor="generate-icons-toggle">Include icons</label>
+        <label htmlFor="generate-icons-toggle">
+          Include icons with splits?
+        </label>
       </div>
 
       <div className="flex flex-wrap gap-3">
+        <Button id="download" onClick={handleDownload}>
+          <LuDownload />
+          Download
+        </Button>
+      </div>
+      <div className="flex flex-wrap gap-3">
+        <Button
+          id="download-ils"
+          onClick={handleDownloadILs}
+          size="small"
+          type="secondary"
+        >
+          <LuDownload />
+          Download ILs
+        </Button>
         <Button
           disabled={shareButtonDisabled || splitOutputIsLoading}
           id="share"
           onClick={onShare}
+          size="small"
+          type="secondary"
         >
+          <LuShare2 />
           Share
         </Button>
-        <Button disabled={downloadDisabled} id="download" onClick={onDownload}>
-          Download
-        </Button>
-        <Button
-          disabled={downloadDisabled}
-          id="download-ils"
-          onClick={onDownloadILs}
-        >
-          Download ILs
-        </Button>
       </div>
-      <CommitMessage />
+      <div className="mt-auto flex items-center gap-2">
+        <CommitMessage />
+        {!isAlertBannerVisible && (
+          <button
+            className="text-sm underline"
+            onClick={onShowAlertBanner}
+            type="button"
+          >
+            Need help?
+          </button>
+        )}
+      </div>
     </div>
   );
 }

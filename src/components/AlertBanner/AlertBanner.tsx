@@ -1,15 +1,20 @@
 import type { ReactNode } from "react";
-import { useState } from "react";
+import { cn } from "../../lib/cn";
+import { useAlertBanner } from "./AlertBannerContext";
 
 export default function AlertBanner(): ReactNode {
-  const [alertBannerVisible, setAlertBannerVisible] = useState(true);
-  function onClickCloseAlertBanner(): void {
-    setAlertBannerVisible(false);
-  }
+  const { isVisible, setIsVisible } = useAlertBanner();
+
+  const onClickCloseAlertBanner = (): void => {
+    setIsVisible(false);
+  };
+
   return (
     <div
-      className="alert-banner"
-      style={alertBannerVisible ? {} : { display: "none" }}
+      className={cn(
+        "bg-primary-dark mb-4 hidden px-8 py-2",
+        isVisible && "block",
+      )}
     >
       <button
         className="close-ab"

@@ -25,7 +25,7 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
   );
   const [includeIcons, setIncludeIcons] = useState(true);
   const [configInputIsLoading, setConfigInputIsLoading] = useState(false);
-  const [shareButtonDisabled, setShareButtonDisabled] = useState(true);
+  const [shareButtonDisabled, setShareButtonDisabled] = useState(false);
   const builtin = searchParams.get("builtin") ?? undefined;
   const categories = getCategoryDirectory(game);
 
@@ -35,11 +35,6 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
     includeIcons,
     modalAPI,
   });
-
-  const downloadDisabled =
-    generation.splitOutput.length === 0 ||
-    generation.splitOutputIsLoading ||
-    generation.downloadButtonsDisabled;
 
   useEffect(
     () =>
@@ -66,12 +61,12 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
     <div className="flex min-h-0 flex-1 gap-8">
       <Configuration
         configInput={configInput}
-        downloadDisabled={downloadDisabled}
         game={game}
         includeIcons={includeIcons}
         modalAPI={modalAPI}
         onDownload={generation.onDownload}
         onDownloadILs={generation.onDownloadILs}
+        onGenerate={generation.onSubmit}
         setConfigInput={setConfigInput}
         setIncludeIcons={setIncludeIcons}
         shareButtonDisabled={shareButtonDisabled}
@@ -83,7 +78,6 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
           configInputIsLoading={configInputIsLoading}
           game={game}
           modalAPI={modalAPI}
-          onSubmit={generation.onSubmit}
           onUserEdit={onUserEdit}
           setConfigInput={setConfigInput}
           splitOutputIsLoading={generation.splitOutputIsLoading}

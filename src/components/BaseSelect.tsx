@@ -31,17 +31,16 @@ function createCustomStyles<
   return {
     container: (provided: CSSObjectWithLabel): CSSObjectWithLabel => ({
       ...provided,
-      flex: "1 1 0%",
+      width: "100%",
     }),
     control: (provided: CSSObjectWithLabel): CSSObjectWithLabel => ({
       ...provided,
       backgroundColor: "#2f3136",
-      border: "1px solid white",
+      border: "1px solid var(--color-primary)",
       borderRadius: "3px",
       display: "flex",
       fontFamily: "serif",
       fontSize: "18px",
-      margin: "8px 8px 8px 0",
       ...controlStyleOverrides,
     }),
     group: (

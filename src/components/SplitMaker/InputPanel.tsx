@@ -17,7 +17,6 @@ interface Props {
   configInputIsLoading: boolean;
   game: Game;
   modalAPI: ModalAPI;
-  onSubmit: () => Promise<void>;
   onUserEdit: (value: string | undefined) => void;
   setConfigInput: Dispatch<SetStateAction<string>>;
   splitOutputIsLoading: boolean;
@@ -27,7 +26,6 @@ export default function InputPanel({
   configInput,
   game,
   modalAPI,
-  onSubmit,
   setConfigInput,
   splitOutputIsLoading,
   configInputIsLoading,
@@ -100,13 +98,6 @@ export default function InputPanel({
               </button>
             </div>
           )}
-          <ArrowButton
-            disabled={splitOutputIsLoading}
-            id="submit-button"
-            // needs to be a promise for Generate to work
-            onClick={onSubmit}
-            text="Generate"
-          />
         </div>
       </SplitConfigEditor>
     </Suspense>
