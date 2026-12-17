@@ -43,7 +43,7 @@ export default function App(): ReactNode {
         onClose={closeModal}
       />
       <AlertBanner />
-      <div className="min-h-dvh px-8 py-12">
+      <div className="flex min-h-dvh flex-col px-8 py-12">
         <GamePanel modalAPI={modalAPI} />
       </div>
     </div>

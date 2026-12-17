@@ -1,40 +1,8 @@
-.modal-dialog {
-  box-sizing: border-box;
-  max-height: calc(100% - 32px);
-  padding: 0;
-  overflow-y: auto;
-  border-radius: 4px;
-}
-
 .modal-size-default {
   width: min(460px, calc(100% - 32px));
 }
 .modal-size-large {
   width: min(720px, calc(100% - 32px));
-}
-
-.modal-content {
-  padding: 20px 24px;
-}
-
-.modal-title {
-  margin-top: 0;
-  margin-bottom: 12px;
-  text-align: center;
-}
-
-.modal-message {
-  margin: 0 0 20px;
-  line-height: 1.5;
-  text-align: center;
-  overflow-wrap: anywhere;
-}
-
-.modal-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  justify-content: center;
 }
 
 .modal-actions .hksm-button {

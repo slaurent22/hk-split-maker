@@ -9,6 +9,7 @@ import { useCurrentGame } from "../../hooks";
 import type { Config } from "../../lib/lss";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
+import AddAutosplit from "./AddAutosplit";
 import AddFirstAutosplit from "./AddFirstAutosplit";
 import EndTriggeringAutosplit from "./EndTriggeringAutosplit";
 import SingleAutosplitSelect from "./SingleAutosplitSelect";
@@ -17,7 +18,7 @@ import type { SplitOption } from "./SplitSelectOption";
 
 const SplitConfigJsonEditor = lazy(() => import("../SplitConfigJsonEditor"));
 
-interface Props {
+interface Props extends PropsWithChildren {
   isGeneratingSplits: boolean;
   isLoading: boolean;
   onChange: (value: string | undefined) => void;
@@ -39,9 +40,7 @@ function hasSplits(parsedConfig: Partial<Config>): parsedConfig is Config {
   return parsedConfig.splitIds ? parsedConfig.splitIds.length > 0 : false;
 }
 
-export default function SplitConfigEditor(
-  props: PropsWithChildren<Props>,
-): ReactNode {
+export default function SplitConfigEditor(props: Props): ReactNode {
   const editorRef = useRef<editor.IStandaloneCodeEditor | null>(null);
   const handleEditorDidMount = (
     editorInstance: editor.IStandaloneCodeEditor,
@@ -100,8 +99,8 @@ export default function SplitConfigEditor(
   const disabled = props.isLoading || props.isGeneratingSplits;
 
   return (
-    <Tabs focusTabOnClick={false}>
-      <TabList className="flex">
+    <Tabs className="flex flex-1 flex-col" focusTabOnClick={false}>
+      <TabList className="flex gap-1">
         {["UI", "JSON"].map((label) => (
           <Tab
             className="bg-primary-dark hover:bg-primary-dark/70 w-36 cursor-pointer rounded-t-sm py-2 text-center text-lg aria-selected:bg-black/30"
@@ -111,8 +110,8 @@ export default function SplitConfigEditor(
           </Tab>
         ))}
       </TabList>
-      <div className="rounded-sm rounded-tl-none bg-black/30 p-8">
-        <div className="flex items-baseline gap-3">
+      <div className="flex flex-1 flex-col rounded-sm rounded-tl-none bg-black/30 p-8">
+        <div className="mb-12 flex items-baseline gap-3">
           <h2>
             <span className="text-2xl font-normal">List of splits</span>
           </h2>
@@ -121,27 +120,35 @@ export default function SplitConfigEditor(
           </span>
         </div>
         {props.children}
-        <TabPanel>
+        <TabPanel selectedClassName="flex flex-1 flex-col">
           {hasSplits(parsedConfig) ? (
-            <ReactSortable
-              dragClass="bg-black/50"
-              ghostClass="bg-black/50"
-              list={getItemInterfaceArr(parsedConfig.splitIds)}
-              setList={sortableSetList}
-            >
-              {parsedConfig.splitIds.map((splitId, index) => (
-                <SingleAutosplitSelect
-                  disabled={disabled}
-                  id={`single-autosplit-select-${index}`}
-                  index={index}
-                  // biome-ignore lint/suspicious/noArrayIndexKey: designing a robust unique-key system for this list is too complicated for now
-                  key={index}
-                  onChange={onChangeParsedConfig}
-                  parsedConfig={parsedConfig}
-                  splitId={splitId}
-                />
-              ))}
-            </ReactSortable>
+            <>
+              <AddAutosplit
+                index={-1}
+                label="Add split at the start"
+                onChange={onChangeParsedConfig}
+                parsedConfig={parsedConfig}
+              />
+              <ReactSortable
+                dragClass="bg-black/50"
+                ghostClass="bg-black/50"
+                list={getItemInterfaceArr(parsedConfig.splitIds)}
+                setList={sortableSetList}
+              >
+                {parsedConfig.splitIds.map((splitId, index) => (
+                  <SingleAutosplitSelect
+                    disabled={disabled}
+                    id={`single-autosplit-select-${index}`}
+                    index={index}
+                    // biome-ignore lint/suspicious/noArrayIndexKey: designing a robust unique-key system for this list is too complicated for now
+                    key={index}
+                    onChange={onChangeParsedConfig}
+                    parsedConfig={parsedConfig}
+                    splitId={splitId}
+                  />
+                ))}
+              </ReactSortable>
+            </>
           ) : (
             <AddFirstAutosplit
               onChange={onChangeParsedConfig}
@@ -156,13 +163,13 @@ export default function SplitConfigEditor(
             />
           )}
         </TabPanel>
-        <TabPanel>
+        <TabPanel selectedClassName="flex flex-1 flex-col">
           <SplitSelect
             disabled={disabled}
             id={`split-select-${game}`}
             onChange={onChangeSplitSelect}
           />
-          <div className="hk-split-maker-monaco-editor">
+          <div className="hk-split-maker-monaco-editor grow">
             {props.isLoading ? (
               <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
             ) : null}

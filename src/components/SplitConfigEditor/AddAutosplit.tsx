@@ -7,7 +7,7 @@ import Tooltip from "../Tooltip";
 
 interface Props {
   index: number;
-  name: string;
+  label: string;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
 }
@@ -16,7 +16,7 @@ export default function AddAutosplit({
   parsedConfig,
   onChange,
   index,
-  name,
+  label,
 }: Props): ReactNode {
   const game = useCurrentGame();
   const defaultSplit = game === "hollowknight" ? "AbyssShriek" : "SilkSpear";
@@ -36,9 +36,9 @@ export default function AddAutosplit({
   return (
     <div className="flex w-full items-center gap-2">
       <div className="bg-primary/40 h-0.5 w-full rounded-full" />
-      <Tooltip content={`Add split after ${name}`}>
+      <Tooltip content={label}>
         <button
-          aria-label={`Add split after ${name}`}
+          aria-label={label}
           className="text-primary-light flex w-fit items-center transition-all hover:rotate-12"
           onClick={addOnChange}
           type="button"
