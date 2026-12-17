@@ -143,7 +143,7 @@ export default function SingleAutosplitSelect({
       </div>
       <AddAutosplit
         index={index}
-        name={name}
+        label={`Add split after ${name}`}
         onChange={onChange}
         parsedConfig={parsedConfig}
       />
