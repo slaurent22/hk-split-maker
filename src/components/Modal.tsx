@@ -7,7 +7,7 @@ import "./Modal.css";
 export type ModalState =
   | {
       kind: "alert";
-      message: string;
+      message: ReactNode;
       title: string;
       variant: "error" | "info";
     }
@@ -15,7 +15,7 @@ export type ModalState =
       cancelLabel?: string;
       confirmLabel: string;
       kind: "confirm";
-      message: string;
+      message: ReactNode;
       onCancel?: () => void;
       onConfirm: () => void;
       title: string;
@@ -107,9 +107,9 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
         <h2 className="modal-title" id={titleId}>
           {modal.title}
         </h2>
-        <p className="modal-message" id={messageId}>
+        <div className="modal-message" id={messageId}>
           {modal.message}
-        </p>
+        </div>
         <div className="modal-actions">
           {modal.kind === "confirm" ? (
             <>

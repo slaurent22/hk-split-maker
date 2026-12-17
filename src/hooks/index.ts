@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import type { ModalState } from "../components/Modal";
@@ -26,7 +27,7 @@ export interface ModalAPI {
   modal: ModalState | null;
   showConfirm: (options: ConfirmOptions) => void;
   showError: (title: string, message: string) => void;
-  showInfo: (title: string, message: string) => void;
+  showInfo: (title: string, message: ReactNode) => void;
 }
 
 export function useModal(): ModalAPI {
@@ -37,7 +38,7 @@ export function useModal(): ModalAPI {
   const showError = (title: string, message: string): void =>
     setModal({ kind: "alert", message, title, variant: "error" });
 
-  const showInfo = (title: string, message: string): void =>
+  const showInfo = (title: string, message: ReactNode): void =>
     setModal({ kind: "alert", message, title, variant: "info" });
 
   const showConfirm = (options: ConfirmOptions): void =>
