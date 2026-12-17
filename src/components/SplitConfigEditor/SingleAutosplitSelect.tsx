@@ -8,6 +8,7 @@ import {
   hkParseSplitsDefinitions,
   ssParseSplitsDefinitions,
 } from "../../lib/splits";
+import Tooltip from "../Tooltip";
 import AddAutosplit from "./AddAutosplit";
 import DeleteAutosplit from "./DeleteAutosplit";
 import SplitLabel from "./Splitlabel.tsx";
@@ -117,15 +118,17 @@ export default function SingleAutosplitSelect({
           ) : (
             <div className="flex items-center gap-4">
               <SplitLabel group={value?.group} name={name} />
-              <button
-                aria-label={`Edit ${name}`}
-                className="rounded-full p-2 transition-all duration-200 hover:bg-white/30"
-                disabled={disabled}
-                onClick={startEditing}
-                type="button"
-              >
-                <LuPencil />
-              </button>
+              <Tooltip content={`Edit ${name}`}>
+                <button
+                  aria-label={`Edit ${name}`}
+                  className="rounded-full p-2 transition-all duration-200 hover:bg-white/30"
+                  disabled={disabled}
+                  onClick={startEditing}
+                  type="button"
+                >
+                  <LuPencil />
+                </button>
+              </Tooltip>
             </div>
           )}
         </div>
