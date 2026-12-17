@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
-import { TiPlus } from "react-icons/ti";
+import { LuPlus } from "react-icons/lu";
 import type { Config } from "../../lib/lss";
 
 interface Props {
@@ -22,13 +22,13 @@ export default function AddFirstAutosplit({
     });
   }, [parsedConfig, onChange]);
   return (
-    <div style={{ alignItems: "center", display: "flex" }}>
-      <TiPlus
-        onClick={addOnChange}
-        size="1.5em"
-        style={{ cursor: "pointer" }}
-      />
-      <span style={{ fontSize: "1.5em" }}>Add autosplit</span>
-    </div>
+    <button
+      className="flex items-center gap-1"
+      onClick={addOnChange}
+      type="button"
+    >
+      <LuPlus size="1.5em" />
+      <span className="text-lg">Add autosplit</span>
+    </button>
   );
 }

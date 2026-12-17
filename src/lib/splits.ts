@@ -38,11 +38,11 @@ function getGroupedSplitDefinitions(
 interface SelectOptionGroup {
   label: string;
   options: Array<{
-    value: string;
+    group: string;
     label: string;
     name: string;
-    group: string;
     tooltip: string;
+    value: string;
   }>;
 }
 

@@ -3,6 +3,7 @@ import { useCallback } from "react";
 import { LuCirclePlus } from "react-icons/lu";
 import { useCurrentGame } from "../../hooks";
 import type { Config } from "../../lib/lss";
+import Tooltip from "../Tooltip";
 
 interface Props {
   index: number;
@@ -35,14 +36,16 @@ export default function AddAutosplit({
   return (
     <div className="flex w-full items-center gap-2">
       <div className="bg-primary/40 h-0.5 w-full rounded-full" />
-      <button
-        aria-label={`Add split after ${name}`}
-        className="text-primary-light flex w-fit items-center transition-all hover:rotate-12"
-        onClick={addOnChange}
-        type="button"
-      >
-        <LuCirclePlus aria-hidden={true} size="1.5em" />
-      </button>
+      <Tooltip content={`Add split after ${name}`}>
+        <button
+          aria-label={`Add split after ${name}`}
+          className="text-primary-light flex w-fit items-center transition-all hover:rotate-12"
+          onClick={addOnChange}
+          type="button"
+        >
+          <LuCirclePlus aria-hidden={true} size="1.5em" />
+        </button>
+      </Tooltip>
       <div className="bg-primary/40 h-0.5 w-full rounded-full" />
     </div>
   );
