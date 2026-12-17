@@ -1,6 +1,6 @@
 import JSON5 from "json5";
 import type { editor } from "monaco-editor";
-import type { ReactNode } from "react";
+import type { PropsWithChildren, ReactNode } from "react";
 import { lazy, Suspense, useRef } from "react";
 import type { ItemInterface } from "react-sortablejs";
 import { ReactSortable } from "react-sortablejs";
@@ -18,7 +18,6 @@ import type { SplitOption } from "./SplitSelectOption";
 const SplitConfigJsonEditor = lazy(() => import("../SplitConfigJsonEditor"));
 
 interface Props {
-  children?: ReactNode;
   isGeneratingSplits: boolean;
   isLoading: boolean;
   onChange: (value: string | undefined) => void;
@@ -40,7 +39,9 @@ function hasSplits(parsedConfig: Partial<Config>): parsedConfig is Config {
   return parsedConfig.splitIds ? parsedConfig.splitIds.length > 0 : false;
 }
 
-export default function SplitConfigEditor(props: Props): ReactNode {
+export default function SplitConfigEditor(
+  props: PropsWithChildren<Props>,
+): ReactNode {
   const editorRef = useRef<editor.IStandaloneCodeEditor | null>(null);
   const handleEditorDidMount = (
     editorInstance: editor.IStandaloneCodeEditor,
