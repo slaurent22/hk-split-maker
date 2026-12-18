@@ -16,15 +16,17 @@ import Button from "../Buttons/Button.tsx";
 import CommitMessage from "../CommitMessage.tsx";
 import HowToUse from "../HowToUse";
 import RadioCardGroup from "../RadioCardGroup.tsx";
-import downloadILs from "./utils/downloadILs";
-import downloadSplits from "./utils/downloadSplits";
-import generateLss from "./utils/generateLss";
+import {
+  downloadILs,
+  downloadSplits,
+  generateLss,
+  generateShareUrl,
+  getCategoryDefinition,
+  getInitialConfig,
+  onImportGenerator,
+  tryParseConfig,
+} from "./split-maker-utils";
 import "./Configuration.css";
-import generateShareUrl from "./utils/generateShareUrl";
-import getCategoryDefinition from "./utils/getCategoryDefinition";
-import getInitialConfig from "./utils/getInitialConfig";
-import onImportGenerator from "./utils/onImportGenerator";
-import tryParseConfig from "./utils/tryParseConfig";
 
 const CategorySelect = lazy(() => import("../CategorySelect"));
 
