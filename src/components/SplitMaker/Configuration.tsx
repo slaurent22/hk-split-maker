@@ -248,6 +248,7 @@ export default function Configuration({
       </div>
       <div className="flex flex-wrap gap-3">
         <Button
+          disabled={isGenerationLoading}
           id="download-ils"
           onClick={onDownloadILs}
           size="small"
