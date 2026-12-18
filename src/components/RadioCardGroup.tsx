@@ -2,7 +2,7 @@ import type { ChangeEvent, ReactNode } from "react";
 import { useCallback } from "react";
 import { cn } from "../lib/cn";
 
-export interface RadioCardOption {
+interface RadioCardOption {
   imageSrc: string;
   label: string;
   value: string;
