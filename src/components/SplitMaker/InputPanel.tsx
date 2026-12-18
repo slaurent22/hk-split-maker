@@ -6,7 +6,7 @@ import type { Game } from "../../lib/game-param";
 import ArrowButton from "../Buttons/ArrowButton";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
-import { onToggleAct1StartGenerator } from "./split-maker-utils";
+import toggleAct1Start from "./utils/toggleAct1Start";
 
 const SplitConfigEditor = lazy(
   () => import("../SplitConfigEditor/SplitConfigEditor"),
@@ -16,10 +16,10 @@ interface Props {
   configInput: string;
   configInputIsLoading: boolean;
   game: Game;
+  isGenerationLoading: boolean;
   modalAPI: ModalAPI;
   onUserEdit: (value: string | undefined) => void;
   setConfigInput: Dispatch<SetStateAction<string>>;
-  splitOutputIsLoading: boolean;
 }
 
 export default function InputPanel({
@@ -27,15 +27,21 @@ export default function InputPanel({
   game,
   modalAPI,
   setConfigInput,
-  splitOutputIsLoading,
+  isGenerationLoading,
   configInputIsLoading,
   onUserEdit,
 }: Props): ReactNode {
-  const onToggleAct1Start = onToggleAct1StartGenerator({
-    configInput,
-    modalAPI,
-    setConfigInput,
-  });
+  const onToggleAct1Start = (): void => {
+    const toggleResult = toggleAct1Start({ configInput });
+    if (toggleResult.success) {
+      setConfigInput(toggleResult.newConfig);
+    } else {
+      modalAPI.showError({
+        message: toggleResult.error,
+        title: "Toggle Autosave Start Error",
+      });
+    }
+  };
 
   const onToggleAct1StartInfoClick = (): void => {
     modalAPI.showInfo({
@@ -78,7 +84,7 @@ export default function InputPanel({
       }
     >
       <SplitConfigEditor
-        isGeneratingSplits={splitOutputIsLoading}
+        isGeneratingSplits={isGenerationLoading}
         isLoading={configInputIsLoading}
         onChange={onUserEdit}
         value={configInput}
@@ -87,7 +93,7 @@ export default function InputPanel({
           {game === "silksong" && (
             <div className="flex items-center gap-1">
               <ArrowButton
-                disabled={splitOutputIsLoading}
+                disabled={isGenerationLoading}
                 id="toggle-act1-start"
                 onClick={onToggleAct1Start}
                 text="Toggle Autosave Start"

@@ -36,7 +36,7 @@ export default function RadioCardGroup({
         {options.map((option) => (
           <label
             className={cn(
-              "group border-primary hover:bg-primary-dark flex cursor-pointer items-center gap-1 rounded-sm border px-2 py-1",
+              "group border-primary hover:bg-primary-dark flex cursor-pointer items-center gap-1 rounded-sm border px-2 py-1 focus-within:ring-2 focus-within:ring-white",
               option.value === value && "bg-primary",
             )}
             key={option.value}

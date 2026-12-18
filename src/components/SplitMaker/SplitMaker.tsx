@@ -6,12 +6,9 @@ import type { ModalAPI } from "../../hooks/useModal";
 import { getCategoryDirectory } from "../../lib/categories.ts";
 import Configuration from "./Configuration.tsx";
 import InputPanel from "./InputPanel";
-import {
-  getInitialConfig,
-  loadBuiltin,
-  onUserEditGenerator,
-  useSplitGeneration,
-} from "./split-maker-utils";
+import getInitialConfig from "./utils/getInitialConfig";
+import loadBuiltin from "./utils/loadBuiltin";
+import onUserEditGenerator from "./utils/onUserEditGenerator";
 
 interface Props {
   modalAPI: ModalAPI;
@@ -25,16 +22,10 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
   );
   const [includeIcons, setIncludeIcons] = useState(true);
   const [configInputIsLoading, setConfigInputIsLoading] = useState(false);
-  const [shareButtonDisabled, setShareButtonDisabled] = useState(false);
+  const [isGenerationLoading, setIsGenerationLoading] = useState(false);
+  const [shareButtonDisabled, setShareButtonDisabled] = useState(true);
   const builtin = searchParams.get("builtin") ?? undefined;
   const categories = getCategoryDirectory(game);
-
-  const generation = useSplitGeneration({
-    configInput,
-    game,
-    includeIcons,
-    modalAPI,
-  });
 
   useEffect(
     () =>
@@ -63,24 +54,22 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
         configInput={configInput}
         game={game}
         includeIcons={includeIcons}
+        isGenerationLoading={isGenerationLoading}
         modalAPI={modalAPI}
-        onDownload={generation.onDownload}
-        onDownloadILs={generation.onDownloadILs}
-        onGenerate={generation.onSubmit}
         setConfigInput={setConfigInput}
         setIncludeIcons={setIncludeIcons}
+        setIsGenerationLoading={setIsGenerationLoading}
         shareButtonDisabled={shareButtonDisabled}
-        splitOutputIsLoading={generation.splitOutputIsLoading}
       />
       <div className="flex w-full flex-col">
         <InputPanel
           configInput={configInput}
           configInputIsLoading={configInputIsLoading}
           game={game}
+          isGenerationLoading={isGenerationLoading}
           modalAPI={modalAPI}
           onUserEdit={onUserEdit}
           setConfigInput={setConfigInput}
-          splitOutputIsLoading={generation.splitOutputIsLoading}
         />
       </div>
     </div>

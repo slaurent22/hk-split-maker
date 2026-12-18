@@ -50,10 +50,11 @@ export default function CategorySelect({
 
   return (
     <div>
-      <label className="small-caps mb-2 text-white" htmlFor={id}>
+      <label className="small-caps text-white" htmlFor={`${id}-input`}>
         Pre-made Category
       </label>
       <BaseSelect<CategoryOption>
+        className="mt-1"
         components={{
           Option: CategorySelectOption,
           SelectContainer: CategorySelectSelectContainer,
@@ -61,6 +62,7 @@ export default function CategorySelect({
         }}
         filterOption={createFilter(filterConfig)}
         id={id}
+        inputId={`${id}-input`}
         isDisabled={disabled}
         onChange={baseSelectOnChange}
         options={optGroups}

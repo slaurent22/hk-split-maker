@@ -1,5 +1,15 @@
 import type { ReactNode } from "react";
-import { createContext, useContext, useState } from "react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useMemo,
+  useState,
+} from "react";
+import {
+  SessionStorageKey,
+  sessionStorageUtil,
+} from "../../lib/session-storage";
 
 interface AlertBannerContextType {
   isVisible: boolean;
@@ -10,30 +20,38 @@ const AlertBannerContext = createContext<AlertBannerContextType | undefined>(
   undefined,
 );
 
-export const ALERT_BANNER_KEY = "hksm-alert-banner";
-
 export default function AlertBannerProvider({
   children,
 }: {
   children: ReactNode;
 }): ReactNode {
   const [isVisible, setIsVisible] = useState(
-    () => sessionStorage.getItem(ALERT_BANNER_KEY) !== "true",
+    () =>
+      sessionStorageUtil.getItem(SessionStorageKey.AlertBannerDismissed) !==
+      "true",
   );
 
-  const setVisibility = (value: boolean): void => {
+  const setVisibility = useCallback((value: boolean): void => {
     setIsVisible(value);
     if (value) {
-      sessionStorage.removeItem(ALERT_BANNER_KEY);
+      sessionStorageUtil.removeItem(SessionStorageKey.AlertBannerDismissed);
     } else {
-      sessionStorage.setItem(ALERT_BANNER_KEY, "true");
+      sessionStorageUtil.setItem(
+        SessionStorageKey.AlertBannerDismissed,
+        "true",
+      );
     }
-  };
+  }, []);
 
+  const contextValue = useMemo(
+    () => ({
+      isVisible,
+      setIsVisible: setVisibility,
+    }),
+    [isVisible, setVisibility],
+  );
   return (
-    <AlertBannerContext.Provider
-      value={{ isVisible, setIsVisible: setVisibility }}
-    >
+    <AlertBannerContext.Provider value={contextValue}>
       {children}
     </AlertBannerContext.Provider>
   );

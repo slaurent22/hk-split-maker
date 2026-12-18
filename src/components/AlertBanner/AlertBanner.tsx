@@ -12,8 +12,8 @@ export default function AlertBanner(): ReactNode {
   return (
     <div
       className={cn(
-        "bg-primary-dark mb-4 hidden px-8 py-2",
-        isVisible && "block",
+        "bg-primary-dark mb-4 px-8 py-2",
+        isVisible ? "block" : "hidden",
       )}
     >
       <button

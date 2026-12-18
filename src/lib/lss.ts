@@ -75,7 +75,6 @@ export function buildSplitsFileName(splitsConfig: Config | null): string {
     .replace(/['"]/gu, "") // remove ' and "
     .replace(/[^a-z0-9]/giu, "_") // replace non-alphanum with _
     .replace(/^_+|_+$/gu, "") // remove outer _
-    .replace(/^_+|_+$/gu, "") // remove outer _
     .replace(/_{2,}/gu, "_"); // join multiple _
   let suffix = "";
   if (splitsConfig.variables?.glitch) {
