@@ -1,6 +1,6 @@
 import type { SplitDefinition } from "./splits-shared";
 
-export const DESCRIPTION_NAME_REGEX = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
+const DESCRIPTION_NAME_REGEX = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
 
 export function getNameAndGroup({
   description,

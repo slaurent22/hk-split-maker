@@ -23,7 +23,7 @@ import {
 } from "../../lib/lss";
 import { splitsFunctions } from "../../lib/splits";
 
-export function tryParseConfig(configInput: string): Config | null {
+function tryParseConfig(configInput: string): Config | null {
   try {
     return JSON5.parse<Config>(configInput);
   } catch (e) {
@@ -170,7 +170,7 @@ type ValidateAutosplitsResults =
       warning: true;
       ok: true;
     };
-export function validateAutosplits(
+function validateAutosplits(
   game: Game,
   configObject: Config,
 ): ValidateAutosplitsResults {
@@ -226,7 +226,7 @@ interface OnSubmitOptions {
   setSplitOutputIsLoading: Dispatch<SetStateAction<boolean>>;
 }
 
-export function onSubmitGenerator({
+function onSubmitGenerator({
   configInput,
   game,
   includeIcons,
@@ -335,7 +335,7 @@ export function loadBuiltin({
   };
 }
 
-export function onDownloadGenerator(
+function onDownloadGenerator(
   splitOutput: string,
   configInput: string,
 ): () => void {
@@ -354,7 +354,7 @@ interface OnDownloadILsOptions {
   splitConfig: Config | null;
 }
 
-export function onDownloadILsGenerator({
+function onDownloadILsGenerator({
   game,
   includeIcons,
   modalAPI,

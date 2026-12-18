@@ -1,4 +1,4 @@
-import { defineConfig } from "vitest/config";
+import { configDefaults, defineConfig } from "vitest/config";
 
 export default defineConfig({
   test: {
@@ -7,7 +7,7 @@ export default defineConfig({
       include: ["src/**/*.ts"], // change ts to {ts, tsx} if and when we test tsx files
     },
     environment: "node",
-    exclude: ["e2e/**"],
+    exclude: [...configDefaults.exclude, "e2e/**"],
     sequence: {
       concurrent: true,
     },

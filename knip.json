@@ -1,0 +1,6 @@
+{
+    "$schema": "https://unpkg.com/knip@6/schema.json",
+    "entry": ["src/index.tsx", "tools/**"],
+    "project": ["src/**", "tests/**", "tools/**", "e2e/**"],
+    "tags": ["-lintignore"]
+}
