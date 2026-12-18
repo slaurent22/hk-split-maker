@@ -122,7 +122,6 @@ export default function Configuration({
         game,
         includeIcons,
       });
-
       if (generateResult.success) {
         if (generateResult.warning) {
           modalAPI.showInfo({
@@ -149,7 +148,7 @@ export default function Configuration({
     });
   });
 
-  const onDownloadILs = async (): Promise<void> => {
+  const onDownloadILs = generateWrapper(async (): Promise<void> => {
     const config = tryParseConfig(configInput);
     if (!config) {
       modalAPI.showError({
@@ -173,7 +172,7 @@ export default function Configuration({
         title: "Export Failed",
       });
     }
-  };
+  });
 
   const onShowAlertBanner = (): void => {
     setIsAlertBannerVisible(true);
