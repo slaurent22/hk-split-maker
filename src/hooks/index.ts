@@ -17,10 +17,7 @@ export function useSplitsFunctions(): SplitsFunctions {
   return useMemo(() => splitsFunctions(game), [game]);
 }
 
-export type ConfirmOptions = Omit<
-  Extract<ModalState, { kind: "confirm" }>,
-  "kind"
->;
+type ConfirmOptions = Omit<Extract<ModalState, { kind: "confirm" }>, "kind">;
 
 export interface ModalAPI {
   closeModal: () => void;
