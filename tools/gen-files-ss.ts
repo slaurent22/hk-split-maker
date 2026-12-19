@@ -325,7 +325,7 @@ function getUrl(id: string, qualifier: string): string {
     case "SubmarineTrans":
       return getUrl("Submarine", "Misc");
     case "EnterResearchBasement":
-      return getUrl("StalkingTokk", "Enemy");
+      return getUrl("ResearchersKey", "Item");
     case "EnterResearchLab":
       return getUrl("CreepingTokk", "Enemy");
     case "EnterDauntilus":

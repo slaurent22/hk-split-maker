@@ -307,7 +307,7 @@ import VentricaTrans from "./Misc/Ventrica.png";
 import BoatbugTrans from "./Misc/Boat.png";
 import SubmarineTrans from "./Misc/Submarine.png";
 import UnlockSubmarine from "./Achievement/Voyager.png";
-import EnterResearchBasement from "./Enemy/StalkingTokk.png";
+import EnterResearchBasement from "./Item/ResearchersKey.png";
 import EnterResearchLab from "./Enemy/CreepingTokk.png";
 import PlasmalaxEncountered from "./Boss/Plasmalax.png";
 import PlasmalaxTrans from "./Boss/Plasmalax.png";
