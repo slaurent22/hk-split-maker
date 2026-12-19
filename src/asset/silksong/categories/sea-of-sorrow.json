@@ -33,8 +33,7 @@
         "BoatbugTrans",
         "BoatbugTrans",
         "EnterResearchLab",
-        "-PlasmalaxEncountered",
-        "AnyTransition",
+        "PlasmalaxTrans",
         "-SubmarineTrans",
         "SubmarineTrans",
         "SubmarineTrans",
@@ -66,8 +65,6 @@
             "Sea of Sorrow Wish SQ",
             "Lodestone SQ"
         ],
-        "EnterResearchLab": "Enter Research Center",
-        "AnyTransition": "Plasmalax Exit",
         "SubmarineTrans": [
             "[2D] Leave Gamorga",
             "[3D] Leave Twin Isles",
@@ -78,8 +75,6 @@
             "[1U] Leave Drowned Depths",
             "[2D] Enter Bay Armada"
         ],
-        "EnterDauntilus": "Bay Armada Exit",
-        "DestroyedDauntilusEngine": "Dauntilus Engine Destroyed",
         "SeafarerCrestEvo": "Sea of Sorrow"
     },
     "gameName": "Hollow Knight: Silksong",
