@@ -162,7 +162,7 @@ type ValidateAutosplitsResults =
       success: true;
     };
 
-export function validateAutosplits(
+function validateAutosplits(
   game: Game,
   configObject: Config,
 ): ValidateAutosplitsResults {
