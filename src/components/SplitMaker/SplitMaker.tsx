@@ -10,7 +10,6 @@ import {
   getInitialConfig,
   loadBuiltin,
   onUserEditGenerator,
-  useSplitGeneration,
 } from "./split-maker-utils";
 
 interface Props {
@@ -25,21 +24,10 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
   );
   const [includeIcons, setIncludeIcons] = useState(true);
   const [configInputIsLoading, setConfigInputIsLoading] = useState(false);
+  const [isGenerationLoading, setIsGenerationLoading] = useState(false);
   const [shareButtonDisabled, setShareButtonDisabled] = useState(true);
   const builtin = searchParams.get("builtin") ?? undefined;
   const categories = getCategoryDirectory(game);
-
-  const generation = useSplitGeneration({
-    configInput,
-    game,
-    includeIcons,
-    modalAPI,
-  });
-
-  const downloadDisabled =
-    generation.splitOutput.length === 0 ||
-    generation.splitOutputIsLoading ||
-    generation.downloadButtonsDisabled;
 
   useEffect(
     () =>
@@ -66,27 +54,24 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
     <div className="flex min-h-0 flex-1 gap-8">
       <Configuration
         configInput={configInput}
-        downloadDisabled={downloadDisabled}
         game={game}
         includeIcons={includeIcons}
+        isGenerationLoading={isGenerationLoading}
         modalAPI={modalAPI}
-        onDownload={generation.onDownload}
-        onDownloadILs={generation.onDownloadILs}
         setConfigInput={setConfigInput}
         setIncludeIcons={setIncludeIcons}
+        setIsGenerationLoading={setIsGenerationLoading}
         shareButtonDisabled={shareButtonDisabled}
-        splitOutputIsLoading={generation.splitOutputIsLoading}
       />
       <div className="flex w-full flex-col">
         <InputPanel
           configInput={configInput}
           configInputIsLoading={configInputIsLoading}
           game={game}
+          isGenerationLoading={isGenerationLoading}
           modalAPI={modalAPI}
-          onSubmit={generation.onSubmit}
           onUserEdit={onUserEdit}
           setConfigInput={setConfigInput}
-          splitOutputIsLoading={generation.splitOutputIsLoading}
         />
       </div>
     </div>

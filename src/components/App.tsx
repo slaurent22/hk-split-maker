@@ -1,12 +1,12 @@
 import type { ReactNode } from "react";
 import { useState } from "react";
 import { useModal } from "../hooks/useModal";
-import AlertBanner from "./AlertBanner";
-import GamePanel from "./GamePanel";
+import { SessionStorageKey, sessionStorageUtil } from "../lib/session-storage";
+import AlertBanner from "./AlertBanner/AlertBanner";
+import AlertBannerProvider from "./AlertBanner/AlertBannerContext";
 import type { ModalState } from "./Modal";
 import Modal from "./Modal";
-
-const NOTICE_KEY = "redesign-notice-dismissed";
+import SplitMaker from "./SplitMaker";
 
 const NOTICE: ModalState = {
   kind: "alert",
@@ -24,14 +24,19 @@ const NOTICE: ModalState = {
 export default function App(): ReactNode {
   const modalAPI = useModal();
   const [noticeDismissed, setNoticeDismissed] = useState(
-    () => sessionStorage.getItem(NOTICE_KEY) === "true",
+    () =>
+      sessionStorageUtil.getItem(SessionStorageKey.RedesignNoticeDismissed) ===
+      "true",
   );
 
   const closeModal = (): void => {
     if (noticeDismissed) {
       modalAPI.closeModal();
     } else {
-      sessionStorage.setItem(NOTICE_KEY, "true");
+      sessionStorageUtil.setItem(
+        SessionStorageKey.RedesignNoticeDismissed,
+        "true",
+      );
       setNoticeDismissed(true);
     }
   };
@@ -42,10 +47,12 @@ export default function App(): ReactNode {
         modal={noticeDismissed ? modalAPI.modal : NOTICE}
         onClose={closeModal}
       />
-      <AlertBanner />
-      <div className="flex min-h-dvh flex-col px-8 py-12">
-        <GamePanel modalAPI={modalAPI} />
-      </div>
+      <AlertBannerProvider>
+        <AlertBanner />
+        <div className="min-h-dvh px-8 py-6">
+          <SplitMaker modalAPI={modalAPI} />
+        </div>
+      </AlertBannerProvider>
     </div>
   );
 }

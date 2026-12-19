@@ -1,5 +1,6 @@
 import type { ChangeEvent, Dispatch, ReactNode, SetStateAction } from "react";
 import { lazy, Suspense, useRef } from "react";
+import { LuDownload, LuShare2 } from "react-icons/lu";
 import { useSearchParams } from "react-router-dom";
 import hollowKnight from "../../asset/image/hollowknight.png";
 import logo from "../../asset/image/logo.png";
@@ -8,16 +9,24 @@ import type { ModalAPI } from "../../hooks/useModal";
 import type { CategoryDefinition } from "../../lib/categories.ts";
 import { getCategoryDirectory } from "../../lib/categories.ts";
 import type { Game } from "../../lib/game-param.ts";
+import { DEFAULT_GAME, parseGameParam } from "../../lib/game-param.ts";
+import { buildSplitsFileName } from "../../lib/lss";
+import { useAlertBanner } from "../AlertBanner/AlertBannerContext";
 import Button from "../Buttons/Button.tsx";
-import RadioCardGroup from "../RadioCardGroup.tsx";
-import {
-  getCategoryDefinition,
-  onImportGenerator,
-  onShareGenerator,
-} from "./split-maker-utils.ts";
-import "./Configuration.css";
 import CommitMessage from "../CommitMessage.tsx";
 import HowToUse from "../HowToUse";
+import RadioCardGroup from "../RadioCardGroup.tsx";
+import {
+  downloadILs,
+  downloadSplits,
+  generateLss,
+  generateShareUrl,
+  getCategoryDefinition,
+  getInitialConfig,
+  onImportGenerator,
+  tryParseConfig,
+} from "./split-maker-utils";
+import "./Configuration.css";
 
 const CategorySelect = lazy(() => import("../CategorySelect"));
 
@@ -36,16 +45,14 @@ const GAMES: Array<{ value: Game; label: string; imageSrc: string }> = [
 
 interface Props {
   configInput: string;
-  downloadDisabled: boolean;
   game: Game;
   includeIcons: boolean;
+  isGenerationLoading: boolean;
   modalAPI: ModalAPI;
-  onDownload: () => void;
-  onDownloadILs: () => Promise<void>;
   setConfigInput: Dispatch<SetStateAction<string>>;
   setIncludeIcons: Dispatch<SetStateAction<boolean>>;
+  setIsGenerationLoading: Dispatch<SetStateAction<boolean>>;
   shareButtonDisabled: boolean;
-  splitOutputIsLoading: boolean;
 }
 
 export default function Configuration({
@@ -55,13 +62,15 @@ export default function Configuration({
   modalAPI,
   setConfigInput,
   setIncludeIcons,
-  splitOutputIsLoading,
   shareButtonDisabled,
-  onDownload,
-  onDownloadILs,
-  downloadDisabled,
+  isGenerationLoading,
+  setIsGenerationLoading,
 }: Props): ReactNode {
   const [searchParams, setSearchParams] = useSearchParams();
+  const {
+    isVisible: isAlertBannerVisible,
+    setIsVisible: setIsAlertBannerVisible,
+  } = useAlertBanner();
   const builtin = searchParams.get("builtin") ?? undefined;
   const importInputRef = useRef<HTMLInputElement>(null);
   const categories = getCategoryDirectory(game);
@@ -72,11 +81,17 @@ export default function Configuration({
     }
   };
 
-  const switchGame = (currentGame: string): void => {
+  const switchGame = (nextGame: string): void => {
+    const parsedGame = parseGameParam(nextGame) ?? DEFAULT_GAME;
+
     const newParams = new URLSearchParams(searchParams);
-    newParams.set("game", currentGame);
+    newParams.set("game", parsedGame);
     newParams.delete("builtin");
     newParams.delete("config");
+    setConfigInput(
+      JSON.stringify(getInitialConfig(parsedGame, newParams), null, 4),
+    );
+
     setSearchParams(newParams, { replace: true });
   };
 
@@ -86,12 +101,9 @@ export default function Configuration({
     setConfigInput,
   });
 
-  const onShare = onShareGenerator({
-    configInput,
-    game,
-    modalAPI,
-    setSearchParams,
-  });
+  const onShare = (): void => {
+    generateShareUrl({ configInput, game, modalAPI, setSearchParams });
+  };
 
   const onImportButton = (): void => {
     importInputRef.current?.click();
@@ -100,8 +112,74 @@ export default function Configuration({
   const toggleIconsOnChange = (e: ChangeEvent<HTMLInputElement>): void =>
     setIncludeIcons(e.target.checked);
 
+  function generateWrapper(
+    procedure: (splits: string) => Promise<void> | void,
+  ): () => Promise<void> {
+    return async () => {
+      setIsGenerationLoading(true);
+      const generateResult = await generateLss({
+        configInput,
+        game,
+        includeIcons,
+      });
+      if (generateResult.success) {
+        if (generateResult.warning) {
+          modalAPI.showInfo({
+            message: generateResult.warning,
+            title: "Generation Warning",
+          });
+        }
+        await procedure(generateResult.splits);
+      } else {
+        modalAPI.showError({
+          message: generateResult.error,
+          title: "Generation Failed",
+        });
+      }
+      setIsGenerationLoading(false);
+    };
+  }
+
+  const onDownload = generateWrapper((splits: string): void => {
+    const fileName = buildSplitsFileName(tryParseConfig(configInput));
+    downloadSplits({
+      fileName,
+      splits,
+    });
+  });
+
+  const onDownloadILs = generateWrapper(async (): Promise<void> => {
+    const config = tryParseConfig(configInput);
+    if (!config) {
+      modalAPI.showError({
+        message:
+          "Failed to parse config as JSON. If you manually edited the JSON configuration, check for editor errors.",
+        title: "Generation Error",
+      });
+      return;
+    }
+
+    const downloadILResult = await downloadILs({
+      config,
+      game,
+      includeIcons,
+    });
+
+    if (!downloadILResult) {
+      modalAPI.showError({
+        message:
+          "Failed to create ILs pack. The error has been logged to console.error",
+        title: "Export Failed",
+      });
+    }
+  });
+
+  const onShowAlertBanner = (): void => {
+    setIsAlertBannerVisible(true);
+  };
+
   return (
-    <div className="h-sidebar sticky top-12 flex w-2/5 flex-col items-center gap-4 rounded-sm bg-black/40 p-5">
+    <div className="h-sidebar sticky top-6 flex w-2/5 flex-col items-center gap-4 rounded-sm bg-black/40 p-5">
       <h1>
         <img
           alt="HK Split Maker logo"
@@ -125,54 +203,83 @@ export default function Configuration({
         <Suspense fallback={<div>Loading category select...</div>}>
           <CategorySelect
             data={categories}
-            disabled={splitOutputIsLoading}
+            disabled={isGenerationLoading}
             id="categories"
             onChange={onCategorySelect}
             value={getCategoryDefinition(categories, builtin ?? "") ?? null}
           />
         </Suspense>
-        <span>or...</span>
+        <p className="mx-auto">or...</p>
         <input onChange={onImport} ref={importInputRef} type="file" />
         <Button
-          disabled={splitOutputIsLoading}
+          disabled={isGenerationLoading}
           id="import"
           onClick={onImportButton}
+          size="small"
+          type="secondary"
         >
           Import splits
         </Button>
       </div>
 
-      <div>
+      <hr className="text-primary w-full" />
+      <div className="flex items-center gap-2">
         <input
           checked={includeIcons}
-          disabled={splitOutputIsLoading}
+          disabled={isGenerationLoading}
           id="generate-icons-toggle"
           onChange={toggleIconsOnChange}
           type="checkbox"
         />
-        <label htmlFor="generate-icons-toggle">Include icons</label>
+        <label htmlFor="generate-icons-toggle">
+          Include icons with splits?
+        </label>
       </div>
 
       <div className="flex flex-wrap gap-3">
         <Button
-          disabled={shareButtonDisabled || splitOutputIsLoading}
-          id="share"
-          onClick={onShare}
+          disabled={isGenerationLoading}
+          id="download"
+          onClick={onDownload}
         >
-          Share
-        </Button>
-        <Button disabled={downloadDisabled} id="download" onClick={onDownload}>
+          <LuDownload />
           Download
         </Button>
+      </div>
+      <div className="flex flex-wrap gap-3">
         <Button
-          disabled={downloadDisabled}
+          disabled={isGenerationLoading}
           id="download-ils"
           onClick={onDownloadILs}
+          size="small"
+          type="secondary"
         >
+          <LuDownload />
           Download ILs
         </Button>
+        <Button
+          disabled={shareButtonDisabled || isGenerationLoading}
+          id="share"
+          onClick={onShare}
+          size="small"
+          type="secondary"
+        >
+          <LuShare2 />
+          Share
+        </Button>
       </div>
-      <CommitMessage />
+      <div className="mt-auto flex items-center gap-2">
+        <CommitMessage />
+        {!isAlertBannerVisible && (
+          <button
+            className="text-sm underline"
+            onClick={onShowAlertBanner}
+            type="button"
+          >
+            Need help?
+          </button>
+        )}
+      </div>
     </div>
   );
 }

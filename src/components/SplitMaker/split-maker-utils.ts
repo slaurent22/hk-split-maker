@@ -1,8 +1,7 @@
-import { strToU8, zip } from "fflate";
-import { saveAs } from "file-saver";
+import { strToU8 } from "fflate";
+import saveAs from "file-saver";
 import JSON5 from "json5";
 import type { ChangeEvent, Dispatch, SetStateAction } from "react";
-import { useState } from "react";
 import type { SetURLSearchParams } from "react-router-dom";
 import HKCategoryAnyPercent from "../../asset/hollowknight/categories/any.json";
 import SSCategoryAnyPercent from "../../asset/silksong/categories/any-bells.json";
@@ -15,15 +14,15 @@ import { getCategoryConfigJSON } from "../../lib/categories";
 import type { Game } from "../../lib/game-param";
 import type { Config } from "../../lib/lss";
 import {
-  buildSplitsFileName,
   createILPack,
   createSplitsXml,
   importSplitsXml,
   isAutosplitIdSubsplit,
 } from "../../lib/lss";
 import { splitsFunctions } from "../../lib/splits";
+import zipAsync from "../../lib/zip-async";
 
-function tryParseConfig(configInput: string): Config | null {
+export function tryParseConfig(configInput: string): Config | null {
   try {
     return JSON5.parse<Config>(configInput);
   } catch (e) {
@@ -45,47 +44,46 @@ export function getInitialConfig(
   return game === "hollowknight" ? HKCategoryAnyPercent : SSCategoryAnyPercent;
 }
 
-interface OnShareOptions {
+interface GenerateShareUrlOptions {
   configInput: string;
   game: Game;
   modalAPI: ModalAPI;
   setSearchParams: SetURLSearchParams;
 }
 
-export function onShareGenerator({
+export function generateShareUrl({
   configInput,
+  game,
   modalAPI,
   setSearchParams,
-  game,
-}: OnShareOptions): () => void {
-  return (): void => {
-    modalAPI.showConfirm({
-      confirmLabel: "Proceed",
-      message:
-        "This will create a disgusting URL. Only use for custom configurations. Proceed?",
-      onConfirm: (): void => {
-        const parsedConfig = tryParseConfig(configInput);
-        if (!parsedConfig) {
-          modalAPI.showError({
-            message: "Failed to parse config as JSON",
-            title: "Invalid JSON",
-          });
-          return;
-        }
-        const condensed = JSON.stringify(parsedConfig);
-        setSearchParams({
-          config: btoa(condensed),
-          game,
+}: GenerateShareUrlOptions): void {
+  modalAPI.showConfirm({
+    confirmLabel: "Proceed",
+    message:
+      "This will create a disgusting URL. Only use for custom configurations. Proceed?",
+    onConfirm: (): void => {
+      const parsedConfig = tryParseConfig(configInput);
+      if (!parsedConfig) {
+        modalAPI.showError({
+          message: "Failed to parse config as JSON",
+          title: "Invalid JSON",
         });
-        modalAPI.showInfo({
-          message: "Copy the URL from your browser's URL bar!",
-          title: "Share URL Ready",
-        });
-      },
-      title: "Share Custom Configuration",
-    });
-  };
+        return;
+      }
+      const condensed = JSON.stringify(parsedConfig);
+      setSearchParams({
+        config: btoa(condensed),
+        game,
+      });
+      modalAPI.showInfo({
+        message: "Copy the URL from your browser's URL bar!",
+        title: "Share URL Ready",
+      });
+    },
+    title: "Share Custom Configuration",
+  });
 }
+
 interface OnImportOptions {
   game: Game;
   modalAPI: ModalAPI;
@@ -157,20 +155,14 @@ export function onImportGenerator({
 type ValidateAutosplitsResults =
   | {
       message: string;
-      warning: false;
-      ok: false;
+      success: false;
     }
   | {
-      message: null;
-      warning: false;
-      ok: true;
-    }
-  | {
-      message: string;
-      warning: true;
-      ok: true;
+      warning?: string;
+      success: true;
     };
-function validateAutosplits(
+
+export function validateAutosplits(
   game: Game,
   configObject: Config,
 ): ValidateAutosplitsResults {
@@ -178,8 +170,7 @@ function validateAutosplits(
     if (!configObject.splitIds?.length) {
       return {
         message: "For Hollow Knight, you need at least one autosplit.",
-        ok: false,
-        warning: false,
+        success: false,
       };
     }
   } else if (
@@ -189,8 +180,7 @@ function validateAutosplits(
     return {
       message:
         "For Silksong, you need at least two autosplits. The first one is the start trigger, and subsequent ones are the segments.",
-      ok: false,
-      warning: false,
+      success: false,
     };
   }
 
@@ -203,83 +193,77 @@ function validateAutosplits(
   });
   if (undefinedSplitIds.length > 0) {
     return {
-      message: `One or more split ids are unknown: ${undefinedSplitIds.join(", ")}`,
-      ok: true,
-      warning: true,
+      success: true,
+      warning: `One or more split ids are unknown. Your file is still downloaded but these autosplits might not work: ${undefinedSplitIds.join(", ")}`,
     };
   }
 
   return {
-    message: null,
-    ok: true,
-    warning: false,
+    success: true,
   };
 }
 
-interface OnSubmitOptions {
+interface GenerateLSSArgs {
   configInput: string;
   game: Game;
   includeIcons: boolean;
-  modalAPI: ModalAPI;
-  setSplitConfig: Dispatch<SetStateAction<Config | null>>;
-  setSplitOutput: Dispatch<SetStateAction<string>>;
-  setSplitOutputIsLoading: Dispatch<SetStateAction<boolean>>;
 }
 
-function onSubmitGenerator({
+type GenerateLSSResult =
+  | {
+      success: true;
+      splits: string;
+      warning?: string;
+    }
+  | {
+      success: false;
+      error: string;
+    };
+
+export async function generateLss({
   configInput,
   game,
   includeIcons,
-  modalAPI,
-  setSplitConfig,
-  setSplitOutput,
-  setSplitOutputIsLoading,
-}: OnSubmitOptions) {
-  return async (): Promise<void> => {
-    const configObject = tryParseConfig(configInput);
-    if (!configObject) {
-      modalAPI.showError({
-        message: "Failed to parse config as JSON",
-        title: "Invalid JSON",
-      });
-      return;
-    }
+}: GenerateLSSArgs): Promise<GenerateLSSResult> {
+  // this only checks for JSON validation, not config content
+  const configObject = tryParseConfig(configInput);
+  if (!configObject) {
+    return {
+      error:
+        "Failed to parse config as JSON. If you manually edited the JSON configuration, check for editor errors.",
+      success: false,
+    };
+  }
 
-    const { ok, warning, message } = validateAutosplits(game, configObject);
-    if (!ok) {
-      modalAPI.showError({ message, title: "Invalid Configuration" });
-      return;
-    }
-    if (warning) {
-      modalAPI.showInfo({
-        message,
-        title: "Possible problems with your config",
-      });
-    }
+  // to generate splits, it's enough to check autosplits,
+  // technically any valid JSON that results in an
+  // ok validateAutosplitsResult is a valid config
+  const validateAutosplitsResult = validateAutosplits(game, configObject);
 
-    setSplitConfig(configObject);
+  if (!validateAutosplitsResult.success) {
+    return {
+      error: validateAutosplitsResult.message,
+      success: false,
+    };
+  }
 
-    let output = "";
+  const warningMessage = validateAutosplitsResult.warning;
 
-    setSplitOutputIsLoading(true);
-
-    try {
-      // todo: runtime schema validation
-      output = await createSplitsXml(configObject, game, includeIcons);
-    } catch (e) {
-      console.error(e);
-      modalAPI.showError({
-        message:
-          "Failed to create splits. The error has been logged to console.error",
-        title: "Generation Failed",
-      });
-      return;
-    } finally {
-      setSplitOutputIsLoading(false);
-    }
-
-    setSplitOutput(output);
-  };
+  try {
+    const splits = await createSplitsXml(configObject, game, includeIcons);
+    return {
+      splits,
+      success: true,
+      warning: warningMessage,
+    };
+  } catch (error) {
+    console.error(error);
+    return {
+      error:
+        "Failed to create splits. The error has been logged to console.error",
+      success: false,
+    };
+  }
 }
 
 export function getCategoryDefinition(
@@ -329,126 +313,104 @@ export function loadBuiltin({
       }
     });
 
-  return () => {
+  return (): void => {
     cancelled = true;
     setConfigInputIsLoading(false);
   };
 }
 
-function onDownloadGenerator(
-  splitOutput: string,
-  configInput: string,
-): () => void {
-  return (): void => {
-    const outBlob = new Blob([splitOutput]);
-    const splitName = buildSplitsFileName(tryParseConfig(configInput));
-    saveAs(outBlob, `${splitName}.lss`);
-  };
+interface DownloadSplitsArgs {
+  fileName: string;
+  splits: string;
 }
 
-interface OnDownloadILsOptions {
+export function downloadSplits({ splits, fileName }: DownloadSplitsArgs): void {
+  const outBlob = new Blob([splits]);
+  saveAs(outBlob, `${fileName}.lss`);
+}
+
+interface DownloadILsArgs {
+  config: Config;
   game: Game;
   includeIcons: boolean;
-  modalAPI: ModalAPI;
-  setDownloadButtonsDisabled: Dispatch<SetStateAction<boolean>>;
-  splitConfig: Config | null;
 }
 
-function onDownloadILsGenerator({
+export async function downloadILs({
+  config,
   game,
   includeIcons,
-  modalAPI,
-  setDownloadButtonsDisabled,
-  splitConfig,
-}: OnDownloadILsOptions): () => Promise<void> {
-  return async (): Promise<void> => {
-    let output: Array<string> = [];
-    let outputNames: Array<string> = [];
-    let zipName = "";
-
-    setDownloadButtonsDisabled(true);
-
-    try {
-      ({ output, outputNames, zipName } = await createILPack(
-        splitConfig,
-        game,
-        includeIcons,
-      ));
-    } catch (e) {
-      console.error(e);
-      modalAPI.showError({
-        message:
-          "Failed to create ILs pack. The error has been logged to console.error",
-        title: "Export Failed",
-      });
-      setDownloadButtonsDisabled(false);
-      return;
-    }
+}: DownloadILsArgs): Promise<boolean> {
+  try {
+    const { output, outputNames, zipName } = await createILPack(
+      config,
+      game,
+      includeIcons,
+    );
 
     const zipContents: Record<string, Uint8Array> = {};
     for (let i = 0; i < output.length; i++) {
       zipContents[outputNames[i]] = strToU8(output[i]);
     }
 
-    zip(zipContents, (err, data) => {
-      if (err) {
-        console.error(err);
-        modalAPI.showError({
-          message:
-            "Failed to create ILs pack. The error has been logged to console.error",
-          title: "Export Failed",
-        });
-      } else {
-        saveAs(new Blob([data]), zipName);
-      }
-      setDownloadButtonsDisabled(false);
-    });
-  };
+    const zippedData = await zipAsync(zipContents);
+
+    saveAs(new Blob([zippedData]), zipName);
+
+    return true;
+  } catch (error) {
+    console.error(error);
+    return false;
+  }
 }
 
-interface OnToggleAct1StartOptions {
+interface ToggleAct1StartOptions {
   configInput: string;
-  modalAPI: ModalAPI;
-  setConfigInput: Dispatch<SetStateAction<string>>;
 }
 
-export function onToggleAct1StartGenerator({
+type ToggleAct1StartResult =
+  | {
+      success: true;
+      newConfig: string;
+    }
+  | {
+      success: false;
+      error: string;
+    };
+
+export function toggleAct1Start({
   configInput,
-  modalAPI,
-  setConfigInput,
-}: OnToggleAct1StartOptions): () => void {
-  return (): void => {
-    const configObject = tryParseConfig(configInput);
-    if (!configObject) {
-      modalAPI.showError({
-        message: "Failed to parse config as JSON",
-        title: "Invalid JSON",
-      });
-      return;
-    }
+}: ToggleAct1StartOptions): ToggleAct1StartResult {
+  const configObject = tryParseConfig(configInput);
+  if (!configObject) {
+    return {
+      error:
+        "Failed to parse config as JSON. If you manually edited the JSON configuration, check for editor errors.",
+      success: false,
+    };
+  }
 
-    let newConfig = structuredClone(configObject);
+  let newConfig = structuredClone(configObject);
 
-    if (newConfig.splitIds?.[0] === "StartNewGame") {
-      newConfig.splitIds[0] = "Act1Start";
-      // so offset appears at the top of the serialized config
-      newConfig = {
-        offset: "00:00:21.7600000",
-        ...newConfig,
-      };
-    } else if (newConfig.splitIds?.[0] === "Act1Start") {
-      newConfig.splitIds[0] = "StartNewGame";
-      delete newConfig.offset;
-    } else {
-      modalAPI.showError({
-        message:
-          "Cannot toggle autosave start unless the first split is either StartNewGame or Act1Start",
-        title: "Cannot Toggle Autosave Start",
-      });
-      return;
-    }
-
-    setConfigInput(JSON.stringify(newConfig, null, 4));
+  if (newConfig.splitIds?.[0] === "StartNewGame") {
+    newConfig.splitIds[0] = "Act1Start";
+    // so offset appears at the top of the serialized config
+    newConfig = {
+      offset: "00:00:21.7600000",
+      ...newConfig,
+    };
+  } else if (newConfig.splitIds?.[0] === "Act1Start") {
+    newConfig.splitIds[0] = "StartNewGame";
+    delete newConfig.offset;
+  } else {
+    return {
+      error:
+        "Cannot toggle autosave start unless the first split is either StartNewGame or Act1Start",
+      success: false,
+    };
+  }
+  return {
+    newConfig: JSON.stringify(newConfig, null, 4),
+    success: true,
   };
 }
 
@@ -468,68 +430,5 @@ export function onUserEditGenerator({
     setConfigInput(value ?? "");
     setShareButtonDisabled(false);
     setSearchParams({ game });
-  };
-}
-
-interface UseSplitGenerationOptions {
-  configInput: string;
-  game: Game;
-  includeIcons: boolean;
-  modalAPI: ModalAPI;
-}
-
-interface Generation {
-  downloadButtonsDisabled: boolean;
-  onDownload: () => void;
-  onDownloadILs: () => Promise<void>;
-  onSplitOutputChange: (value: string | undefined) => void;
-  onSubmit: () => Promise<void>;
-  splitOutput: string;
-  splitOutputIsLoading: boolean;
-}
-
-export function useSplitGeneration({
-  configInput,
-  game,
-  includeIcons,
-  modalAPI,
-}: UseSplitGenerationOptions): Generation {
-  const [splitOutput, setSplitOutput] = useState("");
-  const [splitOutputIsLoading, setSplitOutputIsLoading] = useState(false);
-  const [splitConfig, setSplitConfig] = useState<Config | null>(null);
-  const [downloadButtonsDisabled, setDownloadButtonsDisabled] = useState(false);
-
-  const onSplitOutputChange = (value: string | undefined): void => {
-    setSplitOutput(value ?? "");
-  };
-
-  const onSubmit = onSubmitGenerator({
-    configInput,
-    game,
-    includeIcons,
-    modalAPI,
-    setSplitConfig,
-    setSplitOutput,
-    setSplitOutputIsLoading,
-  });
-
-  const onDownload = onDownloadGenerator(splitOutput, configInput);
-
-  const onDownloadILs = onDownloadILsGenerator({
-    game,
-    includeIcons,
-    modalAPI,
-    setDownloadButtonsDisabled,
-    splitConfig,
-  });
-
-  return {
-    downloadButtonsDisabled,
-    onDownload,
-    onDownloadILs,
-    onSplitOutputChange,
-    onSubmit,
-    splitOutput,
-    splitOutputIsLoading,
   };
 }

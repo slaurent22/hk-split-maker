@@ -23,8 +23,8 @@ function HelpModalMessage(props: { game: Game }): ReactNode {
     <div className="space-y-2 text-start">
       <p>
         To use a built-in configuration, select a category from the "Pre-made
-        Category" box. You can scroll or search within it. Click "Generate",
-        then click "Download". Your lss file is now available.
+        Category" box. You can scroll or search within it. Click "Download" and
+        your lss file is now available.
       </p>
       <p>Detailed instructions for custom splits:</p>
       <ol className="list-inside list-decimal space-y-2">
@@ -56,10 +56,6 @@ function HelpModalMessage(props: { game: Game }): ReactNode {
         <li>
           Change the other configuration values as you see fit. But don't worry;
           these are easily changeable from LiveSplit later if needed!
-        </li>
-        <li>
-          Click "Generate". The button will temporarily disable while in
-          progress.
         </li>
         <li>
           Click "Download", and save the file to your computer. Open this file

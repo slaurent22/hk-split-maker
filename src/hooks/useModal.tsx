@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { useState } from "react";
 import type { ModalState } from "../components/Modal";
 
-export type ShowConfirmOptions = Omit<
+type ShowConfirmOptions = Omit<
   Extract<ModalState, { kind: "confirm" }>,
   "kind"
 >;
