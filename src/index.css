@@ -37,6 +37,10 @@ a {
   @apply text-primary-light underline;
 }
 
+.monaco-editor a {
+  @apply text-inherit no-underline;
+}
+
 button,
 a {
   @apply cursor-pointer disabled:cursor-default;
