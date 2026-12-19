@@ -310,6 +310,7 @@ import UnlockSubmarine from "./Achievement/Voyager.png";
 import EnterResearchBasement from "./Enemy/StalkingTokk.png";
 import EnterResearchLab from "./Enemy/CreepingTokk.png";
 import PlasmalaxEncountered from "./Boss/Plasmalax.png";
+import PlasmalaxTrans from "./Boss/Plasmalax.png";
 import CaptainBluebloodEncountered from "./Boss/CaptainBlueblood.png";
 import AbershamTheInsatiable from "./Boss/AbershamTheInsatiable.png";
 import AbershamTheInsatiableMenu from "./Boss/AbershamTheInsatiable.png";
@@ -318,6 +319,12 @@ import DestroyedDauntilusEngine from "./Enemy/ScourerCannoneer.png";
 import DauntilusEscape from "./Enemy/ScourerHookswain.png";
 import EnterPharloomBay from "./Wish/StrengthOfTheSea.png";
 import EnterUpperPharloomBay from "./Misc/SeaOfSorrow.png";
+import BayAmbush from "./Boss/CaptainBlueblood.png";
+import DreadclawArenaEncountered from "./Enemy/ScourerRigfly.png";
+import Dreadclaw from "./Boss/Dreadclaw.png";
+import EncounteredPlasmidia from "./Tool/LifebloodLure.png";
+import Plasmidia from "./Boss/Plasmidia.png";
+import PlasmidiaMenu from "./Boss/Plasmidia.png";
 import SeenShakraBonebottom from "./NPC/Shakra.png";
 import SeenShakraMarrow from "./NPC/Shakra.png";
 import SeenShakraDeepDocks from "./NPC/Shakra.png";
@@ -406,6 +413,7 @@ import Conchcutter from "./Tool/Conchcutter.png";
 import Curveclaw from "./Tool/Curveclaw.png";
 import Curvesickle from "./Tool/Curvesickle.png";
 import DeadBugsPurse from "./Tool/DeadBugsPurse.png";
+import DeepPearl from "./Tool/DeepPearl.png";
 import DelversDrill from "./Tool/DelversDrill.png";
 import DruidsEye from "./Tool/DruidsEye.png";
 import DruidsEyes from "./Tool/DruidsEyes.png";
@@ -414,6 +422,9 @@ import FleaBrew from "./Tool/FleaBrew.png";
 import Flintslate from "./Tool/Flintslate.png";
 import FracturedMask from "./Tool/FracturedMask.png";
 import InjectorBand from "./Tool/InjectorBand.png";
+import LavaLure from "./Tool/LavaLure.png";
+import LifebloodLure from "./Tool/LifebloodLure.png";
+import Linecaster from "./Tool/Linecaster.png";
 import Longclaw from "./Tool/Longclaw.png";
 import Longpin from "./Tool/Longpin.png";
 import MagmaBell from "./Tool/MagmaBell.png";
@@ -429,6 +440,8 @@ import PollipPouch from "./Tool/PollipPouch.png";
 import QuickSling from "./Tool/QuickSling.png";
 import ReserveBind from "./Tool/ReserveBind.png";
 import RosaryCannon from "./Tool/RosaryCannon.png";
+import Saltpillo from "./Tool/Saltpillo.png";
+import SaltSatchel from "./Tool/SaltSatchel.png";
 import SawtoothCirclet from "./Tool/SawtoothCirclet.png";
 import Scuttlebrace from "./Tool/Scuttlebrace.png";
 import ShardPendant from "./Tool/ShardPendant.png";
@@ -447,6 +460,7 @@ import Tacks from "./Tool/Tacks.png";
 import ThiefsMark from "./Tool/ThiefsMark.png";
 import ThreefoldPin from "./Tool/ThreefoldPin.png";
 import ThrowingRing from "./Tool/ThrowingRing.png";
+import Trextant from "./Tool/Trextant.png";
 import VoltFilament from "./Tool/VoltFilament.png";
 import Voltvessels from "./Tool/Voltvessels.png";
 import WardingBell from "./Tool/WardingBell.png";
@@ -788,6 +802,7 @@ export default {
   EnterResearchBasement,
   EnterResearchLab,
   PlasmalaxEncountered,
+  PlasmalaxTrans,
   CaptainBluebloodEncountered,
   AbershamTheInsatiable,
   AbershamTheInsatiableMenu,
@@ -796,6 +811,12 @@ export default {
   DauntilusEscape,
   EnterPharloomBay,
   EnterUpperPharloomBay,
+  BayAmbush,
+  DreadclawArenaEncountered,
+  Dreadclaw,
+  EncounteredPlasmidia,
+  Plasmidia,
+  PlasmidiaMenu,
   SeenShakraBonebottom,
   SeenShakraMarrow,
   SeenShakraDeepDocks,
@@ -884,6 +905,7 @@ export default {
   Curveclaw,
   Curvesickle,
   DeadBugsPurse,
+  DeepPearl,
   DelversDrill,
   DruidsEye,
   DruidsEyes,
@@ -892,6 +914,9 @@ export default {
   Flintslate,
   FracturedMask,
   InjectorBand,
+  LavaLure,
+  LifebloodLure,
+  Linecaster,
   Longclaw,
   Longpin,
   MagmaBell,
@@ -907,6 +932,8 @@ export default {
   QuickSling,
   ReserveBind,
   RosaryCannon,
+  Saltpillo,
+  SaltSatchel,
   SawtoothCirclet,
   Scuttlebrace,
   ShardPendant,
@@ -925,6 +952,7 @@ export default {
   ThiefsMark,
   ThreefoldPin,
   ThrowingRing,
+  Trextant,
   VoltFilament,
   Voltvessels,
   WardingBell,

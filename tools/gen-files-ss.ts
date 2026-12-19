@@ -420,11 +420,16 @@ function getUrl(id: string, qualifier: string): string {
     case "ForebrothersTrans":
       return getUrl("Forebrothers", "Boss");
     case "PlasmalaxEncountered":
+    case "PlasmalaxTrans":
       return getUrl("Plasmalax", "Boss");
     case "CaptainBluebloodEncountered":
       return getUrl("CaptainBlueblood", "Boss");
     case "AbershamTheInsatiableMenu":
       return getUrl("AbershamTheInsatiable", "Boss");
+    case "EncounteredPlasmidia":
+      return getUrl("LifebloodLure", "Tool");
+    case "PlasmidiaMenu":
+      return getUrl("Plasmidia", "Boss");
 
     // Melody Transition
     case "VaultkeepersMelodyTrans":
@@ -445,6 +450,10 @@ function getUrl(id: string, qualifier: string): string {
     case "Skarrgard2":
     case "Skarrgard3":
       return getUrl("Skarrgard", "Enemy");
+    case "BayAmbush":
+      return getUrl("CaptainBlueblood", "Boss");
+    case "DreadclawArenaEncountered":
+      return getUrl("ScourerRigfly", "Enemy");
 
     // Needle Upgrade
     case "NeedleUpgrade1":
