@@ -26,6 +26,7 @@ jobs:
       - uses: ./.github/actions/common-node-setup
 
       - run: npm run lint
+      - run: npm run knip
       - run: npm run typecheck
       - run: npm run test
       - run: npm run playwright:install

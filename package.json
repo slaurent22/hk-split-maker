@@ -10,7 +10,7 @@
         "biome": "biome check --write",
         "biome-check": "biome check",
         "build": "vite build",
-        "check-all": "npm run biome-check && npm run typecheck && npm run build && npm run test && npm run playwright",
+        "check-all": "npm run biome-check && npm run knip && npm run typecheck && npm run build && npm run test && npm run playwright",
         "format": "biome check --write --linter-enabled=false",
         "format-check": "biome check --linter-enabled=false",
         "gen-files": "tsx tools/gen-files.ts",
