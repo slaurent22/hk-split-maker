@@ -64,6 +64,7 @@ export function getNameAndGroup({
     case "PalestagTrans":
     case "ForebrothersTrans":
     case "SeafarerCrestTrans":
+    case "PlasmalaxTrans":
       return [`${name} Exit`, qualifier];
     case "PostClawlineArenaTrans":
       return ["Clawline Arena Exit", qualifier];
@@ -73,6 +74,7 @@ export function getNameAndGroup({
       return ["Hunter's March Arena Exit", qualifier];
     case "TrailsEndMenu":
     case "AbershamTheInsatiableMenu":
+    case "PlasmidiaMenu":
       return [`${name} Menu`, qualifier];
   }
   return [name, qualifier];

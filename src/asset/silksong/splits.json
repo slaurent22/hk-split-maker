@@ -1849,6 +1849,12 @@
     },
     {
         "alias": null,
+        "description": "Plasmalax (Transition)",
+        "key": "PlasmalaxTrans",
+        "tooltip": "Splits on the transition after defeating Plasmalax"
+    },
+    {
+        "alias": null,
         "description": "Captain Blueblood Encountered (Boss)",
         "key": "CaptainBluebloodEncountered",
         "tooltip": "Splits when encountering Captain Blueblood at Hatchery Rock"
@@ -1894,6 +1900,42 @@
         "description": "Enter Upper Pharloom Bay (Transition)",
         "key": "EnterUpperPharloomBay",
         "tooltip": "Splits when entering through the Pale Lake Craftmetal shortcut"
+    },
+    {
+        "alias": null,
+        "description": "Bay Ambush (Mini Boss)",
+        "key": "BayAmbush",
+        "tooltip": "Splits after talking to Captain Blueblood in the Pharloom Bay ambush"
+    },
+    {
+        "alias": null,
+        "description": "Dreadclaw Arena Encountered (Mini Boss)",
+        "key": "DreadclawArenaEncountered",
+        "tooltip": "Splits when encountering the Dreadclaw Arena"
+    },
+    {
+        "alias": null,
+        "description": "Dreadclaw (Boss)",
+        "key": "Dreadclaw",
+        "tooltip": "Splits when Dreadclaw is defeated"
+    },
+    {
+        "alias": null,
+        "description": "Encountered Plasmidia (Boss)",
+        "key": "EncounteredPlasmidia",
+        "tooltip": "Splits when encountering Plasmidia for the first time"
+    },
+    {
+        "alias": null,
+        "description": "Plasmidia (Boss)",
+        "key": "Plasmidia",
+        "tooltip": "Splits when defeating Plasmidia"
+    },
+    {
+        "alias": null,
+        "description": "Plasmidia (Menu)",
+        "key": "PlasmidiaMenu",
+        "tooltip": "Splits on the main menu after defeating Plasmidia"
     },
     {
         "alias": null,
@@ -2425,6 +2467,12 @@
     },
     {
         "alias": null,
+        "description": "Deep Pearl (Tool)",
+        "key": "DeepPearl",
+        "tooltip": "Splits when obtaining the Deep Pearl"
+    },
+    {
+        "alias": null,
         "description": "Delver's Drill (Tool)",
         "key": "DelversDrill",
         "tooltip": "Splits when obtaining the Delver's Drill"
@@ -2470,6 +2518,24 @@
         "description": "Injector Band (Tool)",
         "key": "InjectorBand",
         "tooltip": "Splits when obtaining the Injector Band"
+    },
+    {
+        "alias": null,
+        "description": "Lava Lure (Tool)",
+        "key": "LavaLure",
+        "tooltip": "Splits when obtaining the Lava Lure"
+    },
+    {
+        "alias": null,
+        "description": "Lifeblood Lure (Tool)",
+        "key": "LifebloodLure",
+        "tooltip": "Splits when obtaining the Lifeblood Lure"
+    },
+    {
+        "alias": null,
+        "description": "Linecaster (Tool)",
+        "key": "Linecaster",
+        "tooltip": "Splits when obtaining the Linecatcher"
     },
     {
         "alias": null,
@@ -2560,6 +2626,18 @@
         "description": "Rosary Cannon (Tool)",
         "key": "RosaryCannon",
         "tooltip": "Splits when obtaining the Rosary Cannon"
+    },
+    {
+        "alias": null,
+        "description": "Saltpillo (Tool)",
+        "key": "Saltpillo",
+        "tooltip": "Splits when obtaining the Saltpillo"
+    },
+    {
+        "alias": null,
+        "description": "Salt Satchel (Tool)",
+        "key": "SaltSatchel",
+        "tooltip": "Splits when obtaining the Salt Satchel"
     },
     {
         "alias": null,
@@ -2668,6 +2746,12 @@
         "description": "Throwing Ring (Tool)",
         "key": "ThrowingRing",
         "tooltip": "Splits when obtaining the Throwing Ring"
+    },
+    {
+        "alias": null,
+        "description": "Trextant (Tool)",
+        "key": "Trextant",
+        "tooltip": "Splits when obtaining the Trextant"
     },
     {
         "alias": null,
