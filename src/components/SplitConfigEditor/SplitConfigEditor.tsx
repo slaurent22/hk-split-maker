@@ -2,17 +2,13 @@ import JSON5 from "json5";
 import type { editor } from "monaco-editor";
 import type { PropsWithChildren, ReactNode } from "react";
 import { lazy, Suspense, useRef } from "react";
-import type { ItemInterface } from "react-sortablejs";
-import { ReactSortable } from "react-sortablejs";
 import { Tab, TabList, TabPanel, Tabs } from "react-tabs";
 import { useCurrentGame } from "../../hooks";
 import type { Config } from "../../lib/lss";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
-import AddAutosplit from "./AddAutosplit";
-import AddFirstAutosplit from "./AddFirstAutosplit";
-import EndTriggeringAutosplit from "./EndTriggeringAutosplit";
-import SingleAutosplitSelect from "./SingleAutosplitSelect";
+import { tryParseConfig } from "../SplitMaker/split-maker-utils";
+import SplitConfigUIEditor from "./SplitConfigUIEditor";
 import SplitSelect from "./SplitSelect";
 import type { SplitOption } from "./SplitSelectOption";
 
@@ -25,19 +21,18 @@ interface Props extends PropsWithChildren {
   value: string;
 }
 
-type SplitIdItemInterface = ItemInterface & { splitId: string };
+type GetParsedConfigResult =
+  { success: true; parsedConfig: Partial<Config> } | { success: false };
 
-function getItemInterfaceArr(
-  splitIds: Array<string>,
-): Array<SplitIdItemInterface> {
-  return splitIds.map((splitId, index) => ({
-    id: index,
-    splitId,
-  }));
-}
-
-function hasSplits(parsedConfig: Partial<Config>): parsedConfig is Config {
-  return parsedConfig.splitIds ? parsedConfig.splitIds.length > 0 : false;
+function getParsedConfig(configInput: string): GetParsedConfigResult {
+  const parsed = tryParseConfig(configInput);
+  if (parsed) {
+    return {
+      parsedConfig: parsed,
+      success: true,
+    };
+  }
+  return { success: false };
 }
 
 export default function SplitConfigEditor(props: Props): ReactNode {
@@ -74,27 +69,11 @@ export default function SplitConfigEditor(props: Props): ReactNode {
     }
   };
 
-  let parsedConfig: Partial<Config> = {};
-  try {
-    parsedConfig = JSON5.parse(props.value);
-  } catch (e) {
-    console.error(e);
-  }
+  const parsedConfigResult: GetParsedConfigResult = getParsedConfig(
+    props.value,
+  );
 
   const game = useCurrentGame();
-
-  const sortableSetList = (items: Array<SplitIdItemInterface>): void => {
-    const splitIds = items.map(({ splitId }) => splitId);
-    // ReactSortable also calls setList on mount, which is not a user edit
-    const unchanged =
-      splitIds.length === parsedConfig.splitIds?.length &&
-      splitIds.every((id, i) => id === parsedConfig.splitIds?.[i]);
-    if (unchanged) {
-      return;
-    }
-    // only invoke onChange if the order changed. Otherwise, merely opening the UI tab enables the Share button.
-    onChangeParsedConfig({ ...parsedConfig, splitIds });
-  };
 
   const disabled = props.isLoading || props.isGeneratingSplits;
 
@@ -115,52 +94,30 @@ export default function SplitConfigEditor(props: Props): ReactNode {
           <h2>
             <span className="text-2xl font-normal">List of splits</span>
           </h2>
-          <span className="text-primary-light text-base font-bold">
-            total of {parsedConfig.splitIds?.length ?? 0} splits
-          </span>
+          {parsedConfigResult.success === true && (
+            <span className="text-primary-light text-base font-bold">
+              total of {parsedConfigResult.parsedConfig.splitIds?.length ?? 0}{" "}
+              splits
+            </span>
+          )}
         </div>
         {props.children}
         <TabPanel selectedClassName="flex flex-1 flex-col">
-          {hasSplits(parsedConfig) ? (
-            <>
-              <AddAutosplit
-                index={-1}
-                label="Add split at the start"
-                onChange={onChangeParsedConfig}
-                parsedConfig={parsedConfig}
-              />
-              <ReactSortable
-                dragClass="bg-black/50"
-                ghostClass="bg-black/50"
-                list={getItemInterfaceArr(parsedConfig.splitIds)}
-                setList={sortableSetList}
-              >
-                {parsedConfig.splitIds.map((splitId, index) => (
-                  <SingleAutosplitSelect
-                    disabled={disabled}
-                    id={`single-autosplit-select-${index}`}
-                    index={index}
-                    // biome-ignore lint/suspicious/noArrayIndexKey: designing a robust unique-key system for this list is too complicated for now
-                    key={index}
-                    onChange={onChangeParsedConfig}
-                    parsedConfig={parsedConfig}
-                    splitId={splitId}
-                  />
-                ))}
-              </ReactSortable>
-            </>
-          ) : (
-            <AddFirstAutosplit
-              onChange={onChangeParsedConfig}
-              parsedConfig={parsedConfig}
-            />
-          )}
-          {game === "hollowknight" && (
-            <EndTriggeringAutosplit
+          {parsedConfigResult.success ? (
+            <SplitConfigUIEditor
+              config={parsedConfigResult.parsedConfig}
               disabled={disabled}
+              game={game}
               onChange={onChangeParsedConfig}
-              parsedConfig={parsedConfig}
             />
+          ) : (
+            <div className="flex flex-col items-center gap-2 rounded-md border p-4">
+              <p className="text-lg font-semibold">JSON Parse Error</p>
+              <p>
+                There was an issue while parsing the JSON Config, please switch
+                to the JSON tab and fix the issues warned by the editor.
+              </p>
+            </div>
           )}
         </TabPanel>
         <TabPanel selectedClassName="flex flex-1 flex-col">
