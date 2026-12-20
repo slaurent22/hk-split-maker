@@ -22,7 +22,7 @@ import downloadSplits from "./utils/downloadSplits";
 import generateLss from "./utils/generateLss";
 import generateShareUrl from "./utils/generateShareUrl";
 import getCategoryDefinition from "./utils/getCategoryDefinition";
-import getInitialConfig from "./utils/getInitialConfig";
+import getInitialConfigJSON from "./utils/getInitialConfigJSON";
 import onImportGenerator from "./utils/onImportGenerator";
 import tryParseConfig from "./utils/tryParseConfig";
 
@@ -86,9 +86,9 @@ export default function Configuration({
     newParams.set("game", parsedGame);
     newParams.delete("builtin");
     newParams.delete("config");
-    setConfigInput(
-      JSON.stringify(getInitialConfig(parsedGame, newParams), null, 4),
-    );
+    setConfigInput("{}");
+    // biome-ignore lint/nursery/noFloatingPromises: intentional
+    getInitialConfigJSON(parsedGame, newParams).then(setConfigInput);
 
     setSearchParams(newParams, { replace: true });
   };
