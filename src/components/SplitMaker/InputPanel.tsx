@@ -6,7 +6,7 @@ import type { Game } from "../../lib/game-param";
 import ArrowButton from "../Buttons/ArrowButton";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
-import { toggleAct1Start } from "./split-maker-utils";
+import toggleAct1Start from "./utils/toggleAct1Start";
 
 const SplitConfigEditor = lazy(
   () => import("../SplitConfigEditor/SplitConfigEditor"),

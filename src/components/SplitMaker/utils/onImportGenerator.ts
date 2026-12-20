@@ -1,0 +1,73 @@
+import type { ChangeEvent, Dispatch, SetStateAction } from "react";
+import type { ModalAPI } from "../../../hooks/useModal";
+import type { Game } from "../../../lib/game-param";
+import type { Config } from "../../../lib/lss";
+import { importSplitsXml } from "../../../lib/lss";
+
+interface OnImportOptions {
+  game: Game;
+  modalAPI: ModalAPI;
+  setConfigInput: Dispatch<SetStateAction<string>>;
+}
+
+function pauseOnMainMenuMissing(game: Game, config: Config): boolean {
+  if (game === "hollowknight") {
+    return config.pauseOnMainMenu === undefined;
+  }
+  return config.pauseOnFileSelect === undefined;
+}
+
+export default function onImportGenerator({
+  game,
+  modalAPI,
+  setConfigInput,
+}: OnImportOptions) {
+  return (ce: ChangeEvent<HTMLInputElement>): void => {
+    // file select
+    if (!ce.target.files) {
+      return;
+    }
+    const file = ce.target.files[0];
+    const reader = new FileReader();
+    reader.onload = (pe: ProgressEvent<FileReader>): void => {
+      const fileContents = pe.target?.result;
+      if (typeof fileContents === "string") {
+        try {
+          const jsonConfig = importSplitsXml(fileContents, game);
+          if (pauseOnMainMenuMissing(game, jsonConfig)) {
+            modalAPI.showConfirm({
+              cancelLabel: "No",
+              confirmLabel: "Yes",
+              message:
+                "Would you like to enable the pause on main menu setting?",
+              onCancel: () => {
+                setConfigInput(JSON.stringify(jsonConfig, null, 4));
+                modalAPI.closeModal();
+              },
+              onConfirm: () => {
+                if (game === "hollowknight") {
+                  jsonConfig.pauseOnMainMenu = true;
+                } else {
+                  jsonConfig.pauseOnFileSelect = true;
+                }
+                setConfigInput(JSON.stringify(jsonConfig, null, 4));
+                modalAPI.closeModal();
+              },
+              title: "Pause on Main Menu Missing",
+            });
+          } else {
+            setConfigInput(JSON.stringify(jsonConfig, null, 4));
+          }
+        } catch (e) {
+          console.error(e);
+          modalAPI.showError({
+            message:
+              "Failed to import splits. The error has been logged to console.error",
+            title: "Import Failed",
+          });
+        }
+      }
+    };
+    reader.readAsText(file);
+  };
+}

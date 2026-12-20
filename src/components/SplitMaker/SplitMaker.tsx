@@ -6,11 +6,9 @@ import type { ModalAPI } from "../../hooks/useModal";
 import { getCategoryDirectory } from "../../lib/categories.ts";
 import Configuration from "./Configuration.tsx";
 import InputPanel from "./InputPanel";
-import {
-  getInitialConfig,
-  loadBuiltin,
-  onUserEditGenerator,
-} from "./split-maker-utils";
+import getInitialConfig from "./utils/getInitialConfig";
+import loadBuiltin from "./utils/loadBuiltin";
+import onUserEditGenerator from "./utils/onUserEditGenerator";
 
 interface Props {
   modalAPI: ModalAPI;
