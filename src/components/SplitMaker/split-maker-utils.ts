@@ -4,8 +4,6 @@ import JSON5 from "json5";
 import type { ChangeEvent, Dispatch, SetStateAction } from "react";
 import { useState } from "react";
 import type { SetURLSearchParams } from "react-router-dom";
-import HKCategoryAnyPercent from "../../asset/hollowknight/categories/any.json";
-import SSCategoryAnyPercent from "../../asset/silksong/categories/any-bells.json";
 import type { ModalAPI } from "../../hooks";
 import type {
   CategoryDefinition,
@@ -32,17 +30,20 @@ function tryParseConfig(configInput: string): Config | null {
   }
 }
 
-export function getInitialConfig(
+export function getInitialConfigJSON(
   game: Game,
   searchParams: URLSearchParams,
-): Config {
+): Promise<string> {
   const config = searchParams.get("config") ?? undefined;
   const parsedConfig = config ? tryParseConfig(atob(config)) : null;
   if (parsedConfig) {
-    return parsedConfig;
+    return Promise.resolve(JSON.stringify(parsedConfig, null, 4));
   }
 
-  return game === "hollowknight" ? HKCategoryAnyPercent : SSCategoryAnyPercent;
+  return getCategoryConfigJSON(
+    game === "hollowknight" ? "any" : "any-bells",
+    game,
+  );
 }
 
 interface OnShareOptions {

@@ -1,20 +1,34 @@
 import type { ReactNode } from "react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { useCurrentGame, useModal } from "../../hooks";
 import Modal from "../Modal";
 import InputPanel from "./InputPanel";
 import OutputPanel from "./OutputPanel";
-import { getInitialConfig, useSplitGeneration } from "./split-maker-utils";
+import { getInitialConfigJSON, useSplitGeneration } from "./split-maker-utils";
 
 export default function SplitMaker(): ReactNode {
   const game = useCurrentGame();
   const [searchParams] = useSearchParams();
-  const [configInput, setConfigInput] = useState(() =>
-    JSON.stringify(getInitialConfig(game, searchParams), null, 4),
-  );
+  const [configInput, setConfigInput] = useState("");
   const [includeIcons, setIncludeIcons] = useState(true);
   const modalAPI = useModal();
+
+  // Load the initial config once on mount. The functional update keeps this from
+  // clobbering a builtin or user edit that lands before the initial load resolves.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: mount-only
+  useEffect(() => {
+    let cancelled = false;
+    // biome-ignore lint/nursery/noFloatingPromises: valid inside useEffect
+    getInitialConfigJSON(game, searchParams).then((json) => {
+      if (!cancelled) {
+        setConfigInput((prev) => (prev === "" ? json : prev));
+      }
+    });
+    return (): void => {
+      cancelled = true;
+    };
+  }, []);
 
   const generation = useSplitGeneration({
     configInput,
