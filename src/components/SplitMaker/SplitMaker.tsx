@@ -17,7 +17,7 @@ interface Props {
 export default function SplitMaker({ modalAPI }: Props): ReactNode {
   const game = useCurrentGame();
   const [searchParams, setSearchParams] = useSearchParams();
-  const [configInput, setConfigInput] = useState("");
+  const [configInput, setConfigInput] = useState("{}");
   const [includeIcons, setIncludeIcons] = useState(true);
   const [configInputIsLoading, setConfigInputIsLoading] = useState(false);
   const [isGenerationLoading, setIsGenerationLoading] = useState(false);
@@ -33,7 +33,7 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
     // biome-ignore lint/nursery/noFloatingPromises: valid inside useEffect
     getInitialConfigJSON(game, searchParams).then((json) => {
       if (!cancelled) {
-        setConfigInput((prev) => (prev === "" ? json : prev));
+        setConfigInput((prev) => (prev === "{}" ? json : prev));
       }
     });
     return (): void => {
