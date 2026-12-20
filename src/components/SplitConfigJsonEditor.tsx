@@ -50,6 +50,8 @@ export default function SplitConfigJsonEditor(props: Props): ReactNode {
     <Editor
       beforeMount={handleEditorWillMount}
       defaultLanguage="json"
+      // Re-render on game switch to avoid stale content
+      key={schema.$id}
       loading={<EditorLoading label={LABELS.LOADING_EDITOR} />}
       onChange={props.onChange}
       onMount={props.onMount}
