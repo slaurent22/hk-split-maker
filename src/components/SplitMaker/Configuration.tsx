@@ -177,7 +177,7 @@ export default function Configuration({
   };
 
   return (
-    <div className="h-sidebar sticky top-6 flex w-2/5 flex-col items-center gap-4 rounded-sm bg-black/40 p-5">
+    <div className="h-sidebar bg-frosted sticky top-6 flex w-2/5 flex-col items-center gap-4 rounded-sm p-5">
       <h1>
         <img
           alt="HK Split Maker logo"

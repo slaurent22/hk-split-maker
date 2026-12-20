@@ -8,6 +8,7 @@ import {
   hkParseSplitsDefinitions,
   ssParseSplitsDefinitions,
 } from "../../lib/splits";
+import type { SplitWithCustomConfig } from "../SplitMaker/utils/getSplitsWithCustomConfig";
 import Tooltip from "../Tooltip";
 import AddAutosplit from "./AddAutosplit";
 import DeleteAutosplit from "./DeleteAutosplit";
@@ -58,7 +59,7 @@ interface Props {
   index: number;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
-  splitId: string;
+  split: SplitWithCustomConfig;
 }
 
 export default function SingleAutosplitSelect({
@@ -67,8 +68,9 @@ export default function SingleAutosplitSelect({
   index,
   onChange,
   parsedConfig,
-  splitId,
+  split,
 }: Props): ReactNode {
+  const splitId = split.splitId;
   const value = useSplitOption(splitId);
   const [isEditing, setIsEditing] = useState(false);
   const splitSelectOnChange = useCallback(
@@ -131,6 +133,9 @@ export default function SingleAutosplitSelect({
                   <LuPencil />
                 </button>
               </Tooltip>
+              {split.name !== undefined && (
+                <span className="text-primary-light text-lg">{split.name}</span>
+              )}
             </div>
           )}
         </div>
