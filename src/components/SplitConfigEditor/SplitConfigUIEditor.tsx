@@ -3,6 +3,8 @@ import type { ItemInterface } from "react-sortablejs";
 import { ReactSortable } from "react-sortablejs";
 import type { Game } from "../../lib/game-param";
 import type { Config } from "../../lib/lss";
+import { splitsFunctions } from "../../lib/splits";
+import getSplitsWithCustomConfig from "../SplitMaker/utils/getSplitsWithCustomConfig";
 import AddAutosplit from "./AddAutosplit";
 import AddFirstAutosplit from "./AddFirstAutosplit";
 import EndTriggeringAutosplit from "./EndTriggeringAutosplit";
@@ -49,6 +51,15 @@ export default function SplitConfigUIEditor({
     onChange({ ...config, splitIds });
   };
 
+  const { parseSplitsDefinitions } = splitsFunctions(game);
+  const splitDefinitions = parseSplitsDefinitions();
+
+  const splitIdsWithCustomConfig = getSplitsWithCustomConfig({
+    config,
+    game,
+    splitDefinitions,
+  });
+
   return (
     <>
       {hasSplits(config) ? (
@@ -60,12 +71,12 @@ export default function SplitConfigUIEditor({
             parsedConfig={config}
           />
           <ReactSortable
-            dragClass="bg-black/50"
-            ghostClass="bg-black/50"
+            dragClass="bg-frosted"
+            ghostClass="bg-frosted"
             list={getItemInterfaceArr(config.splitIds)}
             setList={sortableSetList}
           >
-            {config.splitIds.map((splitId, index) => (
+            {splitIdsWithCustomConfig.map((split, index) => (
               <SingleAutosplitSelect
                 disabled={disabled}
                 id={`single-autosplit-select-${index}`}
@@ -74,7 +85,7 @@ export default function SplitConfigUIEditor({
                 key={index}
                 onChange={onChange}
                 parsedConfig={config}
-                splitId={splitId}
+                split={split}
               />
             ))}
           </ReactSortable>

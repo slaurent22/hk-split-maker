@@ -82,14 +82,14 @@ export default function SplitConfigEditor(props: Props): ReactNode {
       <TabList className="flex gap-2">
         {["UI", "JSON"].map((label) => (
           <Tab
-            className="bg-primary-light/10 hover:bg-primary-dark/70 w-36 cursor-pointer rounded-t-sm py-2 text-center text-lg aria-selected:bg-black/30"
+            className="bg-primary-light/10 hover:bg-primary-dark/70 aria-selected:bg-frosted w-36 cursor-pointer rounded-t-sm py-2 text-center text-lg"
             key={label}
           >
             {label}
           </Tab>
         ))}
       </TabList>
-      <div className="flex flex-1 flex-col rounded-sm rounded-tl-none bg-black/30 p-8">
+      <div className="bg-frosted flex flex-1 flex-col rounded-sm rounded-tl-none p-8">
         <div className="mb-12 flex items-baseline gap-3">
           <h2>
             <span className="text-2xl font-normal">List of splits</span>
