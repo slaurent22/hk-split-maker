@@ -6,7 +6,7 @@ import type { ModalAPI } from "../../hooks/useModal";
 import { getCategoryDirectory } from "../../lib/categories.ts";
 import Configuration from "./Configuration.tsx";
 import InputPanel from "./InputPanel";
-import getInitialConfig from "./utils/getInitialConfig";
+import getInitialConfigJSON from "./utils/getInitialConfigJSON";
 import loadBuiltin from "./utils/loadBuiltin";
 import onUserEditGenerator from "./utils/onUserEditGenerator";
 
@@ -17,15 +17,29 @@ interface Props {
 export default function SplitMaker({ modalAPI }: Props): ReactNode {
   const game = useCurrentGame();
   const [searchParams, setSearchParams] = useSearchParams();
-  const [configInput, setConfigInput] = useState(() =>
-    JSON.stringify(getInitialConfig(game, searchParams), null, 4),
-  );
+  const [configInput, setConfigInput] = useState("");
   const [includeIcons, setIncludeIcons] = useState(true);
   const [configInputIsLoading, setConfigInputIsLoading] = useState(false);
   const [isGenerationLoading, setIsGenerationLoading] = useState(false);
   const [shareButtonDisabled, setShareButtonDisabled] = useState(true);
   const builtin = searchParams.get("builtin") ?? undefined;
   const categories = getCategoryDirectory(game);
+
+  // Load the initial config once on mount. The functional update keeps this from
+  // clobbering a builtin or user edit that lands before the initial load resolves.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: mount-only
+  useEffect(() => {
+    let cancelled = false;
+    // biome-ignore lint/nursery/noFloatingPromises: valid inside useEffect
+    getInitialConfigJSON(game, searchParams).then((json) => {
+      if (!cancelled) {
+        setConfigInput((prev) => (prev === "" ? json : prev));
+      }
+    });
+    return (): void => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(
     () =>
