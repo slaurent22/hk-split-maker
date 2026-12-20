@@ -7,7 +7,7 @@ import { useCurrentGame } from "../../hooks";
 import type { Config } from "../../lib/lss";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
-import { tryParseConfig } from "../SplitMaker/split-maker-utils";
+import tryParseConfig from "../SplitMaker/utils/tryParseConfig";
 import SplitConfigUIEditor from "./SplitConfigUIEditor";
 import SplitSelect from "./SplitSelect";
 import type { SplitOption } from "./SplitSelectOption";
