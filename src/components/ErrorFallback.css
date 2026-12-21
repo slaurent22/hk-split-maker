@@ -1,3 +1,5 @@
+/* keeping this plain CSS rather than Tailwind in case Tailwind fails to load */
+
 .error-wrap {
   display: flex;
   align-items: center; /* vertical */
