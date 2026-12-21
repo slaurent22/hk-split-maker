@@ -3,7 +3,6 @@ import arrow from "../../asset/image/arrow.png";
 import { cn } from "../../lib/cn";
 import ButtonText from "./ButtonText";
 import HKSMButton from "./HKSMButton";
-import "./ArrowButton.css";
 
 interface Props {
   className?: string;
@@ -24,21 +23,16 @@ export default function ArrowButton({
 }: Props): ReactNode {
   return (
     <HKSMButton
-      className={cn("arrow-button", className)}
+      className={cn("disabled:opacity-30", className)}
       disabled={disabled}
       id={id}
       onClick={onClick}
       ref={ref}
     >
       {/* Base image points left, so first arrow points left. */}
-      <img alt="" aria-hidden={true} className="arrow" src={arrow} />
+      <img alt="" aria-hidden={true} className="h-6" src={arrow} />
       <ButtonText>{text}</ButtonText>
-      <img
-        alt=""
-        aria-hidden={true}
-        className="arrow arrow-right"
-        src={arrow}
-      />
+      <img alt="" aria-hidden={true} className="h-6 rotate-180" src={arrow} />
     </HKSMButton>
   );
 }
