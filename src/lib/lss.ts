@@ -20,6 +20,7 @@ import {
 
 export interface Config {
   categoryName: string;
+  customVariables?: Record<string, string>;
   endingSplit?: {
     name?: string;
     icon?: string;
@@ -120,6 +121,22 @@ function getVariablesNode(config: Config): XmlNode {
   return el("Variables", variableNodes);
 }
 
+function getCustomVariableNode(name: string, value: string): XmlNode {
+  return textEl("Variable", value, { name });
+}
+
+function getCustomVariablesNode(config: Config): XmlNode {
+  const customVariableNodes: Array<XmlNode> = [];
+
+  if (config.customVariables) {
+    for (const [key, value] of Object.entries(config.customVariables)) {
+      customVariableNodes.push(getCustomVariableNode(key, value));
+    }
+  }
+
+  return el("CustomVariables", customVariableNodes);
+}
+
 function getMetadataNode(config: Config): XmlNode {
   const platformAttrs = { usesEmulator: boolRepr(false) };
   const platformNode = config.variables?.platform
@@ -130,6 +147,7 @@ function getMetadataNode(config: Config): XmlNode {
     el("Run", [], { id: "" }),
     platformNode,
     getVariablesNode(config),
+    getCustomVariablesNode(config),
   ]);
 }
 
