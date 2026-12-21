@@ -3,7 +3,6 @@ import { useCallback, useEffect, useId, useRef } from "react";
 import corner from "../asset/image/corner.svg";
 import modalBottom from "../asset/image/modal-bottom.png";
 import modalTop from "../asset/image/modal-top.png";
-import "./Modal.css";
 import { cn } from "../lib/cn";
 import Button from "./Buttons/Button.tsx";
 
@@ -112,7 +111,9 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
       className={cn(
         "border-t-primary-light m-auto overflow-visible rounded-xl bg-black/70 text-white shadow-xl backdrop:bg-black/10 backdrop:backdrop-blur-lg open:flex open:flex-col",
         isError && "border-t-red-400",
-        modal.size === "large" ? "modal-size-large" : "modal-size-default",
+        modal.size === "large"
+          ? "w-[calc(100%-2rem)] max-w-180"
+          : "w-[calc(100%-2rem)] max-w-115",
       )}
       onCancel={handleCancel}
       onClick={handleBackdropClick}

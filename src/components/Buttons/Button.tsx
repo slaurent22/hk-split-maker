@@ -1,5 +1,4 @@
 import type { ReactNode, Ref } from "react";
-import "./HKSMButton.css";
 import { cn } from "../../lib/cn";
 
 interface Props {

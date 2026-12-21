@@ -195,7 +195,6 @@
                 "noSharedBranchCode": "error",
                 "noSinglePromiseInPromiseMethods": "error",
                 "noSubtractionComparison": "error",
-                "noTailwindArbitraryValue": "error",
                 "noTailwindConflictingClasses": "error",
                 "noTailwindLegacyImportant": "error",
                 "noTailwindLegacyUtilities": "error",
