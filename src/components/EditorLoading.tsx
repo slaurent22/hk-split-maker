@@ -14,9 +14,9 @@ export default function EditorLoading({
     >
       <span
         aria-hidden="true"
-        className="border-t-primary-light size-8 animate-spin rounded-[50%] border-[3px] border-solid border-[#ffffff33]"
+        className="border-t-primary-light size-8 animate-spin rounded-full border-3 border-white/20"
       />
-      <span className="text-[0.9rem] tracking-[0.02em]">{label}</span>
+      <span className="text-sm tracking-wide">{label}</span>
     </output>
   );
 }

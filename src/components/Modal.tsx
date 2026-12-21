@@ -112,8 +112,8 @@ export default function Modal({ modal, onClose }: Props): ReactNode {
         "border-t-primary-light m-auto overflow-visible rounded-xl bg-black/70 text-white shadow-xl backdrop:bg-black/10 backdrop:backdrop-blur-lg open:flex open:flex-col",
         isError && "border-t-red-400",
         modal.size === "large"
-          ? "w-[min(720px,calc(100%-32px))]"
-          : "w-[min(460px,calc(100%-32px))]",
+          ? "w-[calc(100%-2rem)] max-w-180"
+          : "w-[calc(100%-2rem)] max-w-115",
       )}
       onCancel={handleCancel}
       onClick={handleBackdropClick}

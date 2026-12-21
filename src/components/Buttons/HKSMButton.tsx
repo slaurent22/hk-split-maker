@@ -21,7 +21,7 @@ export default function HKSMButton({
   return (
     <button
       className={cn(
-        "small-caps m-2 flex h-9.5 cursor-pointer items-center rounded-[3px] border border-solid border-[white] text-[20px] font-bold text-[white] [transition:background-color_0.15s] hover:bg-white/20 focus-visible:bg-white/20 disabled:cursor-default disabled:border-[grey] disabled:text-[grey] motion-reduce:transition-none",
+        "small-caps m-2 flex h-9.5 items-center rounded-sm border border-white text-xl font-bold text-white transition-colors focus-visible:bg-white/20 enabled:hover:bg-white/20 disabled:cursor-default disabled:border-gray-500 disabled:text-gray-500 motion-reduce:transition-none",
         className,
       )}
       disabled={disabled}
