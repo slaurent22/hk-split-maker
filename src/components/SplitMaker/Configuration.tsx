@@ -16,7 +16,6 @@ import Button from "../Buttons/Button.tsx";
 import CommitMessage from "../CommitMessage.tsx";
 import HowToUse from "../HowToUse";
 import RadioCardGroup from "../RadioCardGroup.tsx";
-import "./Configuration.css";
 import downloadILs from "./utils/downloadILs";
 import downloadSplits from "./utils/downloadSplits";
 import generateLss from "./utils/generateLss";
@@ -177,7 +176,7 @@ export default function Configuration({
   };
 
   return (
-    <div className="h-sidebar bg-frosted sticky top-6 flex w-2/5 flex-col items-center gap-4 rounded-sm p-5">
+    <div className="bg-frosted sticky top-6 flex h-[calc(100dvh-6rem)] w-2/5 flex-col items-center gap-4 rounded-sm p-5">
       <h1>
         <img
           alt="HK Split Maker logo"
