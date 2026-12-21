@@ -4,6 +4,29 @@ import { createSplitsXml, isAutosplitIdSubsplit } from "../../../lib/lss";
 import { splitsFunctions } from "../../../lib/splits";
 import tryParseConfig from "./tryParseConfig";
 
+const OUTDATED_HOLLOWKNIGHT_BUILTINS: Set<string> = new Set([]);
+const OUTDATED_SILKSONG_BUILTINS = new Set(["te", "te-891"]);
+
+function currentBuiltinIsOutdated(): boolean {
+  const searchParams = new URLSearchParams(globalThis.location.search);
+  const builtin = searchParams.get("builtin");
+  if (!builtin) {
+    return false;
+  }
+  const game = searchParams.get("game");
+  switch (game) {
+    case "hollowknight": {
+      return OUTDATED_HOLLOWKNIGHT_BUILTINS.has(builtin);
+    }
+    case "silksong": {
+      return OUTDATED_SILKSONG_BUILTINS.has(builtin);
+    }
+    default: {
+      return false;
+    }
+  }
+}
+
 type ValidateAutosplitsResults =
   | {
       message: string;
@@ -47,6 +70,14 @@ function validateAutosplits(
     return {
       success: true,
       warning: `One or more split ids are unknown. Your file is still downloaded but these autosplits might not work: ${undefinedSplitIds.join(", ")}`,
+    };
+  }
+
+  if (currentBuiltinIsOutdated()) {
+    return {
+      success: true,
+      warning:
+        "This builtin may be outdated. There may be a newer route, or the linked notes might be inconsistent with the splits. Your splits have been generated regardless.",
     };
   }
 
