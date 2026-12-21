@@ -1,5 +1,4 @@
 import type { ReactNode, Ref } from "react";
-import "./HKSMButton.css";
 import { cn } from "../../lib/cn";
 
 interface Props {
@@ -22,7 +21,7 @@ export default function HKSMButton({
   return (
     <button
       className={cn(
-        "hksm-button small-caps hover:bg-white/20 focus-visible:bg-white/20",
+        "small-caps m-2 flex h-9.5 cursor-pointer items-center rounded-[3px] border border-solid border-[white] text-[20px] font-bold text-[white] [transition:background-color_0.15s] hover:bg-white/20 focus-visible:bg-white/20 disabled:cursor-default disabled:border-[grey] disabled:text-[grey] motion-reduce:transition-none",
         className,
       )}
       disabled={disabled}
