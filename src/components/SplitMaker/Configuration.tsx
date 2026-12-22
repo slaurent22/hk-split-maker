@@ -207,7 +207,12 @@ export default function Configuration({
           />
         </Suspense>
         <p className="mx-auto">or...</p>
-        <input onChange={onImport} ref={importInputRef} type="file" />
+        <input
+          className="hidden"
+          onChange={onImport}
+          ref={importInputRef}
+          type="file"
+        />
         <Button
           disabled={isGenerationLoading}
           id="import"
