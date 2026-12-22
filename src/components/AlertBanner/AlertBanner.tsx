@@ -24,17 +24,17 @@ export default function AlertBanner(): ReactNode {
         rel="noopener noreferrer"
         target="_blank"
       >
-        GitHub Project Site!
-      </a>{" "}
-      Need help? Join the&nbsp;
+        GitHub Project Site
+      </a>
+      ! Need help? Join the&nbsp;
       <a
         href="https://discord.gg/3JtHPsBjHD"
         rel="noopener noreferrer"
         target="_blank"
       >
-        Hollow Knight Speedrun Community Discord server
+        Hollow Knight Speedrun Community Discord
       </a>{" "}
-      and check out #tech-support
+      server.
       <button
         aria-label="Close banner"
         className="float-right flex h-lh cursor-pointer items-center transition-colors hover:text-gray-500 motion-reduce:transition-none"
