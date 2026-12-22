@@ -130,9 +130,9 @@ export default function SplitConfigEditor(props: Props): ReactNode {
           <div
             className={cn(
               "relative h-100 min-w-full grow border border-white",
-              "[&_.monaco-editor]:bg-black/50!",
-              "[&_.monaco-editor_.margin]:bg-black/50!",
-              "[&_.monaco-editor-background]:bg-black/50!",
+              "[&_.monaco-editor]:bg-frosted!",
+              "[&_.monaco-editor_.margin]:bg-frosted!",
+              "[&_.monaco-editor-background]:bg-frosted!",
             )}
           >
             {props.isLoading ? (
