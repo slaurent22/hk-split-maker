@@ -47,10 +47,6 @@ a {
   @apply cursor-pointer disabled:cursor-default;
 }
 
-input[type="file"] {
-  display: none;
-}
-
 .hk-split-maker-monaco-editor {
   position: relative;
   min-width: 100%;
