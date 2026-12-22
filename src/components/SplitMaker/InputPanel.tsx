@@ -16,7 +16,7 @@ interface Props {
   configInput: string;
   configInputIsLoading: boolean;
   game: Game;
-  isGenerationLoading: boolean;
+  isDownloadLoading: boolean;
   modalAPI: ModalAPI;
   onUserEdit: (value: string | undefined) => void;
   setConfigInput: Dispatch<SetStateAction<string>>;
@@ -27,7 +27,7 @@ export default function InputPanel({
   game,
   modalAPI,
   setConfigInput,
-  isGenerationLoading,
+  isDownloadLoading,
   configInputIsLoading,
   onUserEdit,
 }: Props): ReactNode {
@@ -84,7 +84,7 @@ export default function InputPanel({
       }
     >
       <SplitConfigEditor
-        isGeneratingSplits={isGenerationLoading}
+        isGeneratingSplits={isDownloadLoading}
         isLoading={configInputIsLoading}
         onChange={onUserEdit}
         value={configInput}
@@ -93,7 +93,7 @@ export default function InputPanel({
           {game === "silksong" && (
             <div className="flex items-center gap-1">
               <ArrowButton
-                disabled={isGenerationLoading}
+                disabled={isDownloadLoading}
                 id="toggle-act1-start"
                 onClick={onToggleAct1Start}
                 text="Toggle Autosave Start"
