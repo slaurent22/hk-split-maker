@@ -32,7 +32,7 @@ export default function RadioCardGroup({
   return (
     <fieldset className="w-full">
       <legend className="small-caps text-white">{legend}</legend>
-      <div className="mt-1 flex items-center gap-2">
+      <div className="mt-1 flex flex-wrap items-center gap-2">
         {options.map((option) => (
           <label
             className={cn(

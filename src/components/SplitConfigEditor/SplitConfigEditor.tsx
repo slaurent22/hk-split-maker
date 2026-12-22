@@ -91,7 +91,12 @@ export default function SplitConfigEditor(props: Props): ReactNode {
         ))}
       </TabList>
       <div className="bg-frosted flex flex-1 flex-col rounded-sm rounded-tl-none p-8">
-        <div className="mb-12 flex items-baseline gap-3">
+        <div
+          className={cn(
+            "mb-3 flex flex-col items-baseline gap-3",
+            "desktop:flex-row desktop:mb-12",
+          )}
+        >
           <h2>
             <span className="text-2xl font-normal">List of splits</span>
           </h2>

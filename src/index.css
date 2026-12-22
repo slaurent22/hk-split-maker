@@ -17,6 +17,8 @@
 
   --color-secondary: #f29530;
 
+  --breakpoint-desktop: 48rem; /* matches tailwind --breakpoint-md */
+
   --font-serif: "Playfair Display", serif;
 }
 

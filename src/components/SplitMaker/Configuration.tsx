@@ -8,6 +8,7 @@ import silksong from "../../asset/image/silksong.png";
 import type { ModalAPI } from "../../hooks/useModal";
 import type { CategoryDefinition } from "../../lib/categories.ts";
 import { getCategoryDirectory } from "../../lib/categories.ts";
+import { cn } from "../../lib/cn";
 import type { Game } from "../../lib/game-param.ts";
 import { DEFAULT_GAME, parseGameParam } from "../../lib/game-param.ts";
 import { buildSplitsFileName } from "../../lib/lss";
@@ -177,11 +178,16 @@ export default function Configuration({
   };
 
   return (
-    <div className="bg-frosted sticky top-6 flex h-[calc(100dvh-6rem)] w-2/5 flex-col items-center gap-4 rounded-sm p-5">
+    <div
+      className={cn(
+        "bg-frosted top-6 flex flex-col items-center gap-4 rounded-sm p-5",
+        "desktop:sticky desktop:h-[calc(100dvh-6rem)] desktop:w-2/5",
+      )}
+    >
       <h1>
         <img
           alt="HK Split Maker logo"
-          className="h-auto w-full"
+          className="desktop:max-w-none h-auto w-full max-w-sm"
           id="logo"
           src={logo}
         />
@@ -267,7 +273,7 @@ export default function Configuration({
           Share
         </Button>
       </div>
-      <div className="mt-auto flex items-center gap-2">
+      <div className="mt-auto flex flex-wrap items-center gap-2">
         <CommitMessage />
         {!isAlertBannerVisible && (
           <button

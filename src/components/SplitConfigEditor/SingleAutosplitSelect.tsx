@@ -99,7 +99,7 @@ export default function SingleAutosplitSelect({
 
   return (
     <div>
-      <div className="flex h-14 cursor-grab items-center justify-between gap-4">
+      <div className="flex min-h-14 cursor-grab items-center justify-between gap-4">
         <div className="flex w-full items-center">
           <MoveAnchor />
           <ToggleSubsplit
@@ -134,7 +134,9 @@ export default function SingleAutosplitSelect({
                 </button>
               </Tooltip>
               {split.name !== undefined && (
-                <span className="text-primary-light text-lg">{split.name}</span>
+                <span className="text-primary-light desktop:text-lg">
+                  {split.name}
+                </span>
               )}
             </div>
           )}
