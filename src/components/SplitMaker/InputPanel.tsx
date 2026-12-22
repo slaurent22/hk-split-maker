@@ -78,7 +78,7 @@ export default function InputPanel({
   return (
     <Suspense
       fallback={
-        <div className="hk-split-maker-monaco-editor">
+        <div className="relative h-100 min-w-full border border-white">
           <EditorLoading label={LABELS.LOADING_SPLIT_CONFIG_EDITOR} />
         </div>
       }

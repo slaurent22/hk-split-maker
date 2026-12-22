@@ -4,6 +4,7 @@ import type { PropsWithChildren, ReactNode } from "react";
 import { lazy, Suspense, useRef } from "react";
 import { Tab, TabList, TabPanel, Tabs } from "react-tabs";
 import { useCurrentGame } from "../../hooks";
+import { cn } from "../../lib/cn";
 import type { Config } from "../../lib/lss";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
@@ -126,7 +127,14 @@ export default function SplitConfigEditor(props: Props): ReactNode {
             id={`split-select-${game}`}
             onChange={onChangeSplitSelect}
           />
-          <div className="hk-split-maker-monaco-editor grow">
+          <div
+            className={cn(
+              "relative h-100 min-w-full grow border border-white",
+              "[&_.monaco-editor]:bg-black/50!",
+              "[&_.monaco-editor_.margin]:bg-black/50!",
+              "[&_.monaco-editor-background]:bg-black/50!",
+            )}
+          >
             {props.isLoading ? (
               <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
             ) : null}

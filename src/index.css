@@ -46,16 +46,3 @@ button,
 a {
   @apply cursor-pointer disabled:cursor-default;
 }
-
-.hk-split-maker-monaco-editor {
-  position: relative;
-  min-width: 100%;
-  height: 400px;
-  @apply border border-white;
-}
-
-.hk-split-maker-monaco-editor .monaco-editor,
-.hk-split-maker-monaco-editor .monaco-editor .margin,
-.hk-split-maker-monaco-editor .monaco-editor-background {
-  @apply bg-black/50;
-}
