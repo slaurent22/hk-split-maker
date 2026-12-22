@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { LuX } from "react-icons/lu";
 import { cn } from "../../lib/cn";
 import { useAlertBanner } from "./AlertBannerContext";
 
@@ -16,13 +17,6 @@ export default function AlertBanner(): ReactNode {
         isVisible ? "block" : "hidden",
       )}
     >
-      <button
-        className="close-ab"
-        onClick={onClickCloseAlertBanner}
-        type="button"
-      >
-        &times;
-      </button>
       Interested in contributing or suggesting ideas and splits? Check out
       the&nbsp;
       <a
@@ -41,6 +35,14 @@ export default function AlertBanner(): ReactNode {
         Hollow Knight Speedrun Community Discord server
       </a>{" "}
       and check out #tech-support
+      <button
+        aria-label="Close banner"
+        className="float-right flex h-lh cursor-pointer items-center transition-colors hover:text-gray-500 motion-reduce:transition-none"
+        onClick={onClickCloseAlertBanner}
+        type="button"
+      >
+        <LuX aria-hidden="true" size="1em" />
+      </button>
     </div>
   );
 }

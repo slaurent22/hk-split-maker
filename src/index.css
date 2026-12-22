@@ -59,27 +59,3 @@ a {
 .hk-split-maker-monaco-editor .monaco-editor-background {
   @apply bg-black/50;
 }
-
-.close-ab {
-  float: right;
-  padding: 0;
-  margin: 0;
-  margin-right: 1%;
-
-  /* Former styles from the span element */
-  margin-left: 10px;
-  font: inherit;
-  font-weight: bold;
-  line-height: inherit;
-  color: white;
-  appearance: none;
-  cursor: pointer;
-  /* Reset default button styles */
-  background: none;
-  border: none;
-  transition: 0.3s;
-}
-
-.close-ab:hover {
-  color: lightslategrey;
-}
