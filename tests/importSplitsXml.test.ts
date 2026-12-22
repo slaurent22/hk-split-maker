@@ -8,6 +8,7 @@ import hk_pause_on_main_menu_missing_2_lss from "./fixtures/hk_pause_on_main_men
 import hk_vanilla_lss from "./fixtures/hk_vanilla.lss?raw";
 import ss_custom_name_lss from "./fixtures/ss_custom_name.lss?raw";
 import ss_custom_offset_lss from "./fixtures/ss_custom_offset.lss?raw";
+import ss_custom_variables_lss from "./fixtures/ss_custom_variables.lss?raw";
 import ss_no_autosplitter_lss from "./fixtures/ss_no_autosplitter.lss?raw";
 import ss_no_category_name_lss from "./fixtures/ss_no_category_name.lss?raw";
 import ss_pause_on_file_select_false_lss from "./fixtures/ss_pause_on_file_select_false.lss?raw";
@@ -47,6 +48,7 @@ describe("importSplitsXml", () => {
       expect(config.splitIds.length).toBe(4);
       expect(config.startTriggeringAutosplit).toBe("PathOfPainEntry");
       expect(config.variables).toBe(undefined);
+      expect(config.customVariables).toBe(undefined);
     });
 
     test("should import hk custom offset splits", () => {
@@ -103,6 +105,11 @@ describe("importSplitsXml", () => {
       const config = importSplitsXml(ss_variables_lss, "silksong");
       expect(config.variables).toBeDefined();
       expect(config.variables?.key).toBe("value");
+    });
+    test("should import silksong custom variables", () => {
+      const config = importSplitsXml(ss_custom_variables_lss, "silksong");
+      expect(config.customVariables).toBeDefined();
+      expect(config.customVariables?.key).toBe("value");
     });
     test("should import silksong subsplits", () => {
       const config = importSplitsXml(ss_subsplits_lss, "silksong");
