@@ -121,16 +121,12 @@ function getVariablesNode(config: Config): XmlNode {
   return el("Variables", variableNodes);
 }
 
-function getCustomVariableNode(name: string, value: string): XmlNode {
-  return textEl("Variable", value, { name });
-}
-
 function getCustomVariablesNode(config: Config): XmlNode {
   const customVariableNodes: Array<XmlNode> = [];
 
   if (config.customVariables) {
     for (const [key, value] of Object.entries(config.customVariables)) {
-      customVariableNodes.push(getCustomVariableNode(key, value));
+      customVariableNodes.push(getVariableNode(key, value));
     }
   }
 
@@ -574,6 +570,25 @@ function parseVariables(xmlDoc: Document): Record<string, string> | undefined {
   return Object.keys(vars).length > 0 ? vars : undefined;
 }
 
+function parseCustomVariables(
+  xmlDoc: Document,
+): Record<string, string> | undefined {
+  const nodes = xmlDoc
+    .getElementsByTagName("CustomVariables")[0]
+    ?.getElementsByTagName("Variable");
+  if (!nodes) {
+    return undefined;
+  }
+  const vars: Record<string, string> = {};
+  for (const node of nodes) {
+    const name = node.getAttribute("name");
+    if (name) {
+      vars[name] = getTextContent(node) ?? "";
+    }
+  }
+  return Object.keys(vars).length > 0 ? vars : undefined;
+}
+
 function findAutoSplitterSettings(xmlDoc: Document): Element {
   const direct = xmlDoc.getElementsByTagName("AutoSplitterSettings")[0];
   if (direct) {
@@ -627,6 +642,7 @@ type CommonImportFields = Pick<
   | "names"
   | "endingSplit"
   | "variables"
+  | "customVariables"
 >;
 
 interface ImportSpec<S extends CommonParsedAutoSplitterSettings> {
@@ -650,6 +666,7 @@ function importSplitsXmlCommon<S extends CommonParsedAutoSplitterSettings>(
     getTextContentByTagName(xmlDoc, "CategoryName") || spec.defaultCategoryName;
   const offset = getTextContentByTagName(xmlDoc, "Offset");
   const variables = parseVariables(xmlDoc);
+  const customVariables = parseCustomVariables(xmlDoc);
   const settings = spec.parseSettings(findAutoSplitterSettings(xmlDoc));
 
   // autosplitIds vs splitIds: autosplitIds do not contain "-" for subsplits, splitIds can
@@ -678,6 +695,7 @@ function importSplitsXmlCommon<S extends CommonParsedAutoSplitterSettings>(
   const config = spec.buildConfig(
     {
       categoryName,
+      customVariables,
       endingSplit: endName.length > 0 ? { name: endName } : undefined,
       gameName,
       names,
@@ -701,6 +719,7 @@ function importHKSplitsXml(str: string): Config {
       endingSplit: c.endingSplit,
       gameName: c.gameName,
       variables: c.variables,
+      customVariables: c.customVariables,
       pauseOnMainMenu: s.pauseOnMainMenu,
     }),
     defaultCategoryName: "",
@@ -729,6 +748,7 @@ function importSSSplitsXml(str: string): Config {
       endingSplit: c.endingSplit,
       gameName: c.gameName,
       variables: c.variables,
+      customVariables: c.customVariables,
       pauseOnFileSelect: s.pauseOnFileSelect,
     }),
     defaultCategoryName: "Any%",
@@ -767,6 +787,7 @@ export async function createILPack(
 
   const configTemplate: Config = {
     categoryName: `${config.categoryName} ILs`,
+    customVariables: config.customVariables,
     endTriggeringAutosplit: true,
     gameName: config.gameName,
     // a copy, so the EndingSplit name added below stays out of the caller's config

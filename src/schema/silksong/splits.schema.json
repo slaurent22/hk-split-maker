@@ -9,7 +9,7 @@
             "type": "string"
         },
         "customVariables": {
-            "description": "Additional information that falls into a custom category (i.e Route)",
+            "description": "Additional information that falls into a custom category (e.g Route)",
             "type": "object"
         },
         "gameName": {
