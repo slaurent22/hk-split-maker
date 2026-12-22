@@ -44,11 +44,11 @@ interface Props {
   configInput: string;
   game: Game;
   includeIcons: boolean;
-  isGenerationLoading: boolean;
+  isDownloadLoading: boolean;
   modalAPI: ModalAPI;
   setConfigInput: Dispatch<SetStateAction<string>>;
   setIncludeIcons: Dispatch<SetStateAction<boolean>>;
-  setIsGenerationLoading: Dispatch<SetStateAction<boolean>>;
+  setIsDownloadLoading: Dispatch<SetStateAction<boolean>>;
   shareButtonDisabled: boolean;
 }
 
@@ -60,8 +60,8 @@ export default function Configuration({
   setConfigInput,
   setIncludeIcons,
   shareButtonDisabled,
-  isGenerationLoading,
-  setIsGenerationLoading,
+  isDownloadLoading,
+  setIsDownloadLoading,
 }: Props): ReactNode {
   const [searchParams, setSearchParams] = useSearchParams();
   const {
@@ -109,43 +109,44 @@ export default function Configuration({
   const toggleIconsOnChange = (e: ChangeEvent<HTMLInputElement>): void =>
     setIncludeIcons(e.target.checked);
 
-  function generateWrapper(
-    procedure: (splits: string) => Promise<void> | void,
+  function withDownloadLoading(
+    procedure: () => Promise<void> | void,
   ): () => Promise<void> {
     return async () => {
-      setIsGenerationLoading(true);
-      const generateResult = await generateLss({
-        configInput,
-        game,
-        includeIcons,
-      });
-      if (generateResult.success) {
-        if (generateResult.warning) {
-          modalAPI.showInfo({
-            message: generateResult.warning,
-            title: "Generation Warning",
-          });
-        }
-        await procedure(generateResult.splits);
-      } else {
-        modalAPI.showError({
-          message: generateResult.error,
-          title: "Generation Failed",
-        });
-      }
-      setIsGenerationLoading(false);
+      setIsDownloadLoading(true);
+      await procedure();
+      setIsDownloadLoading(false);
     };
   }
 
-  const onDownload = generateWrapper((splits: string): void => {
-    const fileName = buildSplitsFileName(tryParseConfig(configInput));
-    downloadSplits({
-      fileName,
-      splits,
+  const onDownload = withDownloadLoading(async (): Promise<void> => {
+    const generateResult = await generateLss({
+      configInput,
+      game,
+      includeIcons,
     });
+    if (generateResult.success) {
+      if (generateResult.warning) {
+        modalAPI.showInfo({
+          message: generateResult.warning,
+          title: "Generation Warning",
+        });
+      }
+
+      const fileName = buildSplitsFileName(tryParseConfig(configInput));
+      downloadSplits({
+        fileName,
+        splits: generateResult.splits,
+      });
+    } else {
+      modalAPI.showError({
+        message: generateResult.error,
+        title: "Generation Failed",
+      });
+    }
   });
 
-  const onDownloadILs = generateWrapper(async (): Promise<void> => {
+  const onDownloadILs = withDownloadLoading(async (): Promise<void> => {
     const config = tryParseConfig(configInput);
     if (!config) {
       modalAPI.showError({
@@ -200,7 +201,7 @@ export default function Configuration({
         <Suspense fallback={<div>Loading category select...</div>}>
           <CategorySelect
             data={categories}
-            disabled={isGenerationLoading}
+            disabled={isDownloadLoading}
             id="categories"
             onChange={onCategorySelect}
             value={getCategoryDefinition(categories, builtin ?? "") ?? null}
@@ -214,7 +215,7 @@ export default function Configuration({
           type="file"
         />
         <Button
-          disabled={isGenerationLoading}
+          disabled={isDownloadLoading}
           id="import"
           onClick={onImportButton}
           size="small"
@@ -228,7 +229,7 @@ export default function Configuration({
       <div className="flex items-center gap-2">
         <input
           checked={includeIcons}
-          disabled={isGenerationLoading}
+          disabled={isDownloadLoading}
           id="generate-icons-toggle"
           onChange={toggleIconsOnChange}
           type="checkbox"
@@ -239,18 +240,14 @@ export default function Configuration({
       </div>
 
       <div className="flex flex-wrap gap-3">
-        <Button
-          disabled={isGenerationLoading}
-          id="download"
-          onClick={onDownload}
-        >
+        <Button disabled={isDownloadLoading} id="download" onClick={onDownload}>
           <LuDownload />
           Download
         </Button>
       </div>
       <div className="flex flex-wrap gap-3">
         <Button
-          disabled={isGenerationLoading}
+          disabled={isDownloadLoading}
           id="download-ils"
           onClick={onDownloadILs}
           size="small"
@@ -260,7 +257,7 @@ export default function Configuration({
           Download ILs
         </Button>
         <Button
-          disabled={shareButtonDisabled || isGenerationLoading}
+          disabled={shareButtonDisabled || isDownloadLoading}
           id="share"
           onClick={onShare}
           size="small"

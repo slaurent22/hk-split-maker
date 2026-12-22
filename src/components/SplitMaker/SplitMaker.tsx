@@ -20,7 +20,7 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
   const [configInput, setConfigInput] = useState("{}");
   const [includeIcons, setIncludeIcons] = useState(true);
   const [configInputIsLoading, setConfigInputIsLoading] = useState(false);
-  const [isGenerationLoading, setIsGenerationLoading] = useState(false);
+  const [isDownloadLoading, setIsDownloadLoading] = useState(false);
   const [shareButtonDisabled, setShareButtonDisabled] = useState(true);
   const builtin = searchParams.get("builtin") ?? undefined;
   const categories = getCategoryDirectory(game);
@@ -68,11 +68,11 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
         configInput={configInput}
         game={game}
         includeIcons={includeIcons}
-        isGenerationLoading={isGenerationLoading}
+        isDownloadLoading={isDownloadLoading}
         modalAPI={modalAPI}
         setConfigInput={setConfigInput}
         setIncludeIcons={setIncludeIcons}
-        setIsGenerationLoading={setIsGenerationLoading}
+        setIsDownloadLoading={setIsDownloadLoading}
         shareButtonDisabled={shareButtonDisabled}
       />
       <div className="flex w-full flex-col">
@@ -80,7 +80,7 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
           configInput={configInput}
           configInputIsLoading={configInputIsLoading}
           game={game}
-          isGenerationLoading={isGenerationLoading}
+          isDownloadLoading={isDownloadLoading}
           modalAPI={modalAPI}
           onUserEdit={onUserEdit}
           setConfigInput={setConfigInput}
