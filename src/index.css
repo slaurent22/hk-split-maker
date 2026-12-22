@@ -47,63 +47,8 @@ a {
   @apply cursor-pointer disabled:cursor-default;
 }
 
-#instructions {
-  max-width: 1024px;
-  padding-right: 10px;
-  padding-left: 10px;
-  margin-right: auto;
-  margin-left: auto;
-}
-
-.layout-instructions {
-  margin-bottom: 8px;
-}
-
-.centered {
-  text-align: center;
-}
-
-#input-output {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-evenly;
-  width: 100%;
-}
-
-#input-output .side {
-  display: block;
-  width: 600px;
-}
-
-#editor-section {
-  margin-right: 20px;
-}
-
-#output-section {
-  margin-left: 20px;
-}
-
-.output-container {
-  display: block;
-  width: 100%;
-}
-
-#import-button {
-  margin-left: 0;
-}
-
-#submit-button {
-  margin-right: 0;
-  margin-left: auto;
-}
-
 input[type="file"] {
   display: none;
-}
-
-.row {
-  display: flex;
-  flex-wrap: wrap;
 }
 
 .hk-split-maker-monaco-editor {
@@ -141,33 +86,4 @@ input[type="file"] {
 
 .close-ab:hover {
   color: lightslategrey;
-}
-
-.autosplits-sortable-ghost-class {
-  background-color: white;
-}
-
-.autosplits-sortable-drag-class {
-  cursor: "grabbing";
-  background-color: white;
-}
-
-@media (max-width: 750px) {
-  #input-output {
-    flex-direction: column;
-  }
-
-  #input-output .side {
-    width: 100%;
-    min-width: 0;
-  }
-
-  .output-container {
-    width: 100%;
-  }
-
-  #editor-section,
-  #output-section {
-    margin: 0;
-  }
 }
