@@ -111,13 +111,13 @@
         "EnterHuntersMarch": "(4D, Bench) %s",
         "TrailsEndTrans": "(4U) %s",
         "EnterGreymoor": "Enter Shakra",
-        "SlabKeyIndolent": "(3D) %s",
+        "SlabKeyIndolent": "(2D) %s",
         "TransitionExcludingDiscontinuities": [
             "First Sinner Exit",
             "Savage Beastfly 2 Exit",
             "The Unravelled Exit"
         ],
-        "SavageBeastfly2": "(1D, Spear, 3D) %s",
+        "SavageBeastfly2": "(1D, Spear, 4D) %s",
         "BenchAny": "(2U) Songclave Bench",
         "EnterSecondSentinel": "(Wish, 1U) %s",
         "BellwayTrans": "(Dono, TPE, Wish, 1D, 1U) Enter the Slab",
