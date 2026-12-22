@@ -37,7 +37,7 @@ export default function AlertBanner(): ReactNode {
       server.
       <button
         aria-label="Close banner"
-        className="float-right flex h-lh cursor-pointer items-center transition-colors hover:text-gray-500 motion-reduce:transition-none"
+        className="float-right flex h-lh items-center transition-colors hover:text-gray-500 motion-reduce:transition-none"
         onClick={onClickCloseAlertBanner}
         type="button"
       >
