@@ -2113,7 +2113,7 @@
     },
     {
         "alias": null,
-        "description": "Enter Khann Memory",
+        "description": "Enter Khann Memory (Transition)",
         "key": "EnterKhannMemory",
         "tooltip": "Splits when entering Khann's Coral Tower memory"
     },
