@@ -7,7 +7,7 @@ export default function MoveAnchor(): ReactNode {
     <Tooltip content="Click and drag to reorder split">
       <LuGripVertical
         aria-label="Click and drag to reorder split"
-        className="shrink-0"
+        className="drag-handle shrink-0 touch-none pointer-coarse:-m-2 pointer-coarse:box-content pointer-coarse:p-2"
         size="1em"
       />
     </Tooltip>

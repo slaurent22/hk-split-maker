@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { useCallback, useState } from "react";
 import { LuPencil } from "react-icons/lu";
 import { useCurrentGame } from "../../hooks";
+import { cn } from "../../lib/cn";
 import type { Config } from "../../lib/lss";
 import { SUB_SPLIT_RE } from "../../lib/lss";
 import {
@@ -99,8 +100,13 @@ export default function SingleAutosplitSelect({
 
   return (
     <div>
-      <div className="flex min-h-14 cursor-grab items-center justify-between gap-4">
-        <div className="flex w-full items-center">
+      <div
+        className={cn(
+          "relative flex min-h-16 cursor-grab items-center justify-between gap-1 lg:min-h-14 lg:gap-4",
+          isEditing && "my-2.5 min-h-11 lg:my-1.5 lg:min-h-11",
+        )}
+      >
+        <div className="flex w-full min-w-0 items-center gap-1 max-lg:*:static! lg:gap-2">
           <MoveAnchor />
           <ToggleSubsplit
             index={index}
@@ -120,12 +126,12 @@ export default function SingleAutosplitSelect({
               value={value}
             />
           ) : (
-            <div className="flex items-center gap-4">
+            <div className="flex min-w-0 flex-col lg:flex-row lg:items-center lg:gap-4">
               <SplitLabel group={value?.group} name={name} />
               <Tooltip content={`Edit ${name}`}>
                 <button
                   aria-label={`Edit ${name}`}
-                  className="rounded-full p-2 transition-all duration-200 hover:bg-white/30"
+                  className="shrink-0 rounded-full p-2 transition-all duration-200 hover:bg-white/30 max-lg:absolute max-lg:top-0 max-lg:right-0"
                   disabled={disabled}
                   onClick={startEditing}
                   type="button"
@@ -134,19 +140,21 @@ export default function SingleAutosplitSelect({
                 </button>
               </Tooltip>
               {split.name !== undefined && (
-                <span className="text-primary-light desktop:text-lg">
+                <span className="text-primary-light text-sm max-lg:line-clamp-2 lg:text-lg">
                   {split.name}
                 </span>
               )}
             </div>
           )}
         </div>
-        <DeleteAutosplit
-          index={index}
-          name={name}
-          onChange={onChange}
-          parsedConfig={parsedConfig}
-        />
+        <div className={cn(!isEditing && "max-lg:self-end")}>
+          <DeleteAutosplit
+            index={index}
+            name={name}
+            onChange={onChange}
+            parsedConfig={parsedConfig}
+          />
+        </div>
       </div>
       <AddAutosplit
         index={index}

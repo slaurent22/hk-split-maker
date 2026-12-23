@@ -25,6 +25,16 @@ function hasSplits(parsedConfig: Partial<Config>): parsedConfig is Config {
   return parsedConfig.splitIds ? parsedConfig.splitIds.length > 0 : false;
 }
 
+function shouldPreventDrag(event: Event): boolean {
+  const list = event.currentTarget as HTMLElement;
+  const target = event.target as Element;
+  const isTouch = (event as PointerEvent).pointerType === "touch";
+  return (
+    list.querySelector("[role=combobox]") !== null ||
+    (isTouch && !target.closest(".drag-handle"))
+  );
+}
+
 interface Props {
   config: Partial<Config>;
   disabled: boolean;
@@ -72,8 +82,10 @@ export default function SplitConfigUIEditor({
           />
           <ReactSortable
             dragClass="bg-frosted"
+            filter={shouldPreventDrag}
             ghostClass="bg-frosted"
             list={getItemInterfaceArr(config.splitIds)}
+            preventOnFilter={false}
             setList={sortableSetList}
           >
             {splitIdsWithCustomConfig.map((split, index) => (

@@ -49,7 +49,7 @@ export default function App(): ReactNode {
       />
       <AlertBannerProvider>
         <AlertBanner />
-        <div className="min-h-dvh px-8 py-6">
+        <div className="desktop:px-8 desktop:py-6 min-h-dvh p-4">
           <SplitMaker modalAPI={modalAPI} />
         </div>
       </AlertBannerProvider>
