@@ -115,6 +115,12 @@
     },
     {
         "alias": null,
+        "description": "Enter Marrow (Transition)",
+        "key": "EnterMarrow",
+        "tooltip": "Splits when entering the Marrow"
+    },
+    {
+        "alias": null,
         "description": "Bell Beast (Boss)",
         "key": "BellBeast",
         "tooltip": "Splits when defeating the Bell Beast"
@@ -562,6 +568,18 @@
         "description": "Cross Stitch (Transition)",
         "key": "CrossStitchTrans",
         "tooltip": "Splits on the transition after obtaining Cross Stitch"
+    },
+    {
+        "alias": null,
+        "description": "Enter Quick Sling (Transition)",
+        "key": "EnterQuickSling",
+        "tooltip": "Splits when entering Quick Sling room (Shadow_11)"
+    },
+    {
+        "alias": null,
+        "description": "Enter Groal (Transition)",
+        "key": "EnterGroal",
+        "tooltip": "Splits when entering Groal's arena (Shadow_18)"
     },
     {
         "alias": null,
@@ -2296,6 +2314,12 @@
         "description": "Skull Tyrant (Boss)",
         "key": "SkullTyrant1",
         "tooltip": "Splits after defeating the Skull Tyrant"
+    },
+    {
+        "alias": null,
+        "description": "Skull Tyrant Exit (Transition)",
+        "key": "SkullTyrant1Exit",
+        "tooltip": "Splits on the transition after defeating the Skull Tyrant"
     },
     {
         "alias": null,

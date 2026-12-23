@@ -164,6 +164,8 @@ function getUrl(id: string, qualifier: string): string {
       return getUrl("StraightPin", "Tool");
     case "PimpilloTrans":
       return getUrl("Pimpillo", "Tool");
+    case "EnterQuickSling":
+      return getUrl("QuickSling", "Tool");
 
     case "TwistedBudTrans":
       return getUrl("TwistedBud", "Collectable");
@@ -336,6 +338,8 @@ function getUrl(id: string, qualifier: string): string {
       return getUrl("StrengthOfTheSea", "Wish");
     case "EnterUpperPharloomBay":
       return getUrl("SeaOfSorrow", "Misc");
+    case "EnterMarrow":
+      return getUrl("SkullScuttler", "Enemy");
 
     // Boss Transition/Encountered
     case "MossMotherTrans":
@@ -430,6 +434,10 @@ function getUrl(id: string, qualifier: string): string {
       return getUrl("LifebloodLure", "Tool");
     case "PlasmidiaMenu":
       return getUrl("Plasmidia", "Boss");
+    case "EnterGroal":
+      return getUrl("Groal", "Boss");
+    case "SkullTyrant1Exit":
+      return getUrl("SkullTyrant", "Boss");
 
     // Melody Transition
     case "VaultkeepersMelodyTrans":

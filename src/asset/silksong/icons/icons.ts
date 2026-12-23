@@ -21,6 +21,7 @@ import SilkSpear from "./Skill/SilkSpear.png";
 import SilkSpearTrans from "./Skill/SilkSpear.png";
 import BoneBottomSimpleKey from "./Item/SimpleKey.png";
 import EnterWeavenestAtla from "./Enemy/ServitorIgnim.png";
+import EnterMarrow from "./Enemy/SkullScuttler.png";
 import BellBeast from "./Boss/BellBeast.png";
 import BellBeastTrans from "./Boss/BellBeast.png";
 import BellBeastArenaExit from "./Boss/BellBeast.png";
@@ -96,6 +97,8 @@ import Phantom from "./Boss/Phantom.png";
 import PhantomTrans from "./Boss/Phantom.png";
 import CrossStitch from "./Skill/CrossStitch.png";
 import CrossStitchTrans from "./Skill/CrossStitch.png";
+import EnterQuickSling from "./Tool/QuickSling.png";
+import EnterGroal from "./Boss/Groal.png";
 import TrailsEndTrans from "./NPC/Shakra.png";
 import TrailsEndMenu from "./Item/Map.png";
 import EnterTheSlab from "./Enemy/Wardenfly.png";
@@ -385,6 +388,7 @@ import SoldRelic from "./NPC/Scrounge.png";
 import PavoTimePassed from "./NPC/Pavo.png";
 import SongclaveBell from "./Misc/Bell.png";
 import SkullTyrant1 from "./Boss/SkullTyrant.png";
+import SkullTyrant1Exit from "./Boss/SkullTyrant.png";
 import ShermaReturned from "./NPC/Sherma.png";
 import JubilanaRescuedMemorium from "./NPC/Jubilana.png";
 import JubilanaRescuedChoralChambers from "./NPC/Jubilana.png";
@@ -513,6 +517,7 @@ export default {
   SilkSpearTrans,
   BoneBottomSimpleKey,
   EnterWeavenestAtla,
+  EnterMarrow,
   BellBeast,
   BellBeastTrans,
   BellBeastArenaExit,
@@ -588,6 +593,8 @@ export default {
   PhantomTrans,
   CrossStitch,
   CrossStitchTrans,
+  EnterQuickSling,
+  EnterGroal,
   TrailsEndTrans,
   TrailsEndMenu,
   EnterTheSlab,
@@ -877,6 +884,7 @@ export default {
   PavoTimePassed,
   SongclaveBell,
   SkullTyrant1,
+  SkullTyrant1Exit,
   ShermaReturned,
   JubilanaRescuedMemorium,
   JubilanaRescuedChoralChambers,

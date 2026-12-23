@@ -80,6 +80,11 @@
             "searchTerms": ["100", "ab"]
         },
         {
+            "fileName": "107",
+            "displayName": "107%",
+            "routeNotesURL": "https://www.youtube.com/watch?v=c7W-j9FbS-8"
+        },
+        {
             "fileName": "act1-judgement",
             "displayName": "Act 1 Judgement"
         },
@@ -343,6 +348,10 @@
             "fileName": "ordinal",
             "displayName": "Ordinal%",
             "routeNotesURL": "https://speedpastes.org/_q64foxH"
+        },
+        {
+            "fileName": "plasmidia",
+            "displayName": "Plasmidia%"
         },
         {
             "fileName": "slab-bellbeast",
