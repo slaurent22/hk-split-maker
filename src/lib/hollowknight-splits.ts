@@ -57,15 +57,38 @@ export function getNameAndGroup({
       return ["King Fragment", qualifier];
     case "Zote1":
       return ["Vengefly King (Zote)", qualifier];
+    case "TransShadeSoul":
+      return ["Shade Soul Exit", qualifier];
+    case "TransMapCrossroads":
+      return ["Crossroads Map Exit", qualifier];
+    case "TransTearWithGrub":
+      return ["Isma's Tear w/ Grub Exit", qualifier];
+    case "LumaflyLanternTransition":
+      return ["Lumafly Lantern Exit", qualifier];
+    case "BrokenVesselTrans":
+    case "PreGrimmShopTrans":
+    case "TransFlame1":
+    case "TransFlame2":
+    case "TransFlame3":
+      return [`${name} Exit`, qualifier];
+    case "BenchGreenpathStag":
+    case "BenchQGStag":
+    case "BenchRGStag":
+      return [`${name} Bench`, qualifier];
     case "AncestralMound":
     case "BasinEntry":
+    case "EnterBeastDen":
+    case "EnterCityTollBenchRoom":
+    case "EnterCrossroads":
     case "EnterCrown":
     case "EnterDeepnest":
     case "EnterDirtmouth":
     case "EnterGodhome":
     case "EnterGreenpath":
+    case "EnterGreenpathWithOvercharm":
     case "EnterJunkPit":
     case "EnterNKG":
+    case "EnterNosk":
     case "EnterRafters":
     case "EnterSanctum":
     case "EnterSanctumWithShadeSoul":
