@@ -1,9 +1,9 @@
 import type { Dispatch, ReactNode, SetStateAction } from "react";
 import { lazy, Suspense } from "react";
-import { LuInfo } from "react-icons/lu";
+import { LuInfo, LuListStart } from "react-icons/lu";
 import type { ModalAPI } from "../../hooks/useModal";
 import type { Game } from "../../lib/game-param";
-import ArrowButton from "../Buttons/ArrowButton";
+import Button from "../Buttons/Button";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
 import toggleAct1Start from "./utils/toggleAct1Start";
@@ -92,12 +92,16 @@ export default function InputPanel({
         <div className="flex flex-wrap justify-between gap-4">
           {game === "silksong" && (
             <div className="flex items-center gap-1">
-              <ArrowButton
+              <Button
+                className="mr-1"
                 disabled={isDownloadLoading}
                 id="toggle-act1-start"
                 onClick={onToggleAct1Start}
-                text="Toggle Autosave Start"
-              />
+                type="secondary"
+              >
+                <LuListStart aria-hidden="true" />
+                Toggle Autosave Start
+              </Button>
               <button onClick={onToggleAct1StartInfoClick} type="button">
                 <span className="sr-only">Learn more</span>
                 <LuInfo size="1.5em" />
