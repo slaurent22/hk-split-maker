@@ -13,7 +13,7 @@ export function getNameAndGroup({
   if (match?.groups) {
     ({ name, qualifier } = match.groups);
   }
-  // biome-ignore lint/style/useDefaultSwitchClause: intentional passthrough
+
   switch (qualifier) {
     case "Flea":
       if (name.startsWith("Rescued")) {
@@ -24,8 +24,10 @@ export function getNameAndGroup({
       return [`${name} Bellway`, qualifier];
     case "Ventrica":
       return [`${name} Ventrica`, qualifier];
+    default:
+      break;
   }
-  // biome-ignore lint/style/useDefaultSwitchClause: intentional passthrough
+
   switch (id) {
     case "MossMotherTrans":
     case "SilkSpearTrans":
@@ -65,6 +67,9 @@ export function getNameAndGroup({
     case "ForebrothersTrans":
     case "SeafarerCrestTrans":
     case "PlasmalaxTrans":
+    case "StraightPinTrans":
+    case "PimpilloTrans":
+    case "TwistedBudTrans":
       return [`${name} Exit`, qualifier];
     case "PostClawlineArenaTrans":
       return ["Clawline Arena Exit", qualifier];
@@ -75,7 +80,12 @@ export function getNameAndGroup({
     case "TrailsEndMenu":
     case "AbershamTheInsatiableMenu":
     case "PlasmidiaMenu":
+    case "VaultkeepersMelodyMenu":
+    case "ConductorsMelodyMenu":
       return [`${name} Menu`, qualifier];
+    default:
+      break;
   }
+
   return [name, qualifier];
 }
