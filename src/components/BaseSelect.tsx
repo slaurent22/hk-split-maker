@@ -35,7 +35,7 @@ function createCustomStyles<
     }),
     control: (provided: CSSObjectWithLabel): CSSObjectWithLabel => ({
       ...provided,
-      backgroundColor: "var(--color-frosted)",
+      backgroundColor: "#2f3136",
       border: "1px solid var(--color-primary-light)",
       borderRadius: "3px",
       display: "flex",
@@ -59,7 +59,6 @@ function createCustomStyles<
     }),
     menu: (provided: CSSObjectWithLabel): CSSObjectWithLabel => ({
       ...provided,
-      backgroundColor: "var(--color-black)",
       left: 0,
       zIndex: 5,
     }),
