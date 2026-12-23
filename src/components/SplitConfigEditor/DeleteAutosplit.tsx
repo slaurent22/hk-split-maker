@@ -33,7 +33,7 @@ export default function DeleteAutosplit({
     <Tooltip content="Delete this autosplit">
       <button
         aria-label={`Delete ${name}`}
-        className="rounded-full p-2 transition-all duration-200 hover:bg-white/30"
+        className="shrink-0 rounded-full p-2 transition-all duration-200 hover:bg-white/30"
         onClick={deleteOnChange}
         type="button"
       >

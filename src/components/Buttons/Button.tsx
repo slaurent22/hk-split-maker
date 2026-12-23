@@ -24,8 +24,8 @@ export default function Button({
   return (
     <button
       className={cn(
-        "bg-primary small-caps enabled:hover:bg-primary-dark focus-visible:bg-primary-dark flex h-fit items-center justify-center gap-2 rounded-sm border border-transparent px-4 py-2 text-xl text-white transition disabled:opacity-30",
-        size === "small" && "gap-1 px-2 py-1 text-base",
+        "bg-primary small-caps enabled:hover:bg-primary-dark focus-visible:bg-primary-dark flex h-fit items-center justify-center gap-3 rounded-sm border border-transparent px-4 py-2 text-xl text-white transition disabled:opacity-30",
+        size === "small" && "gap-2 p-2 text-base",
         type === "secondary" && "border border-white bg-transparent text-white",
         type === "ghost" &&
           "bg-transparent focus-visible:bg-white/20 enabled:hover:bg-white/20",

@@ -43,8 +43,8 @@ export default function ToggleSubsplit({
         aria-label={`Subsplit ${name}`}
         aria-pressed={subsplit ?? false}
         className={cn(
-          subsplit ? "ml-8" : "",
-          "rounded-full p-2 transition-all duration-200 hover:bg-white/30",
+          subsplit ? "ml-4 lg:ml-8" : "",
+          "shrink-0 rounded-full p-2 transition-all duration-200 hover:bg-white/30",
         )}
         onClick={toggleOnClick}
         type="button"

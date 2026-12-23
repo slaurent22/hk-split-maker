@@ -90,7 +90,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
           </Tab>
         ))}
       </TabList>
-      <div className="bg-frosted flex flex-1 flex-col rounded-sm rounded-tl-none p-8">
+      <div className="bg-frosted desktop:p-8 flex flex-1 flex-col gap-4 rounded-sm rounded-tl-none px-2 py-6">
         <div
           className={cn(
             "mb-3 flex flex-col items-baseline gap-3",

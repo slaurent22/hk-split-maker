@@ -13,11 +13,13 @@ export default function SplitLabel({
   return (
     <span
       className={cn(
-        "flex flex-col items-baseline",
-        "desktop:flex-row desktop:gap-4",
+        "flex flex-col items-baseline max-lg:min-w-0",
+        "lg:flex-row lg:gap-4",
       )}
     >
-      <span className="desktop:text-lg font-serif text-white">{name}</span>
+      <span className="font-serif text-white max-lg:line-clamp-2 lg:text-lg">
+        {name}
+      </span>
       {group && group !== "Other" ? (
         <span className="small-caps text-secondary text-sm font-bold">
           {group}

@@ -89,26 +89,25 @@ export default function InputPanel({
         onChange={onUserEdit}
         value={configInput}
       >
-        <div className="flex flex-wrap justify-between gap-4">
-          {game === "silksong" && (
-            <div className="flex items-center gap-1">
-              <Button
-                className="mr-1"
-                disabled={isDownloadLoading}
-                id="toggle-act1-start"
-                onClick={onToggleAct1Start}
-                type="secondary"
-              >
-                <LuListStart aria-hidden="true" />
-                Toggle Autosave Start
-              </Button>
-              <button onClick={onToggleAct1StartInfoClick} type="button">
-                <span className="sr-only">Learn more</span>
-                <LuInfo size="1.5em" />
-              </button>
-            </div>
-          )}
-        </div>
+        {game === "silksong" && (
+          <div className="flex items-center gap-2">
+            <Button
+              className="mr-1"
+              disabled={isDownloadLoading}
+              id="toggle-act1-start"
+              onClick={onToggleAct1Start}
+              size="small"
+              type="secondary"
+            >
+              <LuListStart aria-hidden="true" />
+              Toggle Autosave Start
+            </Button>
+            <button onClick={onToggleAct1StartInfoClick} type="button">
+              <span className="sr-only">Learn more</span>
+              <LuInfo size="1.5em" />
+            </button>
+          </div>
+        )}
       </SplitConfigEditor>
     </Suspense>
   );

@@ -1,6 +1,6 @@
 import type { ChangeEvent, Dispatch, ReactNode, SetStateAction } from "react";
 import { lazy, Suspense, useRef } from "react";
-import { LuDownload, LuShare2 } from "react-icons/lu";
+import { LuDownload, LuShare2, LuUpload } from "react-icons/lu";
 import { useSearchParams } from "react-router-dom";
 import hollowKnight from "../../asset/image/hollowknight.png";
 import logo from "../../asset/image/logo.png";
@@ -181,13 +181,13 @@ export default function Configuration({
     <div
       className={cn(
         "bg-frosted top-6 flex flex-col items-center gap-4 rounded-sm p-5",
-        "desktop:sticky desktop:h-[calc(100dvh-6rem)] desktop:w-2/5",
+        "desktop:gap-6 desktop:sticky desktop:min-h-[calc(100dvh-6rem)] desktop:self-start desktop:w-2/5",
       )}
     >
       <h1>
         <img
           alt="HK Split Maker logo"
-          className="desktop:max-w-none h-auto w-full max-w-sm"
+          className="desktop:w-full h-auto w-52"
           id="logo"
           src={logo}
         />
@@ -227,11 +227,12 @@ export default function Configuration({
           size="small"
           type="secondary"
         >
+          <LuUpload aria-hidden="true" />
           Import splits
         </Button>
       </div>
 
-      <hr className="text-primary w-full" />
+      <div className="bg-primary/40 h-0.5 w-full rounded-full" />
       <div className="flex items-center gap-2">
         <input
           checked={includeIcons}

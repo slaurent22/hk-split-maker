@@ -75,7 +75,7 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
         setIsDownloadLoading={setIsDownloadLoading}
         shareButtonDisabled={shareButtonDisabled}
       />
-      <div className="flex w-full flex-col">
+      <div className="flex w-full min-w-0 flex-col">
         <InputPanel
           configInput={configInput}
           configInputIsLoading={configInputIsLoading}

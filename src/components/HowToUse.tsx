@@ -82,7 +82,7 @@ export default function HowToUse({ modalAPI }: Props): ReactNode {
   }, [modalAPI, game]);
 
   return (
-    <Button id="help" onClick={showHelpModal} size="small" type="secondary">
+    <Button id="help" onClick={showHelpModal} size="small" type="ghost">
       <LuCircleHelp aria-hidden="true" />
       How to use
     </Button>
