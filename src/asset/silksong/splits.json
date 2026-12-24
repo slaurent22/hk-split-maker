@@ -277,6 +277,12 @@
     },
     {
         "alias": null,
+        "description": "Sprintmaster Memento (Item)",
+        "key": "SprintmasterMemento",
+        "tooltip": "Splits when you obtain the Sprintmaster Memento after beating him four times in his races"
+    },
+    {
+        "alias": null,
         "description": "Enter Greymoor (Transition)",
         "key": "EnterGreymoor",
         "tooltip": "Splits when entering Greymoor"
@@ -286,6 +292,18 @@
         "description": "Greymoor Bell (Event)",
         "key": "GreymoorBell",
         "tooltip": "Splits when ringing the Greymoor Bell Shrine"
+    },
+    {
+        "alias": null,
+        "description": "Greymoor Halfway Arena (Mini Boss)",
+        "key": "GreymoorHalfwayArena",
+        "tooltip": "Splits when completing the Arena to the left of Halfway Home in Greymoor"
+    },
+    {
+        "alias": null,
+        "description": "Greymoor Halfway Arena Exit (Transition)",
+        "key": "GreymoorHalfwayArenaExit",
+        "tooltip": "Splits on any transition out of the Arena room to the left of Halfway Home in Greymoor, no matter whether the Arena was completed or skipped"
     },
     {
         "alias": null,
@@ -346,6 +364,18 @@
         "description": "Crawfather (Boss)",
         "key": "Crawfather",
         "tooltip": "Splits when defeating the Crawfather"
+    },
+    {
+        "alias": null,
+        "description": "Craw Memento (Item)",
+        "key": "CrawMemento",
+        "tooltip": "Splits when you obtain the Craw Memento after defeating Crawfather"
+    },
+    {
+        "alias": null,
+        "description": "Hunter's Memento (Item)",
+        "key": "HuntersMemento",
+        "tooltip": "Splits when you obtain the Hunter's Memento from Nuu after fully completing the Hunter's Journal"
     },
     {
         "alias": null,
@@ -739,6 +769,12 @@
     },
     {
         "alias": null,
+        "description": "Grey Memento (Item)",
+        "key": "GreyMemento",
+        "tooltip": "Splits when you obtain then Grey Memento after defeating Watcher at the Edge"
+    },
+    {
+        "alias": null,
         "description": "Act 2 Started (Event)",
         "key": "Act2Started",
         "tooltip": "Splits when starting Act 2"
@@ -1000,6 +1036,12 @@
         "description": "Flea Festival End (Event)",
         "key": "FleaFestivalEnd",
         "tooltip": "Splits when the Flea Festival has ended"
+    },
+    {
+        "alias": null,
+        "description": "Guardian's Memento (Item)",
+        "key": "GuardiansMemento",
+        "tooltip": "Splits when you obtain the Guardian's Memento after beating all of Seth's high scores in Flea Games"
     },
     {
         "alias": null,
@@ -1954,6 +1996,12 @@
         "description": "Plasmidia (Menu)",
         "key": "PlasmidiaMenu",
         "tooltip": "Splits on the main menu after defeating Plasmidia"
+    },
+    {
+        "alias": null,
+        "description": "Reeler's Memento (Item)",
+        "key": "ReelersMemento",
+        "tooltip": "Splits when you obtain the Reeler's Memento after catching every kind of Reelbug"
     },
     {
         "alias": null,
