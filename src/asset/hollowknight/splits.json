@@ -315,6 +315,26 @@
         "tooltip": "Splits upon upgrading to the Pure Nail"
     },
     {
+        "description": "Nail 1 (Transition)",
+        "key": "NailUpgrade1Transition",
+        "tooltip": "Splits on transition after upgrading to the Sharpened Nail"
+    },
+    {
+        "description": "Nail 2 (Transition)",
+        "key": "NailUpgrade2Transition",
+        "tooltip": "Splits on transition after upgrading to the Channeled Nail"
+    },
+    {
+        "description": "Nail 3 (Transition)",
+        "key": "NailUpgrade3Transition",
+        "tooltip": "Splits on transition after upgrading to the Coiled Nail"
+    },
+    {
+        "description": "Nail 4 (Transition)",
+        "key": "NailUpgrade4Transition",
+        "tooltip": "Splits on transition after upgrading to the Pure Nail"
+    },
+    {
         "description": "Vessel Fragment 1 (Fragment)",
         "key": "VesselFragment1",
         "tooltip": "Splits when getting 1st Soul Vessel Fragment"

@@ -656,6 +656,14 @@ function getUrl(id: string, qualifier: string): string {
         return getUrl("SalubrasBlessing", "Item");
       case "SpireBenchExit":
         return getUrl("Bench", "Misc");
+      case "NailUpgrade1Transition":
+        return getUrl("NailUpgrade1", "Upgrade");
+      case "NailUpgrade2Transition":
+        return getUrl("NailUpgrade2", "Upgrade");
+      case "NailUpgrade3Transition":
+        return getUrl("NailUpgrade3", "Upgrade");
+      case "NailUpgrade4Transition":
+        return getUrl("NailUpgrade4", "Upgrade");
       default:
         break;
     }

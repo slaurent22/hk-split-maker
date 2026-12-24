@@ -65,6 +65,10 @@ import NailUpgrade1 from "./Upgrade/NailUpgrade1.png";
 import NailUpgrade2 from "./Upgrade/NailUpgrade2.png";
 import NailUpgrade3 from "./Upgrade/NailUpgrade3.png";
 import NailUpgrade4 from "./Upgrade/NailUpgrade4.png";
+import NailUpgrade1Transition from "./Upgrade/NailUpgrade1.png";
+import NailUpgrade2Transition from "./Upgrade/NailUpgrade2.png";
+import NailUpgrade3Transition from "./Upgrade/NailUpgrade3.png";
+import NailUpgrade4Transition from "./Upgrade/NailUpgrade4.png";
 import VesselFragment1 from "./Fragment/VesselFragment1.png";
 import VesselFragment2 from "./Fragment/VesselFragment1.png";
 import Vessel1 from "./Upgrade/Vessel1.png";
@@ -823,6 +827,10 @@ export default {
   NailUpgrade2,
   NailUpgrade3,
   NailUpgrade4,
+  NailUpgrade1Transition,
+  NailUpgrade2Transition,
+  NailUpgrade3Transition,
+  NailUpgrade4Transition,
   VesselFragment1,
   VesselFragment2,
   Vessel1,

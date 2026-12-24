@@ -70,6 +70,10 @@ export function getNameAndGroup({
     case "TransFlame1":
     case "TransFlame2":
     case "TransFlame3":
+    case "NailUpgrade1Transition":
+    case "NailUpgrade2Transition":
+    case "NailUpgrade3Transition":
+    case "NailUpgrade4Transition":
       return [`${name} Exit`, qualifier];
     case "BenchGreenpathStag":
     case "BenchQGStag":
