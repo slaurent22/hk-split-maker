@@ -48,8 +48,11 @@ import GurrTheOutcastEncountered from "./Boss/GurrTheOutcast.png";
 import GurrTheOutcast from "./Boss/GurrTheOutcast.png";
 import Skarrgard3 from "./Enemy/Skarrgard.png";
 import EnterSprintmasterCave from "./NPC/SprintmasterSwift.png";
+import SprintmasterMemento from "./Item/SprintmasterMemento.png";
 import EnterGreymoor from "./Enemy/Craw.png";
 import GreymoorBell from "./Misc/Bell.png";
+import GreymoorHalfwayArena from "./Enemy/ThreadRaker.png";
+import GreymoorHalfwayArenaExit from "./Enemy/ThreadRaker.png";
 import Moorwing from "./Boss/Moorwing.png";
 import MoorwingTrans from "./Boss/Moorwing.png";
 import ThreadStorm from "./Skill/ThreadStorm.png";
@@ -60,6 +63,8 @@ import EnterHalfwayHomeBasement from "./Enemy/SkarrStalker.png";
 import YarnabySlap from "./NPC/Yarnaby.png";
 import EnterCrawCourtroom from "./Enemy/SquatcrawJuror.png";
 import Crawfather from "./Boss/Crawfather.png";
+import CrawMemento from "./Item/CrawMemento.png";
+import HuntersMemento from "./Item/HuntersMemento.png";
 import EnterWispThicket from "./Enemy/Wisp.png";
 import EnterFatherOfTheFlame from "./Boss/FatherOfTheFlame.png";
 import FatherOfTheFlame from "./Boss/FatherOfTheFlame.png";
@@ -125,6 +130,7 @@ import Voltvyrm from "./Boss/Voltvyrm.png";
 import RagingConchfly from "./Boss/GreatConchflies.png";
 import RagingConchflyTrans from "./Boss/GreatConchflies.png";
 import WatcherAtTheEdge from "./Boss/WatcherAtTheEdge.png";
+import GreyMemento from "./Item/GreyMemento.png";
 import Act2Started from "./Event/Act2Started.png";
 import EnterCogworkDancers from "./Boss/CogworkDancers.png";
 import CogworkDancersEncountered from "./Boss/CogworkDancers.png";
@@ -169,6 +175,7 @@ import EnterMemorium from "./Enemy/Rhinogrund.png";
 import EnterPutrifiedDucts from "./Enemy/Barnak.png";
 import FleaFestivalBegin from "./Misc/FleaCaravan.png";
 import FleaFestivalEnd from "./Item/PaleOil.png";
+import GuardiansMemento from "./Item/GuardiansMemento.png";
 import EnterLace2 from "./Boss/Lace.png";
 import Lace2 from "./Boss/Lace.png";
 import PostLace2ArenaTrans from "./Boss/Lace.png";
@@ -328,6 +335,7 @@ import Dreadclaw from "./Boss/Dreadclaw.png";
 import EncounteredPlasmidia from "./Tool/LifebloodLure.png";
 import Plasmidia from "./Boss/Plasmidia.png";
 import PlasmidiaMenu from "./Boss/Plasmidia.png";
+import ReelersMemento from "./Item/ReelersMemento.png";
 import SeenShakraBonebottom from "./NPC/Shakra.png";
 import SeenShakraMarrow from "./NPC/Shakra.png";
 import SeenShakraDeepDocks from "./NPC/Shakra.png";
@@ -544,8 +552,11 @@ export default {
   GurrTheOutcast,
   Skarrgard3,
   EnterSprintmasterCave,
+  SprintmasterMemento,
   EnterGreymoor,
   GreymoorBell,
+  GreymoorHalfwayArena,
+  GreymoorHalfwayArenaExit,
   Moorwing,
   MoorwingTrans,
   ThreadStorm,
@@ -556,6 +567,8 @@ export default {
   YarnabySlap,
   EnterCrawCourtroom,
   Crawfather,
+  CrawMemento,
+  HuntersMemento,
   EnterWispThicket,
   EnterFatherOfTheFlame,
   FatherOfTheFlame,
@@ -621,6 +634,7 @@ export default {
   RagingConchfly,
   RagingConchflyTrans,
   WatcherAtTheEdge,
+  GreyMemento,
   Act2Started,
   EnterCogworkDancers,
   CogworkDancersEncountered,
@@ -665,6 +679,7 @@ export default {
   EnterPutrifiedDucts,
   FleaFestivalBegin,
   FleaFestivalEnd,
+  GuardiansMemento,
   EnterLace2,
   Lace2,
   PostLace2ArenaTrans,
@@ -824,6 +839,7 @@ export default {
   EncounteredPlasmidia,
   Plasmidia,
   PlasmidiaMenu,
+  ReelersMemento,
   SeenShakraBonebottom,
   SeenShakraMarrow,
   SeenShakraDeepDocks,

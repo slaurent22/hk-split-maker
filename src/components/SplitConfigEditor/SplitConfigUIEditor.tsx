@@ -72,6 +72,13 @@ export default function SplitConfigUIEditor({
 
   return (
     <>
+      {game === "hollowknight" && (
+        <EndTriggeringAutosplit
+          disabled={disabled}
+          onChange={onChange}
+          parsedConfig={config}
+        />
+      )}
       {hasSplits(config) ? (
         <>
           <AddAutosplit
@@ -104,13 +111,6 @@ export default function SplitConfigUIEditor({
         </>
       ) : (
         <AddFirstAutosplit onChange={onChange} parsedConfig={config} />
-      )}
-      {game === "hollowknight" && (
-        <EndTriggeringAutosplit
-          disabled={disabled}
-          onChange={onChange}
-          parsedConfig={config}
-        />
       )}
     </>
   );

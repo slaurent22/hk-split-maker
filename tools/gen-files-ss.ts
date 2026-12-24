@@ -462,6 +462,9 @@ function getUrl(id: string, qualifier: string): string {
       return getUrl("CaptainBlueblood", "Boss");
     case "DreadclawArenaEncountered":
       return getUrl("ScourerRigfly", "Enemy");
+    case "GreymoorHalfwayArena":
+    case "GreymoorHalfwayArenaExit":
+      return getUrl("ThreadRaker", "Enemy");
 
     // Needle Upgrade
     case "NeedleUpgrade1":
