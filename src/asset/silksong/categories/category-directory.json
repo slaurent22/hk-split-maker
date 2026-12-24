@@ -164,8 +164,12 @@
         },
         {
             "fileName": "sea-of-sorrow",
-            "displayName": "Sea of Sorrow",
+            "displayName": "Sea of Sorrow (Mist)",
             "routeNotesURL": "https://docs.google.com/document/d/1V3V6VJwkC85lD2w3_zU9mqYHl2DE8_O4CROIe82nUjo/"
+        },
+        {
+            "fileName": "sea-of-sorrow-bells",
+            "displayName": "Sea of Sorrow (Bells)"
         },
         {
             "fileName": "te",
