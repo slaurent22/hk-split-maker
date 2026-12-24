@@ -128,6 +128,13 @@ export default function SplitConfigEditor(props: Props): ReactNode {
         </div>
       </TabPanel>
       <TabPanel>
+        {game === "hollowknight" && (
+          <EndTriggeringAutosplit
+            disabled={disabled}
+            onChange={onChangeParsedConfig}
+            parsedConfig={parsedConfig}
+          />
+        )}
         {hasSplits(parsedConfig) ? (
           <ReactSortable
             dragClass="autosplits-sortable-drag-class"
@@ -150,13 +157,6 @@ export default function SplitConfigEditor(props: Props): ReactNode {
           </ReactSortable>
         ) : (
           <AddFirstAutosplit
-            onChange={onChangeParsedConfig}
-            parsedConfig={parsedConfig}
-          />
-        )}
-        {game === "hollowknight" && (
-          <EndTriggeringAutosplit
-            disabled={disabled}
             onChange={onChangeParsedConfig}
             parsedConfig={parsedConfig}
           />
