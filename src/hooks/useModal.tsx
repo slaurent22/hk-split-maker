@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import type { ModalState } from "../components/Modal";
 
 type ShowConfirmOptions = Omit<
@@ -30,28 +30,37 @@ export interface ModalAPI {
 export function useModal(): ModalAPI {
   const [modal, setModal] = useState<ModalState | null>(null);
 
-  const closeModal = (): void => setModal(null);
+  const closeModal = useCallback((): void => setModal(null), []);
 
-  const showError = (options: ShowErrorOptions): void =>
-    setModal({
-      kind: "alert",
-      message: options.message,
-      size: options.size,
-      title: options.title,
-      variant: "error",
-    });
+  const showError = useCallback(
+    (options: ShowErrorOptions): void =>
+      setModal({
+        kind: "alert",
+        message: options.message,
+        size: options.size,
+        title: options.title,
+        variant: "error",
+      }),
+    [],
+  );
 
-  const showInfo = (options: ShowInfoOptions): void =>
-    setModal({
-      kind: "alert",
-      message: options.message,
-      size: options.size,
-      title: options.title,
-      variant: "info",
-    });
+  const showInfo = useCallback(
+    (options: ShowInfoOptions): void =>
+      setModal({
+        kind: "alert",
+        message: options.message,
+        size: options.size,
+        title: options.title,
+        variant: "info",
+      }),
+    [],
+  );
 
-  const showConfirm = (options: ShowConfirmOptions): void =>
-    setModal({ kind: "confirm", ...options });
+  const showConfirm = useCallback(
+    (options: ShowConfirmOptions): void =>
+      setModal({ kind: "confirm", ...options }),
+    [],
+  );
 
   return { closeModal, modal, showConfirm, showError, showInfo };
 }

@@ -24,6 +24,9 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
   const [shareButtonDisabled, setShareButtonDisabled] = useState(true);
   const builtin = searchParams.get("builtin") ?? undefined;
   const categories = getCategoryDirectory(game);
+  // Stable identity (useCallback in useModal). Do NOT put the whole modalAPI in
+  // an effect dependency array: it changes whenever the modal state changes.
+  const { showError } = modalAPI;
 
   // Load the initial config once on mount. The functional update keeps this from
   // clobbering a builtin or user edit that lands before the initial load resolves.
@@ -50,8 +53,9 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
         setConfigInput,
         setConfigInputIsLoading,
         setShareButtonDisabled,
+        showError,
       }),
-    [builtin, categories, game],
+    [builtin, categories, game, showError],
   );
 
   // Called only by the editor
