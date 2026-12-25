@@ -115,8 +115,13 @@ export default function Configuration({
   ): () => Promise<void> {
     return async () => {
       setIsDownloadLoading(true);
-      await procedure();
-      setIsDownloadLoading(false);
+      try {
+        await procedure();
+      } catch (e) {
+        console.error(e);
+      } finally {
+        setIsDownloadLoading(false);
+      }
     };
   }
 
