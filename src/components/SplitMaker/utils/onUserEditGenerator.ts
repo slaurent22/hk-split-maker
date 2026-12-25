@@ -17,6 +17,6 @@ export default function onUserEditGenerator({
   return (value: string | undefined): void => {
     setConfigInput(value ?? "");
     setShareButtonDisabled(false);
-    setSearchParams({ game });
+    setSearchParams({ game }, { replace: true });
   };
 }
