@@ -1,4 +1,4 @@
-import type { Dispatch, ReactNode, SetStateAction } from "react";
+import type { ReactNode } from "react";
 import { lazy, Suspense } from "react";
 import { LuInfo, LuListStart } from "react-icons/lu";
 import type { ModalAPI } from "../../hooks/useModal";
@@ -19,14 +19,12 @@ interface Props {
   isDownloadLoading: boolean;
   modalAPI: ModalAPI;
   onUserEdit: (value: string | undefined) => void;
-  setConfigInput: Dispatch<SetStateAction<string>>;
 }
 
 export default function InputPanel({
   configInput,
   game,
   modalAPI,
-  setConfigInput,
   isDownloadLoading,
   configInputIsLoading,
   onUserEdit,
@@ -34,7 +32,7 @@ export default function InputPanel({
   const onToggleAct1Start = (): void => {
     const toggleResult = toggleAct1Start({ configInput });
     if (toggleResult.success) {
-      setConfigInput(toggleResult.newConfig);
+      onUserEdit(toggleResult.newConfig);
     } else {
       modalAPI.showError({
         message: toggleResult.error,

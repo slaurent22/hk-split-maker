@@ -83,7 +83,6 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
           isDownloadLoading={isDownloadLoading}
           modalAPI={modalAPI}
           onUserEdit={onUserEdit}
-          setConfigInput={setConfigInput}
         />
       </div>
     </div>
