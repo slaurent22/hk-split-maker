@@ -16,6 +16,7 @@ import { useAlertBanner } from "../AlertBanner/AlertBannerContext";
 import Button from "../Buttons/Button.tsx";
 import CommitMessage from "../CommitMessage.tsx";
 import HowToUse from "../HowToUse";
+import type { RadioCardOption } from "../RadioCardGroup.tsx";
 import RadioCardGroup from "../RadioCardGroup.tsx";
 import downloadILs from "./utils/downloadILs";
 import downloadSplits from "./utils/downloadSplits";
@@ -28,13 +29,15 @@ import tryParseConfig from "./utils/tryParseConfig";
 
 const CategorySelect = lazy(() => import("../CategorySelect"));
 
-const GAMES: Array<{ value: Game; label: string; imageSrc: string }> = [
+const GAMES: Array<RadioCardOption> = [
   {
+    imageAlt: "Hollow Knight icon",
     imageSrc: hollowKnight,
     label: "Hollow Knight",
     value: "hollowknight",
   },
   {
+    imageAlt: "Silksong icon",
     imageSrc: silksong,
     label: "Silksong",
     value: "silksong",
