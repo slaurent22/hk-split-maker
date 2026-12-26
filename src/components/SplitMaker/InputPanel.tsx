@@ -5,6 +5,7 @@ import type { ModalAPI } from "../../hooks/useModal";
 import type { Game } from "../../lib/game-param";
 import Button from "../Buttons/Button";
 import EditorLoading from "../EditorLoading";
+import ExternalLink from "../ExternalLink";
 import { LABELS } from "../labels";
 import toggleAct1Start from "./utils/toggleAct1Start";
 
@@ -60,13 +61,9 @@ export default function InputPanel({
             </li>
           </ul>
 
-          <a
-            href="https://www.speedrun.com/silksong/guides/5a1lq"
-            rel="noreferrer"
-            target="_blank"
-          >
+          <ExternalLink href="https://www.speedrun.com/silksong/guides/5a1lq">
             Learn more about Autosave Start
-          </a>
+          </ExternalLink>
         </div>
       ),
       title: "Silksong Autosave Start",

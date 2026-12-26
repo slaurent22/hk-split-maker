@@ -14,6 +14,7 @@ import { DEFAULT_GAME, parseGameParam } from "../../lib/game-param.ts";
 import { buildSplitsFileName } from "../../lib/lss";
 import Button from "../Buttons/Button.tsx";
 import CommitMessage from "../CommitMessage.tsx";
+import ExternalLink from "../ExternalLink.tsx";
 import HowToUse from "../HowToUse";
 import type { RadioCardOption } from "../RadioCardGroup.tsx";
 import RadioCardGroup from "../RadioCardGroup.tsx";
@@ -182,13 +183,9 @@ export default function Configuration({
       message: (
         <>
           Join the&nbsp;
-          <a
-            href="https://discord.gg/3JtHPsBjHD"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
+          <ExternalLink href="https://discord.gg/3JtHPsBjHD">
             Hollow Knight Speedrun Community Discord
-          </a>{" "}
+          </ExternalLink>{" "}
           server and ask in <span className="font-mono">#hk-tech-support</span>{" "}
           or <span className="font-mono">#silk-tech-support</span>.
         </>

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { LuX } from "react-icons/lu";
 import { cn } from "../../lib/cn";
+import ExternalLink from "../ExternalLink";
 import { useAlertBanner } from "./AlertBannerContext";
 
 export default function AlertBanner(): ReactNode {
@@ -19,21 +20,13 @@ export default function AlertBanner(): ReactNode {
     >
       Interested in contributing or suggesting ideas and splits? Check out
       the&nbsp;
-      <a
-        href="https://github.com/slaurent22/hk-split-maker"
-        rel="noopener noreferrer"
-        target="_blank"
-      >
+      <ExternalLink href="https://github.com/slaurent22/hk-split-maker">
         GitHub Project Site
-      </a>
+      </ExternalLink>
       ! Need help? Join the&nbsp;
-      <a
-        href="https://discord.gg/3JtHPsBjHD"
-        rel="noopener noreferrer"
-        target="_blank"
-      >
+      <ExternalLink href="https://discord.gg/3JtHPsBjHD">
         Hollow Knight Speedrun Community Discord
-      </a>{" "}
+      </ExternalLink>{" "}
       server.
       <button
         aria-label="Close banner"

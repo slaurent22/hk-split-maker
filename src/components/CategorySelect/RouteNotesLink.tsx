@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import ExternalLink from "../ExternalLink";
 
 interface Props {
   isSelected: boolean;
@@ -8,16 +9,14 @@ interface Props {
 export default function RouteNotesLink({ url, isSelected }: Props): ReactNode {
   const color = isSelected ? "hsl(0, 0%, 20%)" : "hsl(0, 0%, 80%)";
   return (
-    <a
+    <ExternalLink
       href={url}
-      rel="noopener noreferrer"
       style={{
         color,
         float: "right",
       }}
-      target="_blank"
     >
       Route Notes
-    </a>
+    </ExternalLink>
   );
 }

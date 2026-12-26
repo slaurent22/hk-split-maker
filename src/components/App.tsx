@@ -4,6 +4,7 @@ import { useModal } from "../hooks/useModal";
 import { SessionStorageKey, sessionStorageUtil } from "../lib/session-storage";
 import AlertBanner from "./AlertBanner/AlertBanner";
 import AlertBannerProvider from "./AlertBanner/AlertBannerContext";
+import ExternalLink from "./ExternalLink";
 import type { ModalState } from "./Modal";
 import Modal from "./Modal";
 import SplitMaker from "./SplitMaker";
@@ -14,7 +15,9 @@ const NOTICE: ModalState = {
     <>
       This is an in-progress redesign branch deployment, so functionality is
       impacted. For stable functionality, use the main site at{" "}
-      <a href="https://hksplitmaker.com/">https://hksplitmaker.com/</a>
+      <ExternalLink href="https://hksplitmaker.com/" sameTab={true}>
+        https://hksplitmaker.com/
+      </ExternalLink>
     </>
   ),
   title: "Redesign preview",

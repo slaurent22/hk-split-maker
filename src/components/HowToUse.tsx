@@ -5,6 +5,7 @@ import { useCurrentGame } from "../hooks";
 import type { ModalAPI } from "../hooks/useModal";
 import type { Game } from "../lib/game-param";
 import Button from "./Buttons/Button";
+import ExternalLink from "./ExternalLink";
 
 const SPLITS_LINK: Record<Game, { href: string; text: string }> = {
   hollowknight: {
@@ -30,14 +31,12 @@ function HelpModalMessage(props: { game: Game }): ReactNode {
       <ol className="list-inside list-decimal space-y-2">
         <li>
           Find the splits you want to use from the{" "}
-          <a href={link.href} rel="noreferrer" target="_blank">
-            {link.text}
-          </a>{" "}
-          file. For example, if you want to split on "Mask Fragment 4
-          (Upgrade)", then use "Mask1" as the split id. As an easier
-          alternative, use the "Add autosplit" select box. You can type to
-          search or scroll within it. When you select an option, it will be
-          added to the bottom of the "splitIds".
+          <ExternalLink href={link.href}>{link.text}</ExternalLink> file. For
+          example, if you want to split on "Mask Fragment 4 (Upgrade)", then use
+          "Mask1" as the split id. As an easier alternative, use the "Add
+          autosplit" select box. You can type to search or scroll within it.
+          When you select an option, it will be added to the bottom of the
+          "splitIds".
         </li>
         <li>
           List your desired splits in the "splitIds" section of the

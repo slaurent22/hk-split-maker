@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { ContainerProps, GroupBase } from "react-select";
 import { components } from "react-select";
+import ExternalLink from "../ExternalLink";
 import type { CategoryOption } from "./category-select-util";
 
 export default function CategorySelectSelectContainer<
@@ -17,14 +18,12 @@ export default function CategorySelectSelectContainer<
         {children}
       </components.SelectContainer>
       {selectedOption?.data?.routeNotesURL ? (
-        <a
+        <ExternalLink
           href={selectedOption.data.routeNotesURL}
-          rel="noopener noreferrer"
           style={{ display: "block", marginBottom: "0.5rem" }}
-          target="_blank"
         >
           Route Notes for {selectedOption.label}
-        </a>
+        </ExternalLink>
       ) : null}
     </>
   );
