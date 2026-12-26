@@ -12,7 +12,6 @@ import { cn } from "../../lib/cn";
 import type { Game } from "../../lib/game-param.ts";
 import { DEFAULT_GAME, parseGameParam } from "../../lib/game-param.ts";
 import { buildSplitsFileName } from "../../lib/lss";
-import { useAlertBanner } from "../AlertBanner/AlertBannerContext";
 import Button from "../Buttons/Button.tsx";
 import CommitMessage from "../CommitMessage.tsx";
 import HowToUse from "../HowToUse";
@@ -68,10 +67,6 @@ export default function Configuration({
   setIsDownloadLoading,
 }: Props): ReactNode {
   const [searchParams, setSearchParams] = useSearchParams();
-  const {
-    isVisible: isAlertBannerVisible,
-    setIsVisible: setIsAlertBannerVisible,
-  } = useAlertBanner();
   const builtin = searchParams.get("builtin") ?? undefined;
   const importInputRef = useRef<HTMLInputElement>(null);
   const categories = getCategoryDirectory(game);
@@ -181,8 +176,25 @@ export default function Configuration({
     }
   });
 
-  const onShowAlertBanner = (): void => {
-    setIsAlertBannerVisible(true);
+  const onShowHelp = (): void => {
+    console.log("foo");
+    modalAPI.showInfo({
+      message: (
+        <>
+          Join the&nbsp;
+          <a
+            href="https://discord.gg/3JtHPsBjHD"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Hollow Knight Speedrun Community Discord
+          </a>{" "}
+          server and ask in <span className="font-mono">#hk-tech-support</span>{" "}
+          or <span className="font-mono">#silk-tech-support</span>.
+        </>
+      ),
+      title: "Need help?",
+    });
   };
 
   return (
@@ -284,15 +296,13 @@ export default function Configuration({
       </div>
       <div className="mt-auto flex flex-wrap items-center gap-2">
         <CommitMessage />
-        {!isAlertBannerVisible && (
-          <button
-            className="text-sm underline"
-            onClick={onShowAlertBanner}
-            type="button"
-          >
-            Need help?
-          </button>
-        )}
+        <button
+          className="text-sm underline"
+          onClick={onShowHelp}
+          type="button"
+        >
+          Need help?
+        </button>
       </div>
     </div>
   );
