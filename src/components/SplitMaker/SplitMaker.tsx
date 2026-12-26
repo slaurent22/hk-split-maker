@@ -1,14 +1,16 @@
 import type { ReactNode } from "react";
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { useCurrentGame } from "../../hooks";
 import type { ModalAPI } from "../../hooks/useModal";
 import { getCategoryDirectory } from "../../lib/categories.ts";
-import Configuration from "./Configuration.tsx";
-import InputPanel from "./InputPanel";
+import Loader from "../Loader.tsx";
 import getInitialConfigJSON from "./utils/getInitialConfigJSON";
 import loadBuiltin from "./utils/loadBuiltin";
 import onUserEditGenerator from "./utils/onUserEditGenerator";
+
+const Configuration = lazy(() => import("./Configuration.tsx"));
+const InputPanel = lazy(() => import("./InputPanel.tsx"));
 
 interface Props {
   modalAPI: ModalAPI;
@@ -68,26 +70,30 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
 
   return (
     <div className="desktop:flex-row flex min-h-0 flex-1 flex-col gap-8">
-      <Configuration
-        configInput={configInput}
-        game={game}
-        includeIcons={includeIcons}
-        isDownloadLoading={isDownloadLoading}
-        modalAPI={modalAPI}
-        setConfigInput={setConfigInput}
-        setIncludeIcons={setIncludeIcons}
-        setIsDownloadLoading={setIsDownloadLoading}
-        shareButtonDisabled={shareButtonDisabled}
-      />
-      <div className="flex w-full min-w-0 flex-col">
-        <InputPanel
+      <Suspense fallback={<Loader />}>
+        <Configuration
           configInput={configInput}
-          configInputIsLoading={configInputIsLoading}
           game={game}
+          includeIcons={includeIcons}
           isDownloadLoading={isDownloadLoading}
           modalAPI={modalAPI}
-          onUserEdit={onUserEdit}
+          setConfigInput={setConfigInput}
+          setIncludeIcons={setIncludeIcons}
+          setIsDownloadLoading={setIsDownloadLoading}
+          shareButtonDisabled={shareButtonDisabled}
         />
+      </Suspense>
+      <div className="flex w-full min-w-0 flex-col">
+        <Suspense fallback={<Loader />}>
+          <InputPanel
+            configInput={configInput}
+            configInputIsLoading={configInputIsLoading}
+            game={game}
+            isDownloadLoading={isDownloadLoading}
+            modalAPI={modalAPI}
+            onUserEdit={onUserEdit}
+          />
+        </Suspense>
       </div>
     </div>
   );
