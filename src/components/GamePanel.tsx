@@ -1,14 +1,19 @@
 import type { ReactNode } from "react";
+import { lazy, Suspense } from "react";
 import Footer from "./Footer";
 import Instructions from "./Instructions";
-import SplitMaker from "./SplitMaker";
+import Loader from "./Loader";
+
+const SplitMaker = lazy(() => import("./SplitMaker"));
 
 export default function GamePanel(): ReactNode {
   return (
     <>
       <Instructions />
-      <SplitMaker />
-      <Footer />
+      <Suspense fallback={<Loader />}>
+        <SplitMaker />
+        <Footer />
+      </Suspense>
     </>
   );
 }
