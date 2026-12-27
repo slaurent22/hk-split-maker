@@ -70,11 +70,17 @@ function getUrl(id: string, qualifier: string): string {
 
     // Bell
     case "MarrowBell":
+    case "MarrowBellExit":
     case "DeepDocksBell":
+    case "DeepDocksBellExit":
     case "GreymoorBell":
+    case "GreymoorBellExit":
     case "ShellwoodBell":
+    case "ShellwoodBellExit":
     case "BellhartBell":
+    case "BellhartBellExit":
     case "SongclaveBell":
+    case "SongclaveBellExit":
       return getUrl("Bell", "Misc");
 
     // Mask Shard
@@ -631,6 +637,18 @@ function getUrl(id: string, qualifier: string): string {
       return getUrl("Voyager", "Achievement");
     case "DestroyedDauntilusEngine":
       return getUrl("ScourerCannoneer", "Enemy");
+
+    // Reelbugs
+    case "Reelbug12":
+      return getUrl("Squittle", "Reelbug");
+    case "Reelbug22":
+      return getUrl("Squibble", "Reelbug");
+    case "Reelbug36":
+      return getUrl("Watertokk", "Reelbug");
+    case "Reelbug60":
+      return getUrl("PlasmifiedSquibble", "Reelbug");
+    case "OnObtainReelbug":
+      return getUrl("Ooglig", "Reelbug");
 
     // Hearts and Memories
     case "HeartNyleth":

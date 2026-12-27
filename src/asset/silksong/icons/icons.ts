@@ -26,12 +26,14 @@ import BellBeast from "./Boss/BellBeast.png";
 import BellBeastTrans from "./Boss/BellBeast.png";
 import BellBeastArenaExit from "./Boss/BellBeast.png";
 import MarrowBell from "./Misc/Bell.png";
+import MarrowBellExit from "./Misc/Bell.png";
 import EnterDeepDocks from "./Enemy/FlintstoneFlyer.png";
 import SwiftStep from "./Skill/SwiftStep.png";
 import SwiftStepTrans from "./Skill/SwiftStep.png";
 import Lace1 from "./Boss/Lace.png";
 import Lace1Trans from "./Boss/Lace.png";
 import DeepDocksBell from "./Misc/Bell.png";
+import DeepDocksBellExit from "./Misc/Bell.png";
 import EnterWormways from "./Enemy/Grom.png";
 import EnterUpperWormways from "./Enemy/Gromling.png";
 import Sharpdart from "./Skill/Sharpdart.png";
@@ -51,6 +53,7 @@ import EnterSprintmasterCave from "./NPC/SprintmasterSwift.png";
 import SprintmasterMemento from "./Item/SprintmasterMemento.png";
 import EnterGreymoor from "./Enemy/Craw.png";
 import GreymoorBell from "./Misc/Bell.png";
+import GreymoorBellExit from "./Misc/Bell.png";
 import GreymoorHalfwayArena from "./Enemy/ThreadRaker.png";
 import GreymoorHalfwayArenaExit from "./Enemy/ThreadRaker.png";
 import Moorwing from "./Boss/Moorwing.png";
@@ -75,11 +78,13 @@ import SisterSplinterTrans from "./Boss/SisterSplinter.png";
 import ClingGrip from "./Skill/ClingGrip.png";
 import ClingGripTrans from "./Skill/ClingGrip.png";
 import ShellwoodBell from "./Misc/Bell.png";
+import ShellwoodBellExit from "./Misc/Bell.png";
 import EnterBellhart from "./Enemy/Furm.png";
 import WidowEncountered from "./Boss/Widow.png";
 import Widow from "./Boss/Widow.png";
 import MenuNeedolinMemory from "./Skill/Needolin.png";
 import BellhartBell from "./Misc/Bell.png";
+import BellhartBellExit from "./Misc/Bell.png";
 import EnterBlastedSteps from "./Enemy/Judge.png";
 import GreatConchflies from "./Boss/GreatConchflies.png";
 import GreatConchfliesTrans from "./Boss/GreatConchflies.png";
@@ -395,6 +400,7 @@ import CaravanTroupeFleatopia from "./NPC/Mooshka.png";
 import SoldRelic from "./NPC/Scrounge.png";
 import PavoTimePassed from "./NPC/Pavo.png";
 import SongclaveBell from "./Misc/Bell.png";
+import SongclaveBellExit from "./Misc/Bell.png";
 import SkullTyrant1 from "./Boss/SkullTyrant.png";
 import SkullTyrant1Exit from "./Boss/SkullTyrant.png";
 import ShermaReturned from "./NPC/Sherma.png";
@@ -503,6 +509,11 @@ import MaidensSoul from "./Collectable/MaidensSoul.png";
 import HermitsSoul from "./Collectable/HermitsSoul.png";
 import SeekersSoul from "./Collectable/SeekersSoul.png";
 import Lodestone from "./Collectable/Lodestone.png";
+import Reelbug12 from "./Reelbug/Squittle.png";
+import Reelbug22 from "./Reelbug/Squibble.png";
+import Reelbug36 from "./Reelbug/Watertokk.png";
+import Reelbug60 from "./Reelbug/PlasmifiedSquibble.png";
+import OnObtainReelbug from "./Reelbug/Ooglig.png";
 import LostLace from "./Boss/LostLace.png";
 import HunterCrest from "./Crest/HunterCrest.png";
 export default {
@@ -530,12 +541,14 @@ export default {
   BellBeastTrans,
   BellBeastArenaExit,
   MarrowBell,
+  MarrowBellExit,
   EnterDeepDocks,
   SwiftStep,
   SwiftStepTrans,
   Lace1,
   Lace1Trans,
   DeepDocksBell,
+  DeepDocksBellExit,
   EnterWormways,
   EnterUpperWormways,
   Sharpdart,
@@ -555,6 +568,7 @@ export default {
   SprintmasterMemento,
   EnterGreymoor,
   GreymoorBell,
+  GreymoorBellExit,
   GreymoorHalfwayArena,
   GreymoorHalfwayArenaExit,
   Moorwing,
@@ -579,11 +593,13 @@ export default {
   ClingGrip,
   ClingGripTrans,
   ShellwoodBell,
+  ShellwoodBellExit,
   EnterBellhart,
   WidowEncountered,
   Widow,
   MenuNeedolinMemory,
   BellhartBell,
+  BellhartBellExit,
   EnterBlastedSteps,
   GreatConchflies,
   GreatConchfliesTrans,
@@ -899,6 +915,7 @@ export default {
   SoldRelic,
   PavoTimePassed,
   SongclaveBell,
+  SongclaveBellExit,
   SkullTyrant1,
   SkullTyrant1Exit,
   ShermaReturned,
@@ -1007,6 +1024,11 @@ export default {
   HermitsSoul,
   SeekersSoul,
   Lodestone,
+  Reelbug12,
+  Reelbug22,
+  Reelbug36,
+  Reelbug60,
+  OnObtainReelbug,
   LostLace,
   HunterCrest,
 };
