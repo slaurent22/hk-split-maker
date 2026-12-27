@@ -4,5 +4,10 @@
         "types": ["node", "vite/client"]
     },
     "extends": "./tsconfig.web.json",
-    "include": ["../tests", "../e2e", "../tools/print-lss.ts"]
+    "include": [
+        "../tests",
+        "../e2e",
+        "../tools/print-lss.ts",
+        "../tools/convert-config.ts"
+    ]
 }
