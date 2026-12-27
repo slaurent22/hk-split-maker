@@ -145,6 +145,12 @@
     },
     {
         "alias": null,
+        "description": "Marrow Bell Exit (Transition)",
+        "key": "MarrowBellExit",
+        "tooltip": "Splits on any transition out of the Marrow Bell Shrine after ringing"
+    },
+    {
+        "alias": null,
         "description": "Enter Deep Docks (Transition)",
         "key": "EnterDeepDocks",
         "tooltip": "Splits on entering Deep Docks"
@@ -178,6 +184,12 @@
         "description": "Deep Docks Bell (Event)",
         "key": "DeepDocksBell",
         "tooltip": "Splits when ringing the Deep Docks Bell Shrine"
+    },
+    {
+        "alias": null,
+        "description": "Deep Docks Bell Exit (Transition)",
+        "key": "DeepDocksBellExit",
+        "tooltip": "Splits on any transition out of the Deep Docks Bell Shrine after ringing"
     },
     {
         "alias": null,
@@ -292,6 +304,12 @@
         "description": "Greymoor Bell (Event)",
         "key": "GreymoorBell",
         "tooltip": "Splits when ringing the Greymoor Bell Shrine"
+    },
+    {
+        "alias": null,
+        "description": "Greymoor Bell Exit (Transition)",
+        "key": "GreymoorBellExit",
+        "tooltip": "Splits on any transition out of the Greymoor Bell Shrine after ringing"
     },
     {
         "alias": null,
@@ -439,6 +457,12 @@
     },
     {
         "alias": null,
+        "description": "Shellwood Bell Exit (Transition)",
+        "key": "ShellwoodBellExit",
+        "tooltip": "Splits on any transition out of the Shellwood Bell Shrine after ringing"
+    },
+    {
+        "alias": null,
         "description": "Enter Bellhart (Transition)",
         "key": "EnterBellhart",
         "tooltip": "Splits when entering Bellhart"
@@ -466,6 +490,12 @@
         "description": "Bellhart Bell (Event)",
         "key": "BellhartBell",
         "tooltip": "Splits when ringing the Bellhart Bell Shrine"
+    },
+    {
+        "alias": null,
+        "description": "Bellhart Bell Exit (Transition)",
+        "key": "BellhartBellExit",
+        "tooltip": "Splits on any transition out of the Bellhart Bell Shrine after ringing"
     },
     {
         "alias": null,
@@ -2359,6 +2389,12 @@
     },
     {
         "alias": null,
+        "description": "Songclave Bell Exit (Transition)",
+        "key": "SongclaveBellExit",
+        "tooltip": "Splits on the transition out of the Songclave Bell Shrine after ringing"
+    },
+    {
+        "alias": null,
         "description": "Skull Tyrant (Boss)",
         "key": "SkullTyrant1",
         "tooltip": "Splits after defeating the Skull Tyrant"
@@ -3004,5 +3040,35 @@
         "description": "Lodestone (Collectable)",
         "key": "Lodestone",
         "tooltip": "Splits when player picks up the Lodestone"
+    },
+    {
+        "alias": null,
+        "description": "Reelbug 12 (Collectable)",
+        "key": "Reelbug12",
+        "tooltip": "Splits when you catch 12 unique reelbugs"
+    },
+    {
+        "alias": null,
+        "description": "Reelbug 22 (Collectable)",
+        "key": "Reelbug22",
+        "tooltip": "Splits when you catch 22 unique reelbugs"
+    },
+    {
+        "alias": null,
+        "description": "Reelbug 36 (Collectable)",
+        "key": "Reelbug36",
+        "tooltip": "Splits when you catch 36 unique reelbugs"
+    },
+    {
+        "alias": null,
+        "description": "Reelbug 60 (Collectable)",
+        "key": "Reelbug60",
+        "tooltip": "Splits when you catch 60 unique reelbugs"
+    },
+    {
+        "alias": null,
+        "description": "Reelbug (Obtain)",
+        "key": "OnObtainReelbug",
+        "tooltip": "Splits when obtaining a new unique reelbug"
     }
 ]
