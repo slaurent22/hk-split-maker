@@ -22,7 +22,7 @@ import {
 import { splitsFunctions } from "../../lib/splits";
 
 const OUTDATED_HOLLOWKNIGHT_BUILTINS: Set<string> = new Set([]);
-const OUTDATED_SILKSONG_BUILTINS = new Set(["te", "te-891"]);
+const OUTDATED_SILKSONG_BUILTINS: Set<string> = new Set([]);
 
 function currentBuiltinIsOutdated(): boolean {
   const searchParams = new URLSearchParams(globalThis.location.search);
