@@ -60,7 +60,7 @@ function createCustomStyles<
     }),
     menu: (provided: CSSObjectWithLabel): CSSObjectWithLabel => ({
       ...provided,
-      zIndex: 5,
+      zIndex: 15,
     }),
     option: (provided: CSSObjectWithLabel): CSSObjectWithLabel => ({
       ...provided,
