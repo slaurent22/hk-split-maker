@@ -38,6 +38,30 @@ export interface Config {
   variables?: Record<string, string>;
 }
 
+interface SplitV2 {
+  icon?: string;
+  name?: string;
+  splitId: string;
+}
+
+export interface ConfigV2 {
+  categoryName: string;
+  customVariables?: Record<string, string>;
+  endingSplit?: {
+    name?: string;
+    icon?: string;
+  };
+  endTriggeringAutosplit?: boolean;
+  gameName: string;
+  offset?: string;
+  ordered?: boolean;
+  pauseOnFileSelect?: boolean;
+  pauseOnMainMenu?: boolean;
+  splits: Array<SplitV2>;
+  startTriggeringAutosplit?: string;
+  variables?: Record<string, string>;
+}
+
 interface CommonParsedAutoSplitterSettings {
   // autosplitIds vs splitIds: autosplitIds do not contain "-" for subsplits, splitIds can
   autosplitIds: Array<string>;
@@ -109,7 +133,7 @@ function getVariableNode(name: string, value: string): XmlNode {
   return textEl("Variable", value, { name });
 }
 
-function getVariablesNode(config: Config): XmlNode {
+function getVariablesNode(config: Config | ConfigV2): XmlNode {
   const variableNodes: Array<XmlNode> = [];
 
   if (config.variables) {
@@ -121,7 +145,7 @@ function getVariablesNode(config: Config): XmlNode {
   return el("Variables", variableNodes);
 }
 
-function getCustomVariablesNode(config: Config): XmlNode {
+function getCustomVariablesNode(config: Config | ConfigV2): XmlNode {
   const customVariableNodes: Array<XmlNode> = [];
 
   if (config.customVariables) {
@@ -133,7 +157,7 @@ function getCustomVariablesNode(config: Config): XmlNode {
   return el("CustomVariables", customVariableNodes);
 }
 
-function getMetadataNode(config: Config): XmlNode {
+function getMetadataNode(config: Config | ConfigV2): XmlNode {
   const platformAttrs = { usesEmulator: boolRepr(false) };
   const platformNode = config.variables?.platform
     ? textEl("Platform", config.variables.platform, platformAttrs)
@@ -155,6 +179,20 @@ export function isAutosplitIdSubsplit(autosplitId: string): {
   return name
     ? { autosplitId: name, subsplit: true }
     : { autosplitId, subsplit: false };
+}
+
+export function isAutosplitIdSubsplitV2(split: SplitV2): {
+  subsplit: boolean;
+  autosplitId: string;
+} {
+  const subSplitMatch = SUB_SPLIT_RE.exec(split.splitId);
+  if (subSplitMatch) {
+    if (!subSplitMatch.groups) {
+      throw new Error(`Failed to parse name out of "${split.splitId}"`);
+    }
+    return { autosplitId: subSplitMatch.groups.name, subsplit: true };
+  }
+  return { autosplitId: split.splitId, subsplit: false };
 }
 
 function silksongScriptNameNode(): XmlNode {
@@ -244,6 +282,29 @@ function parseSplitIds(
       pickOverride(icons?.[autosplitId], occurrence) ?? autosplitId;
 
     return { autosplitId, iconId, name, subsplit };
+  });
+}
+
+function parseSplitIdsV2(
+  splits: Array<SplitV2>,
+  splitDefinitions: Map<string, SplitDefinition>,
+): Array<ParsedSplitId> {
+  return splits.map((split) => {
+    const { subsplit, autosplitId } = isAutosplitIdSubsplitV2(split);
+    const definition = splitDefinitions.get(autosplitId) ?? {
+      description: autosplitId,
+      group: autosplitId,
+      id: autosplitId,
+      name: autosplitId,
+      tooltip: autosplitId,
+    };
+
+    let name = definition.name;
+    if (split.name) {
+      name = split.name.replaceAll("%s", definition.name);
+    }
+
+    return { autosplitId, iconId: split.icon ?? autosplitId, name, subsplit };
   });
 }
 
@@ -370,6 +431,144 @@ export async function createSplitsXml(
       ];
       break;
     }
+  }
+
+  const run = el(
+    "Run",
+    [
+      textEl("GameIcon", ""),
+      textEl("GameName", gameName),
+      textEl("CategoryName", categoryName),
+      getMetadataNode(config),
+      textEl("Offset", offset ?? DEFAULT_OFFSET),
+      textEl("AttemptCount", "0"),
+      textEl("AttemptHistory", ""),
+      el("Segments", segments),
+      el("AutoSplitterSettings", autosplitterSettings),
+    ],
+    { version: "1.7.0" },
+  );
+
+  return serializeXml(run);
+}
+
+export async function createSplitsXmlV2(
+  config: ConfigV2,
+  game: Game,
+  includeIcons: boolean,
+): Promise<string> {
+  const {
+    ordered = true,
+    endTriggeringAutosplit = true,
+    endingSplit,
+    categoryName,
+    gameName,
+    offset,
+  } = config;
+
+  // for silksong, first autosplit is start trigger
+  const segmentSplits =
+    game === "silksong" ? config.splits.slice(1) : config.splits;
+  const autosplitIds = config.splits;
+
+  const { parseSplitsDefinitions, getIconURLs } = splitsFunctions(game);
+
+  const splitDefinitions = parseSplitsDefinitions();
+  const allIconURLs = getIconURLs();
+  const iconURLsToFetch = new Set<string>();
+  const liveSplitIconData = new Map<string, string>();
+
+  const parsedSplits = parseSplitIdsV2(segmentSplits, splitDefinitions);
+
+  if (includeIcons) {
+    for (const { iconId } of parsedSplits) {
+      const url = allIconURLs.get(iconId);
+      if (url) {
+        iconURLsToFetch.add(url);
+      }
+    }
+    if (!endTriggeringAutosplit && endingSplit?.icon) {
+      const url = allIconURLs.get(endingSplit.icon);
+      if (url) {
+        iconURLsToFetch.add(url);
+      }
+    }
+
+    await Promise.all(
+      [...iconURLsToFetch].map(async (url) => {
+        try {
+          const iconData = await createLiveSplitIconData(url);
+          liveSplitIconData.set(url, iconData);
+        } catch (e) {
+          console.error(`Failed to create icon data for ${url}`);
+          console.error(e);
+        }
+      }),
+    );
+  }
+
+  const segments = parsedSplits.map(({ subsplit, name, iconId }) => {
+    const iconURL = allIconURLs.get(iconId);
+    let icon = "";
+    if (iconURL) {
+      icon = liveSplitIconData.get(iconURL) ?? "";
+    }
+    const namePrefix = subsplit ? "-" : "";
+    return getSegmentNode(`${namePrefix}${name}`, icon);
+  });
+
+  if (!endTriggeringAutosplit) {
+    const endingSplitName = endingSplit?.name ?? categoryName;
+    let icon = "";
+    if (endingSplit?.icon) {
+      const url = allIconURLs.get(endingSplit.icon);
+      if (url) {
+        icon = liveSplitIconData.get(url) ?? "";
+      }
+    }
+    segments.push(getSegmentNode(endingSplitName, icon));
+  }
+
+  const autosplits = autosplitIds.map((splitId) => {
+    const { autosplitId } = isAutosplitIdSubsplitV2(splitId);
+    return textEl("Split", autosplitId);
+  });
+
+  const silksongAutosplits = autosplitIds.map((splitId) => {
+    const { autosplitId } = isAutosplitIdSubsplitV2(splitId);
+    return el("Setting", [], { type: "string", value: autosplitId });
+  });
+
+  let autosplitterSettings: Array<XmlNode>;
+  switch (game) {
+    case "hollowknight":
+      autosplitterSettings = [
+        textEl("Ordered", boolRepr(ordered)),
+        textEl("AutosplitEndRuns", boolRepr(endTriggeringAutosplit)),
+        textEl("AutosplitStartRuns", config.startTriggeringAutosplit ?? ""),
+        ...hkPauseOnMainMenuNodes(
+          config.pauseOnMainMenu ?? config.pauseOnFileSelect,
+          config.variables,
+        ),
+        el("Splits", autosplits),
+      ];
+      break;
+    case "silksong": {
+      autosplitterSettings = [
+        textEl("Version", "1.0"),
+        el("CustomSettings", [
+          silksongScriptNameNode(),
+          ...silksongPauseOnFileSelectNodes(
+            config.pauseOnFileSelect,
+            config.variables,
+          ),
+          el("Setting", silksongAutosplits, { id: "splits", type: "list" }),
+        ]),
+      ];
+      break;
+    }
+    default:
+      throw new Error(`Invalid game ${game}`);
   }
 
   const run = el(
