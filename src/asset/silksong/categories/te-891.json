@@ -5,6 +5,7 @@
         "MossMotherTrans",
         "SilkSpearTrans",
         "BellBeastArenaExit",
+        "-SavedFleaMarrow",
         "EnterHuntersMarch",
         "-SavedFleaHuntersMarch",
         "-HuntersMarchPostMiddleArenaTransition",
@@ -16,7 +17,6 @@
         "Lace1Trans",
         "-SavedFleaFarFieldsTrap",
         "-FarFieldsStation",
-        "-SavedFleaMarrow",
         "-FleaBrew",
         "EnterShellwood",
         "-SavedFleaShellwood",
@@ -68,19 +68,19 @@
         "-SeenShakraSandsOfKarak",
         "-SavedFleaBlastedSteps",
         "Menu",
+        "EnterHighHallsArena",
+        "-HighHallsArenaExit",
+        "ConductorsMelodyTrans",
+        "-SavedFleaChoralChambersWind",
         "-SeenWhiteward",
         "Menu",
         "Menu",
-        "Menu",
+        "VaultkeepersMelodyMenu",
         "-Voltvessels",
         "Menu",
         "-PutrifiedDuctsStation",
         "SeenFleatopiaEmpty",
         "ArchitectsMelodyTrans",
-        "-SavedFleaChoralChambersWind",
-        "EnterHighHallsArena",
-        "-HighHallsArenaExit",
-        "ConductorsMelodyTrans",
         "EnterLace2",
         "PostLace2ArenaTrans",
         "EnterHalfwayHome",
@@ -111,7 +111,7 @@
         "-BeastlingCall",
         "EnterDeepDocks",
         "ForebrothersTrans",
-        "-BallowMoved",
+        "-Menu",
         "EnterAbyss",
         "SilkSoarTrans",
         "AbyssEscape",
@@ -134,7 +134,7 @@
     ],
     "names": {
         "HuntersMarchPostMiddleArenaTransition": "Hunters March Arena",
-        "SavedFleaMarrow": "[2U] %s",
+        "FleaBrew": "[2U] %s",
         "EnterShellwood": ["%s", "Bellvein Exit"],
         "EnterFarFields": "[1U] %s",
         "ShellwoodBell": "[1D] %s",
@@ -144,13 +144,13 @@
             "Karak SQ",
             "Whiteward Seen SQ",
             "Save Sherma SQ",
-            "Vaultkeeper SQ",
             "Huge Flea SQ",
             "Finished Pelts SQ",
             "Seeker's Soul SQ",
             "Sinners Road SQ",
             "Trail's End SQ",
-            "[3U, 4U] Maiden Soul SQ"
+            "[3U, 4U] Maiden Soul SQ",
+            "Ballow Moved"
         ],
         "EnterWhisperingVaults": [
             "Whispering Vaults Arena Exit",
@@ -178,5 +178,6 @@
     "gameName": "Hollow Knight: Silksong",
     "variables": {
         "True Ending Subcategory": "No Major Glitches"
-    }
+    },
+    "pauseOnFileSelect": true
 }

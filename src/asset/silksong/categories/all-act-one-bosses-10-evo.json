@@ -1,5 +1,10 @@
 {
-    "categoryName": "All Act One Bosses",
+    "categoryName": "All Bosses",
+    "variables": {
+        "All Bosses Subcategory": "No Major Glitches",
+        "All Bosses Version": "1.0",
+        "All Bosses Acts": "Act 1"
+    },
     "splitIds": [
         "StartNewGame",
         "MossMotherTrans",
@@ -14,11 +19,11 @@
         "SisterSplinterTrans",
         "Widow",
         "BellhartStation",
+        "HunterCrestEvo1",
+        "Menu",
         "SkullTyrant1",
         "HuntersMarchPostMiddleArenaTransition",
         "SavageBeastfly1",
-        "-EnterWeavenestAtla",
-        "Menu",
         "ShellwoodBell",
         "GreatConchfliesTrans",
         "LastJudge",
@@ -30,9 +35,8 @@
     "names": {
         "Menu": ["Moss Mothers (%s)"]
     },
-    "icons": { "Menu": "MossMother" },
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "All Act One Bosses Subcategory": "No Major Glitches"
-    }
+    "icons": {
+        "Menu": "MossMother"
+    },
+    "gameName": "Hollow Knight: Silksong"
 }

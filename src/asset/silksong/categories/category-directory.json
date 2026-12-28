@@ -10,17 +10,17 @@
         },
         {
             "fileName": "100-bells-route",
-            "displayName": "[outdated] 100% (LP Bells Route)",
+            "displayName": "[outdated] 100% (1.0.30k Bells Route)",
             "routeNotesURL": "https://pastebin.com/raw/DKvsQWg9"
         },
         {
-            "fileName": "100-lp-z7",
-            "displayName": "100% (LP z7)",
+            "fileName": "100-30k-z7",
+            "displayName": "100% (1.0.30k z7)",
             "routeNotesURL": "https://pastebin.com/raw/QFTZCNCw"
         },
         {
             "fileName": "100-mist-route",
-            "displayName": "[outdated] 100% (LP Mist Route)",
+            "displayName": "[outdated] 100% (1.0.30k Mist Route)",
             "routeNotesURL": "https://pastebin.com/raw/wXQeQpvW"
         },
         {
@@ -87,7 +87,7 @@
         {
             "fileName": "107",
             "displayName": "107%",
-            "routeNotesURL": "https://www.youtube.com/watch?v=c7W-j9FbS-8"
+            "routeNotesURL": "https://www.youtube.com/watch?v=Es3MqPuppAM"
         },
         {
             "fileName": "act1-judgement",
@@ -102,34 +102,39 @@
             "displayName": "Act 1 Sinner"
         },
         {
-            "fileName": "all-bosses-lp",
-            "displayName": "All Bosses (LP Blob Route)",
+            "fileName": "all-bosses-10",
+            "displayName": "All Bosses (1.0.30k Blob Route)",
             "routeNotesURL": "https://app.milanote.com/1VQX1L1C8nMs0q?p=R1lE2KGJH9w"
         },
         {
-            "fileName": "all-bosses-891",
+            "fileName": "all-bosses-10-891",
             "displayName": "All Bosses (1.0.28891 Zodiam Route)",
             "routeNotesURL": "https://app.milanote.com/1VYas610p5qr0z?p=TfI2HEtmY7x"
         },
         {
-            "fileName": "all-act-one-bosses",
+            "fileName": "all-act-one-bosses-10",
             "displayName": "All Act One Bosses",
             "routeNotesURL": "https://docs.google.com/document/d/1Nzk0IuUnTxfF_fWKozyHhh_zAtBB79OYSWqfKydPnf8"
         },
         {
-            "fileName": "all-act-one-bosses-evo",
+            "fileName": "all-act-one-bosses-10-evo",
             "displayName": "All Act One Bosses (Evo)",
             "routeNotesURL": "https://docs.google.com/document/d/1_M_ulh_tY38vlINZfq0LF1KCo0U-p1yesrHw63ZYbXk"
         },
         {
-            "fileName": "all-act-two-bosses",
-            "displayName": "All Act Two Bosses",
+            "fileName": "all-act-two-bosses-10",
+            "displayName": "All Act Two Bosses 1.0",
             "routeNotesURL": "https://app.milanote.com/1WJo4g1yaTUL3d/bells-late-n2?p=oak1wwOTG1W"
         },
         {
-            "fileName": "all-act-two-bosses-mist",
-            "displayName": "All Act Two Bosses (Mist Route)",
+            "fileName": "all-act-two-bosses-mist-10",
+            "displayName": "All Act Two Bosses 1.0 (Mist Route)",
             "routeNotesURL": "https://app.milanote.com/1WsjCN1URPpAeA?p=dP2BnE8pNA6"
+        },
+        {
+            "fileName": "all-act-two-bosses-11",
+            "displayName": "All Act Two Bosses 1.1",
+            "routeNotesURL": "https://speedpastes.org/7sritVTV"
         },
         {
             "fileName": "any-bells",
