@@ -87,14 +87,6 @@ describe("importSplitsXml", () => {
       expect(config.pauseOnMainMenu).toBe(false);
     });
 
-    test("should import hk splits with PauseOnMainMenu missing", () => {
-      const config = importSplitsXml(
-        hk_pause_on_main_menu_false_lss,
-        "hollowknight",
-      );
-      expect(config.pauseOnMainMenu).toBe(false);
-    });
-
     test.each([
       [hk_pause_on_main_menu_missing_1_lss],
       [hk_pause_on_main_menu_missing_2_lss],
@@ -183,7 +175,7 @@ describe("importSplitsXml", () => {
       "should import silksong splits with pause_on_file_select missing",
       (lss) => {
         const config = importSplitsXml(lss, "silksong");
-        expect(config.pauseOnMainMenu).toBe(undefined);
+        expect(config.pauseOnFileSelect).toBe(undefined);
       },
     );
   });
