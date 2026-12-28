@@ -15,13 +15,17 @@ export function startupNavigator(
   searchParams: URLSearchParams,
   hash: string,
 ): { newHash: string; newParams: URLSearchParams; shouldNavigate: boolean } {
-  const newParams = new URLSearchParams(searchParams);
+  let newParams = new URLSearchParams(searchParams);
   let shouldNavigate = false;
+
+  // missing game param (e.g. default domain url)
   const gameParam = parseGameParam(searchParams.get("game"));
   if (!gameParam) {
     newParams.set("game", DEFAULT_GAME);
     shouldNavigate = true;
   }
+
+  // legacy #builtin links
   let newHash = hash;
   if (!searchParams.has("builtin") && hash && hash.length > 1) {
     // legacy #category links should redirect to the ?builtin=category
@@ -29,6 +33,15 @@ export function startupNavigator(
     newHash = "";
     shouldNavigate = true;
   }
+
+  // put the game param at the start
+  if (newParams.keys().next().value !== "game") {
+    const game = newParams.get("game") as Game;
+    newParams.delete("game");
+    newParams = new URLSearchParams([["game", game], ...newParams]);
+    shouldNavigate = true;
+  }
+
   return {
     newHash,
     newParams,

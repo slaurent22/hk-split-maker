@@ -60,7 +60,18 @@ describe("startupNavigator", () => {
   });
 
   test.each([
-    ["builtin=any&game=silksong", ""],
+    ["builtin=any&game=silksong", "game=silksong&builtin=any"],
+    ["a=1&game=silksong&b=2", "game=silksong&a=1&b=2"],
+    ["builtin=any&game=nope", `game=${DEFAULT_GAME}&builtin=any`],
+    ["builtin=any", `game=${DEFAULT_GAME}&builtin=any`],
+  ])("should move game to the front of ?%s", (paramstring, expected) => {
+    const params = new URLSearchParams(paramstring);
+    const { newParams, shouldNavigate } = startupNavigator(params, "");
+    expect(newParams.toString()).toBe(expected);
+    expect(shouldNavigate).toBe(true);
+  });
+
+  test.each([
     ["game=silksong", ""],
     ["game=hollowknight", ""],
     ["game=silksong&builtin=any", ""],
