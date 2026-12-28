@@ -150,14 +150,10 @@ export function isAutosplitIdSubsplit(autosplitId: string): {
   subsplit: boolean;
   autosplitId: string;
 } {
-  const subSplitMatch = SUB_SPLIT_RE.exec(autosplitId);
-  if (subSplitMatch) {
-    if (!subSplitMatch.groups) {
-      throw new Error(`Failed to parse name out of "${autosplitId}"`);
-    }
-    return { autosplitId: subSplitMatch.groups.name, subsplit: true };
-  }
-  return { autosplitId, subsplit: false };
+  const name = SUB_SPLIT_RE.exec(autosplitId)?.groups?.name;
+  return name
+    ? { autosplitId: name, subsplit: true }
+    : { autosplitId, subsplit: false };
 }
 
 function silksongScriptNameNode(): XmlNode {
@@ -358,7 +354,8 @@ export async function createSplitsXml(
         el("Splits", autosplits),
       ];
       break;
-    case "silksong": {
+    // silksong: splitsFunctions() above already rejects unknown games
+    default: {
       autosplitterSettings = [
         textEl("Version", "1.0"),
         el("CustomSettings", [
@@ -372,8 +369,6 @@ export async function createSplitsXml(
       ];
       break;
     }
-    default:
-      throw new Error(`Invalid game ${game}`);
   }
 
   const run = el(
@@ -463,8 +458,10 @@ function parseHKAutoSplitterSettings(
     const ordered = boolParse(
       getTextContentByTagName(autoSplitterSettings, "Ordered"),
     );
-    const autoStart =
-      getTextContentByTagName(autoSplitterSettings, "AutosplitStartRuns") ?? "";
+    const autoStart = getTextContentByTagName(
+      autoSplitterSettings,
+      "AutosplitStartRuns",
+    );
     const pauseOnMainMenu = boolParseStrict(
       getTextContentByTagName(autoSplitterSettings, "PauseOnMainMenu"),
     );
@@ -472,7 +469,7 @@ function parseHKAutoSplitterSettings(
     const autosplitIds: Array<string> = [];
     for (const c of xmlDocSplits.childNodes) {
       if (c.nodeName === "Split") {
-        const autosplitId = getTextContent(c) ?? "";
+        const autosplitId = getTextContent(c);
         autosplitIds.push(autosplitId);
       }
     }
@@ -563,7 +560,7 @@ function parseVariables(xmlDoc: Document): Record<string, string> | undefined {
   for (const node of nodes) {
     const name = node.getAttribute("name");
     if (name) {
-      vars[name] = getTextContent(node) ?? "";
+      vars[name] = getTextContent(node);
     }
   }
   return Object.keys(vars).length > 0 ? vars : undefined;
@@ -582,7 +579,7 @@ function parseCustomVariables(
   for (const node of nodes) {
     const name = node.getAttribute("name");
     if (name) {
-      vars[name] = getTextContent(node) ?? "";
+      vars[name] = getTextContent(node);
     }
   }
   return Object.keys(vars).length > 0 ? vars : undefined;
@@ -620,7 +617,7 @@ function applySegmentNames(
   const count = parsed.length - segmentOffset;
   let endName = "";
   for (let i = 0; i < segments.length; i++) {
-    const raw = getTextContentByTagName(segments[i], "Name") ?? "";
+    const raw = getTextContentByTagName(segments[i], "Name");
     if (i < count) {
       const target = parsed[i + segmentOffset];
       target.subsplit = raw.startsWith("-");
@@ -845,10 +842,6 @@ export async function createILPack(
   for (let i = 0; i < outputNames.length; i++) {
     const formattedCount = String(i).padStart(3, "0");
     outputNames[i] = `${formattedCount}_${outputNames[i]}.lss`;
-  }
-
-  if (output.length !== outputNames.length) {
-    throw new Error("output and output_names have different lengths");
   }
 
   const splitName = buildSplitsFileName(config);
