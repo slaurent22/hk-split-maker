@@ -221,6 +221,8 @@
     },
     "gameName": "Hollow Knight: Silksong",
     "variables": {
-        "All Bosses Subcategory": "No Major Glitches"
+        "All Bosses Subcategory": "No Major Glitches",
+        "All Bosses Version": "1.0",
+        "All Bosses Acts": "Act 3"
     }
 }
