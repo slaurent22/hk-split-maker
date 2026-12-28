@@ -94,9 +94,10 @@ export function onShareGenerator({
           return;
         }
         const condensed = JSON.stringify(parsedConfig);
+        // biome-ignore assist/source/useSortedKeys: search params order
         setSearchParams({
-          config: btoa(condensed),
           game,
+          config: btoa(condensed),
         });
         modalAPI.showInfo(
           "Share URL Ready",
