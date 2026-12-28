@@ -30,9 +30,10 @@ export default function generateShareUrl({
         return;
       }
       const condensed = JSON.stringify(parsedConfig);
+      // biome-ignore assist/source/useSortedKeys: search params order
       setSearchParams({
-        config: btoa(condensed),
         game,
+        config: btoa(condensed),
       });
       modalAPI.showInfo({
         message: "Copy the URL from your browser's URL bar!",

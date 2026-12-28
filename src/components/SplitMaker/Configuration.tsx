@@ -74,7 +74,8 @@ export default function Configuration({
 
   const onCategorySelect = (newValue: CategoryDefinition | null): void => {
     if (newValue) {
-      setSearchParams({ builtin: newValue.fileName, game });
+      // biome-ignore assist/source/useSortedKeys: search params order
+      setSearchParams({ game, builtin: newValue.fileName });
     }
   };
 
