@@ -5,8 +5,8 @@ import {
   createIconExports,
   createIconImportsBase,
   parseSplitsDefinitions,
-  writeJSON,
 } from "./gen-files-utils.ts";
+import { writeJSON } from "./utils.ts";
 
 const FILE = {
   EVERY: "./src/asset/silksong/categories/every.json",

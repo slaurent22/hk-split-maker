@@ -4,9 +4,8 @@ import {
   createIconExports,
   createIconImportsBase,
   parseSplitsDefinitions,
-  readJSON,
-  writeJSON,
 } from "./gen-files-utils.ts";
+import { readJSON, writeJSON } from "./utils.ts";
 
 const FILE = {
   EVERY: "./src/asset/hollowknight/categories/every.json",

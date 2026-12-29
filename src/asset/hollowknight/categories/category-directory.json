@@ -10,23 +10,23 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/106.txt"
         },
         {
-            "fileName": "107-comsob",
-            "displayName": "107% AB (comsob splits)",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/107.md"
-        },
-        {
             "fileName": "107-everything",
             "displayName": "107% AB (all splits)",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/107.md"
         },
         {
-            "fileName": "112-comsob-late-fury",
-            "displayName": "112% APB (comsob splits)",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/112.md"
+            "fileName": "107-comsob",
+            "displayName": "107% AB (comsob splits)",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/107.md"
         },
         {
             "fileName": "112-everything-late-fury",
             "displayName": "112% APB (all splits)",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/112.md"
+        },
+        {
+            "fileName": "112-comsob-late-fury",
+            "displayName": "112% APB (comsob splits)",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/112.md"
         },
         {
@@ -39,12 +39,12 @@
             "displayName": "All Bosses (Base Game)"
         },
         {
-            "fileName": "all-bosses-hidden-dreams",
-            "displayName": "All Bosses (Hidden Dreams)"
-        },
-        {
             "fileName": "all-bosses-grimm-troupe",
             "displayName": "All Bosses (Grimm Troupe)"
+        },
+        {
+            "fileName": "all-bosses-hidden-dreams",
+            "displayName": "All Bosses (Hidden Dreams)"
         },
         {
             "fileName": "all-bosses-lifeblood",
@@ -61,11 +61,6 @@
             "displayName": "All Skills (1.2.2.1 Fury/iBaldur)"
         },
         {
-            "fileName": "all-skills-old-route",
-            "displayName": "All Skills (Old Route)",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(Old%20Route).md"
-        },
-        {
             "fileName": "all-skills-1432plus",
             "displayName": "All Skills (1.4.3.2+)",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(1.4.3.2%2B).md"
@@ -77,9 +72,14 @@
             "searchTerms": ["Eternal"]
         },
         {
-            "fileName": "any",
-            "displayName": "Any% (1.2.2.1)",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1).md"
+            "fileName": "all-skills-old-route",
+            "displayName": "All Skills (Old Route)",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(Old%20Route).md"
+        },
+        {
+            "fileName": "any-fury",
+            "displayName": "Any% (1.2.2.1 Fury/iBaldur)",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1%20Fury%EF%BC%8FiBaldur).md"
         },
         {
             "fileName": "any-shade-soul",
@@ -87,9 +87,15 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1%20Shade%20Soul).md"
         },
         {
-            "fileName": "any-fury",
-            "displayName": "Any% (1.2.2.1 Fury/iBaldur)",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1%20Fury%EF%BC%8FiBaldur).md"
+            "fileName": "any",
+            "displayName": "Any% (1.2.2.1)",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.2.2.1).md"
+        },
+        {
+            "fileName": "any-1432plus-isma",
+            "displayName": "Any% (1.4.3.2+ Isma's Tear)",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.4.3.2%2B%20Isma's%20Tear).md",
+            "searchTerms": ["stallball", "slopeball", "magalore", "mag isma"]
         },
         {
             "fileName": "any-1432plus",
@@ -107,19 +113,13 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.4.3.2%2B%20Spore%20Shroom%EF%BC%8FDeepnest).md"
         },
         {
-            "fileName": "any-1432plus-isma",
-            "displayName": "Any% (1.4.3.2+ Isma's Tear)",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20(1.4.3.2%2B%20Isma's%20Tear).md",
-            "searchTerms": ["stallball", "slopeball", "magalore", "mag isma"]
+            "fileName": "any-blossom",
+            "displayName": "Any% (Blossom Edition)"
         },
         {
             "fileName": "any-ss",
             "displayName": "Any% Steel Soul",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Any%25%20Steel%20Soul.md"
-        },
-        {
-            "fileName": "any-blossom",
-            "displayName": "Any% (Blossom Edition)"
         },
         {
             "fileName": "godhome-ending",
@@ -141,6 +141,10 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/True%20Ending.md"
         },
         {
+            "fileName": "te-flukamoth",
+            "displayName": "True Ending (\"Flukamoth\")"
+        },
+        {
             "fileName": "te-fury",
             "displayName": "True Ending (1.2.2.1 Fury/iBaldur)"
         },
@@ -149,10 +153,6 @@
             "displayName": "True Ending (1.4.3.2+ SCSB)",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/True%20Ending%20(1.4.3.2%2B%20SCSB).md",
             "searchTerms": ["soul catcher", "steady body"]
-        },
-        {
-            "fileName": "te-flukamoth",
-            "displayName": "True Ending (\"Flukamoth\")"
         }
     ],
     "Glitched": [
@@ -163,28 +163,23 @@
             "searchTerms": ["112", "ag"]
         },
         {
-            "fileName": "all-skills-ag",
-            "displayName": "All Skills (All Glitches)",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(All%20Glitches).md",
-            "searchTerms": ["ag"]
+            "fileName": "all-bosses-grimm-troupe-nmms",
+            "displayName": "All Bosses (Grimm Troupe, NMMS)"
         },
         {
             "fileName": "all-bosses-hidden-dreams-nmms",
             "displayName": "All Bosses (Hidden Dreams, NMMS)"
         },
         {
-            "fileName": "all-bosses-grimm-troupe-nmms",
-            "displayName": "All Bosses (Grimm Troupe, NMMS)"
+            "fileName": "all-skills-ag",
+            "displayName": "All Skills (All Glitches)",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Skills%20(All%20Glitches).md",
+            "searchTerms": ["ag"]
         },
         {
             "fileName": "any-ag",
             "displayName": "Any% (All Glitches)",
             "searchTerms": ["ag"]
-        },
-        {
-            "fileName": "any-nmms",
-            "displayName": "Any% (No Main Menu Storage)",
-            "searchTerms": ["nmms"]
         },
         {
             "fileName": "any-nmms-1028",
@@ -202,6 +197,11 @@
             "searchTerms": ["no main menu storage"]
         },
         {
+            "fileName": "any-nmms",
+            "displayName": "Any% (No Main Menu Storage)",
+            "searchTerms": ["nmms"]
+        },
+        {
             "fileName": "low-ag",
             "displayName": "Low% (All Glitches)",
             "searchTerms": ["low", "ag"]
@@ -212,13 +212,13 @@
             "searchTerms": ["low", "nmms"]
         },
         {
-            "fileName": "te-ag",
-            "displayName": "True Ending (All Glitches)",
+            "fileName": "te-ag-dupeless",
+            "displayName": "True Ending (All Glitches, Dupeless)",
             "searchTerms": ["te", "ag"]
         },
         {
-            "fileName": "te-ag-dupeless",
-            "displayName": "True Ending (All Glitches, Dupeless)",
+            "fileName": "te-ag",
+            "displayName": "True Ending (All Glitches)",
             "searchTerms": ["te", "ag"]
         },
         {
@@ -285,17 +285,17 @@
             "displayName": "Path of Pain"
         },
         {
+            "fileName": "room-timer",
+            "displayName": "Room Timer",
+            "searchTerms": ["Abyss Climb"]
+        },
+        {
             "fileName": "wp",
             "displayName": "White Palace"
         },
         {
             "fileName": "wp-1315plus",
             "displayName": "White Palace IL (1.3.1.5+)"
-        },
-        {
-            "fileName": "room-timer",
-            "displayName": "Room Timer",
-            "searchTerms": ["Abyss Climb"]
         }
     ],
     "Mods": [
@@ -320,14 +320,14 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Kronk%25.md"
         },
         {
-            "fileName": "myla-flower",
-            "displayName": "Myla Flower",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla%20Flower.md"
-        },
-        {
             "fileName": "low-ab",
             "displayName": "Low% All Bindings",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Low%25%20All%20Bindings.md"
+        },
+        {
+            "fileName": "myla-flower",
+            "displayName": "Myla Flower",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla%20Flower.md"
         },
         {
             "fileName": "rando-te",
@@ -355,10 +355,6 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/3%20Vessel%20Fragments%20(Stag%20Nest).md"
         },
         {
-            "fileName": "worldsoul",
-            "displayName": "Worldsoul (9 Vessel Fragments)"
-        },
-        {
             "fileName": "4ms",
             "displayName": "4 Mask Shards",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/4%20Mask%20Shards.md"
@@ -367,6 +363,11 @@
             "fileName": "4ms-0geo",
             "displayName": "4 Mask Shards 0 Geo",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/4%20Mask%20Shards%200%20Geo.md"
+        },
+        {
+            "fileName": "5-mimics",
+            "displayName": "5 Mimics",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/5%20Mimics.md"
         },
         {
             "fileName": "8ms",
@@ -390,40 +391,14 @@
             "searchTerms": ["All", "Skulls"]
         },
         {
-            "fileName": "5-mimics",
-            "displayName": "5 Mimics",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/5%20Mimics.md"
-        },
-        {
             "fileName": "100-completion",
             "displayName": "100% Completion",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/100%25%20Completion.md"
         },
         {
-            "fileName": "agag",
-            "displayName": "All Grubs All Glitches",
-            "searchTerms": ["ag", "agag", "elegy"],
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Grubs%20All%20Glitches.md"
-        },
-        {
-            "fileName": "all-broken-charms",
-            "displayName": "All Broken Charms",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Broken%20Charms.md"
-        },
-        {
-            "fileName": "all-dream-bosses-1432plus",
-            "displayName": "All Dream Bosses (1.4.3.2+, flukes)",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Dream%20Bosses%20(1.4.3.2%2B%2C%20flukes).md"
-        },
-        {
-            "fileName": "acn",
-            "displayName": "All Charm Notches",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Charm%20Notches.md"
-        },
-        {
-            "fileName": "acn-1221",
-            "displayName": "All Charm Notches (1.2.2.1)",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Charm%20Notches%20(1.2.2.1).md"
+            "fileName": "a1uba",
+            "displayName": "A1uba%",
+            "searchTerms": ["Aluba"]
         },
         {
             "fileName": "acnnsc",
@@ -437,9 +412,41 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/ACNKGPZ%25.md"
         },
         {
+            "fileName": "al2ba",
+            "displayName": "Al2ba%",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Al2ba%25.md",
+            "searchTerms": ["Aluba"]
+        },
+        {
+            "fileName": "all-broken-charms",
+            "displayName": "All Broken Charms",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Broken%20Charms.md"
+        },
+        {
+            "fileName": "acn",
+            "displayName": "All Charm Notches",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Charm%20Notches.md"
+        },
+        {
+            "fileName": "acn-1221",
+            "displayName": "All Charm Notches (1.2.2.1)",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Charm%20Notches%20(1.2.2.1).md"
+        },
+        {
+            "fileName": "all-dream-bosses-1432plus",
+            "displayName": "All Dream Bosses (1.4.3.2+, flukes)",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Dream%20Bosses%20(1.4.3.2%2B%2C%20flukes).md"
+        },
+        {
             "fileName": "all-geo-chests",
             "displayName": "All Geo Chests",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Geo%20Chests.md"
+        },
+        {
+            "fileName": "agag",
+            "displayName": "All Grubs All Glitches",
+            "searchTerms": ["ag", "agag", "elegy"],
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Grubs%20All%20Glitches.md"
         },
         {
             "fileName": "all-hallownest-seals",
@@ -480,17 +487,6 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/All%20Whispering%20Roots.md"
         },
         {
-            "fileName": "a1uba",
-            "displayName": "A1uba%",
-            "searchTerms": ["Aluba"]
-        },
-        {
-            "fileName": "al2ba",
-            "displayName": "Al2ba%",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Al2ba%25.md",
-            "searchTerms": ["Aluba"]
-        },
-        {
             "fileName": "cartographer",
             "displayName": "Cartographer",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Cartographer.md",
@@ -511,6 +507,14 @@
         {
             "fileName": "eat-me-too",
             "displayName": "Eat Me Too"
+        },
+        {
+            "fileName": "egg",
+            "displayName": "Egg (21)"
+        },
+        {
+            "fileName": "egg-101",
+            "displayName": "Egg (101)"
         },
         {
             "fileName": "elderbug",
@@ -535,14 +539,6 @@
             "searchTerms": ["Godhome", "Gods"]
         },
         {
-            "fileName": "egg",
-            "displayName": "Egg (21)"
-        },
-        {
-            "fileName": "egg-101",
-            "displayName": "Egg (101)"
-        },
-        {
             "fileName": "enraged-guardian",
             "displayName": "Enraged Guardian%"
         },
@@ -551,6 +547,12 @@
             "displayName": "Eternal Ordeal% 1mg",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Eternal%20Ordeal%25%201mg.md",
             "searchTerms": ["Zote"]
+        },
+        {
+            "fileName": "florist",
+            "displayName": "Florist",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Florist.md",
+            "searchTerms": ["Delicate", "Flower"]
         },
         {
             "fileName": "fool-1221",
@@ -568,20 +570,13 @@
             ]
         },
         {
-            "fileName": "grubsong",
-            "displayName": "Grubsong%",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Grubsong%25.md"
-        },
-        {
-            "fileName": "florist",
-            "displayName": "Florist",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Florist.md",
-            "searchTerms": ["Delicate", "Flower"]
-        },
-        {
             "fileName": "ghostbusters",
             "displayName": "Ghostbusters",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Ghostbusters.md"
+        },
+        {
+            "fileName": "godhome",
+            "displayName": "Godhome (Godseeker mode)"
         },
         {
             "fileName": "gpz",
@@ -595,8 +590,9 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Great%20Hopper%25.md"
         },
         {
-            "fileName": "godhome",
-            "displayName": "Godhome (Godseeker mode)"
+            "fileName": "grubsong",
+            "displayName": "Grubsong%",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Grubsong%25.md"
         },
         {
             "fileName": "happy-couple",
@@ -615,6 +611,10 @@
         {
             "fileName": "lbc",
             "displayName": "Lifeblood Core%"
+        },
+        {
+            "fileName": "spelless-low",
+            "displayName": "Low% Spelless"
         },
         {
             "fileName": "low-te-dropless",
@@ -641,14 +641,14 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Mr.%20Mushroom%20Ending.md"
         },
         {
-            "fileName": "myla",
-            "displayName": "Myla%",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla%25.md"
-        },
-        {
             "fileName": "mylas-revenge",
             "displayName": "Myla's Revenge",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla's%20Revenge.md"
+        },
+        {
+            "fileName": "myla",
+            "displayName": "Myla%",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Myla%25.md"
         },
         {
             "fileName": "nice",
@@ -666,13 +666,13 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/NKG%25.md"
         },
         {
+            "fileName": "nkg-nmms",
+            "displayName": "NKG% (No Main Menu Storage)"
+        },
+        {
             "fileName": "nkg-wings",
             "displayName": "NKG% (Wings)",
             "routeNotesURL": "https://pastebin.com/raw/zcpK8aL9"
-        },
-        {
-            "fileName": "nkg-nmms",
-            "displayName": "NKG% (No Main Menu Storage)"
         },
         {
             "fileName": "nmg",
@@ -684,16 +684,6 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Nosk%25.md"
         },
         {
-            "fileName": "pop-percent",
-            "displayName": "Path of Pain%",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Path%20of%20Pain%25.md"
-        },
-        {
-            "fileName": "pure-snail",
-            "displayName": "Pure Snail",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Pure%20Snail.md"
-        },
-        {
             "fileName": "p5bo",
             "displayName": "Pantheon 5 Boss Order",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Pantheon%205%20Boss%20Order.md"
@@ -702,6 +692,16 @@
             "fileName": "p5bo-breaks",
             "displayName": "Pantheon 5 Boss Order (w/ breaks)",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Pantheon%205%20Boss%20Order%20(w%EF%BC%8F%20breaks).md"
+        },
+        {
+            "fileName": "pop-percent",
+            "displayName": "Path of Pain%",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Path%20of%20Pain%25.md"
+        },
+        {
+            "fileName": "pure-snail",
+            "displayName": "Pure Snail",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Pure%20Snail.md"
         },
         {
             "fileName": "round",
@@ -742,11 +742,6 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Shriek%25.md"
         },
         {
-            "fileName": "stinky",
-            "displayName": "Stinky% Comfy",
-            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Stinky%25%20Comfy.md"
-        },
-        {
             "fileName": "spelless",
             "displayName": "Spelless",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Spelless.md"
@@ -755,10 +750,6 @@
             "fileName": "spelless-dreamshield",
             "displayName": "Spelless (Dreamshield)",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Spelless%20(Dreamshield).md"
-        },
-        {
-            "fileName": "spelless-low",
-            "displayName": "Low% Spelless"
         },
         {
             "fileName": "spelless-te",
@@ -776,16 +767,13 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/SPINACH%25.md"
         },
         {
+            "fileName": "stinky",
+            "displayName": "Stinky% Comfy",
+            "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Stinky%25%20Comfy.md"
+        },
+        {
             "fileName": "who-ag",
             "displayName": "Who% (All Glitches)"
-        },
-        {
-            "fileName": "who-nmms-1028",
-            "displayName": "Who% (No Main Menu Storage, 1028)"
-        },
-        {
-            "fileName": "who-nmms-itemless",
-            "displayName": "Who% (No Main Menu Storage, itemless stagclip)"
         },
         {
             "fileName": "who-cdash",
@@ -798,10 +786,22 @@
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Who%25%20(Monarch%20Wings).md"
         },
         {
+            "fileName": "who-nmms-1028",
+            "displayName": "Who% (No Main Menu Storage, 1028)"
+        },
+        {
+            "fileName": "who-nmms-itemless",
+            "displayName": "Who% (No Main Menu Storage, itemless stagclip)"
+        },
+        {
             "fileName": "witness",
             "displayName": "Witness",
             "routeNotesURL": "https://github.com/hk-speedrunning/HK-Route-Notes/blob/main/Witness.md",
             "searchTerms": ["Quirrel"]
+        },
+        {
+            "fileName": "worldsoul",
+            "displayName": "Worldsoul (9 Vessel Fragments)"
         },
         {
             "fileName": "zote",
