@@ -2,7 +2,7 @@
 import { registerHooks } from "node:module";
 import type { Game } from "../src/lib/game-param.ts";
 import type { Config } from "../src/lib/lss.ts";
-import { readJSON, writeJSON } from "./gen-files-utils.ts";
+import { readJSON, writeJSON } from "./utils.ts";
 
 // the app code imports icons, which Node can't load, so stub them out
 registerHooks({
