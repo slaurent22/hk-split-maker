@@ -377,6 +377,20 @@ export async function createSplitsXml(
   return serializeXml(run);
 }
 
+// returns undefined when the segment name needs no override
+function getImportedName(
+  name: string,
+  splitDefinition: SplitDefinition | undefined,
+): string | undefined {
+  if (name === "" || name === splitDefinition?.name) {
+    return undefined;
+  }
+  if (splitDefinition?.name) {
+    return name.replaceAll(splitDefinition.name, "%s");
+  }
+  return name;
+}
+
 function parseHKAutoSplitterSettings(
   autoSplitterSettings: Element,
 ): ParsedHKAutoSplitterSettings {
@@ -611,12 +625,14 @@ function importSplitsXmlCommon<S extends CommonParsedAutoSplitterSettings>(
     spec.segmentOffset,
   );
 
+  const splitDefinitions = splitsFunctions(spec.game).parseSplitsDefinitions();
   const splits = parsedSplitIds.map(
-    ({ autosplitId, subsplit, iconId, name }) => ({
-      icon: iconId,
-      name,
-      splitId: subsplit ? `-${autosplitId}` : autosplitId,
-    }),
+    ({ autosplitId, subsplit, name }): Split => {
+      const splitId = subsplit ? `-${autosplitId}` : autosplitId;
+      const override = getImportedName(name, splitDefinitions.get(autosplitId));
+      // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
+      return override ? { splitId, name: override } : { splitId };
+    },
   );
 
   const config = spec.buildConfig(
