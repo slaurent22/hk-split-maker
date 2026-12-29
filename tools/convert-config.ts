@@ -75,10 +75,12 @@ function withIcon({
   icon?: string;
   splitId: string;
 } {
+  // a bare "%s" is just the default name: it only held a place in the old arrays
+  const override = name === "%s" ? undefined : name;
   if (getAutosplitId(splitId) === icon) {
-    return { name, splitId };
+    return { name: override, splitId };
   }
-  return { icon, name, splitId };
+  return { icon, name: override, splitId };
 }
 
 function getSplitsWithCustomConfig({
