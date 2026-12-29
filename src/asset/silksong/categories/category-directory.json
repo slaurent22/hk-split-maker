@@ -52,16 +52,6 @@
             "displayName": "Act 1 Sinner"
         },
         {
-            "fileName": "all-bosses-10",
-            "displayName": "All Bosses (1.0.30k Blob Route)",
-            "routeNotesURL": "https://app.milanote.com/1VQX1L1C8nMs0q?p=R1lE2KGJH9w"
-        },
-        {
-            "fileName": "all-bosses-10-891",
-            "displayName": "All Bosses (1.0.28891 Zodiam Route)",
-            "routeNotesURL": "https://app.milanote.com/1VYas610p5qr0z?p=TfI2HEtmY7x"
-        },
-        {
             "fileName": "all-act-one-bosses-10",
             "displayName": "All Act One Bosses",
             "routeNotesURL": "https://docs.google.com/document/d/1Nzk0IuUnTxfF_fWKozyHhh_zAtBB79OYSWqfKydPnf8"
@@ -87,6 +77,16 @@
             "routeNotesURL": "https://speedpastes.org/7sritVTV"
         },
         {
+            "fileName": "all-bosses-10-891",
+            "displayName": "All Bosses (1.0.28891 Zodiam Route)",
+            "routeNotesURL": "https://app.milanote.com/1VYas610p5qr0z?p=TfI2HEtmY7x"
+        },
+        {
+            "fileName": "all-bosses-10",
+            "displayName": "All Bosses (1.0.30k Blob Route)",
+            "routeNotesURL": "https://app.milanote.com/1VQX1L1C8nMs0q?p=R1lE2KGJH9w"
+        },
+        {
             "fileName": "any-bells",
             "displayName": "Any% (Bells Route, Cloak)",
             "routeNotesURL": "https://docs.google.com/document/d/1OwFO5OSDMIZWn24Jm6f14QtfF7145Aom5T-exSffINI/edit?tab=t.gxdxsxf2j77q"
@@ -107,14 +107,14 @@
             "routeNotesURL": "https://docs.google.com/document/d/1OwFO5OSDMIZWn24Jm6f14QtfF7145Aom5T-exSffINI/edit?tab=t.0"
         },
         {
-            "fileName": "low-early-cloak",
-            "displayName": "Low% (Early Cloak)",
-            "routeNotesURL": "https://docs.google.com/document/d/1mwzi3iZh_tu0_E4a9ldDLk4e7XvYJrVvIaOJA1i_EJk"
-        },
-        {
             "fileName": "low",
             "displayName": "Low%",
             "routeNotesURL": "https://silksong-megathread.fyi/routes/low-notes/cloakless-widow/"
+        },
+        {
+            "fileName": "low-early-cloak",
+            "displayName": "Low% (Early Cloak)",
+            "routeNotesURL": "https://docs.google.com/document/d/1mwzi3iZh_tu0_E4a9ldDLk4e7XvYJrVvIaOJA1i_EJk"
         },
         {
             "fileName": "low-te",
@@ -123,19 +123,14 @@
             "searchTerms": ["low", "te"]
         },
         {
-            "fileName": "sea-of-sorrow",
-            "displayName": "Sea of Sorrow (Mist)",
-            "routeNotesURL": "https://docs.google.com/document/d/1V3V6VJwkC85lD2w3_zU9mqYHl2DE8_O4CROIe82nUjo/"
-        },
-        {
             "fileName": "sea-of-sorrow-bells",
             "displayName": "Sea of Sorrow (Bells)",
             "routeNotesURL": "https://docs.google.com/document/d/1V3V6VJwkC85lD2w3_zU9mqYHl2DE8_O4CROIe82nUjo/edit?tab=t.wl8cu166mgxr"
         },
         {
-            "fileName": "te",
-            "displayName": "True Ending (Latest Patch)",
-            "routeNotesURL": "https://app.milanote.com/1WbEZ01cdcT3dH?p=Ug6mw9f6KRi"
+            "fileName": "sea-of-sorrow",
+            "displayName": "Sea of Sorrow (Mist)",
+            "routeNotesURL": "https://docs.google.com/document/d/1V3V6VJwkC85lD2w3_zU9mqYHl2DE8_O4CROIe82nUjo/"
         },
         {
             "fileName": "te-891",
@@ -146,9 +141,22 @@
             "fileName": "te-30k",
             "displayName": "True Ending (1.0.30k)",
             "routeNotesURL": "https://silksong-megathread.fyi/routes/te-notes/30k-te/"
+        },
+        {
+            "fileName": "te",
+            "displayName": "True Ending (Latest Patch)",
+            "routeNotesURL": "https://app.milanote.com/1WbEZ01cdcT3dH?p=Ug6mw9f6KRi"
         }
     ],
     "Glitched": [
+        {
+            "fileName": "5-tools-ag",
+            "displayName": "5 Tools (All Glitches)"
+        },
+        {
+            "fileName": "act1-judgement-ag",
+            "displayName": "Act 1 Judgement (All Glitches)"
+        },
         {
             "fileName": "any-ag",
             "displayName": "Any% (All Glitches, Cling Grip)"
@@ -158,20 +166,12 @@
             "displayName": "Any% (All Glitches, Swift Step)"
         },
         {
-            "fileName": "low-ag",
-            "displayName": "Low% (All Glitches)"
-        },
-        {
-            "fileName": "act1-judgement-ag",
-            "displayName": "Act 1 Judgement (All Glitches)"
-        },
-        {
-            "fileName": "5-tools-ag",
-            "displayName": "5 Tools (All Glitches)"
-        },
-        {
             "fileName": "bath-ag",
             "displayName": "Bath% (All Glitches)"
+        },
+        {
+            "fileName": "low-ag",
+            "displayName": "Low% (All Glitches)"
         },
         {
             "fileName": "no-noclip-naked",
@@ -265,14 +265,14 @@
             "routeNotesURL": "https://docs.google.com/document/d/1zPc_n5_IpXIZBBY3XqmBzDXio-MMs--pnU1FAWnOby0"
         },
         {
-            "fileName": "all-bellways-mist-wings",
-            "displayName": "All Bellways (Mist Wings)",
-            "routeNotesURL": "https://pastebin.com/raw/5JXJ1eeh"
-        },
-        {
             "fileName": "all-bellways-bells",
             "displayName": "All Bellways (Bells)",
             "routeNotesURL": "https://speedpastes.org/pIWZGp3T"
+        },
+        {
+            "fileName": "all-bellways-mist-wings",
+            "displayName": "All Bellways (Mist Wings)",
+            "routeNotesURL": "https://pastebin.com/raw/5JXJ1eeh"
         },
         {
             "fileName": "all-bellways-mist",
@@ -347,6 +347,11 @@
     ],
     "Outdated": [
         {
+            "fileName": "100-bells-route",
+            "displayName": "[outdated] 100% (1.0.30k Bells Route)",
+            "routeNotesURL": "https://pastebin.com/raw/DKvsQWg9"
+        },
+        {
             "fileName": "100-mist-route",
             "displayName": "[outdated] 100% (1.0.30k Mist Route)",
             "routeNotesURL": "https://pastebin.com/raw/wXQeQpvW"
@@ -380,11 +385,6 @@
             "fileName": "100-monstah-60",
             "displayName": "[outdated] 100% (Monstah 6.0 Route)",
             "routeNotesURL": "https://app.milanote.com/1VQhxW1sbcJi3g?p=4KWVkAUB4ds"
-        },
-        {
-            "fileName": "100-bells-route",
-            "displayName": "[outdated] 100% (1.0.30k Bells Route)",
-            "routeNotesURL": "https://pastebin.com/raw/DKvsQWg9"
         },
         {
             "fileName": "100-troute",
