@@ -196,7 +196,7 @@ function validateAutosplits(
   configObject: Config,
 ): ValidateAutosplitsResults {
   if (game === "hollowknight") {
-    if (!configObject.splitIds?.length) {
+    if (!configObject.splits?.length) {
       return {
         message: "For Hollow Knight, you need at least one autosplit.",
         ok: false,
@@ -205,7 +205,7 @@ function validateAutosplits(
     }
   } else if (
     game === "silksong" &&
-    (!configObject.splitIds || configObject.splitIds.length < 2)
+    (!configObject.splits || configObject.splits.length < 2)
   ) {
     return {
       message:
@@ -218,8 +218,8 @@ function validateAutosplits(
   const { parseSplitsDefinitions } = splitsFunctions(game);
   const splitDefinitions = parseSplitsDefinitions();
 
-  const undefinedSplitIds = configObject.splitIds.filter((splitId) => {
-    const { autosplitId } = isAutosplitIdSubsplit(splitId);
+  const undefinedSplitIds = configObject.splits.filter((split) => {
+    const { autosplitId } = isAutosplitIdSubsplit(split);
     return !splitDefinitions.has(autosplitId);
   });
   if (undefinedSplitIds.length > 0) {
@@ -447,15 +447,15 @@ export function onToggleAct1StartGenerator({
 
     let newConfig = structuredClone(configObject);
 
-    if (newConfig.splitIds?.[0] === "StartNewGame") {
-      newConfig.splitIds[0] = "Act1Start";
+    if (newConfig.splits[0].splitId === "StartNewGame") {
+      newConfig.splits[0].splitId = "Act1Start";
       // so offset appears at the top of the serialized config
       newConfig = {
         offset: "00:00:21.7600000",
         ...newConfig,
       };
-    } else if (newConfig.splitIds?.[0] === "Act1Start") {
-      newConfig.splitIds[0] = "StartNewGame";
+    } else if (newConfig.splits[0].splitId === "Act1Start") {
+      newConfig.splits[0].splitId = "StartNewGame";
       delete newConfig.offset;
     } else {
       modalAPI.showError(

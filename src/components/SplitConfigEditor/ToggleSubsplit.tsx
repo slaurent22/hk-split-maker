@@ -20,17 +20,18 @@ export default function ToggleSubsplit({
   const Component = subsplit ? TiArrowMaximise : TiArrowMinimise;
   const tooltip = subsplit ? "Convert to normal split" : "Convert to subsplit";
   const toggleOnClick = useCallback((): void => {
-    if (!parsedConfig.splitIds) {
+    if (!parsedConfig.splits) {
       return;
     }
-    const currentSplit = parsedConfig.splitIds[index];
-    const toggledSplit = subsplit ? currentSplit.slice(1) : `-${currentSplit}`;
+    const { splitId, ...rest } = parsedConfig.splits[index];
+    const toggledSplitId = subsplit ? splitId.slice(1) : `-${splitId}`;
+    const toggledSplit = { splitId: toggledSplitId, ...rest };
     onChange({
       ...parsedConfig,
-      splitIds: [
-        ...parsedConfig.splitIds.slice(0, index),
+      splits: [
+        ...parsedConfig.splits.slice(0, index),
         toggledSplit,
-        ...parsedConfig.splitIds.slice(index + 1),
+        ...parsedConfig.splits.slice(index + 1),
       ],
     });
   }, [index, parsedConfig, onChange, subsplit]);

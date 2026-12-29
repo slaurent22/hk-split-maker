@@ -16,10 +16,15 @@ export default function AddFirstAutosplit({
     if (!parsedConfig) {
       return;
     }
-    onChange({
-      ...parsedConfig,
-      splitIds: ["AbyssShriek"],
-    });
+    const { splits, ...rest } = parsedConfig;
+    if (splits) {
+      onChange({
+        splits: [{ splitId: "AbyssShriek" }, ...splits],
+        ...rest,
+      });
+    } else {
+      onChange({ splits: [{ splitId: "AbyssShriek" }], ...rest });
+    }
   }, [parsedConfig, onChange]);
   return (
     <div style={{ alignItems: "center", display: "flex" }}>

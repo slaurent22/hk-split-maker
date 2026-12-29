@@ -16,17 +16,20 @@ export default function AddAutosplit({
   index,
 }: Props): ReactNode {
   const game = useCurrentGame();
-  const defaultSplit = game === "hollowknight" ? "AbyssShriek" : "SilkSpear";
+  const defaultSplit =
+    game === "hollowknight"
+      ? { splitId: "AbyssShriek" }
+      : { splitId: "SilkSpear" };
   const addOnChange = useCallback((): void => {
-    if (!parsedConfig.splitIds) {
+    if (!parsedConfig.splits) {
       return;
     }
     onChange({
       ...parsedConfig,
-      splitIds: [
-        ...parsedConfig.splitIds.slice(0, index + 1),
+      splits: [
+        ...parsedConfig.splits.slice(0, index + 1),
         defaultSplit,
-        ...parsedConfig.splitIds.slice(index + 1),
+        ...parsedConfig.splits.slice(index + 1),
       ],
     });
   }, [parsedConfig, index, onChange, defaultSplit]);

@@ -1,8 +1,27 @@
 /** biome-ignore-all lint/nursery/useExplicitType: I can't be bothered */
 import { registerHooks } from "node:module";
 import type { Game } from "../src/lib/game-param.ts";
-import type { Config } from "../src/lib/lss.ts";
 import { readJSON, writeJSON } from "./utils.ts";
+
+interface OldConfig {
+  categoryName: string;
+  customVariables?: Record<string, string>;
+  endingSplit?: {
+    name?: string;
+    icon?: string;
+  };
+  endTriggeringAutosplit?: boolean;
+  gameName: string;
+  icons?: Record<string, string | Array<string>>;
+  names?: Record<string, string | Array<string>>;
+  offset?: string;
+  ordered?: boolean;
+  pauseOnFileSelect?: boolean;
+  pauseOnMainMenu?: boolean;
+  splitIds: Array<string>;
+  startTriggeringAutosplit?: string;
+  variables?: Record<string, string>;
+}
 
 // the app code imports icons, which Node can't load, so stub them out
 registerHooks({
@@ -22,7 +41,7 @@ registerHooks({
 const { SUB_SPLIT_RE } = await import("../src/lib/lss.ts");
 
 interface GetSplitsWithCustomConfigOptions {
-  config: Partial<Config>;
+  config: Partial<OldConfig>;
   game: Game;
 }
 
@@ -183,7 +202,7 @@ async function main(): Promise<void> {
     process.exit(1);
   }
 
-  const config = (await readJSON(path)) as Partial<Config>;
+  const config = (await readJSON(path)) as Partial<OldConfig>;
   if (!config) {
     console.error(`Failed to read from ${path}`);
     process.exit(1);

@@ -18,6 +18,12 @@ import {
   textEl,
 } from "./xml";
 
+export interface Split {
+  icon?: string;
+  name?: string;
+  splitId: string;
+}
+
 export interface Config {
   categoryName: string;
   customVariables?: Record<string, string>;
@@ -27,37 +33,11 @@ export interface Config {
   };
   endTriggeringAutosplit?: boolean;
   gameName: string;
-  icons?: Record<string, string | Array<string>>;
-  names?: Record<string, string | Array<string>>;
   offset?: string;
   ordered?: boolean;
   pauseOnFileSelect?: boolean;
   pauseOnMainMenu?: boolean;
-  splitIds: Array<string>;
-  startTriggeringAutosplit?: string;
-  variables?: Record<string, string>;
-}
-
-interface SplitV2 {
-  icon?: string;
-  name?: string;
-  splitId: string;
-}
-
-export interface ConfigV2 {
-  categoryName: string;
-  customVariables?: Record<string, string>;
-  endingSplit?: {
-    name?: string;
-    icon?: string;
-  };
-  endTriggeringAutosplit?: boolean;
-  gameName: string;
-  offset?: string;
-  ordered?: boolean;
-  pauseOnFileSelect?: boolean;
-  pauseOnMainMenu?: boolean;
-  splits: Array<SplitV2>;
+  splits: Array<Split>;
   startTriggeringAutosplit?: string;
   variables?: Record<string, string>;
 }
@@ -133,7 +113,7 @@ function getVariableNode(name: string, value: string): XmlNode {
   return textEl("Variable", value, { name });
 }
 
-function getVariablesNode(config: Config | ConfigV2): XmlNode {
+function getVariablesNode(config: Config): XmlNode {
   const variableNodes: Array<XmlNode> = [];
 
   if (config.variables) {
@@ -145,7 +125,7 @@ function getVariablesNode(config: Config | ConfigV2): XmlNode {
   return el("Variables", variableNodes);
 }
 
-function getCustomVariablesNode(config: Config | ConfigV2): XmlNode {
+function getCustomVariablesNode(config: Config): XmlNode {
   const customVariableNodes: Array<XmlNode> = [];
 
   if (config.customVariables) {
@@ -157,7 +137,7 @@ function getCustomVariablesNode(config: Config | ConfigV2): XmlNode {
   return el("CustomVariables", customVariableNodes);
 }
 
-function getMetadataNode(config: Config | ConfigV2): XmlNode {
+function getMetadataNode(config: Config): XmlNode {
   const platformAttrs = { usesEmulator: boolRepr(false) };
   const platformNode = config.variables?.platform
     ? textEl("Platform", config.variables.platform, platformAttrs)
@@ -171,17 +151,7 @@ function getMetadataNode(config: Config | ConfigV2): XmlNode {
   ]);
 }
 
-export function isAutosplitIdSubsplit(autosplitId: string): {
-  subsplit: boolean;
-  autosplitId: string;
-} {
-  const name = SUB_SPLIT_RE.exec(autosplitId)?.groups?.name;
-  return name
-    ? { autosplitId: name, subsplit: true }
-    : { autosplitId, subsplit: false };
-}
-
-export function isAutosplitIdSubsplitV2(split: SplitV2): {
+export function isAutosplitIdSubsplit(split: Split): {
   subsplit: boolean;
   autosplitId: string;
 } {
@@ -246,51 +216,12 @@ function silksongPauseOnFileSelectNodes(
   ];
 }
 
-function pickOverride(
-  override: string | Array<string> | undefined,
-  occurrence: number,
-): string | undefined {
-  return typeof override === "string" ? override : override?.[occurrence];
-}
-
 function parseSplitIds(
-  splitIds: Array<string>,
-  splitDefinitions: Map<string, SplitDefinition>,
-  names: Config["names"],
-  icons: Config["icons"],
-): Array<ParsedSplitId> {
-  const seen = new Map<string, number>();
-  return splitIds.map((splitId) => {
-    const { subsplit, autosplitId } = isAutosplitIdSubsplit(splitId);
-    const definition = splitDefinitions.get(autosplitId) ?? {
-      description: autosplitId,
-      group: autosplitId,
-      id: autosplitId,
-      name: autosplitId,
-      tooltip: autosplitId,
-    };
-
-    const occurrence = seen.get(autosplitId) ?? 0;
-    seen.set(autosplitId, occurrence + 1);
-
-    let name = definition.name;
-    const nameTemplate = pickOverride(names?.[autosplitId], occurrence);
-    if (nameTemplate) {
-      name = nameTemplate.replaceAll("%s", definition.name);
-    }
-    const iconId =
-      pickOverride(icons?.[autosplitId], occurrence) ?? autosplitId;
-
-    return { autosplitId, iconId, name, subsplit };
-  });
-}
-
-function parseSplitIdsV2(
-  splits: Array<SplitV2>,
+  splits: Array<Split>,
   splitDefinitions: Map<string, SplitDefinition>,
 ): Array<ParsedSplitId> {
   return splits.map((split) => {
-    const { subsplit, autosplitId } = isAutosplitIdSubsplitV2(split);
+    const { subsplit, autosplitId } = isAutosplitIdSubsplit(split);
     const definition = splitDefinitions.get(autosplitId) ?? {
       description: autosplitId,
       group: autosplitId,
@@ -319,150 +250,6 @@ export async function createSplitsXml(
     endingSplit,
     categoryName,
     gameName,
-    names,
-    icons,
-    offset,
-  } = config;
-
-  // for silksong, first autosplit is start trigger
-  const splitIds =
-    game === "silksong" ? config.splitIds.slice(1) : config.splitIds;
-  const autosplitIds = config.splitIds;
-
-  const { parseSplitsDefinitions, getIconURLs } = splitsFunctions(game);
-
-  const splitDefinitions = parseSplitsDefinitions();
-  const allIconURLs = getIconURLs();
-  const iconURLsToFetch = new Set<string>();
-  const liveSplitIconData = new Map<string, string>();
-
-  const parsedSplitIds = parseSplitIds(
-    splitIds,
-    splitDefinitions,
-    names,
-    icons,
-  );
-
-  if (includeIcons) {
-    for (const { iconId } of parsedSplitIds) {
-      const url = allIconURLs.get(iconId);
-      if (url) {
-        iconURLsToFetch.add(url);
-      }
-    }
-    if (!endTriggeringAutosplit && endingSplit?.icon) {
-      const url = allIconURLs.get(endingSplit.icon);
-      if (url) {
-        iconURLsToFetch.add(url);
-      }
-    }
-
-    await Promise.all(
-      [...iconURLsToFetch].map(async (url) => {
-        try {
-          const iconData = await createLiveSplitIconData(url);
-          liveSplitIconData.set(url, iconData);
-        } catch (e) {
-          console.error(`Failed to create icon data for ${url}`);
-          console.error(e);
-        }
-      }),
-    );
-  }
-
-  const segments = parsedSplitIds.map(({ subsplit, name, iconId }) => {
-    const iconURL = allIconURLs.get(iconId);
-    let icon = "";
-    if (iconURL) {
-      icon = liveSplitIconData.get(iconURL) ?? "";
-    }
-    const namePrefix = subsplit ? "-" : "";
-    return getSegmentNode(`${namePrefix}${name}`, icon);
-  });
-
-  if (!endTriggeringAutosplit) {
-    const endingSplitName = endingSplit?.name ?? categoryName;
-    let icon = "";
-    if (endingSplit?.icon) {
-      const url = allIconURLs.get(endingSplit.icon);
-      if (url) {
-        icon = liveSplitIconData.get(url) ?? "";
-      }
-    }
-    segments.push(getSegmentNode(endingSplitName, icon));
-  }
-
-  const autosplits = autosplitIds.map((splitId) => {
-    const { autosplitId } = isAutosplitIdSubsplit(splitId);
-    return textEl("Split", autosplitId);
-  });
-
-  const silksongAutosplits = autosplitIds.map((splitId) => {
-    const { autosplitId } = isAutosplitIdSubsplit(splitId);
-    return el("Setting", [], { type: "string", value: autosplitId });
-  });
-
-  let autosplitterSettings: Array<XmlNode>;
-  switch (game) {
-    case "hollowknight":
-      autosplitterSettings = [
-        textEl("Ordered", boolRepr(ordered)),
-        textEl("AutosplitEndRuns", boolRepr(endTriggeringAutosplit)),
-        textEl("AutosplitStartRuns", config.startTriggeringAutosplit ?? ""),
-        ...hkPauseOnMainMenuNodes(
-          config.pauseOnMainMenu ?? config.pauseOnFileSelect,
-          config.variables,
-        ),
-        el("Splits", autosplits),
-      ];
-      break;
-    // silksong: splitsFunctions() above already rejects unknown games
-    default: {
-      autosplitterSettings = [
-        textEl("Version", "1.0"),
-        el("CustomSettings", [
-          silksongScriptNameNode(),
-          ...silksongPauseOnFileSelectNodes(
-            config.pauseOnFileSelect,
-            config.variables,
-          ),
-          el("Setting", silksongAutosplits, { id: "splits", type: "list" }),
-        ]),
-      ];
-      break;
-    }
-  }
-
-  const run = el(
-    "Run",
-    [
-      textEl("GameIcon", ""),
-      textEl("GameName", gameName),
-      textEl("CategoryName", categoryName),
-      getMetadataNode(config),
-      textEl("Offset", offset ?? DEFAULT_OFFSET),
-      textEl("AttemptCount", "0"),
-      textEl("AttemptHistory", ""),
-      el("Segments", segments),
-      el("AutoSplitterSettings", autosplitterSettings),
-    ],
-    { version: "1.7.0" },
-  );
-
-  return serializeXml(run);
-}
-
-export async function createSplitsXmlV2(
-  config: ConfigV2,
-  game: Game,
-  includeIcons: boolean,
-): Promise<string> {
-  const {
-    ordered = true,
-    endTriggeringAutosplit = true,
-    endingSplit,
-    categoryName,
-    gameName,
     offset,
   } = config;
 
@@ -478,7 +265,7 @@ export async function createSplitsXmlV2(
   const iconURLsToFetch = new Set<string>();
   const liveSplitIconData = new Map<string, string>();
 
-  const parsedSplits = parseSplitIdsV2(segmentSplits, splitDefinitions);
+  const parsedSplits = parseSplitIds(segmentSplits, splitDefinitions);
 
   if (includeIcons) {
     for (const { iconId } of parsedSplits) {
@@ -530,12 +317,12 @@ export async function createSplitsXmlV2(
   }
 
   const autosplits = autosplitIds.map((splitId) => {
-    const { autosplitId } = isAutosplitIdSubsplitV2(splitId);
+    const { autosplitId } = isAutosplitIdSubsplit(splitId);
     return textEl("Split", autosplitId);
   });
 
   const silksongAutosplits = autosplitIds.map((splitId) => {
-    const { autosplitId } = isAutosplitIdSubsplitV2(splitId);
+    const { autosplitId } = isAutosplitIdSubsplit(splitId);
     return el("Setting", [], { type: "string", value: autosplitId });
   });
 
@@ -588,60 +375,6 @@ export async function createSplitsXmlV2(
   );
 
   return serializeXml(run);
-}
-
-function transformNameOverrideForImport(
-  nameOverride: string,
-  splitDefinition?: SplitDefinition,
-): string {
-  if (nameOverride === "") {
-    return "%s";
-  }
-  if (splitDefinition?.name && nameOverride.includes(splitDefinition?.name)) {
-    return nameOverride.replace(new RegExp(splitDefinition.name, "gu"), "%s");
-  }
-  return nameOverride;
-}
-
-function computeNameOverrides(
-  uniqueAutosplitIds: Set<string>,
-  parsedSplitIds: Array<ParsedSplitId>,
-  splitDefinitions: Map<string, SplitDefinition>,
-): Record<string, string | Array<string>> | undefined {
-  let hasNameOverrides = false;
-  const nameOverrides: Record<string, string | Array<string>> = {};
-  for (const uniqueAutosplitId of uniqueAutosplitIds) {
-    const splitNames = parsedSplitIds
-      .filter(({ autosplitId }) => autosplitId === uniqueAutosplitId)
-      .map(({ name }) => name);
-    const splitDefinition = splitDefinitions.get(uniqueAutosplitId);
-    if (
-      splitDefinition &&
-      splitNames.every(
-        (aName) => aName === "" || aName === splitDefinition.name,
-      )
-    ) {
-      // do nothing
-    } else if (splitNames.length === 1) {
-      nameOverrides[uniqueAutosplitId] = transformNameOverrideForImport(
-        splitNames[0],
-        splitDefinition,
-      );
-      hasNameOverrides = true;
-    } else {
-      const splitNameOverrides = [...splitNames];
-      for (const [index, splitNameOverride] of splitNameOverrides.entries()) {
-        splitNameOverrides[index] = transformNameOverrideForImport(
-          splitNameOverride,
-          splitDefinition,
-        );
-      }
-
-      nameOverrides[uniqueAutosplitId] = splitNameOverrides;
-      hasNameOverrides = true;
-    }
-  }
-  return hasNameOverrides ? nameOverrides : undefined;
 }
 
 function parseHKAutoSplitterSettings(
@@ -834,8 +567,7 @@ type CommonImportFields = Pick<
   Config,
   | "categoryName"
   | "gameName"
-  | "splitIds"
-  | "names"
+  | "splits"
   | "endingSplit"
   | "variables"
   | "customVariables"
@@ -879,13 +611,12 @@ function importSplitsXmlCommon<S extends CommonParsedAutoSplitterSettings>(
     spec.segmentOffset,
   );
 
-  const splitIds = parsedSplitIds.map(({ autosplitId, subsplit }) =>
-    subsplit ? `-${autosplitId}` : autosplitId,
-  );
-  const names = computeNameOverrides(
-    new Set(parsedSplitIds.map(({ autosplitId }) => autosplitId)),
-    parsedSplitIds,
-    splitsFunctions(spec.game).parseSplitsDefinitions(),
+  const splits = parsedSplitIds.map(
+    ({ autosplitId, subsplit, iconId, name }) => ({
+      icon: iconId,
+      name,
+      splitId: subsplit ? `-${autosplitId}` : autosplitId,
+    }),
   );
 
   const config = spec.buildConfig(
@@ -894,8 +625,7 @@ function importSplitsXmlCommon<S extends CommonParsedAutoSplitterSettings>(
       customVariables,
       endingSplit: endName.length > 0 ? { name: endName } : undefined,
       gameName,
-      names,
-      splitIds,
+      splits,
       variables,
     },
     settings,
@@ -909,8 +639,7 @@ function importHKSplitsXml(str: string): Config {
     buildConfig: (c: CommonImportFields, s: ParsedHKAutoSplitterSettings) => ({
       categoryName: c.categoryName,
       startTriggeringAutosplit: s.startTriggeringAutosplit,
-      splitIds: c.splitIds,
-      names: c.names,
+      splits: c.splits,
       endTriggeringAutosplit: s.endTriggeringAutosplit,
       endingSplit: c.endingSplit,
       gameName: c.gameName,
@@ -939,8 +668,7 @@ function importSSSplitsXml(str: string): Config {
     // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
     buildConfig: (c: CommonImportFields, s: ParsedSSAutosplitterSettings) => ({
       categoryName: c.categoryName,
-      splitIds: c.splitIds,
-      names: c.names,
+      splits: c.splits,
       endingSplit: c.endingSplit,
       gameName: c.gameName,
       variables: c.variables,
@@ -986,11 +714,9 @@ export async function createILPack(
     customVariables: config.customVariables,
     endTriggeringAutosplit: true,
     gameName: config.gameName,
-    // a copy, so the EndingSplit name added below stays out of the caller's config
-    names: config.names && { ...config.names },
     pauseOnFileSelect: config.pauseOnFileSelect,
     pauseOnMainMenu: config.pauseOnMainMenu,
-    splitIds: [],
+    splits: [],
     variables: config.variables,
   };
   if (game === "hollowknight") {
@@ -1001,35 +727,38 @@ export async function createILPack(
   // when time ends on credits, every split is followed by one more segment
   const addEndingSplit =
     game === "hollowknight" && !config.endTriggeringAutosplit;
-  for (let i = 0; i < config.splitIds.length; i++) {
-    const currentSplit = config.splitIds[i];
-    configTemplate.splitIds.push(currentSplit);
+  for (let i = 0; i < config.splits.length; i++) {
+    const currentSplit = config.splits[i];
+    configTemplate.splits.push(currentSplit);
 
-    if (currentSplit[0] === "-") {
+    if (currentSplit.splitId.startsWith("-")) {
       continue;
     }
 
     if (game === "silksong") {
-      configTemplate.splitIds.unshift(
-        configTemplate.startTriggeringAutosplit ?? "StartNewGame",
+      configTemplate.splits.unshift(
+        configTemplate.startTriggeringAutosplit
+          ? { splitId: configTemplate.startTriggeringAutosplit }
+          : { splitId: "StartNewGame" },
       );
     }
     if (!(game === "silksong" && i === 0)) {
       outputLss.push(
         createSplitsXml(structuredClone(configTemplate), game, includeIcons),
       );
-      outputNames.push(currentSplit);
+      outputNames.push(currentSplit.splitId);
     }
 
     // set up for next iteration
-    configTemplate.splitIds = [];
-    configTemplate.startTriggeringAutosplit = config.splitIds[i];
+    configTemplate.splits = [];
+    configTemplate.startTriggeringAutosplit = config.splits[i].splitId;
   }
 
   if (addEndingSplit) {
-    configTemplate.splitIds.push("EndingSplit");
-    configTemplate.names ??= {};
-    configTemplate.names.EndingSplit = config.endingSplit?.name ?? "End";
+    configTemplate.splits.push({
+      name: config.endingSplit?.name ?? "End",
+      splitId: "EndingSplit",
+    });
 
     outputLss.push(
       createSplitsXml(structuredClone(configTemplate), game, includeIcons),

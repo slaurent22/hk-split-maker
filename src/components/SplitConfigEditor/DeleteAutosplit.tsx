@@ -16,14 +16,14 @@ export default function DeleteAutosplit({
   parsedConfig,
 }: Props): ReactNode {
   const deleteOnChange = useCallback((): void => {
-    if (!parsedConfig.splitIds) {
+    if (!parsedConfig.splits) {
       return;
     }
     onChange({
       ...parsedConfig,
-      splitIds: [
-        ...parsedConfig.splitIds.slice(0, index),
-        ...parsedConfig.splitIds.slice(index + 1),
+      splits: [
+        ...parsedConfig.splits.slice(0, index),
+        ...parsedConfig.splits.slice(index + 1),
       ],
     });
   }, [index, onChange, parsedConfig]);
