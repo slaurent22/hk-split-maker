@@ -17,6 +17,7 @@ const GROUP_COLORS: Record<string, string | undefined> = {
   "Individual Level": "#040e33",
   Main: "#06080f",
   Mods: "#061f78",
+  Outdated: "#040e33",
 };
 
 function createCustomStyles<
