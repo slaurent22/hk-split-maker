@@ -9,49 +9,9 @@
             "displayName": "Blank Template (Act1Start)"
         },
         {
-            "fileName": "100-bells-route",
-            "displayName": "[outdated] 100% (1.0.30k Bells Route)",
-            "routeNotesURL": "https://pastebin.com/raw/DKvsQWg9"
-        },
-        {
             "fileName": "100-30k-z7",
             "displayName": "100% (1.0.30k z7)",
             "routeNotesURL": "https://pastebin.com/raw/QFTZCNCw"
-        },
-        {
-            "fileName": "100-mist-route",
-            "displayName": "[outdated] 100% (1.0.30k Mist Route)",
-            "routeNotesURL": "https://pastebin.com/raw/wXQeQpvW"
-        },
-        {
-            "fileName": "100-jw",
-            "displayName": "[outdated] 100% (JW Route)",
-            "routeNotesURL": "https://docs.google.com/document/d/1bKXTu8ZtDbsMReaRgIrm2zAMZHon7sl8yN3AkbycfJM"
-        },
-        {
-            "fileName": "100-monstah-39",
-            "displayName": "[outdated] 100% (Monstah 3.9 Route)",
-            "routeNotesURL": "https://app.milanote.com/1V7BrX1cs2nZ9F/route-v39?p=4KWVkAUB4ds"
-        },
-        {
-            "fileName": "100-monstah-40",
-            "displayName": "[outdated] 100% (Monstah 4.0 Route)",
-            "routeNotesURL": "https://app.milanote.com/1V56Bk15t7HI6z?p=4KWVkAUB4ds"
-        },
-        {
-            "fileName": "100-monstah-50",
-            "displayName": "[outdated] 100% (Monstah 5.0 Route)",
-            "routeNotesURL": "https://app.milanote.com/1VeN2d1HkF2Hdw?p=4KWVkAUB4ds"
-        },
-        {
-            "fileName": "100-monstah-51",
-            "displayName": "[outdated] 100% (Monstah 5.1 Route)",
-            "routeNotesURL": "https://app.milanote.com/1UWRKC16EY1t7x?p=4KWVkAUB4ds"
-        },
-        {
-            "fileName": "100-monstah-60",
-            "displayName": "[outdated] 100% (Monstah 6.0 Route)",
-            "routeNotesURL": "https://app.milanote.com/1VQhxW1sbcJi3g?p=4KWVkAUB4ds"
         },
         {
             "fileName": "100-monstah-62",
@@ -62,16 +22,6 @@
             "fileName": "100-monstah-z7",
             "displayName": "100% (Monstah z7 Route)",
             "routeNotesURL": "https://app.milanote.com/1WJd0Q1KzAYA4r/the-hundo-route?p=S3qQVRjwUiB"
-        },
-        {
-            "fileName": "100-troute",
-            "displayName": "[outdated] 100% (tRoute)",
-            "routeNotesURL": "https://app.milanote.com/1VwIKA1LVBKZdf?p=dJ9GRAcsEDO"
-        },
-        {
-            "fileName": "100-zroute-891",
-            "displayName": "100% (zRoute 1.0.28891)",
-            "routeNotesURL": "https://app.milanote.com/1WveEr1gD7FZ4H/100-mist-route-891?p=lxGFEERn8Hw"
         },
         {
             "fileName": "100-ab-891",
@@ -393,6 +343,58 @@
             "fileName": "twisted",
             "displayName": "Twisted%",
             "routeNotesURL": "https://speedpastes.org/qP3ya9KQ"
+        }
+    ],
+    "Outdated": [
+        {
+            "fileName": "100-mist-route",
+            "displayName": "[outdated] 100% (1.0.30k Mist Route)",
+            "routeNotesURL": "https://pastebin.com/raw/wXQeQpvW"
+        },
+        {
+            "fileName": "100-jw",
+            "displayName": "[outdated] 100% (JW Route)",
+            "routeNotesURL": "https://docs.google.com/document/d/1bKXTu8ZtDbsMReaRgIrm2zAMZHon7sl8yN3AkbycfJM"
+        },
+        {
+            "fileName": "100-monstah-39",
+            "displayName": "[outdated] 100% (Monstah 3.9 Route)",
+            "routeNotesURL": "https://app.milanote.com/1V7BrX1cs2nZ9F/route-v39?p=4KWVkAUB4ds"
+        },
+        {
+            "fileName": "100-monstah-40",
+            "displayName": "[outdated] 100% (Monstah 4.0 Route)",
+            "routeNotesURL": "https://app.milanote.com/1V56Bk15t7HI6z?p=4KWVkAUB4ds"
+        },
+        {
+            "fileName": "100-monstah-50",
+            "displayName": "[outdated] 100% (Monstah 5.0 Route)",
+            "routeNotesURL": "https://app.milanote.com/1VeN2d1HkF2Hdw?p=4KWVkAUB4ds"
+        },
+        {
+            "fileName": "100-monstah-51",
+            "displayName": "[outdated] 100% (Monstah 5.1 Route)",
+            "routeNotesURL": "https://app.milanote.com/1UWRKC16EY1t7x?p=4KWVkAUB4ds"
+        },
+        {
+            "fileName": "100-monstah-60",
+            "displayName": "[outdated] 100% (Monstah 6.0 Route)",
+            "routeNotesURL": "https://app.milanote.com/1VQhxW1sbcJi3g?p=4KWVkAUB4ds"
+        },
+        {
+            "fileName": "100-bells-route",
+            "displayName": "[outdated] 100% (1.0.30k Bells Route)",
+            "routeNotesURL": "https://pastebin.com/raw/DKvsQWg9"
+        },
+        {
+            "fileName": "100-troute",
+            "displayName": "[outdated] 100% (tRoute)",
+            "routeNotesURL": "https://app.milanote.com/1VwIKA1LVBKZdf?p=dJ9GRAcsEDO"
+        },
+        {
+            "fileName": "100-zroute-891",
+            "displayName": "[outdated] 100% (zRoute 1.0.28891)",
+            "routeNotesURL": "https://app.milanote.com/1WveEr1gD7FZ4H/100-mist-route-891?p=lxGFEERn8Hw"
         }
     ]
 }
