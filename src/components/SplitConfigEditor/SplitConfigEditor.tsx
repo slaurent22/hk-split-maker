@@ -9,6 +9,7 @@ import type { Config } from "../../lib/lss";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
 import tryParseConfig from "../SplitMaker/utils/tryParseConfig";
+import OffsetPill from "./OffsetPill";
 import SplitConfigUIEditor from "./SplitConfigUIEditor";
 import SplitSelect from "./SplitSelect";
 import type { SplitOption } from "./SplitSelectOption";
@@ -101,10 +102,17 @@ export default function SplitConfigEditor(props: Props): ReactNode {
             <span className="text-2xl font-normal">List of splits</span>
           </h2>
           {parsedConfigResult.success === true && (
-            <span className="text-primary-light text-base font-bold">
-              total of {parsedConfigResult.parsedConfig.splitIds?.length ?? 0}{" "}
-              splits
-            </span>
+            <>
+              <span className="text-primary-light text-base font-bold">
+                total of {parsedConfigResult.parsedConfig.splitIds?.length ?? 0}{" "}
+                splits
+              </span>
+              <OffsetPill
+                disabled={disabled}
+                onChange={onChangeParsedConfig}
+                parsedConfig={parsedConfigResult.parsedConfig}
+              />
+            </>
           )}
         </div>
         {props.children}
