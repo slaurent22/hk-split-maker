@@ -63,7 +63,7 @@ interface ParsedSplitId {
   subsplit: boolean;
 }
 
-const DEFAULT_OFFSET = "00:00:00";
+export const DEFAULT_OFFSET = "00:00:00";
 
 export const SUB_SPLIT_RE = /-(?<name>.+)/u;
 
