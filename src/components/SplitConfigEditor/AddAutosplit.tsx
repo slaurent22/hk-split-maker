@@ -17,9 +17,7 @@ export default function AddAutosplit({
 }: Props): ReactNode {
   const game = useCurrentGame();
   const defaultSplit =
-    game === "hollowknight"
-      ? { splitId: "AbyssShriek" }
-      : { splitId: "SilkSpear" };
+    game === "hollowknight" ? { id: "AbyssShriek" } : { id: "SilkSpear" };
   const addOnChange = useCallback((): void => {
     if (!parsedConfig.splits) {
       return;

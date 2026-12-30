@@ -75,7 +75,7 @@ export default function SingleAutosplitSelect({
         ...parsedConfig,
         splits: [
           ...parsedConfig.splits.slice(0, index),
-          { splitId: `${value?.subsplit ? "-" : ""}${val.value}` },
+          { id: `${value?.subsplit ? "-" : ""}${val.value}` },
           ...parsedConfig.splits.slice(index + 1),
         ],
       });

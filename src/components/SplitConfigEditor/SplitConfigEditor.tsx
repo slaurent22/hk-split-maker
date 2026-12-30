@@ -26,14 +26,14 @@ interface Props {
   value: string;
 }
 
-type SplitIdItemInterface = ItemInterface & Split;
+type SplitIdItemInterface = ItemInterface & { split: Split };
 
 function getItemInterfaceArr(
   splits: Array<Split>,
 ): Array<SplitIdItemInterface> {
   return splits.map((split, index) => ({
     id: index,
-    ...split,
+    split,
   }));
 }
 
@@ -45,7 +45,7 @@ function splitsAreTheSame(a: Split, b: Split | undefined): boolean {
   if (!b) {
     return false;
   }
-  return a.splitId === b.splitId && a.name === b.name && a.icon === b.icon;
+  return a.id === b.id && a.name === b.name && a.icon === b.icon;
 }
 
 export default function SplitConfigEditor(props: Props): ReactNode {
@@ -75,7 +75,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
     }
     try {
       const currentConfig = JSON5.parse<Config>(currentValue);
-      currentConfig.splits.push({ splitId: split.value });
+      currentConfig.splits.push({ id: split.value });
       editorRef.current.setValue(`${stringifyConfig(currentConfig)}\n`);
     } catch (e) {
       console.error("Failed to parse config from editor:", e);
@@ -92,11 +92,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
   const game = useCurrentGame();
 
   const sortableSetList = (items: Array<SplitIdItemInterface>): void => {
-    const splits = items.map(({ splitId, icon, name }) => ({
-      icon,
-      name,
-      splitId,
-    }));
+    const splits = items.map(({ split }) => split);
     // ReactSortable also calls setList on mount, which is not a user edit
     const unchanged =
       splits.length === parsedConfig.splits?.length &&
@@ -165,7 +161,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
                 key={index}
                 onChange={onChangeParsedConfig}
                 parsedConfig={parsedConfig}
-                splitId={split.splitId}
+                splitId={split.id}
               />
             ))}
           </ReactSortable>

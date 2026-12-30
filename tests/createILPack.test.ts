@@ -8,10 +8,10 @@ const pop = {
   gameName: "Hollow Knight",
   pauseOnMainMenu: true,
   splits: [
-    { name: "Room 1", splitId: "PathOfPainTransition1" },
-    { name: "Room 2", splitId: "PathOfPainTransition2" },
-    { name: "Room 3", splitId: "PathOfPainTransition3" },
-    { name: "Room 4", splitId: "PathOfPain" },
+    { id: "PathOfPainTransition1", name: "Room 1" },
+    { id: "PathOfPainTransition2", name: "Room 2" },
+    { id: "PathOfPainTransition3", name: "Room 3" },
+    { id: "PathOfPain", name: "Room 4" },
   ],
   startTriggeringAutosplit: "PathOfPainEntry",
 };
@@ -23,10 +23,10 @@ vi.mock("../src/lib/image-util", () => ({
 }));
 
 const hkSplits = [
-  { splitId: "BenchAny" },
-  { splitId: "BeastsDenTrapBench" },
-  { splitId: "PlayerDeath" },
-  { splitId: "PathOfPain" },
+  { id: "BenchAny" },
+  { id: "BeastsDenTrapBench" },
+  { id: "PlayerDeath" },
+  { id: "PathOfPain" },
 ];
 
 const hkConfig: Config = {
@@ -37,10 +37,10 @@ const hkConfig: Config = {
 };
 
 const ssSplits = [
-  { splitId: "StartNewGame" },
-  { splitId: "BenchAny" },
-  { splitId: "GainedCurse" },
-  { splitId: "PlayerDeath" },
+  { id: "StartNewGame" },
+  { id: "BenchAny" },
+  { id: "GainedCurse" },
+  { id: "PlayerDeath" },
 ];
 
 const silksongConfig: Config = {
@@ -115,7 +115,7 @@ describe("createILPack", () => {
       const ils = output.map((lss) => importSplitsXml(lss, "hollowknight"));
       expect(ils.map(({ splits }) => splits)).toStrictEqual([
         ...hkSplits.map((split) => [split]),
-        [{ name: "The Hollow Knight", splitId: "EndingSplit" }],
+        [{ id: "EndingSplit", name: "The Hollow Knight" }],
       ]);
       expect(
         ils.map(({ startTriggeringAutosplit }) => startTriggeringAutosplit),
@@ -138,7 +138,7 @@ describe("createILPack", () => {
       const config: Config = {
         ...hkConfig,
         endTriggeringAutosplit: false,
-        splits: [{ splitId: "BenchAny" }],
+        splits: [{ id: "BenchAny" }],
       };
       const { output, outputNames } = await createILPack(
         config,
@@ -156,10 +156,7 @@ describe("createILPack", () => {
     test("should start the first IL on startTriggeringAutosplit", async () => {
       const config: Config = {
         ...hkConfig,
-        splits: [
-          { splitId: "PathOfPainTransition1" },
-          { splitId: "PathOfPain" },
-        ],
+        splits: [{ id: "PathOfPainTransition1" }, { id: "PathOfPain" }],
         startTriggeringAutosplit: "PathOfPainEntry",
       };
       const { output, outputNames } = await createILPack(
@@ -177,8 +174,8 @@ describe("createILPack", () => {
         ils.map(({ startTriggeringAutosplit }) => startTriggeringAutosplit),
       ).toStrictEqual(["PathOfPainEntry", "PathOfPainTransition1"]);
       expect(ils.map(({ splits }) => splits)).toStrictEqual([
-        [{ splitId: "PathOfPainTransition1" }],
-        [{ splitId: "PathOfPain" }],
+        [{ id: "PathOfPainTransition1" }],
+        [{ id: "PathOfPain" }],
       ]);
     });
 
@@ -218,9 +215,9 @@ describe("createILPack", () => {
       const config: Config = {
         ...hkConfig,
         splits: [
-          { splitId: "-BenchAny" },
-          { splitId: "BeastsDenTrapBench" },
-          { splitId: "PlayerDeath" },
+          { id: "-BenchAny" },
+          { id: "BeastsDenTrapBench" },
+          { id: "PlayerDeath" },
         ],
       };
       const { output, outputNames } = await createILPack(
@@ -235,8 +232,8 @@ describe("createILPack", () => {
       ]);
       const ils = output.map((lss) => importSplitsXml(lss, "hollowknight"));
       expect(ils.map(({ splits }) => splits)).toStrictEqual([
-        [{ splitId: "-BenchAny" }, { splitId: "BeastsDenTrapBench" }],
-        [{ splitId: "PlayerDeath" }],
+        [{ id: "-BenchAny" }, { id: "BeastsDenTrapBench" }],
+        [{ id: "PlayerDeath" }],
       ]);
       expect(ils[1].startTriggeringAutosplit).toBe("BeastsDenTrapBench");
     });
@@ -258,10 +255,10 @@ describe("createILPack", () => {
 
     test("should not add EndingSplit to the caller's names", async () => {
       const splits = [
-        { name: "Bench", splitId: "BenchAny" },
-        { splitId: "BeastsDenTrapBench" },
-        { splitId: "PlayerDeath" },
-        { splitId: "PathOfPain" },
+        { id: "BenchAny", name: "Bench" },
+        { id: "BeastsDenTrapBench" },
+        { id: "PlayerDeath" },
+        { id: "PathOfPain" },
       ];
       const config: Config = {
         ...hkConfig,
@@ -290,9 +287,9 @@ describe("createILPack", () => {
       ]);
       const ils = output.map((lss) => importSplitsXml(lss, "silksong"));
       expect(ils.map(({ splits }) => splits)).toStrictEqual([
-        [{ splitId: "StartNewGame" }, { splitId: "BenchAny" }],
-        [{ splitId: "BenchAny" }, { splitId: "GainedCurse" }],
-        [{ splitId: "GainedCurse" }, { splitId: "PlayerDeath" }],
+        [{ id: "StartNewGame" }, { id: "BenchAny" }],
+        [{ id: "BenchAny" }, { id: "GainedCurse" }],
+        [{ id: "GainedCurse" }, { id: "PlayerDeath" }],
       ]);
     });
 

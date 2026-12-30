@@ -5,7 +5,7 @@ import { buildSplitsFileName } from "../src/lib/lss";
 const config: Config = {
   categoryName: "Category Name",
   gameName: "Hollow Knight",
-  splits: [{ splitId: "BenchAny" }],
+  splits: [{ id: "BenchAny" }],
 };
 
 describe("buildSplitsFileName", () => {

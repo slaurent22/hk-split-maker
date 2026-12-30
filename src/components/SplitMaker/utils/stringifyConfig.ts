@@ -5,9 +5,9 @@ export function stringifyConfig(config: Partial<Config>): string {
     return JSON.stringify(config, null, 2);
   }
 
-  const lines = config.splits.map(({ splitId, name, icon, ...rest }) => {
+  const lines = config.splits.map(({ id, name, icon, ...rest }) => {
     // biome-ignore assist/source/useSortedKeys: output order is intentional
-    const ordered = { splitId, name, icon, ...rest };
+    const ordered = { id, name, icon, ...rest };
     const fields = Object.entries(ordered)
       .filter(([, value]) => value !== undefined)
       .map(

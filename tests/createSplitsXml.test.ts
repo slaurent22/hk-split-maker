@@ -10,10 +10,10 @@ vi.mock("../src/lib/image-util", () => ({
 }));
 
 const ssSplits = [
-  { splitId: "StartNewGame" },
-  { splitId: "BenchAny" },
-  { splitId: "GainedCurse" },
-  { splitId: "PlayerDeath" },
+  { id: "StartNewGame" },
+  { id: "BenchAny" },
+  { id: "GainedCurse" },
+  { id: "PlayerDeath" },
 ];
 
 const silksongConfig: Config = {
@@ -23,10 +23,10 @@ const silksongConfig: Config = {
 };
 
 const hkSplits = [
-  { splitId: "BenchAny" },
-  { splitId: "BeastsDenTrapBench" },
-  { splitId: "PlayerDeath" },
-  { splitId: "PathOfPain" },
+  { id: "BenchAny" },
+  { id: "BeastsDenTrapBench" },
+  { id: "PlayerDeath" },
+  { id: "PathOfPain" },
 ];
 
 const hkConfig: Config = {
@@ -39,7 +39,7 @@ const hkConfig: Config = {
 const baseConfig: Config = {
   categoryName: "Category Name",
   gameName: "Hollow Knight",
-  splits: [{ splitId: "BenchAny" }],
+  splits: [{ id: "BenchAny" }],
 };
 
 describe("createSplitsXml", () => {
@@ -146,7 +146,7 @@ describe("createSplitsXml", () => {
         ...baseConfig,
         endingSplit: { icon: "NotAnIcon" },
         endTriggeringAutosplit: false,
-        splits: [{ splitId: "NotASplit" }],
+        splits: [{ id: "NotASplit" }],
       },
       "hollowknight",
       true,

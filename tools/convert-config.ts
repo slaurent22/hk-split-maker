@@ -23,6 +23,28 @@ interface OldConfig {
   variables?: Record<string, string>;
 }
 
+interface ConfigV1 {
+  categoryName: string;
+  customVariables?: Record<string, string>;
+  endingSplit?: {
+    name?: string;
+    icon?: string;
+  };
+  endTriggeringAutosplit?: boolean;
+  gameName: string;
+  offset?: string;
+  ordered?: boolean;
+  pauseOnFileSelect?: boolean;
+  pauseOnMainMenu?: boolean;
+  splits: Array<{
+    icon?: string;
+    name?: string;
+    splitId: string;
+  }>;
+  startTriggeringAutosplit?: string;
+  variables?: Record<string, string>;
+}
+
 // the app code imports icons, which Node can't load, so stub them out
 registerHooks({
   load(url, context, nextLoad) {
@@ -205,6 +227,28 @@ export async function convertConfig(path: string, game: Game): Promise<void> {
   // to keep the same relative order of keys
   for (const [key, value] of Object.entries(config)) {
     if (key === "splitIds") {
+      newConfig.splits = newSplits;
+    } else {
+      newConfig[key] = value;
+    }
+  }
+
+  await writeJSON(path, newConfig);
+}
+
+export async function convertConfig2(path: string): Promise<void> {
+  const config = (await readJSON(path)) as Partial<ConfigV1>;
+  if (!config) {
+    console.error(`Failed to read from ${path}`);
+    process.exit(1);
+  }
+  const newConfig: Record<string, unknown> = {};
+  const newSplits = config.splits
+    ? config.splits.map(({ splitId, ...rest }) => ({ id: splitId, ...rest }))
+    : config.splits;
+  // to keep the same relative order of keys
+  for (const [key, value] of Object.entries(config)) {
+    if (key === "splits") {
       newConfig.splits = newSplits;
     } else {
       newConfig[key] = value;

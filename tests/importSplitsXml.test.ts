@@ -49,8 +49,8 @@ describe("importSplitsXml", () => {
       expect(config.categoryName).toBe("Category Name");
       expect(config.gameName).toBe("Hollow Knight");
       expect(config.splits).toStrictEqual([
-        { splitId: "BenchAny" },
-        { splitId: "PlayerDeath" },
+        { id: "BenchAny" },
+        { id: "PlayerDeath" },
       ]);
       expect(config.pauseOnMainMenu).toBe(true);
       expect(config.pauseOnFileSelect).toBe(undefined);
@@ -65,10 +65,10 @@ describe("importSplitsXml", () => {
       expect(config.offset).toBe(undefined);
       expect(config.ordered).toBe(undefined);
       expect(config.splits).toStrictEqual([
-        { name: "Room 1", splitId: "PathOfPainTransition1" },
-        { name: "Room 2", splitId: "PathOfPainTransition2" },
-        { name: "Room 3", splitId: "PathOfPainTransition3" },
-        { name: "Room 4", splitId: "PathOfPain" },
+        { id: "PathOfPainTransition1", name: "Room 1" },
+        { id: "PathOfPainTransition2", name: "Room 2" },
+        { id: "PathOfPainTransition3", name: "Room 3" },
+        { id: "PathOfPain", name: "Room 4" },
       ]);
       expect(config.startTriggeringAutosplit).toBe("PathOfPainEntry");
       expect(config.variables).toBe(undefined);
@@ -130,29 +130,29 @@ describe("importSplitsXml", () => {
     test("should import silksong subsplits", () => {
       const config = importSplitsXml(ss_subsplits_lss, "silksong");
       expect(config.splits).toStrictEqual([
-        { splitId: "StartNewGame" },
-        { splitId: "BenchAny" },
-        { splitId: "-Groal" },
-        { splitId: "PlayerDeath" },
+        { id: "StartNewGame" },
+        { id: "BenchAny" },
+        { id: "-Groal" },
+        { id: "PlayerDeath" },
       ]);
     });
     test("should import silksong with repeating split IDs", () => {
       const config = importSplitsXml(ss_repeating_splitid_lss, "silksong");
       expect(config.splits).toStrictEqual([
-        { splitId: "StartNewGame" },
-        { name: "First Bench", splitId: "BenchAny" },
-        { splitId: "-Groal" },
-        { name: "Second Bench", splitId: "BenchAny" },
-        { splitId: "PlayerDeath" },
+        { id: "StartNewGame" },
+        { id: "BenchAny", name: "First Bench" },
+        { id: "-Groal" },
+        { id: "BenchAny", name: "Second Bench" },
+        { id: "PlayerDeath" },
       ]);
     });
     test("should import silksong with custom names", () => {
       const config = importSplitsXml(ss_custom_name_lss, "silksong");
       expect(config.splits).toStrictEqual([
-        { splitId: "StartNewGame" },
-        { name: "Grand Mother Silk", splitId: "EndingSplit" },
-        { splitId: "PlayerDeath" },
-        { name: "Lost Lace", splitId: "EndingSplit" },
+        { id: "StartNewGame" },
+        { id: "EndingSplit", name: "Grand Mother Silk" },
+        { id: "PlayerDeath" },
+        { id: "EndingSplit", name: "Lost Lace" },
       ]);
     });
     test("should import silksong splits with pause_on_file_select False", () => {
@@ -211,7 +211,7 @@ describe("importSplitsXml", () => {
         run(settings(wasmSettings(start, extra))),
         "hollowknight",
       );
-      expect(imported.splits).toStrictEqual([{ splitId: "BenchAny" }]);
+      expect(imported.splits).toStrictEqual([{ id: "BenchAny" }]);
       expect(imported.startTriggeringAutosplit).toBe(expectedStart);
       expect(imported.pauseOnMainMenu).toBe(expectedPause);
     },
@@ -222,7 +222,7 @@ describe("importSplitsXml", () => {
       component(RUNTIME, `<Settings>${wasmSettings("LegacyStart")}</Settings>`),
     );
     expect(importSplitsXml(xml, "hollowknight").splits).toStrictEqual([
-      { splitId: "BenchAny" },
+      { id: "BenchAny" },
     ]);
   });
 
@@ -248,8 +248,8 @@ describe("importSplitsXml", () => {
       "hollowknight",
     );
     expect(imported.splits).toStrictEqual([
-      { splitId: "BenchAny" },
-      { name: "My %s", splitId: "BenchAny" },
+      { id: "BenchAny" },
+      { id: "BenchAny", name: "My %s" },
     ]);
   });
 
@@ -277,7 +277,7 @@ describe("importSplitsXml", () => {
       </Setting></CustomSettings>`),
     );
     expect(importSplitsXml(xml, "hollowknight").splits).toStrictEqual([
-      { splitId: "" },
+      { id: "" },
     ]);
   });
 
@@ -288,8 +288,8 @@ describe("importSplitsXml", () => {
       </Setting></CustomSettings>`),
     );
     expect(importSplitsXml(xml, "silksong").splits).toStrictEqual([
-      { splitId: "StartNewGame" },
-      { splitId: "ManualSplit" },
+      { id: "StartNewGame" },
+      { id: "ManualSplit" },
     ]);
   });
 });

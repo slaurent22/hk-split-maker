@@ -20,8 +20,8 @@ import {
 
 export interface Split {
   icon?: string;
+  id: string;
   name?: string;
-  splitId: string;
 }
 
 export interface Config {
@@ -155,14 +155,14 @@ export function isAutosplitIdSubsplit(split: Split): {
   subsplit: boolean;
   autosplitId: string;
 } {
-  const subSplitMatch = SUB_SPLIT_RE.exec(split.splitId);
+  const subSplitMatch = SUB_SPLIT_RE.exec(split.id);
   if (subSplitMatch) {
     if (!subSplitMatch.groups) {
-      throw new Error(`Failed to parse name out of "${split.splitId}"`);
+      throw new Error(`Failed to parse name out of "${split.id}"`);
     }
     return { autosplitId: subSplitMatch.groups.name, subsplit: true };
   }
-  return { autosplitId: split.splitId, subsplit: false };
+  return { autosplitId: split.id, subsplit: false };
 }
 
 function silksongScriptNameNode(): XmlNode {
@@ -630,8 +630,7 @@ function importSplitsXmlCommon<S extends CommonParsedAutoSplitterSettings>(
     ({ autosplitId, subsplit, name }): Split => {
       const splitId = subsplit ? `-${autosplitId}` : autosplitId;
       const override = getImportedName(name, splitDefinitions.get(autosplitId));
-      // biome-ignore assist/source/useSortedKeys: import should produce a user-friendly ordering
-      return override ? { splitId, name: override } : { splitId };
+      return override ? { id: splitId, name: override } : { id: splitId };
     },
   );
 
@@ -747,33 +746,33 @@ export async function createILPack(
     const currentSplit = config.splits[i];
     configTemplate.splits.push(currentSplit);
 
-    if (currentSplit.splitId.startsWith("-")) {
+    if (currentSplit.id.startsWith("-")) {
       continue;
     }
 
     if (game === "silksong") {
       configTemplate.splits.unshift(
         configTemplate.startTriggeringAutosplit
-          ? { splitId: configTemplate.startTriggeringAutosplit }
-          : { splitId: "StartNewGame" },
+          ? { id: configTemplate.startTriggeringAutosplit }
+          : { id: "StartNewGame" },
       );
     }
     if (!(game === "silksong" && i === 0)) {
       outputLss.push(
         createSplitsXml(structuredClone(configTemplate), game, includeIcons),
       );
-      outputNames.push(currentSplit.splitId);
+      outputNames.push(currentSplit.id);
     }
 
     // set up for next iteration
     configTemplate.splits = [];
-    configTemplate.startTriggeringAutosplit = config.splits[i].splitId;
+    configTemplate.startTriggeringAutosplit = config.splits[i].id;
   }
 
   if (addEndingSplit) {
     configTemplate.splits.push({
+      id: "EndingSplit",
       name: config.endingSplit?.name ?? "End",
-      splitId: "EndingSplit",
     });
 
     outputLss.push(

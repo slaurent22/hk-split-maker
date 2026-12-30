@@ -7,21 +7,13 @@ import HKCategoryDirectory from "../asset/hollowknight/category-directory.json";
 import SSCategoryDirectory from "../asset/silksong/category-directory.json";
 import { stringifyConfig } from "../components/SplitMaker/utils/stringifyConfig";
 import type { Game } from "../lib/game-param";
+import type { Config } from "./lss";
 
 export interface CategoryDefinition {
   displayName: string;
   fileName: string;
   routeNotesURL?: string;
   searchTerms?: Array<string>;
-}
-
-interface CatContent {
-  categoryName: string;
-  endTriggeringAutosplit: boolean;
-  gameName: string;
-  ordered?: boolean;
-  splitIds: Array<string>;
-  variables: Record<string, string>;
 }
 
 export type CategoryDirectory = Record<string, Array<CategoryDefinition>>;
@@ -35,7 +27,7 @@ export function getCategoryDirectory(game: Game): CategoryDirectory {
   return categoryDirectories[game];
 }
 
-const categoryModules = import.meta.glob<CatContent>(
+const categoryModules = import.meta.glob<Partial<Config>>(
   ["../asset/*/categories/*.json"],
   { import: "default" },
 );

@@ -40,10 +40,10 @@ const xml = readFileSync(path, "utf8").replace(/^\uFEFF/u, "");
 const game = (gameArg as Game | undefined) ?? "hollowknight";
 const { splits, ...rest } = importSplitsXml(xml, game);
 
-const width = 2 + Math.max(0, ...splits.map(({ splitId }) => splitId.length));
+const width = 2 + Math.max(0, ...splits.map(({ id }) => id.length));
 
 console.log(JSON.stringify(rest, null, 2));
 console.log("\nsplits:");
-for (const { splitId, name } of splits) {
-  console.log(name ? `  ${splitId.padEnd(width, ".")}${name}` : `  ${splitId}`);
+for (const { id, name } of splits) {
+  console.log(name ? `  ${id.padEnd(width, ".")}${name}` : `  ${id}`);
 }

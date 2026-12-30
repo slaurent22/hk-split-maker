@@ -18,7 +18,7 @@ describe("getCategoryConfigJSON", () => {
   });
 
   test.each(cases)(
-    "imports $game/$fileName > splitIds is an array of strings",
+    "imports $game/$fileName > splits is an array of Split",
     async ({ fileName, game }) => {
       const json = await getCategoryConfigJSON(fileName, game);
       expect(json).toBeTypeOf("string");
@@ -27,7 +27,7 @@ describe("getCategoryConfigJSON", () => {
       expect(parsed).toMatchObject({ splits: expect.any(Array) });
       const { splits } = parsed;
       expect(
-        splits.filter((split: Split) => typeof split.splitId !== "string"),
+        splits.filter((split: Split) => typeof split.id !== "string"),
       ).toStrictEqual([]);
     },
   );

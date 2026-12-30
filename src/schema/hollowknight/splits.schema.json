@@ -61,18 +61,18 @@
                         "enum": [],
                         "type": "string"
                     },
-                    "name": {
-                        "description": "Name override. %s is replaced with the default name.",
-                        "type": "string"
-                    },
-                    "splitId": {
+                    "id": {
                         "description": "The autosplit id. Prefix with - to make it a subsplit.",
                         "enum": [],
                         "enumDescriptions": [],
                         "type": "string"
+                    },
+                    "name": {
+                        "description": "Name override. %s is replaced with the default name.",
+                        "type": "string"
                     }
                 },
-                "required": ["splitId"],
+                "required": ["id"],
                 "type": "object"
             },
             "type": "array"

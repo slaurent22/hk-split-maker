@@ -17,7 +17,7 @@ const SUBSPLITS_SCHEMA = SPLITS_SCHEMA.map(({ id, documentation }) => ({
 
 // a single enum validates far faster than a oneOf with a branch per split
 const splitId = SplitConfigSchemaSource.properties.splits.items.properties
-  .splitId as {
+  .id as {
   enum: Array<string>;
   enumDescriptions: Array<string>;
 };

@@ -19,11 +19,11 @@ export default function AddFirstAutosplit({
     const { splits, ...rest } = parsedConfig;
     if (splits) {
       onChange({
-        splits: [{ splitId: "AbyssShriek" }, ...splits],
+        splits: [{ id: "AbyssShriek" }, ...splits],
         ...rest,
       });
     } else {
-      onChange({ splits: [{ splitId: "AbyssShriek" }], ...rest });
+      onChange({ splits: [{ id: "AbyssShriek" }], ...rest });
     }
   }, [parsedConfig, onChange]);
   return (

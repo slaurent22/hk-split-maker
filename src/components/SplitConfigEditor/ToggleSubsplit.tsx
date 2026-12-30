@@ -23,9 +23,9 @@ export default function ToggleSubsplit({
     if (!parsedConfig.splits) {
       return;
     }
-    const { splitId, ...rest } = parsedConfig.splits[index];
+    const { id: splitId, ...rest } = parsedConfig.splits[index];
     const toggledSplitId = subsplit ? splitId.slice(1) : `-${splitId}`;
-    const toggledSplit = { splitId: toggledSplitId, ...rest };
+    const toggledSplit = { id: toggledSplitId, ...rest };
     onChange({
       ...parsedConfig,
       splits: [

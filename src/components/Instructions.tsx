@@ -77,9 +77,9 @@ export default function Instructions(): ReactNode {
               </li>
             )}
             <li>
-              Mark a split as a <strong>subsplit</strong> by prefixing the
-              splitId with a minus sign (-). These entries will get an autosplit
-              and a segment name beginning with the minus sign, for use with the
+              Mark a split as a <strong>subsplit</strong> by prefixing the id
+              with a minus sign (-). These entries will get an autosplit and a
+              segment name beginning with the minus sign, for use with the
               LiveSplit Subsplits layout component.
             </li>
           </ul>
