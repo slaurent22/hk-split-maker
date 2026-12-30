@@ -2,7 +2,7 @@ import type { Config } from "../../../lib/lss";
 
 export function stringifyConfig(config: Partial<Config>): string {
   if (!config.splits?.length) {
-    return JSON.stringify(config, null, 4);
+    return JSON.stringify(config, null, 2);
   }
 
   const lines = config.splits.map(({ splitId, name, icon, ...rest }) => {
@@ -13,13 +13,13 @@ export function stringifyConfig(config: Partial<Config>): string {
       .map(
         ([key, value]) => `${JSON.stringify(key)}: ${JSON.stringify(value)}`,
       );
-    return `        {${fields.join(", ")}}`;
+    return `    {${fields.join(", ")}}`;
   });
 
-  const json = JSON.stringify({ ...config, splits: [] }, null, 4);
+  const json = JSON.stringify({ ...config, splits: [] }, null, 2);
   // a function, so that "$" in a name isn't treated as a replacement pattern
   return json.replace(
     '"splits": []',
-    () => `"splits": [\n${lines.join(",\n")}\n    ]`,
+    () => `"splits": [\n${lines.join(",\n")}\n  ]`,
   );
 }
