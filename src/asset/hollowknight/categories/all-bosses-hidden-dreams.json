@@ -1,82 +1,191 @@
 {
     "categoryName": "All Bosses",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "TransClaw",
-        "Lemm2",
-        "SpellTwister",
-        "DesolateDive",
-        "StoreroomsStation",
-        "CrystalHeart",
-        "ShamanStone",
-        "DreamNail",
-        "ElegantKey",
-        "ShadeSoul",
-        "SoulTyrantEssence",
-        "Flukenest",
-        "BrettaRescued",
-        "MantisLords",
-        "DungDefender",
-        "TollBenchBasin",
-        "BrokenVessel",
-        "LostKinEssence",
-        "FailedChampionEssence",
-        "DreamGate",
-        "KingsBrand",
-        "ShadeCloak",
-        "Gorb",
-        "CrystalGuardian2",
-        "BroodingMawlek",
-        "ElderHu",
-        "NotchFogCanyon",
-        "Monomon",
-        "NoEyesEssence",
-        "LoveKey",
-        "TollBenchQG",
-        "MarmuEssence",
-        "WhiteFragmentLeft",
-        "Hegemol",
-        "GalienEssence",
-        "Zote2",
-        "Nosk",
-        "Ore3",
-        "Markoth",
-        "Collector",
-        "Lurien",
-        "NailUpgrade3",
-        "WhiteDefenderEssence",
-        "LittleFool",
-        "ColosseumSilverUnlocked",
-        "ColosseumGoldUnlocked",
-        "GodTamer",
-        "DreamNail2",
-        "Kingsoul",
-        "VoidHeart",
-        "GreyPrince",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "FuryOfTheFallen"
+        },
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "TransClaw"
+        },
+        {
+            "id": "Lemm2"
+        },
+        {
+            "id": "SpellTwister"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "ShamanStone"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "ElegantKey"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "SoulTyrantEssence",
+            "name": "Soul Tyrant"
+        },
+        {
+            "id": "Flukenest"
+        },
+        {
+            "id": "BrettaRescued"
+        },
+        {
+            "id": "MantisLords"
+        },
+        {
+            "id": "DungDefender"
+        },
+        {
+            "id": "TollBenchBasin",
+            "name": "Basin Toll Bench"
+        },
+        {
+            "id": "BrokenVessel"
+        },
+        {
+            "id": "LostKinEssence",
+            "name": "Lost Kin"
+        },
+        {
+            "id": "FailedChampionEssence",
+            "name": "Failed Champion"
+        },
+        {
+            "id": "DreamGate"
+        },
+        {
+            "id": "KingsBrand"
+        },
+        {
+            "id": "ShadeCloak"
+        },
+        {
+            "id": "Gorb"
+        },
+        {
+            "id": "CrystalGuardian2"
+        },
+        {
+            "id": "BroodingMawlek"
+        },
+        {
+            "id": "ElderHu"
+        },
+        {
+            "id": "NotchFogCanyon"
+        },
+        {
+            "id": "Monomon"
+        },
+        {
+            "id": "NoEyesEssence",
+            "name": "No Eyes"
+        },
+        {
+            "id": "LoveKey"
+        },
+        {
+            "id": "TollBenchQG"
+        },
+        {
+            "id": "MarmuEssence",
+            "name": "Marmu"
+        },
+        {
+            "id": "WhiteFragmentLeft",
+            "name": "White Lady"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "GalienEssence",
+            "name": "Galien"
+        },
+        {
+            "id": "Zote2"
+        },
+        {
+            "id": "Nosk"
+        },
+        {
+            "id": "Ore3",
+            "name": "Basin ore"
+        },
+        {
+            "id": "Markoth"
+        },
+        {
+            "id": "Collector"
+        },
+        {
+            "id": "Lurien"
+        },
+        {
+            "id": "NailUpgrade3",
+            "name": "Coiled Nail"
+        },
+        {
+            "id": "WhiteDefenderEssence",
+            "name": "White Defender"
+        },
+        {
+            "id": "LittleFool"
+        },
+        {
+            "id": "ColosseumSilverUnlocked",
+            "name": "Colo 1"
+        },
+        {
+            "id": "ColosseumGoldUnlocked",
+            "name": "Colo 2"
+        },
+        {
+            "id": "GodTamer",
+            "name": "Colo 3"
+        },
+        {
+            "id": "DreamNail2"
+        },
+        {
+            "id": "Kingsoul",
+            "name": "White Palace"
+        },
+        {
+            "id": "VoidHeart"
+        },
+        {
+            "id": "GreyPrince"
+        },
+        {
+            "id": "HollowKnightDreamnail",
+            "name": "The Hollow Knight"
+        }
     ],
-    "names": {
-        "TollBenchBasin": "Basin Toll Bench",
-        "SoulTyrantEssence": "Soul Tyrant",
-        "LostKinEssence": "Lost Kin",
-        "FailedChampionEssence": "Failed Champion",
-        "Ore3": "Basin ore",
-        "NoEyesEssence": "No Eyes",
-        "MarmuEssence": "Marmu",
-        "WhiteFragmentLeft": "White Lady",
-        "GalienEssence": "Galien",
-        "MarkothEssence": "Markoth",
-        "WhiteDefenderEssence": "White Defender",
-        "ColosseumSilverUnlocked": "Colo 1",
-        "ColosseumGoldUnlocked": "Colo 2",
-        "GodTamer": "Colo 3",
-        "NailUpgrade3": "Coiled Nail",
-        "Kingsoul": "White Palace",
-        "HollowKnightDreamnail": "The Hollow Knight"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Radiance",

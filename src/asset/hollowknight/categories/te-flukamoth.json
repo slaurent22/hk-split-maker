@@ -1,46 +1,126 @@
 {
     "categoryName": "True Ending",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "VengefulSpirit",
-        "SoulCatcher",
-        "MothwingCloak",
-        "NotchShrumalOgres",
-        "TransClaw",
-        "Lemm2",
-        "SpellTwister",
-        "DesolateDive",
-        "StoreroomsStation",
-        "SlyKey",
-        "CrystalHeart",
-        "DreamNail",
-        "Dreamshield",
-        "NotchSalubra1",
-        "ElegantKey",
-        "EnterSanctumWithShadeSoul",
-        "SoulTyrantEssence",
-        "Flukenest",
-        "BrokenVessel",
-        "LostKinEssence",
-        "FailedChampionEssence",
-        "DreamGate",
-        "KingsStationStation",
-        "KingsBrand",
-        "ShadeCloak",
-        "Markoth",
-        "Lurien",
-        "LumaflyLantern",
-        "Monomon",
-        "NoEyesEssence",
-        "TollBenchQG",
-        "MarmuEssence",
-        "WhiteFragmentLeft",
-        "GalienEssence",
-        "Hegemol",
-        "WhitePalaceEntry",
-        "Kingsoul",
-        "VoidHeart",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "FuryOfTheFallen"
+        },
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "SoulCatcher"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "NotchShrumalOgres"
+        },
+        {
+            "id": "TransClaw"
+        },
+        {
+            "id": "Lemm2"
+        },
+        {
+            "id": "SpellTwister"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "SlyKey"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "Dreamshield"
+        },
+        {
+            "id": "NotchSalubra1"
+        },
+        {
+            "id": "ElegantKey"
+        },
+        {
+            "id": "EnterSanctumWithShadeSoul"
+        },
+        {
+            "id": "SoulTyrantEssence"
+        },
+        {
+            "id": "Flukenest"
+        },
+        {
+            "id": "BrokenVessel"
+        },
+        {
+            "id": "LostKinEssence"
+        },
+        {
+            "id": "FailedChampionEssence"
+        },
+        {
+            "id": "DreamGate"
+        },
+        {
+            "id": "KingsStationStation"
+        },
+        {
+            "id": "KingsBrand"
+        },
+        {
+            "id": "ShadeCloak"
+        },
+        {
+            "id": "Markoth"
+        },
+        {
+            "id": "Lurien"
+        },
+        {
+            "id": "LumaflyLantern"
+        },
+        {
+            "id": "Monomon"
+        },
+        {
+            "id": "NoEyesEssence"
+        },
+        {
+            "id": "TollBenchQG"
+        },
+        {
+            "id": "MarmuEssence"
+        },
+        {
+            "id": "WhiteFragmentLeft"
+        },
+        {
+            "id": "GalienEssence"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "WhitePalaceEntry"
+        },
+        {
+            "id": "Kingsoul"
+        },
+        {
+            "id": "VoidHeart"
+        },
+        {
+            "id": "HollowKnightDreamnail"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

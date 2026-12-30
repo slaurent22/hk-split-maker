@@ -1,31 +1,81 @@
 {
     "categoryName": "All Skills",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MenuClaw",
-        "BlueLake",
-        "MenuGorgeousHusk",
-        "DashSlash",
-        "ShadeSoul",
-        "DesolateDive",
-        "KingsStationStation",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "Lurien",
-        "BasinEntry",
-        "MonarchWings",
-        "KingsBrand",
-        "CycloneSlash",
-        "Monomon",
-        "GreatSlash",
-        "HowlingWraiths",
-        "Hegemol",
-        "ShadeCloak",
-        "AbyssShriek",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MenuClaw"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "MenuGorgeousHusk"
+        },
+        {
+            "id": "DashSlash"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "KingsStationStation"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "DescendingDark"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "Lurien"
+        },
+        {
+            "id": "BasinEntry"
+        },
+        {
+            "id": "MonarchWings"
+        },
+        {
+            "id": "KingsBrand"
+        },
+        {
+            "id": "CycloneSlash"
+        },
+        {
+            "id": "Monomon"
+        },
+        {
+            "id": "GreatSlash"
+        },
+        {
+            "id": "HowlingWraiths"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "ShadeCloak"
+        },
+        {
+            "id": "AbyssShriek"
+        },
+        {
+            "id": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

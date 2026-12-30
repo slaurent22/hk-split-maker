@@ -1,51 +1,125 @@
 {
     "categoryName": "Pantheon 5 Boss Order",
-    "splitIds": [
-        "Zote1",
-        "GruzMother",
-        "FalseKnight",
-        "MegaMossCharger",
-        "Hornet1",
-        "Gorb",
-        "DungDefender",
-        "killedSanctumWarrior",
-        "BroodingMawlek",
-        "Xero",
-        "CrystalGuardian1",
-        "SoulMaster",
-        "KilledOblobbles",
-        "MantisLords",
-        "Marmu",
-        "Flukemarm",
-        "BrokenVessel",
-        "Galien",
-        "HiveKnight",
-        "ElderHu",
-        "Collector",
-        "GodTamer",
-        "TroupeMasterGrimm",
-        "BlackKnight",
-        "Uumuu",
-        "Nosk",
-        "Hornet2",
-        "CrystalGuardian2",
-        "LostKin",
-        "NoEyes",
-        "TraitorLord",
-        "WhiteDefender",
-        "SoulTyrant",
-        "Markoth",
-        "GreyPrince",
-        "FailedKnight",
-        "NightmareKingGrimm",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "Zote1"
+        },
+        {
+            "id": "GruzMother"
+        },
+        {
+            "id": "FalseKnight"
+        },
+        {
+            "id": "MegaMossCharger"
+        },
+        {
+            "id": "Hornet1",
+            "name": "Hornet (Protector)"
+        },
+        {
+            "id": "Gorb"
+        },
+        {
+            "id": "DungDefender"
+        },
+        {
+            "id": "killedSanctumWarrior",
+            "name": "Soul Warrior"
+        },
+        {
+            "id": "BroodingMawlek"
+        },
+        {
+            "id": "Xero"
+        },
+        {
+            "id": "CrystalGuardian1"
+        },
+        {
+            "id": "SoulMaster"
+        },
+        {
+            "id": "KilledOblobbles"
+        },
+        {
+            "id": "MantisLords"
+        },
+        {
+            "id": "Marmu"
+        },
+        {
+            "id": "Flukemarm"
+        },
+        {
+            "id": "BrokenVessel"
+        },
+        {
+            "id": "Galien"
+        },
+        {
+            "id": "HiveKnight"
+        },
+        {
+            "id": "ElderHu"
+        },
+        {
+            "id": "Collector"
+        },
+        {
+            "id": "GodTamer"
+        },
+        {
+            "id": "TroupeMasterGrimm"
+        },
+        {
+            "id": "BlackKnight"
+        },
+        {
+            "id": "Uumuu"
+        },
+        {
+            "id": "Nosk"
+        },
+        {
+            "id": "Hornet2",
+            "name": "Hornet (Sentinel)"
+        },
+        {
+            "id": "CrystalGuardian2"
+        },
+        {
+            "id": "LostKin"
+        },
+        {
+            "id": "NoEyes"
+        },
+        {
+            "id": "TraitorLord"
+        },
+        {
+            "id": "WhiteDefender"
+        },
+        {
+            "id": "SoulTyrant"
+        },
+        {
+            "id": "Markoth"
+        },
+        {
+            "id": "GreyPrince"
+        },
+        {
+            "id": "FailedKnight"
+        },
+        {
+            "id": "NightmareKingGrimm"
+        },
+        {
+            "id": "HollowKnightDreamnail"
+        }
     ],
     "endTriggeringAutosplit": false,
-    "names": {
-        "Hornet1": "Hornet (Protector)",
-        "Hornet2": "Hornet (Sentinel)",
-        "killedSanctumWarrior": "Soul Warrior"
-    },
     "endingSplit": {
         "name": "Radiance",
         "icon": "RadianceBoss"

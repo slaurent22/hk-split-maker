@@ -1,28 +1,50 @@
 {
     "categoryName": "8 Mask Shards",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BrettaRescued",
-        "MaskFragment1",
-        "MegaMossChargerTrans",
-        "MaskFragment2",
-        "SlyRescued",
-        "MaskFragment5",
-        "MaskFragment6",
-        "Mask2"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "BrettaRescued"
+        },
+        {
+            "id": "MaskFragment1",
+            "name": "Stone Sanctuary Shard"
+        },
+        {
+            "id": "MegaMossChargerTrans",
+            "name": "MMC Exit (550)"
+        },
+        {
+            "id": "MaskFragment2",
+            "name": "Queen's Station Shard"
+        },
+        {
+            "id": "SlyRescued",
+            "name": "Shard/Stag/Sly"
+        },
+        {
+            "id": "MaskFragment5",
+            "name": "Grubfather Shard"
+        },
+        {
+            "id": "MaskFragment6",
+            "name": "Brooding Mawlek Shard"
+        },
+        {
+            "id": "Mask2",
+            "name": "Shard 8 (650)"
+        }
     ],
-    "names": {
-        "MaskFragment1": "Stone Sanctuary Shard",
-        "MegaMossChargerTrans": "MMC Exit (550)",
-        "MaskFragment2": "Queen's Station Shard",
-        "SlyRescued": "Shard/Stag/Sly",
-        "MaskFragment5": "Grubfather Shard",
-        "MaskFragment6": "Brooding Mawlek Shard",
-        "Mask2": "Shard 8 (650)"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

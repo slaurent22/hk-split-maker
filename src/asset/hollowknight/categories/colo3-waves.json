@@ -1,28 +1,70 @@
 {
     "categoryName": "Trial of the Fool",
     "startTriggeringAutosplit": "ColosseumGoldEntry",
-    "splitIds": [
-        "Gold1",
-        "Gold3",
-        "Gold4",
-        "Gold5",
-        "Gold6",
-        "Gold7",
-        "Gold8",
-        "Gold9a",
-        "Gold9b",
-        "Gold10",
-        "Gold11",
-        "Gold12a",
-        "Gold12b",
-        "Gold14a",
-        "Gold14b",
-        "Gold15",
-        "Gold16",
-        "Gold17a",
-        "Gold17b",
-        "Gold17c",
-        "GoldEnd"
+    "splits": [
+        {
+            "id": "Gold1"
+        },
+        {
+            "id": "Gold3"
+        },
+        {
+            "id": "Gold4"
+        },
+        {
+            "id": "Gold5"
+        },
+        {
+            "id": "Gold6"
+        },
+        {
+            "id": "Gold7"
+        },
+        {
+            "id": "Gold8"
+        },
+        {
+            "id": "Gold9a"
+        },
+        {
+            "id": "Gold9b"
+        },
+        {
+            "id": "Gold10"
+        },
+        {
+            "id": "Gold11"
+        },
+        {
+            "id": "Gold12a"
+        },
+        {
+            "id": "Gold12b"
+        },
+        {
+            "id": "Gold14a"
+        },
+        {
+            "id": "Gold14b"
+        },
+        {
+            "id": "Gold15"
+        },
+        {
+            "id": "Gold16"
+        },
+        {
+            "id": "Gold17a"
+        },
+        {
+            "id": "Gold17b"
+        },
+        {
+            "id": "Gold17c"
+        },
+        {
+            "id": "GoldEnd"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight",

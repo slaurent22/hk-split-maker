@@ -1,23 +1,57 @@
 {
     "categoryName": "All Stag Stations",
-    "splitIds": [
-        "CrossroadsStation",
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "GreenpathStation",
-        "MothwingCloak",
-        "MantisClaw",
-        "QueensStationStation",
-        "BlueLake",
-        "RestingGroundsStation",
-        "Lemm2",
-        "StoreroomsStation",
-        "TollBenchBasin",
-        "DeepnestSpa",
-        "DeepnestStation",
-        "QueensGardensEntry",
-        "QueensGardensStation",
-        "StagnestStation"
+    "splits": [
+        {
+            "id": "CrossroadsStation"
+        },
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "GreenpathStation"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "QueensStationStation"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "RestingGroundsStation"
+        },
+        {
+            "id": "Lemm2"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "TollBenchBasin"
+        },
+        {
+            "id": "DeepnestSpa"
+        },
+        {
+            "id": "DeepnestStation"
+        },
+        {
+            "id": "QueensGardensEntry"
+        },
+        {
+            "id": "QueensGardensStation"
+        },
+        {
+            "id": "StagnestStation"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

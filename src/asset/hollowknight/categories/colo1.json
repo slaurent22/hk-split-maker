@@ -1,13 +1,13 @@
 {
     "categoryName": "Trial of the Warrior",
     "startTriggeringAutosplit": "ColosseumBronzeEntry",
-    "splitIds": ["ManualSplit"],
-    "names": {
-        "ManualSplit": "Warrior (manual split)"
-    },
-    "icons": {
-        "ManualSplit": "ColosseumBronze"
-    },
+    "splits": [
+        {
+            "id": "ManualSplit",
+            "icon": "ColosseumBronze",
+            "name": "Warrior (manual split)"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight",
     "pauseOnMainMenu": true

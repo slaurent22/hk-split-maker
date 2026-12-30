@@ -1,48 +1,132 @@
 {
     "categoryName": "11 Keys",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SavedFleaHuntersMarch",
-        "SwiftStepTrans",
-        "SavedFleaDeepDocksSprint",
-        "SavedFleaDeepDocksBellway",
-        "Lace1Trans",
-        "SavedFleaFarFieldsTrap",
-        "FarFieldsStation",
-        "SavedFleaMarrow",
-        "CaravanTroupeGreymoor",
-        "ClingGripTrans",
-        "BellhartBell",
-        "BellhartStation",
-        "DriftersCloakTrans",
-        "GreymoorStation",
-        "GreymoorBell",
-        "ShellwoodBell",
-        "EnterLastJudge",
-        "Act2Started",
-        "SlabStation",
-        "CogworkDancers",
-        "EnterWhisperingVaults",
-        "CollectedWhitewardKey",
-        "TrobbioTrans",
-        "PostClawlineArenaTrans",
-        "FaydownCloak",
-        "EnterWhiteward",
-        "CollectedSurgeonsKey",
-        "JubilanaSimpleKey",
-        "RosaryCannon",
-        "SlabKeyApostate",
-        "BoneBottomSimpleKey",
-        "DruidsEye",
-        "Flintslate",
-        "SinnersRoadSimpleKey",
-        "BellhouseKeyConversation",
-        "SawtoothCirclet",
-        "SlabKeyIndolent",
-        "SlabKeyHeretic"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "MossMotherTrans"
+        },
+        {
+            "id": "SilkSpearTrans"
+        },
+        {
+            "id": "MarrowBell"
+        },
+        {
+            "id": "SavedFleaHuntersMarch"
+        },
+        {
+            "id": "SwiftStepTrans"
+        },
+        {
+            "id": "SavedFleaDeepDocksSprint"
+        },
+        {
+            "id": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "id": "Lace1Trans"
+        },
+        {
+            "id": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "id": "FarFieldsStation"
+        },
+        {
+            "id": "SavedFleaMarrow"
+        },
+        {
+            "id": "CaravanTroupeGreymoor"
+        },
+        {
+            "id": "ClingGripTrans"
+        },
+        {
+            "id": "BellhartBell"
+        },
+        {
+            "id": "BellhartStation"
+        },
+        {
+            "id": "DriftersCloakTrans"
+        },
+        {
+            "id": "GreymoorStation"
+        },
+        {
+            "id": "GreymoorBell"
+        },
+        {
+            "id": "ShellwoodBell"
+        },
+        {
+            "id": "EnterLastJudge"
+        },
+        {
+            "id": "Act2Started"
+        },
+        {
+            "id": "SlabStation"
+        },
+        {
+            "id": "CogworkDancers"
+        },
+        {
+            "id": "EnterWhisperingVaults"
+        },
+        {
+            "id": "CollectedWhitewardKey"
+        },
+        {
+            "id": "TrobbioTrans"
+        },
+        {
+            "id": "PostClawlineArenaTrans"
+        },
+        {
+            "id": "FaydownCloak"
+        },
+        {
+            "id": "EnterWhiteward"
+        },
+        {
+            "id": "CollectedSurgeonsKey"
+        },
+        {
+            "id": "JubilanaSimpleKey"
+        },
+        {
+            "id": "RosaryCannon"
+        },
+        {
+            "id": "SlabKeyApostate"
+        },
+        {
+            "id": "BoneBottomSimpleKey"
+        },
+        {
+            "id": "DruidsEye"
+        },
+        {
+            "id": "Flintslate"
+        },
+        {
+            "id": "SinnersRoadSimpleKey"
+        },
+        {
+            "id": "BellhouseKeyConversation"
+        },
+        {
+            "id": "SawtoothCirclet"
+        },
+        {
+            "id": "SlabKeyIndolent"
+        },
+        {
+            "id": "SlabKeyHeretic"
+        }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions"
 }

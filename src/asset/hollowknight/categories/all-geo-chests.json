@@ -1,40 +1,84 @@
 {
     "categoryName": "All Geo Chests",
-    "splitIds": [
-        "-CrossroadsStation",
-        "-FalseKnight",
-        "VengefulSpirit",
-        "-SoulCatcher",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "-NotchShrumalOgres",
-        "MantisClaw",
-        "MantisLords",
-        "-CityGateOpen",
-        "-EnterSanctum",
-        "-SpellTwister",
-        "DesolateDive",
-        "-StoreroomsStation",
-        "-CrystalPeakEntry",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "-WatcherChandelier",
-        "BlackKnight",
-        "-TeachersArchive",
-        "QueensGardensEntry",
-        "ManualSplit"
+    "splits": [
+        {
+            "id": "-CrossroadsStation"
+        },
+        {
+            "id": "-FalseKnight"
+        },
+        {
+            "id": "VengefulSpirit",
+            "name": "{FK Chest(1)} %s"
+        },
+        {
+            "id": "-SoulCatcher"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "-NotchShrumalOgres"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "MantisLords"
+        },
+        {
+            "id": "-CityGateOpen",
+            "name": "%s (2)"
+        },
+        {
+            "id": "-EnterSanctum"
+        },
+        {
+            "id": "-SpellTwister"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "-StoreroomsStation",
+            "name": "%s (3)"
+        },
+        {
+            "id": "-CrystalPeakEntry"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "DescendingDark",
+            "name": "%s (4)"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "-WatcherChandelier",
+            "name": "Chandelier (5)"
+        },
+        {
+            "id": "BlackKnight"
+        },
+        {
+            "id": "-TeachersArchive",
+            "name": "%s (6)"
+        },
+        {
+            "id": "QueensGardensEntry",
+            "name": "{MMC Chest(7)} %s"
+        },
+        {
+            "id": "ManualSplit",
+            "name": "Weaver's Chest (8)"
+        }
     ],
-    "names": {
-        "VengefulSpirit": "{FK Chest(1)} %s",
-        "CityGateOpen": "%s (2)",
-        "StoreroomsStation": "%s (3)",
-        "DescendingDark": "%s (4)",
-        "WatcherChandelier": "Chandelier (5)",
-        "TeachersArchive": "%s (6)",
-        "QueensGardensEntry": "{MMC Chest(7)} %s",
-        "ManualSplit": "Weaver's Chest (8)"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

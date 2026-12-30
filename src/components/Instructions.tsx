@@ -58,15 +58,14 @@ export default function Instructions(): ReactNode {
           the split id. As an easier alternative, use the "Add autosplit" select
           box. You can type to search or scroll within it. When you select an
           option, it will be added to the <strong>bottom</strong> of the
-          "splitIds".
+          "splits".
         </li>
         <li>
-          List your desired splits in the "splitIds" section of the
-          configuration.
+          List your desired splits in the "splits" section of the configuration.
           <ul>
             {game === "hollowknight" && (
               <li>
-                Timer will start automatically. The first splitId is the first
+                Timer will start automatically. The first split is the first
                 segment. For a different start, specify a
                 startTriggeringAutosplit.
               </li>
@@ -78,7 +77,7 @@ export default function Instructions(): ReactNode {
               </li>
             )}
             <li>
-              Mark a split as a <strong>subsplit</strong> by prefixing the name
+              Mark a split as a <strong>subsplit</strong> by prefixing the id
               with a minus sign (-). These entries will get an autosplit and a
               segment name beginning with the minus sign, for use with the
               LiveSplit Subsplits layout component.

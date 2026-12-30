@@ -1,23 +1,57 @@
 {
     "categoryName": "Any%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "GruzMother",
-        "DreamNail",
-        "BasinEntry",
-        "MonarchWings",
-        "WatcherChandelier",
-        "BlackKnightTrans",
-        "KingsStationStation",
-        "MenuIsmasTear",
-        "TeachersArchive",
-        "Uumuu",
-        "QueensGardensEntry",
-        "Hegemol",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "GruzMother"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "BasinEntry"
+        },
+        {
+            "id": "MonarchWings"
+        },
+        {
+            "id": "WatcherChandelier"
+        },
+        {
+            "id": "BlackKnightTrans"
+        },
+        {
+            "id": "KingsStationStation"
+        },
+        {
+            "id": "MenuIsmasTear"
+        },
+        {
+            "id": "TeachersArchive"
+        },
+        {
+            "id": "Uumuu"
+        },
+        {
+            "id": "QueensGardensEntry"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

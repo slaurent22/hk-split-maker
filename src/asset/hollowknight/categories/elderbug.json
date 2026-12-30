@@ -1,16 +1,36 @@
 {
     "categoryName": "Elderbug%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BlueLake",
-        "DreamNail",
-        "EnterSanctum",
-        "DesolateDive",
-        "StoreroomsStation",
-        "ElderbugFlower"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "EnterSanctum"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "ElderbugFlower"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

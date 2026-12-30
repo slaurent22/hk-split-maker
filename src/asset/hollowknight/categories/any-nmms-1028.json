@@ -1,19 +1,45 @@
 {
     "categoryName": "Any%",
-    "splitIds": [
-        "KingsPass",
-        "MantisClaw",
-        "Dashmaster",
-        "MothwingCloak",
-        "VengefulSpirit",
-        "DreamNail",
-        "LurienDreamer",
-        "TransShadeSoul",
-        "TeachersArchive",
-        "Uumuu",
-        "MonomonDreamer",
-        "HegemolDreamer",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "id": "KingsPass"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "Dashmaster"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "LurienDreamer"
+        },
+        {
+            "id": "TransShadeSoul"
+        },
+        {
+            "id": "TeachersArchive"
+        },
+        {
+            "id": "Uumuu"
+        },
+        {
+            "id": "MonomonDreamer"
+        },
+        {
+            "id": "HegemolDreamer"
+        },
+        {
+            "id": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

@@ -1,19 +1,45 @@
 {
     "categoryName": "Save Myla",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BlueLake",
-        "DreamNail",
-        "DashSlash",
-        "Lurien",
-        "BasinEntry",
-        "MonarchWings",
-        "IsmasTear",
-        "Monomon",
-        "Hegemol"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "DashSlash"
+        },
+        {
+            "id": "Lurien"
+        },
+        {
+            "id": "BasinEntry"
+        },
+        {
+            "id": "MonarchWings"
+        },
+        {
+            "id": "IsmasTear"
+        },
+        {
+            "id": "Monomon"
+        },
+        {
+            "id": "Hegemol"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

@@ -1,78 +1,204 @@
 {
     "categoryName": "Elegy%",
-    "splitIds": [
-        "-CityKey",
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "-GrubGreenpathMossKnight",
-        "-GreenpathStation",
-        "MothwingCloak",
-        "MantisClaw",
-        "-CityGateOpen",
-        "-GrubCityBelowSanctum",
-        "EnterSanctum",
-        "-SpellTwister",
-        "-EnterSoulMaster",
-        "DesolateDive",
-        "-GrubCitySanctum",
-        "-TollBenchCity",
-        "-GrubCrossroadsSpikes",
-        "-GrubCrossroadsWall",
-        "GrubCrossroadsGuarded",
-        "-GrubCrystalPeaksSpikes",
-        "-GrubCrystalPeaksCrown",
-        "CrystalHeart",
-        "-GrubCrystalPeaksCrystalHeart",
-        "-GrubCrystalPeaksCrushers",
-        "-GrubCrystalPeaksBottomLever",
-        "-GrubCrystalPeaksMound",
-        "DescendingDark",
-        "-DreamNail",
-        "GrubRestingGroundsCrypts",
-        "-GrubFungalBouncy",
-        "-GrubFungalSporeShroom",
-        "GrubDeepnestMimics",
-        "-GrubDeepnestNosk",
-        "-GrubDeepnestSpikes",
-        "TramPass",
-        "-GrubBasinDive",
-        "-MonarchWings",
-        "GrubBasinWings",
-        "-GrubHiveInternal",
-        "-GrubWaterwaysHwurmps",
-        "GrubHiveExternal",
-        "-GrubKingdomsEdgeOro",
-        "-GrubKingdomsEdgeCenter",
-        "-GrubCityBelowLoveTower",
-        "-GrubCityGuardHouse",
-        "GrubCitySpire",
-        "-GrubWaterwaysIsma",
-        "GrubWaterwaysCenter",
-        "-GrubCrystalPeaksMimics",
-        "-GrubCrossroadsVengefly",
-        "-GrubCrossroadsAcid",
-        "-GrubFogCanyonArchives",
-        "-LoveKey",
-        "TollBenchQG",
-        "-GrubDeepnestDark",
-        "GrubDeepnestBeastsDen",
-        "-GrubQueensGardensBelowStag",
-        "-GrubQueensGardensWhiteLady",
-        "GrubQueensGardensUpper",
-        "-GrubCliffsBaldurShell",
-        "Collector",
-        "-GrubGreenpathHunter",
-        "-GrubGreenpathCornifer",
-        "GrubGreenpathVesselFragment",
-        "GrubberflysElegy"
+    "splits": [
+        {
+            "id": "-CityKey"
+        },
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "-GrubGreenpathMossKnight"
+        },
+        {
+            "id": "-GreenpathStation"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "-CityGateOpen"
+        },
+        {
+            "id": "-GrubCityBelowSanctum"
+        },
+        {
+            "id": "EnterSanctum"
+        },
+        {
+            "id": "-SpellTwister"
+        },
+        {
+            "id": "-EnterSoulMaster"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "-GrubCitySanctum"
+        },
+        {
+            "id": "-TollBenchCity"
+        },
+        {
+            "id": "-GrubCrossroadsSpikes"
+        },
+        {
+            "id": "-GrubCrossroadsWall"
+        },
+        {
+            "id": "GrubCrossroadsGuarded"
+        },
+        {
+            "id": "-GrubCrystalPeaksSpikes"
+        },
+        {
+            "id": "-GrubCrystalPeaksCrown"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "-GrubCrystalPeaksCrystalHeart"
+        },
+        {
+            "id": "-GrubCrystalPeaksCrushers"
+        },
+        {
+            "id": "-GrubCrystalPeaksBottomLever"
+        },
+        {
+            "id": "-GrubCrystalPeaksMound"
+        },
+        {
+            "id": "DescendingDark"
+        },
+        {
+            "id": "-DreamNail"
+        },
+        {
+            "id": "GrubRestingGroundsCrypts"
+        },
+        {
+            "id": "-GrubFungalBouncy"
+        },
+        {
+            "id": "-GrubFungalSporeShroom"
+        },
+        {
+            "id": "GrubDeepnestMimics"
+        },
+        {
+            "id": "-GrubDeepnestNosk"
+        },
+        {
+            "id": "-GrubDeepnestSpikes"
+        },
+        {
+            "id": "TramPass"
+        },
+        {
+            "id": "-GrubBasinDive"
+        },
+        {
+            "id": "-MonarchWings"
+        },
+        {
+            "id": "GrubBasinWings"
+        },
+        {
+            "id": "-GrubHiveInternal"
+        },
+        {
+            "id": "-GrubWaterwaysHwurmps"
+        },
+        {
+            "id": "GrubHiveExternal"
+        },
+        {
+            "id": "-GrubKingdomsEdgeOro"
+        },
+        {
+            "id": "-GrubKingdomsEdgeCenter"
+        },
+        {
+            "id": "-GrubCityBelowLoveTower"
+        },
+        {
+            "id": "-GrubCityGuardHouse"
+        },
+        {
+            "id": "GrubCitySpire"
+        },
+        {
+            "id": "-GrubWaterwaysIsma"
+        },
+        {
+            "id": "GrubWaterwaysCenter"
+        },
+        {
+            "id": "-GrubCrystalPeaksMimics",
+            "name": "[1D] %s"
+        },
+        {
+            "id": "-GrubCrossroadsVengefly"
+        },
+        {
+            "id": "-GrubCrossroadsAcid"
+        },
+        {
+            "id": "-GrubFogCanyonArchives"
+        },
+        {
+            "id": "-LoveKey"
+        },
+        {
+            "id": "TollBenchQG",
+            "name": "Queen's Garden Bench"
+        },
+        {
+            "id": "-GrubDeepnestDark"
+        },
+        {
+            "id": "GrubDeepnestBeastsDen"
+        },
+        {
+            "id": "-GrubQueensGardensBelowStag"
+        },
+        {
+            "id": "-GrubQueensGardensWhiteLady"
+        },
+        {
+            "id": "GrubQueensGardensUpper"
+        },
+        {
+            "id": "-GrubCliffsBaldurShell",
+            "name": "[1U] %s"
+        },
+        {
+            "id": "Collector",
+            "name": "[2U] %s"
+        },
+        {
+            "id": "-GrubGreenpathHunter"
+        },
+        {
+            "id": "-GrubGreenpathCornifer"
+        },
+        {
+            "id": "GrubGreenpathVesselFragment"
+        },
+        {
+            "id": "GrubberflysElegy",
+            "name": "[1U] %s"
+        }
     ],
-    "names": {
-        "TollBenchQG": "Queen's Garden Bench",
-        "GrubCrystalPeaksMimics": "[1D] %s",
-        "GrubCliffsBaldurShell": "[1U] %s",
-        "Collector": "[2U] %s",
-        "GrubberflysElegy": "[1U] %s"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "variables": {

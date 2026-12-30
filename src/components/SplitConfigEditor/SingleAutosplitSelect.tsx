@@ -68,15 +68,15 @@ export default function SingleAutosplitSelect({
   const value = useSplitOption(splitId);
   const splitSelectOnChange = useCallback(
     (val: SplitOption | null): void => {
-      if (!(parsedConfig.splitIds && val)) {
+      if (!(parsedConfig.splits && val)) {
         return;
       }
       onChange({
         ...parsedConfig,
-        splitIds: [
-          ...parsedConfig.splitIds.slice(0, index),
-          `${value?.subsplit ? "-" : ""}${val.value}`,
-          ...parsedConfig.splitIds.slice(index + 1),
+        splits: [
+          ...parsedConfig.splits.slice(0, index),
+          { id: `${value?.subsplit ? "-" : ""}${val.value}` },
+          ...parsedConfig.splits.slice(index + 1),
         ],
       });
     },

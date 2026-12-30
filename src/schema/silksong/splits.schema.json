@@ -19,18 +19,6 @@
                 "Hollow Knight: Silksong Category Extensions"
             ]
         },
-        "icons": {
-            "additionalProperties": false,
-            "description": "Icon overrides for the splits. Map each autosplit id to a autosplit id or an array of autosplit ids.",
-            "properties": {},
-            "type": "object"
-        },
-        "names": {
-            "additionalProperties": false,
-            "description": "Name overrides for the splits. Map each autosplit id to a string or an array of strings.",
-            "properties": {},
-            "type": "object"
-        },
         "offset": {
             "description": "When time should start (formatted like 00:00:00 or 00:00:00.0000000)",
             "type": "string"
@@ -39,9 +27,29 @@
             "description": "Pause GameTime on Main Menu (Required false for Glitched)",
             "type": "boolean"
         },
-        "splitIds": {
+        "splits": {
+            "description": "The autosplits in order. The first one starts the run.",
             "items": {
-                "oneOf": []
+                "additionalProperties": false,
+                "properties": {
+                    "icon": {
+                        "description": "Icon override: the autosplit id whose icon to use.",
+                        "enum": [],
+                        "type": "string"
+                    },
+                    "id": {
+                        "description": "The autosplit id. Prefix with - to make it a subsplit.",
+                        "enum": [],
+                        "enumDescriptions": [],
+                        "type": "string"
+                    },
+                    "name": {
+                        "description": "Name override. %s is replaced with the default name.",
+                        "type": "string"
+                    }
+                },
+                "required": ["id"],
+                "type": "object"
             },
             "type": "array"
         },
@@ -50,7 +58,7 @@
             "type": "object"
         }
     },
-    "required": ["categoryName", "gameName", "splitIds"],
+    "required": ["categoryName", "gameName", "splits"],
     "title": "SS Splits",
     "type": "object"
 }

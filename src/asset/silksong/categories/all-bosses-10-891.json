@@ -1,270 +1,636 @@
 {
     "categoryName": "All Bosses",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "-Menu",
-        "MarrowBell",
-        "EnterHuntersMarch",
-        "-SavedFleaHuntersMarch",
-        "HuntersMarchPostMiddleArenaTransition",
-        "-SavedFleaDeepDocksSprint",
-        "SwiftStepTrans",
-        "-SavedFleaDeepDocksBellway",
-        "-CraftingKit1",
-        "Lace1Trans",
-        "-SavedFleaFarFieldsTrap",
-        "BellwayTrans",
-        "-SavedFleaMarrow",
-        "-Menu",
-        "EnterShellwood",
-        "-SavedFleaShellwood",
-        "ClingGripTrans",
-        "SisterSplinterTrans",
-        "-SavedFleaBellhart",
-        "-WidowEncountered",
-        "Widow",
-        "-BellhartBell",
-        "BellwayTrans",
-        "-SilkspeedAnklets",
-        "DriftersCloakTrans",
-        "-FourthChorus",
-        "BellwayTrans",
-        "-EnterSinnersRoad",
-        "EnterMist",
-        "LeaveMist",
-        "-PhantomTrans",
-        "Act2Started",
-        "-CollectedWhitewardKey",
-        "Menu",
-        "BenchAny",
-        "-SavedFleaChoralChambersCage",
-        "-EnterTheSlab",
-        "Menu",
-        "-SavedFleaUnderworksCauldron",
-        "-Clawline",
-        "PostClawlineArenaTrans",
-        "-SawtoothCirclet",
-        "-UnderworksTube",
-        "EnterMountFay",
-        "-UpperMountFayTrans",
-        "FaydownCloakTrans",
-        "-EnterMemorium",
-        "-Voltvessels",
-        "-SavedFleaGiantFlea",
-        "Menu",
-        "-CogworkDancers",
-        "EnterCogworkCore",
-        "EnterWhisperingVaults",
-        "-SavedFleaWhisperingVaults",
-        "PaleOil1",
-        "-NeedleUpgrade2",
-        "TransitionExcludingDiscontinuities",
-        "ShellwoodBell",
-        "Menu",
-        "-BlastedStepsStation",
-        "EnterBlastedSteps",
-        "-GreatConchfliesTrans",
-        "NeedleStrikeTrans",
-        "-SeenShakraSandsOfKarak",
-        "-SavedFleaBlastedSteps",
-        "-SavedFleaSandsOfKarak",
-        "EnterVoltnest",
-        "Menu",
-        "-SnareSetter",
-        "Menu",
-        "MoorwingTrans",
-        "-GreymoorBell",
-        "-SavedFleaGreymoorLake",
-        "Menu",
-        "-CraftingKit3",
-        "-SavedFleaKratt",
-        "-SeenShakraSinnersRoad",
-        "-Lugoli",
-        "AnyTransition",
-        "-SavedFleaSinnersRoad",
-        "EnterBilewater",
-        "-SavedFleaBilewaterThieves",
-        "-SlabKeyApostate",
-        "EnterBilewater",
-        "-Groal",
-        "Menu",
-        "-SavedFleaGreymoorRoof",
-        "-FatherOfTheFlame",
-        "Menu",
-        "-ToolPouch1",
-        "-SavedFleaSlabBellway",
-        "SavedFleaSlabCage",
-        "-SlabKeyIndolent",
-        "-SlabKeyHeretic",
-        "Menu",
-        "TrobbioTrans",
-        "-SavedFleaSongclave",
-        "-VaultkeepersMelody",
-        "Menu",
-        "-SecondSentinelAwoken",
-        "-SavedFleaChoralChambersWind",
-        "EnterHighHalls",
-        "EnterHighHallsArena",
-        "-HighHallsArena",
-        "Menu",
-        "-SpoolFragment1",
-        "TransitionExcludingDiscontinuities",
-        "Menu",
-        "Menu",
-        "-PutrifiedDuctsStation",
-        "SeenFleatopiaEmpty",
-        "ArchitectsMelodyTrans",
-        "EnterLace2",
-        "PostLace2ArenaTrans",
-        "-BellwayTrans",
-        "Menu",
-        "EnterSecondSentinel",
-        "-SecondSentinel",
-        "Menu",
-        "-LastJudge",
-        "BellwayTrans",
-        "BellwayTrans",
-        "-SavageBeastfly2",
-        "Menu",
-        "-CaravanTroupeFleatopia",
-        "BellwayTrans",
-        "TrailsEndMenu",
-        "SilkAndSoulOffered",
-        "-EnterBellhart",
-        "Menu",
-        "EndingSplit",
-        "EnterDestroyedCogworks",
-        "-DestroyedCogworksVoidArena",
-        "-TransitionExcludingDiscontinuities",
-        "-GreenPrinceInVerdania",
-        "EnterBellEater",
-        "-BeastlingCall",
-        "EnterFarFields",
-        "ForebrothersTrans",
-        "EnterAbyss",
-        "SilkSoarTrans",
-        "AbyssEscape",
-        "-ElegyOfTheDeep",
-        "EnterWormways",
-        "-PlasmifiedZangoEncountered",
-        "EnterSandsOfKarak",
-        "-RagingConchflyTrans",
-        "EnterKhannMemory",
-        "KhannEncountered",
-        "HeartKhann",
-        "EnterSeth",
-        "-Seth",
-        "EnterNylethMemory",
-        "HeartNyleth",
-        "TormentedTrobbioEncountered",
-        "TormentedTrobbioTrans",
-        "EnterWhiteward",
-        "-TheUnravelled",
-        "BellwayTrans",
-        "EnterCrawCourtroom",
-        "-Crawfather",
-        "EnterVerdaniaMemory",
-        "PalestagTrans",
-        "-VerdaniaOrbsCollected",
-        "EnterVerdaniaCastle",
-        "HeartClover",
-        "EnterRedMemory",
-        "RedMemory",
-        "EnterKarmelitaMemory",
-        "-SkarrsingerKarmelita",
-        "BellwayTrans",
-        "-GurrTheOutcastEncountered",
-        "-GurrTheOutcast",
-        "BellwayTrans",
-        "-WatcherAtTheEdge",
-        "EnterMountFay",
-        "-PinBadge",
-        "Menu",
-        "-LostGarmond",
-        "FirstSinnerEncountered",
-        "FirstSinner",
-        "-LastDiveTrans",
-        "LostLaceEncountered",
-        "EndingSplit"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "MossMotherTrans"
+        },
+        {
+            "id": "SilkSpearTrans"
+        },
+        {
+            "id": "-Menu",
+            "name": "Weaver Effigy SQ"
+        },
+        {
+            "id": "MarrowBell",
+            "name": "%s Exit"
+        },
+        {
+            "id": "EnterHuntersMarch"
+        },
+        {
+            "id": "-SavedFleaHuntersMarch"
+        },
+        {
+            "id": "HuntersMarchPostMiddleArenaTransition"
+        },
+        {
+            "id": "-SavedFleaDeepDocksSprint"
+        },
+        {
+            "id": "SwiftStepTrans"
+        },
+        {
+            "id": "-SavedFleaDeepDocksBellway"
+        },
+        {
+            "id": "-CraftingKit1"
+        },
+        {
+            "id": "Lace1Trans"
+        },
+        {
+            "id": "-SavedFleaFarFieldsTrap"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "(2U) Travel to Marrow"
+        },
+        {
+            "id": "-SavedFleaMarrow"
+        },
+        {
+            "id": "-Menu",
+            "name": "Greymoor Bellway SQ"
+        },
+        {
+            "id": "EnterShellwood"
+        },
+        {
+            "id": "-SavedFleaShellwood"
+        },
+        {
+            "id": "ClingGripTrans"
+        },
+        {
+            "id": "SisterSplinterTrans"
+        },
+        {
+            "id": "-SavedFleaBellhart"
+        },
+        {
+            "id": "-WidowEncountered"
+        },
+        {
+            "id": "Widow"
+        },
+        {
+            "id": "-BellhartBell"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "(2U) Travel to FF"
+        },
+        {
+            "id": "-SilkspeedAnklets"
+        },
+        {
+            "id": "DriftersCloakTrans"
+        },
+        {
+            "id": "-FourthChorus"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "(1D) Travel to Greymoor"
+        },
+        {
+            "id": "-EnterSinnersRoad",
+            "name": "(Garmond) EnterSinnersRoad"
+        },
+        {
+            "id": "EnterMist"
+        },
+        {
+            "id": "LeaveMist"
+        },
+        {
+            "id": "-PhantomTrans"
+        },
+        {
+            "id": "Act2Started"
+        },
+        {
+            "id": "-CollectedWhitewardKey"
+        },
+        {
+            "id": "Menu",
+            "name": "Songclave Ventrica SQ"
+        },
+        {
+            "id": "BenchAny",
+            "name": "Goated Bench"
+        },
+        {
+            "id": "-SavedFleaChoralChambersCage"
+        },
+        {
+            "id": "-EnterTheSlab"
+        },
+        {
+            "id": "Menu",
+            "name": "Slab SQ"
+        },
+        {
+            "id": "-SavedFleaUnderworksCauldron",
+            "name": "(jubi) %s"
+        },
+        {
+            "id": "-Clawline"
+        },
+        {
+            "id": "PostClawlineArenaTrans"
+        },
+        {
+            "id": "-SawtoothCirclet"
+        },
+        {
+            "id": "-UnderworksTube"
+        },
+        {
+            "id": "EnterMountFay",
+            "name": "(1U, 1U) %s"
+        },
+        {
+            "id": "-UpperMountFayTrans"
+        },
+        {
+            "id": "FaydownCloakTrans"
+        },
+        {
+            "id": "-EnterMemorium",
+            "name": "(1D, 1U) %s"
+        },
+        {
+            "id": "-Voltvessels"
+        },
+        {
+            "id": "-SavedFleaGiantFlea"
+        },
+        {
+            "id": "Menu",
+            "name": "Memorium SQ"
+        },
+        {
+            "id": "-CogworkDancers"
+        },
+        {
+            "id": "EnterCogworkCore"
+        },
+        {
+            "id": "EnterWhisperingVaults"
+        },
+        {
+            "id": "-SavedFleaWhisperingVaults"
+        },
+        {
+            "id": "PaleOil1"
+        },
+        {
+            "id": "-NeedleUpgrade2",
+            "name": "(2U) %s"
+        },
+        {
+            "id": "TransitionExcludingDiscontinuities",
+            "name": "Needle 2 Exit"
+        },
+        {
+            "id": "ShellwoodBell"
+        },
+        {
+            "id": "Menu",
+            "name": "Moss Berries SQ"
+        },
+        {
+            "id": "-BlastedStepsStation"
+        },
+        {
+            "id": "EnterBlastedSteps"
+        },
+        {
+            "id": "-GreatConchfliesTrans"
+        },
+        {
+            "id": "NeedleStrikeTrans"
+        },
+        {
+            "id": "-SeenShakraSandsOfKarak"
+        },
+        {
+            "id": "-SavedFleaBlastedSteps"
+        },
+        {
+            "id": "-SavedFleaSandsOfKarak"
+        },
+        {
+            "id": "EnterVoltnest"
+        },
+        {
+            "id": "Menu",
+            "name": "Volt Filament SQ"
+        },
+        {
+            "id": "-SnareSetter",
+            "name": "(3D) (BB Bench) %s"
+        },
+        {
+            "id": "Menu",
+            "name": "Moss Mothers SQ"
+        },
+        {
+            "id": "MoorwingTrans",
+            "name": "(4U, 1U) %s"
+        },
+        {
+            "id": "-GreymoorBell"
+        },
+        {
+            "id": "-SavedFleaGreymoorLake"
+        },
+        {
+            "id": "Menu",
+            "name": "Craw Arena SQ"
+        },
+        {
+            "id": "-CraftingKit3"
+        },
+        {
+            "id": "-SavedFleaKratt"
+        },
+        {
+            "id": "-SeenShakraSinnersRoad",
+            "name": "(Prince) %s"
+        },
+        {
+            "id": "-Lugoli"
+        },
+        {
+            "id": "AnyTransition",
+            "name": "Lugoli Exit"
+        },
+        {
+            "id": "-SavedFleaSinnersRoad"
+        },
+        {
+            "id": "EnterBilewater"
+        },
+        {
+            "id": "-SavedFleaBilewaterThieves"
+        },
+        {
+            "id": "-SlabKeyApostate"
+        },
+        {
+            "id": "EnterBilewater"
+        },
+        {
+            "id": "-Groal"
+        },
+        {
+            "id": "Menu",
+            "name": "Groal SQ"
+        },
+        {
+            "id": "-SavedFleaGreymoorRoof"
+        },
+        {
+            "id": "-FatherOfTheFlame"
+        },
+        {
+            "id": "Menu",
+            "name": "Father of the Flame SQ"
+        },
+        {
+            "id": "-ToolPouch1"
+        },
+        {
+            "id": "-SavedFleaSlabBellway",
+            "name": "(4D, 1U) %s"
+        },
+        {
+            "id": "SavedFleaSlabCage"
+        },
+        {
+            "id": "-SlabKeyIndolent"
+        },
+        {
+            "id": "-SlabKeyHeretic"
+        },
+        {
+            "id": "Menu",
+            "name": "Key of Heretic SQ"
+        },
+        {
+            "id": "TrobbioTrans",
+            "name": "(1U) %s"
+        },
+        {
+            "id": "-SavedFleaSongclave"
+        },
+        {
+            "id": "-VaultkeepersMelody"
+        },
+        {
+            "id": "Menu",
+            "name": "Vaultkeeper's Melody SQ"
+        },
+        {
+            "id": "-SecondSentinelAwoken",
+            "name": "(Sherma, Cloaks) %s"
+        },
+        {
+            "id": "-SavedFleaChoralChambersWind"
+        },
+        {
+            "id": "EnterHighHalls"
+        },
+        {
+            "id": "EnterHighHallsArena",
+            "name": "(NO BENCH) %s"
+        },
+        {
+            "id": "-HighHallsArena"
+        },
+        {
+            "id": "Menu",
+            "name": "Conductors Melody SQ"
+        },
+        {
+            "id": "-SpoolFragment1"
+        },
+        {
+            "id": "TransitionExcludingDiscontinuities",
+            "name": "Sherma Rescued Exit"
+        },
+        {
+            "id": "Menu",
+            "name": "Surgeons Key SQ"
+        },
+        {
+            "id": "Menu",
+            "name": "(Cloaks, Dono) Garmond and Zaza SQ"
+        },
+        {
+            "id": "-PutrifiedDuctsStation",
+            "name": "(Get wishes) %s"
+        },
+        {
+            "id": "SeenFleatopiaEmpty"
+        },
+        {
+            "id": "ArchitectsMelodyTrans"
+        },
+        {
+            "id": "EnterLace2"
+        },
+        {
+            "id": "PostLace2ArenaTrans"
+        },
+        {
+            "id": "-BellwayTrans",
+            "name": "(2U, 1U) Travel to Slab"
+        },
+        {
+            "id": "Menu",
+            "name": "Broodmother SQ"
+        },
+        {
+            "id": "EnterSecondSentinel"
+        },
+        {
+            "id": "-SecondSentinel"
+        },
+        {
+            "id": "Menu",
+            "name": "Second Sentinel SQ"
+        },
+        {
+            "id": "-LastJudge",
+            "name": "(2U) %s"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "(1U) Couriers Start"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "(2U) (Last Dono get quests) Couriers"
+        },
+        {
+            "id": "-SavageBeastfly2"
+        },
+        {
+            "id": "Menu",
+            "name": "Savage Beastfly 2 SQ"
+        },
+        {
+            "id": "-CaravanTroupeFleatopia"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "(3D) %s"
+        },
+        {
+            "id": "TrailsEndMenu"
+        },
+        {
+            "id": "SilkAndSoulOffered",
+            "name": "(2D, 1U) %s"
+        },
+        {
+            "id": "-EnterBellhart",
+            "name": "(1D, 2D, 5D) %s"
+        },
+        {
+            "id": "Menu",
+            "name": "Shakra SQ"
+        },
+        {
+            "id": "EndingSplit",
+            "name": "(2U) Grand Mother Silk"
+        },
+        {
+            "id": "EnterDestroyedCogworks"
+        },
+        {
+            "id": "-DestroyedCogworksVoidArena"
+        },
+        {
+            "id": "-TransitionExcludingDiscontinuities",
+            "name": "Void Arena Exit"
+        },
+        {
+            "id": "-GreenPrinceInVerdania"
+        },
+        {
+            "id": "EnterBellEater"
+        },
+        {
+            "id": "-BeastlingCall"
+        },
+        {
+            "id": "EnterFarFields",
+            "name": "(2D, 3D) %s"
+        },
+        {
+            "id": "ForebrothersTrans"
+        },
+        {
+            "id": "EnterAbyss",
+            "name": "(BShard) %s"
+        },
+        {
+            "id": "SilkSoarTrans"
+        },
+        {
+            "id": "AbyssEscape"
+        },
+        {
+            "id": "-ElegyOfTheDeep",
+            "name": "(3U) %s"
+        },
+        {
+            "id": "EnterWormways"
+        },
+        {
+            "id": "-PlasmifiedZangoEncountered"
+        },
+        {
+            "id": "EnterSandsOfKarak",
+            "name": "(4U) %s"
+        },
+        {
+            "id": "-RagingConchflyTrans"
+        },
+        {
+            "id": "EnterKhannMemory"
+        },
+        {
+            "id": "KhannEncountered"
+        },
+        {
+            "id": "HeartKhann"
+        },
+        {
+            "id": "EnterSeth"
+        },
+        {
+            "id": "-Seth"
+        },
+        {
+            "id": "EnterNylethMemory"
+        },
+        {
+            "id": "HeartNyleth"
+        },
+        {
+            "id": "TormentedTrobbioEncountered",
+            "name": "(2D, B, 1U) %s"
+        },
+        {
+            "id": "TormentedTrobbioTrans"
+        },
+        {
+            "id": "EnterWhiteward"
+        },
+        {
+            "id": "-TheUnravelled",
+            "name": "Unravelled"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "(5U) %s"
+        },
+        {
+            "id": "EnterCrawCourtroom"
+        },
+        {
+            "id": "-Crawfather"
+        },
+        {
+            "id": "EnterVerdaniaMemory"
+        },
+        {
+            "id": "PalestagTrans"
+        },
+        {
+            "id": "-VerdaniaOrbsCollected"
+        },
+        {
+            "id": "EnterVerdaniaCastle"
+        },
+        {
+            "id": "HeartClover"
+        },
+        {
+            "id": "EnterRedMemory",
+            "name": "(3U) %s"
+        },
+        {
+            "id": "RedMemory"
+        },
+        {
+            "id": "EnterKarmelitaMemory",
+            "name": "(3D) %s"
+        },
+        {
+            "id": "-SkarrsingerKarmelita"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "(3D) Skarrsinger Karmelita Exit"
+        },
+        {
+            "id": "-GurrTheOutcastEncountered"
+        },
+        {
+            "id": "-GurrTheOutcast"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "(1D BC) Gurr the Outcast Exit"
+        },
+        {
+            "id": "-WatcherAtTheEdge",
+            "name": "(SQ) %s"
+        },
+        {
+            "id": "EnterMountFay",
+            "name": "(1D) %s"
+        },
+        {
+            "id": "-PinBadge"
+        },
+        {
+            "id": "Menu",
+            "name": "Pinstress SQ"
+        },
+        {
+            "id": "-LostGarmond"
+        },
+        {
+            "id": "FirstSinnerEncountered",
+            "name": "(1D BC) %s"
+        },
+        {
+            "id": "FirstSinner"
+        },
+        {
+            "id": "-LastDiveTrans",
+            "name": "(5D) %s"
+        },
+        {
+            "id": "LostLaceEncountered"
+        },
+        {
+            "id": "EndingSplit",
+            "icon": "LostLace",
+            "name": "Lost Lace"
+        }
     ],
-    "names": {
-        "Menu": [
-            "Weaver Effigy SQ",
-            "Greymoor Bellway SQ",
-            "Songclave Ventrica SQ",
-            "Slab SQ",
-            "Memorium SQ",
-            "Moss Berries SQ",
-            "Volt Filament SQ",
-            "Moss Mothers SQ",
-            "Craw Arena SQ",
-            "Groal SQ",
-            "Father of the Flame SQ",
-            "Key of Heretic SQ",
-            "Vaultkeeper's Melody SQ",
-            "Conductors Melody SQ",
-            "Surgeons Key SQ",
-            "(Cloaks, Dono) Garmond and Zaza SQ",
-            "Broodmother SQ",
-            "Second Sentinel SQ",
-            "Savage Beastfly 2 SQ",
-            "Shakra SQ",
-            "Pinstress SQ"
-        ],
-        "MarrowBell": "%s Exit",
-        "BellwayTrans": [
-            "(2U) Travel to Marrow",
-            "(2U) Travel to FF",
-            "(1D) Travel to Greymoor",
-            "(2U, 1U) Travel to Slab",
-            "(1U) Couriers Start",
-            "(2U) (Last Dono get quests) Couriers",
-            "(3D) %s",
-            "(5U) %s",
-            "(3D) Skarrsinger Karmelita Exit",
-            "(1D BC) Gurr the Outcast Exit"
-        ],
-        "EnterSinnersRoad": "(Garmond) EnterSinnersRoad",
-        "BenchAny": "Goated Bench",
-        "SavedFleaUnderworksCauldron": "(jubi) %s",
-        "EnterMountFay": ["(1U, 1U) %s", "(1D) %s"],
-        "EnterMemorium": "(1D, 1U) %s",
-        "NeedleUpgrade2": "(2U) %s",
-        "TransitionExcludingDiscontinuities": [
-            "Needle 2 Exit",
-            "Sherma Rescued Exit",
-            "Void Arena Exit"
-        ],
-        "SnareSetter": "(3D) (BB Bench) %s",
-        "MoorwingTrans": "(4U, 1U) %s",
-        "SeenShakraSinnersRoad": "(Prince) %s",
-        "AnyTransition": "Lugoli Exit",
-        "SavedFleaSlabBellway": "(4D, 1U) %s",
-        "TrobbioTrans": "(1U) %s",
-        "SecondSentinelAwoken": "(Sherma, Cloaks) %s",
-        "EnterHighHallsArena": "(NO BENCH) %s",
-        "PutrifiedDuctsStation": "(Get wishes) %s",
-        "LastJudge": "(2U) %s",
-        "SilkAndSoulOffered": "(2D, 1U) %s",
-        "EnterBellhart": "(1D, 2D, 5D) %s",
-        "EndingSplit": ["(2U) Grand Mother Silk", "Lost Lace"],
-        "EnterFarFields": "(2D, 3D) %s",
-        "EnterAbyss": "(BShard) %s",
-        "ElegyOfTheDeep": "(3U) %s",
-        "EnterSandsOfKarak": "(4U) %s",
-        "TormentedTrobbioEncountered": "(2D, B, 1U) %s",
-        "TheUnravelled": "Unravelled",
-        "EnterRedMemory": "(3U) %s",
-        "EnterKarmelitaMemory": "(3D) %s",
-        "WatcherAtTheEdge": "(SQ) %s",
-        "FirstSinnerEncountered": "(1D BC) %s",
-        "LastDiveTrans": "(5D) %s"
-    },
-    "icons": {
-        "EndingSplit": ["EndingSplit", "LostLace"]
-    },
     "gameName": "Hollow Knight: Silksong",
     "variables": {
         "All Bosses Subcategory": "No Major Glitches",

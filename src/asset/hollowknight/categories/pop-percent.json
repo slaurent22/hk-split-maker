@@ -1,32 +1,84 @@
 {
     "categoryName": "PoP%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "BlueLake",
-        "DreamNail",
-        "ElderHuEssence",
-        "MantisClaw",
-        "GalienEssence",
-        "XeroEssence",
-        "GorgeousHusk",
-        "LumaflyLantern",
-        "SlyKey",
-        "CrystalHeart",
-        "ShadeSoul",
-        "DesolateDive",
-        "SoulTyrantEssence",
-        "TollBenchBasin",
-        "BrokenVessel",
-        "MonarchWings",
-        "DreamGate",
-        "FailedChampionEssence",
-        "GorbEssence",
-        "NoEyesEssence",
-        "WhitePalaceEntry",
-        "PathOfPainEntry",
-        "PathOfPain"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "ElderHuEssence"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "GalienEssence"
+        },
+        {
+            "id": "XeroEssence"
+        },
+        {
+            "id": "GorgeousHusk"
+        },
+        {
+            "id": "LumaflyLantern"
+        },
+        {
+            "id": "SlyKey"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "SoulTyrantEssence"
+        },
+        {
+            "id": "TollBenchBasin"
+        },
+        {
+            "id": "BrokenVessel"
+        },
+        {
+            "id": "MonarchWings"
+        },
+        {
+            "id": "DreamGate"
+        },
+        {
+            "id": "FailedChampionEssence"
+        },
+        {
+            "id": "GorbEssence"
+        },
+        {
+            "id": "NoEyesEssence"
+        },
+        {
+            "id": "WhitePalaceEntry"
+        },
+        {
+            "id": "PathOfPainEntry"
+        },
+        {
+            "id": "PathOfPain"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

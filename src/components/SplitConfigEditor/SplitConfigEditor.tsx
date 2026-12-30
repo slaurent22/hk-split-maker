@@ -6,12 +6,13 @@ import type { ItemInterface } from "react-sortablejs";
 import { ReactSortable } from "react-sortablejs";
 import { Tab, TabList, TabPanel, Tabs } from "react-tabs";
 import { useCurrentGame } from "../../hooks";
-import type { Config } from "../../lib/lss";
+import type { Config, Split } from "../../lib/lss";
 import SplitSelect from "./SplitSelect";
 import type { SplitOption } from "./SplitSelectOption";
 import "react-tabs/style/react-tabs.css";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
+import { stringifyConfig } from "../SplitMaker/utils/stringifyConfig";
 import AddFirstAutosplit from "./AddFirstAutosplit";
 import EndTriggeringAutosplit from "./EndTriggeringAutosplit";
 import SingleAutosplitSelect from "./SingleAutosplitSelect";
@@ -25,19 +26,26 @@ interface Props {
   value: string;
 }
 
-type SplitIdItemInterface = ItemInterface & { splitId: string };
+type SplitIdItemInterface = ItemInterface & { split: Split };
 
 function getItemInterfaceArr(
-  splitIds: Array<string>,
+  splits: Array<Split>,
 ): Array<SplitIdItemInterface> {
-  return splitIds.map((splitId, index) => ({
+  return splits.map((split, index) => ({
     id: index,
-    splitId,
+    split,
   }));
 }
 
 function hasSplits(parsedConfig: Partial<Config>): parsedConfig is Config {
-  return parsedConfig.splitIds ? parsedConfig.splitIds.length > 0 : false;
+  return parsedConfig.splits ? parsedConfig.splits.length > 0 : false;
+}
+
+function splitsAreTheSame(a: Split, b: Split | undefined): boolean {
+  if (!b) {
+    return false;
+  }
+  return a.id === b.id && a.name === b.name && a.icon === b.icon;
 }
 
 export default function SplitConfigEditor(props: Props): ReactNode {
@@ -53,7 +61,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
   };
 
   const onChangeParsedConfig = (value: Partial<Config>): void => {
-    onChange(JSON.stringify(value, null, 4));
+    onChange(stringifyConfig(value));
   };
 
   const onChangeSplitSelect = (split: SplitOption | null): void => {
@@ -67,8 +75,8 @@ export default function SplitConfigEditor(props: Props): ReactNode {
     }
     try {
       const currentConfig = JSON5.parse<Config>(currentValue);
-      currentConfig.splitIds.push(split.value);
-      editorRef.current.setValue(`${JSON.stringify(currentConfig, null, 4)}\n`);
+      currentConfig.splits.push({ id: split.value });
+      editorRef.current.setValue(`${stringifyConfig(currentConfig)}\n`);
     } catch (e) {
       console.error("Failed to parse config from editor:", e);
     }
@@ -84,16 +92,18 @@ export default function SplitConfigEditor(props: Props): ReactNode {
   const game = useCurrentGame();
 
   const sortableSetList = (items: Array<SplitIdItemInterface>): void => {
-    const splitIds = items.map(({ splitId }) => splitId);
+    const splits = items.map(({ split }) => split);
     // ReactSortable also calls setList on mount, which is not a user edit
     const unchanged =
-      splitIds.length === parsedConfig.splitIds?.length &&
-      splitIds.every((id, i) => id === parsedConfig.splitIds?.[i]);
+      splits.length === parsedConfig.splits?.length &&
+      splits.every((split, i) =>
+        splitsAreTheSame(split, parsedConfig?.splits?.[i]),
+      );
     if (unchanged) {
       return;
     }
     // only invoke onChange if the order changed. Otherwise, merely opening the UI tab enables the Share button.
-    onChangeParsedConfig({ ...parsedConfig, splitIds });
+    onChangeParsedConfig({ ...parsedConfig, splits });
   };
 
   const disabled = props.isLoading || props.isGeneratingSplits;
@@ -139,10 +149,10 @@ export default function SplitConfigEditor(props: Props): ReactNode {
           <ReactSortable
             dragClass="autosplits-sortable-drag-class"
             ghostClass="autosplits-sortable-ghost-class"
-            list={getItemInterfaceArr(parsedConfig.splitIds)}
+            list={getItemInterfaceArr(parsedConfig.splits)}
             setList={sortableSetList}
           >
-            {parsedConfig.splitIds.map((splitId, index) => (
+            {parsedConfig.splits.map((split, index) => (
               <SingleAutosplitSelect
                 disabled={disabled}
                 id={`single-autosplit-select-${index}`}
@@ -151,7 +161,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
                 key={index}
                 onChange={onChangeParsedConfig}
                 parsedConfig={parsedConfig}
-                splitId={splitId}
+                splitId={split.id}
               />
             ))}
           </ReactSortable>

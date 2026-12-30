@@ -1,34 +1,19 @@
+import icons from "../../asset/hollowknight/icons/icons";
 import { hkParseSplitsDefinitions } from "../../lib/splits";
 import type { SplitDefinition } from "../../lib/splits-shared";
-import type {
-  SchemaOverridePropItem,
-  SchemaPropertyOptions,
-} from "../../types/schema.d";
 import SplitConfigSchemaSource from "./splits.schema.json";
 
 const SPLITS: Array<SplitDefinition> = [...hkParseSplitsDefinitions().values()];
 
-const SPLITS_SCHEMA = SPLITS.map(
-  ({ description: title, tooltip: description, id }) => ({
-    const: id,
-    description,
-    title,
-  }),
-);
+const SPLITS_SCHEMA = SPLITS.map(({ description, tooltip, id }) => ({
+  documentation: `${description}: ${tooltip}`,
+  id,
+}));
 
-const SUBSPLITS_SCHEMA = SPLITS.map(
-  ({ description: title, tooltip: description, id }) => ({
-    const: `-${id}`,
-    description: `(subsplit) ${description}`,
-    title,
-  }),
-);
-
-interface SplitIdItem {
-  const: string;
-  description: string;
-  title: string;
-}
+const SUBSPLITS_SCHEMA = SPLITS_SCHEMA.map(({ id, documentation }) => ({
+  documentation: `(subsplit) ${documentation}`,
+  id: `-${id}`,
+}));
 
 const startTriggers = SplitConfigSchemaSource.properties
   .startTriggeringAutosplit as {
@@ -37,41 +22,27 @@ const startTriggers = SplitConfigSchemaSource.properties
 
 startTriggers.enum = startTriggers.enum.concat(SPLITS.map(({ id }) => id));
 
-const items = SplitConfigSchemaSource.properties.splitIds.items as {
-  oneOf: Array<SplitIdItem>;
+// a single enum validates far faster than a oneOf with a branch per split
+const splitId = SplitConfigSchemaSource.properties.splits.items.properties
+  .id as {
+  enum: Array<string>;
+  enumDescriptions: Array<string>;
 };
 
-items.oneOf = items.oneOf.concat(SPLITS_SCHEMA).concat(SUBSPLITS_SCHEMA);
+const allSplits = SPLITS_SCHEMA.concat(SUBSPLITS_SCHEMA);
+splitId.enum = allSplits.map(({ id }) => id);
+splitId.enumDescriptions = allSplits.map(({ documentation }) => documentation);
 
-const overrideSchemaPropItem = (
-  description: string,
-): SchemaOverridePropItem => ({
-  oneOf: [
-    {
-      description,
-      type: "string",
-    },
-    {
-      description,
-      items: {
-        type: "string",
-      },
-      type: "array",
-    },
-  ],
-});
+// biome-ignore lint/nursery/useExplicitType: I can't be bothered
+const { endingSplit, splits } = SplitConfigSchemaSource.properties;
+const iconSchemas = [
+  endingSplit.properties.icon,
+  splits.items.properties.icon,
+] as Array<{ enum: Array<string> }>;
 
-const namesProperties: Record<string, unknown> = {};
-const iconsProperties: Record<string, unknown> = {};
-for (const split of SPLITS_SCHEMA) {
-  namesProperties[split.const] = overrideSchemaPropItem(split.description);
-  iconsProperties[split.const] = overrideSchemaPropItem(split.description);
+for (const iconSchema of iconSchemas) {
+  iconSchema.enum = Object.keys(icons);
 }
-const names: SchemaPropertyOptions = SplitConfigSchemaSource.properties.names;
-names.properties = namesProperties;
-
-const icons: SchemaPropertyOptions = SplitConfigSchemaSource.properties.icons;
-icons.properties = iconsProperties;
 
 // biome-ignore lint/plugin: re-exporting a mutated import, no inline form exists
 export default SplitConfigSchemaSource;

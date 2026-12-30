@@ -1,23 +1,37 @@
 {
     "categoryName": "Al2ba%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "Aluba",
-        "MantisClaw",
-        "SporeShroom",
-        "DeepnestSpa",
-        "QueensGardensEntry",
-        "ManualSplit"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "Aluba",
+            "name": "A1uba"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "SporeShroom"
+        },
+        {
+            "id": "DeepnestSpa"
+        },
+        {
+            "id": "QueensGardensEntry"
+        },
+        {
+            "id": "ManualSplit",
+            "icon": "Aluba",
+            "name": "Al2ba (Manual Split)"
+        }
     ],
-    "names": {
-        "Aluba": "A1uba",
-        "ManualSplit": "Al2ba (Manual Split)"
-    },
-    "icons": {
-        "ManualSplit": "Aluba"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

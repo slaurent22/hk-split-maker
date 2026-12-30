@@ -1,20 +1,38 @@
 {
     "categoryName": "Myla's Revenge",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "FungalWastesEntry",
-        "MantisClaw",
-        "Lemm2",
-        "StoreroomsStation",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "PlayerDeath"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "FungalWastesEntry"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "Lemm2"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "LumaflyLantern"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "PlayerDeath",
+            "name": "Myla's Revenge"
+        }
     ],
-    "names": {
-        "PlayerDeath": "Myla's Revenge"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

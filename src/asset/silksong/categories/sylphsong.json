@@ -1,118 +1,248 @@
 {
     "categoryName": "Sylphsong%",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "HuntersMarchPostMiddleArenaTransition",
-        "SwiftStepTrans",
-        "-DeepDocksStation",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "-OnObtainMemoryLocket",
-        "GreymoorBell",
-        "-GreymoorStation",
-        "-OnObtainMemoryLocket",
-        "-Moorwing",
-        "EnterShellwood",
-        "ClingGripTrans",
-        "Widow",
-        "BellhartBell",
-        "-SoldRelic",
-        "-NeedleUpgrade1",
-        "-OnObtainMemoryLocket",
-        "ShellwoodBell",
-        "-ShellwoodStation",
-        "-OnObtainMemoryLocket",
-        "Act2Started",
-        "-BenchAny",
-        "SlabStation",
-        "EnterCogworkDancers",
-        "-CogworkDancers",
-        "EnterCogworkCore",
-        "EnterWhisperingVaults",
-        "TrobbioTrans",
-        "-BenchAny",
-        "-OnObtainMemoryLocket",
-        "PostClawlineArenaTrans",
-        "-OnObtainMemoryLocket",
-        "-GrandBellwayStation",
-        "EnterMountFay",
-        "FaydownCloakTrans",
-        "-BenchAny",
-        "-OnObtainMemoryLocket",
-        "TwistedBud",
-        "-OnObtainMemoryLocket",
-        "EnterUpperPharloomBay",
-        "-OnObtainMemoryLocket",
-        "BoatbugTrans",
-        "-BoatbugTrans",
-        "BoatbugTrans",
-        "-BoatbugTrans",
-        "BoatbugTrans",
-        "SeafarerCrestTrans",
-        "-OnObtainMemoryLocket",
-        "BoatbugTrans",
-        "-OnObtainMemoryLocket",
-        "-BilewaterStation",
-        "BellwayTrans",
-        "-OnObtainMemoryLocket",
-        "-SavageBeastfly1",
-        "BeastCrestTrans",
-        "-CurseCrest",
-        "TransitionExcludingDiscontinuities",
-        "-OnObtainMemoryLocket",
-        "BellwayTrans",
-        "-OnObtainMemoryLocket",
-        "Menu",
-        "SteelSpines",
-        "WitchCrestTrans",
-        "ReaperCrestTrans",
-        "WandererCrestTrans",
-        "Sylphsong"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "MossMotherTrans"
+        },
+        {
+            "id": "SilkSpearTrans"
+        },
+        {
+            "id": "MarrowBell"
+        },
+        {
+            "id": "HuntersMarchPostMiddleArenaTransition"
+        },
+        {
+            "id": "SwiftStepTrans"
+        },
+        {
+            "id": "-DeepDocksStation"
+        },
+        {
+            "id": "Lace1Trans"
+        },
+        {
+            "id": "DriftersCloakTrans"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Mort Locket"
+        },
+        {
+            "id": "GreymoorBell"
+        },
+        {
+            "id": "-GreymoorStation"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Rat Maze Locket"
+        },
+        {
+            "id": "-Moorwing"
+        },
+        {
+            "id": "EnterShellwood"
+        },
+        {
+            "id": "ClingGripTrans"
+        },
+        {
+            "id": "Widow"
+        },
+        {
+            "id": "BellhartBell"
+        },
+        {
+            "id": "-SoldRelic"
+        },
+        {
+            "id": "-NeedleUpgrade1"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Frey Locket"
+        },
+        {
+            "id": "ShellwoodBell"
+        },
+        {
+            "id": "-ShellwoodStation"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Blasted Locket"
+        },
+        {
+            "id": "Act2Started"
+        },
+        {
+            "id": "-BenchAny",
+            "name": "Spa Bench"
+        },
+        {
+            "id": "SlabStation"
+        },
+        {
+            "id": "EnterCogworkDancers"
+        },
+        {
+            "id": "-CogworkDancers"
+        },
+        {
+            "id": "EnterCogworkCore"
+        },
+        {
+            "id": "EnterWhisperingVaults"
+        },
+        {
+            "id": "TrobbioTrans"
+        },
+        {
+            "id": "-BenchAny",
+            "name": "Twelfth Architect Bench"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Underworks Locket"
+        },
+        {
+            "id": "PostClawlineArenaTrans"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Grand Bellway Locket"
+        },
+        {
+            "id": "-GrandBellwayStation"
+        },
+        {
+            "id": "EnterMountFay",
+            "name": "{%s} (1U) %s"
+        },
+        {
+            "id": "FaydownCloakTrans"
+        },
+        {
+            "id": "-BenchAny",
+            "name": "(1D) Cardinius Bench"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Whispering Vaults Locket"
+        },
+        {
+            "id": "TwistedBud"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Memorium Locket"
+        },
+        {
+            "id": "EnterUpperPharloomBay"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Squill Locket"
+        },
+        {
+            "id": "BoatbugTrans",
+            "name": "(-25) Enter Twin Isles"
+        },
+        {
+            "id": "-BoatbugTrans",
+            "name": "Enter Pharloom Bay"
+        },
+        {
+            "id": "BoatbugTrans",
+            "name": "(3D) Enter Sharpshoal Reef"
+        },
+        {
+            "id": "-BoatbugTrans",
+            "name": "Enter Pharloom Bay"
+        },
+        {
+            "id": "BoatbugTrans",
+            "name": "(4D) Enter Scourer's Fort"
+        },
+        {
+            "id": "SeafarerCrestTrans"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Scourer's Fort Locket"
+        },
+        {
+            "id": "BoatbugTrans",
+            "name": "Enter Pharloom Bay"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Bilewater Bellway Locket"
+        },
+        {
+            "id": "-BilewaterStation"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "{Bellway to Deep Docks} (3D) Bellway to Deep Docks"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Savage Beastfly Locket"
+        },
+        {
+            "id": "-SavageBeastfly1",
+            "name": "Savage Beastfly"
+        },
+        {
+            "id": "BeastCrestTrans"
+        },
+        {
+            "id": "-CurseCrest",
+            "name": "(2D) %s"
+        },
+        {
+            "id": "TransitionExcludingDiscontinuities",
+            "name": "Curse Crest Exit"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Marrow Arena Locket"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "{Bellway to Greymoor} (2D) Bellway to Greymoor"
+        },
+        {
+            "id": "-OnObtainMemoryLocket",
+            "name": "Halfway Home Locket"
+        },
+        {
+            "id": "Menu",
+            "name": "Yarnaby SQ"
+        },
+        {
+            "id": "SteelSpines"
+        },
+        {
+            "id": "WitchCrestTrans"
+        },
+        {
+            "id": "ReaperCrestTrans"
+        },
+        {
+            "id": "WandererCrestTrans",
+            "name": "(3U) %s"
+        },
+        {
+            "id": "Sylphsong"
+        }
     ],
-    "names": {
-        "OnObtainMemoryLocket": [
-            "Mort Locket",
-            "Rat Maze Locket",
-            "Frey Locket",
-            "Blasted Locket",
-            "Underworks Locket",
-            "Grand Bellway Locket",
-            "Whispering Vaults Locket",
-            "Memorium Locket",
-            "Squill Locket",
-            "Scourer's Fort Locket",
-            "Bilewater Bellway Locket",
-            "Savage Beastfly Locket",
-            "Marrow Arena Locket",
-            "Halfway Home Locket"
-        ],
-        "BenchAny": [
-            "Spa Bench",
-            "Twelfth Architect Bench",
-            "(1D) Cardinius Bench"
-        ],
-        "EnterMountFay": "{%s} (1U) %s",
-        "BoatbugTrans": [
-            "(-25) Enter Twin Isles",
-            "Enter Pharloom Bay",
-            "(3D) Enter Sharpshoal Reef",
-            "Enter Pharloom Bay",
-            "(4D) Enter Scourer's Fort",
-            "Enter Pharloom Bay"
-        ],
-        "BellwayTrans": [
-            "{Bellway to Deep Docks} (3D) Bellway to Deep Docks",
-            "{Bellway to Greymoor} (2D) Bellway to Greymoor"
-        ],
-        "SavageBeastfly1": "Savage Beastfly",
-        "CurseCrest": "(2D) %s",
-        "TransitionExcludingDiscontinuities": "Curse Crest Exit",
-        "Menu": "Yarnaby SQ",
-        "WandererCrestTrans": "(3U) %s"
-    },
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {
         "Sylphsong% Subcategory": "No Major Glitches"

@@ -1,31 +1,73 @@
 {
     "categoryName": "9 Silkeaters",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "MoorwingTrans",
-        "ClingGripTrans",
-        "EnterBlastedSteps",
-        "BellhartBell",
-        "EnterSinnersRoad",
-        "EnterMist",
-        "LeaveMist",
-        "CollectedWhitewardKey",
-        "CogworkDancers",
-        "EnterWhisperingVaults",
-        "EnterWhiteward",
-        "PostClawlineArenaTrans",
-        "UnderworksTube",
-        "Forebrothers",
-        "ManualSplit"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "MossMotherTrans"
+        },
+        {
+            "id": "SilkSpearTrans"
+        },
+        {
+            "id": "MarrowBell"
+        },
+        {
+            "id": "SwiftStepTrans"
+        },
+        {
+            "id": "Lace1Trans"
+        },
+        {
+            "id": "DriftersCloakTrans"
+        },
+        {
+            "id": "MoorwingTrans"
+        },
+        {
+            "id": "ClingGripTrans"
+        },
+        {
+            "id": "EnterBlastedSteps"
+        },
+        {
+            "id": "BellhartBell"
+        },
+        {
+            "id": "EnterSinnersRoad"
+        },
+        {
+            "id": "EnterMist"
+        },
+        {
+            "id": "LeaveMist"
+        },
+        {
+            "id": "CollectedWhitewardKey"
+        },
+        {
+            "id": "CogworkDancers"
+        },
+        {
+            "id": "EnterWhisperingVaults"
+        },
+        {
+            "id": "EnterWhiteward"
+        },
+        {
+            "id": "PostClawlineArenaTrans"
+        },
+        {
+            "id": "UnderworksTube"
+        },
+        {
+            "id": "Forebrothers"
+        },
+        {
+            "id": "ManualSplit",
+            "name": "9 Silkeaters (%s)"
+        }
     ],
-    "names": {
-        "ManualSplit": "9 Silkeaters (%s)"
-    },
     "gameName": "Hollow Knight: Silksong Category Extensions"
 }

@@ -1,41 +1,111 @@
 {
     "categoryName": "All Bellways",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "-SavedFleaDeepDocksSprint",
-        "SwiftStepTrans",
-        "-DeepDocksStation",
-        "-SavedFleaDeepDocksBellway",
-        "Lace1Trans",
-        "-SavedFleaFarFieldsTrap",
-        "DriftersCloakTrans",
-        "-FarFieldsStation",
-        "GreymoorBell",
-        "-SavedFleaHuntersMarch",
-        "-SavedFleaMarrow",
-        "-CaravanTroupeGreymoor",
-        "-BellhartStation",
-        "EnterShellwood",
-        "-ShellwoodStation",
-        "ClingGripTrans",
-        "-Widow",
-        "BellhartBell",
-        "-GreymoorStation",
-        "-EnterSinnersRoad",
-        "-EnterBilewater",
-        "BilewaterStation",
-        "-ShellwoodBell",
-        "-BlastedStepsStation",
-        "Act2Started",
-        "-BenchAny",
-        "SlabStation",
-        "-GrandBellwayStation",
-        "EnterMemorium",
-        "-EnterPutrifiedDucts",
-        "PutrifiedDuctsStation"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "MossMotherTrans"
+        },
+        {
+            "id": "SilkSpearTrans"
+        },
+        {
+            "id": "MarrowBell"
+        },
+        {
+            "id": "-SavedFleaDeepDocksSprint"
+        },
+        {
+            "id": "SwiftStepTrans"
+        },
+        {
+            "id": "-DeepDocksStation"
+        },
+        {
+            "id": "-SavedFleaDeepDocksBellway"
+        },
+        {
+            "id": "Lace1Trans"
+        },
+        {
+            "id": "-SavedFleaFarFieldsTrap"
+        },
+        {
+            "id": "DriftersCloakTrans"
+        },
+        {
+            "id": "-FarFieldsStation"
+        },
+        {
+            "id": "GreymoorBell"
+        },
+        {
+            "id": "-SavedFleaHuntersMarch"
+        },
+        {
+            "id": "-SavedFleaMarrow"
+        },
+        {
+            "id": "-CaravanTroupeGreymoor"
+        },
+        {
+            "id": "-BellhartStation"
+        },
+        {
+            "id": "EnterShellwood"
+        },
+        {
+            "id": "-ShellwoodStation"
+        },
+        {
+            "id": "ClingGripTrans"
+        },
+        {
+            "id": "-Widow"
+        },
+        {
+            "id": "BellhartBell"
+        },
+        {
+            "id": "-GreymoorStation"
+        },
+        {
+            "id": "-EnterSinnersRoad"
+        },
+        {
+            "id": "-EnterBilewater"
+        },
+        {
+            "id": "BilewaterStation"
+        },
+        {
+            "id": "-ShellwoodBell"
+        },
+        {
+            "id": "-BlastedStepsStation"
+        },
+        {
+            "id": "Act2Started"
+        },
+        {
+            "id": "-BenchAny"
+        },
+        {
+            "id": "SlabStation"
+        },
+        {
+            "id": "-GrandBellwayStation"
+        },
+        {
+            "id": "EnterMemorium"
+        },
+        {
+            "id": "-EnterPutrifiedDucts"
+        },
+        {
+            "id": "PutrifiedDuctsStation"
+        }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {

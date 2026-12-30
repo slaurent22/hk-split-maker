@@ -1,33 +1,87 @@
 {
     "categoryName": "All Skills",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "HowlingWraiths",
-        "BlueLake",
-        "TransGorgeousHusk",
-        "EnterSanctum",
-        "DesolateDive",
-        "StoreroomsStation",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "CycloneSlash",
-        "ShadeSoul",
-        "BlackKnightTrans",
-        "EnterHornet2",
-        "KingsBrand",
-        "DashSlash",
-        "TransTear",
-        "MonarchWings",
-        "ShadeCloak",
-        "AbyssShriek",
-        "GreatSlash",
-        "Monomon",
-        "Hegemol",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "HowlingWraiths"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "TransGorgeousHusk"
+        },
+        {
+            "id": "EnterSanctum"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "DescendingDark"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "CycloneSlash"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "BlackKnightTrans"
+        },
+        {
+            "id": "EnterHornet2"
+        },
+        {
+            "id": "KingsBrand"
+        },
+        {
+            "id": "DashSlash"
+        },
+        {
+            "id": "TransTear"
+        },
+        {
+            "id": "MonarchWings"
+        },
+        {
+            "id": "ShadeCloak"
+        },
+        {
+            "id": "AbyssShriek"
+        },
+        {
+            "id": "GreatSlash"
+        },
+        {
+            "id": "Monomon"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

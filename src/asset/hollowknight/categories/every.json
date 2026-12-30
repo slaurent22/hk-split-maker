@@ -1,764 +1,2280 @@
 {
     "categoryName": "EVERY AUTOSPLIT",
-    "splitIds": [
-        "StartNewGame",
-        "StartPantheon",
-        "RandoWake",
-        "EndingSplit",
-        "EndingA",
-        "EndingB",
-        "EndingC",
-        "EndingD",
-        "EndingE",
-        "AbyssShriek",
-        "CrystalHeart",
-        "CycloneSlash",
-        "DashSlash",
-        "DescendingDark",
-        "DesolateDive",
-        "DreamNail",
-        "DreamNail2",
-        "DreamGate",
-        "GreatSlash",
-        "HowlingWraiths",
-        "IsmasTear",
-        "MantisClaw",
-        "MonarchWings",
-        "MothwingCloak",
-        "ShadeCloak",
-        "ShadeSoul",
-        "VengefulSpirit",
-        "CityKey",
-        "HasDelicateFlower",
-        "ElegantKey",
-        "ElegantKeyShoptimised",
-        "GodTuner",
-        "HuntersMark",
-        "KingsBrand",
-        "LoveKey",
-        "LumaflyLantern",
-        "PaleLurkerKey",
-        "PaleOre",
-        "SalubrasBlessing",
-        "SimpleKey",
-        "SlyKey",
-        "TramPass",
-        "MaskFragment1",
-        "MaskFragment2",
-        "MaskFragment3",
-        "Mask1",
-        "MaskFragment5",
-        "MaskFragment6",
-        "MaskFragment7",
-        "Mask2",
-        "MaskFragment9",
-        "MaskFragment10",
-        "MaskFragment11",
-        "Mask3",
-        "MaskFragment13",
-        "MaskFragment14",
-        "MaskFragment15",
-        "Mask4",
-        "Mask5",
-        "NailUpgrade1",
-        "NailUpgrade2",
-        "NailUpgrade3",
-        "NailUpgrade4",
-        "NailUpgrade1Transition",
-        "NailUpgrade2Transition",
-        "NailUpgrade3Transition",
-        "NailUpgrade4Transition",
-        "VesselFragment1",
-        "VesselFragment2",
-        "Vessel1",
-        "VesselFragment4",
-        "VesselFragment5",
-        "Vessel2",
-        "VesselFragment7",
-        "VesselFragment8",
-        "Vessel3",
-        "MaskShardMawlek",
-        "MaskShardGrubfather",
-        "MaskShardGoam",
-        "MaskShardQueensStation",
-        "MaskShardBretta",
-        "MaskShardStoneSanctuary",
-        "MaskShardWaterways",
-        "MaskShardFungalCore",
-        "MaskShardEnragedGuardian",
-        "MaskShardHive",
-        "MaskShardSeer",
-        "MaskShardFlower",
-        "VesselFragGreenpath",
-        "VesselFragCrossroadsLift",
-        "VesselFragKingsStation",
-        "VesselFragGarpedes",
-        "VesselFragStagNest",
-        "VesselFragSeer",
-        "VesselFragFountain",
-        "BrokenVessel",
-        "BrokenVesselTrans",
-        "BroodingMawlek",
-        "EnterBroodingMawlek",
-        "Collector",
-        "TransCollector",
-        "CrystalGuardian1",
-        "CrystalGuardian2",
-        "DungDefender",
-        "DungDefenderIdol",
-        "GladeIdol",
-        "ElderHu",
-        "ElderHuEssence",
-        "ElderHuTrans",
-        "FalseKnight",
-        "FailedKnight",
-        "FailedChampionEssence",
-        "Flukemarm",
-        "Galien",
-        "GalienEssence",
-        "GodTamer",
-        "Gorb",
-        "GorbEssence",
-        "GreyPrince",
-        "GreyPrinceEssence",
-        "OnDefeatGPZ",
-        "GruzMother",
-        "HiveKnight",
-        "EnterHiveKnight",
-        "Hornet1",
-        "EnterHornet1",
-        "Hornet2",
-        "EnterHornet2",
-        "LostKin",
-        "LostKinEssence",
-        "MantisLords",
-        "Markoth",
-        "MarkothEssence",
-        "Marmu",
-        "MarmuEssence",
-        "MegaMossCharger",
-        "MegaMossChargerTrans",
-        "NightmareKingGrimm",
-        "NoEyes",
-        "NoEyesEssence",
-        "Nosk",
-        "EnterNosk",
-        "KilledOblobbles",
-        "MatoOroNailBros",
-        "PureVessel",
-        "RadianceBoss",
-        "HollowKnightBoss",
-        "SheoPaintmaster",
-        "SlyNailsage",
-        "SoulMaster",
-        "SoulMasterPhase1",
-        "EnterSoulMaster",
-        "SoulMasterEncountered",
-        "SoulSanctumSeal",
-        "SoulTyrant",
-        "SoulTyrantEssence",
-        "SoulTyrantEssenceWithSanctumGrub",
-        "TraitorLord",
-        "TroupeMasterGrimm",
-        "EnterTMG",
-        "Uumuu",
-        "UumuuEncountered",
-        "BlackKnight",
-        "BlackKnightTrans",
-        "WhiteDefender",
-        "WhiteDefenderEssence",
-        "OnDefeatWhiteDefender",
-        "Xero",
-        "XeroEssence",
-        "VengeflyKingP",
-        "GruzMotherP",
-        "FalseKnightP",
-        "MassiveMossChargerP",
-        "Hornet1P",
-        "GorbP",
-        "DungDefenderP",
-        "SoulWarriorP",
-        "BroodingMawlekP",
-        "OroMatoNailBrosP",
-        "XeroP",
-        "CrystalGuardianP",
-        "SoulMasterP",
-        "OblobblesP",
-        "MantisLordsP",
-        "MarmuP",
-        "NoskP",
-        "FlukemarmP",
-        "BrokenVesselP",
-        "SheoPaintmasterP",
-        "HiveKnightP",
-        "ElderHuP",
-        "CollectorP",
-        "GodTamerP",
-        "TroupeMasterGrimmP",
-        "GalienP",
-        "GreyPrinceZoteP",
-        "UumuuP",
-        "Hornet2P",
-        "SlyP",
-        "EnragedGuardianP",
-        "LostKinP",
-        "NoEyesP",
-        "TraitorLordP",
-        "WhiteDefenderP",
-        "FailedChampionP",
-        "MarkothP",
-        "WatcherKnightsP",
-        "SoulTyrantP",
-        "PureVesselP",
-        "NoskHornetP",
-        "NightmareKingGrimmP",
-        "RadianceP",
-        "Hegemol",
-        "Lurien",
-        "Monomon",
-        "HegemolDreamer",
-        "LurienDreamer",
-        "MonomonDreamer",
-        "Dreamer1",
-        "Dreamer2",
-        "Dreamer3",
-        "PreGrimmShop",
-        "PreGrimmShopTrans",
-        "SlyShopFinished",
-        "AbyssDoor",
-        "AbyssLighthouse",
-        "CanOvercharm",
-        "UnchainedHollowKnight",
-        "WatcherChandelier",
-        "CityGateOpen",
-        "CityGateAndMantisLords",
-        "PlayerDeath",
-        "ShadeKilled",
-        "LumaflyLanternTransition",
-        "FlowerQuest",
-        "FlowerRewardGiven",
-        "HappyCouplePlayerDataEvent",
-        "WhiteDefenderStatueUnlocked",
-        "NailsmithKilled",
-        "NailsmithChoice",
-        "NightmareLantern",
-        "NightmareLanternDestroyed",
-        "HollowKnightDreamnail",
-        "SeerDeparts",
-        "SpiritGladeOpen",
-        "BeastsDenTrapBench",
-        "EternalOrdealUnlocked",
-        "EternalOrdealAchieved",
-        "RidingStag",
-        "StagMoved",
-        "SavedCloth",
-        "MineLiftOpened",
-        "PureSnail",
-        "ColosseumBronzeUnlocked",
-        "ColosseumSilverUnlocked",
-        "ColosseumGoldUnlocked",
-        "ColosseumBronze",
-        "ColosseumSilver",
-        "ColosseumGold",
-        "ColosseumBronzeEntry",
-        "ColosseumSilverEntry",
-        "ColosseumGoldEntry",
-        "ColosseumBronzeExit",
-        "ColosseumSilverExit",
-        "ColosseumGoldExit",
-        "Pantheon1",
-        "Pantheon2",
-        "Pantheon3",
-        "Pantheon4",
-        "Pantheon5",
-        "PathOfPain",
-        "AspidHunter",
-        "Aluba",
-        "CrystalPeakHuntersNotes",
-        "RollerHuntersNotes",
-        "Maggots",
-        "HuskMiner",
-        "GreatHopper",
-        "GreatHuskSentry",
-        "GorgeousHusk",
-        "MenderBug",
-        "killedSanctumWarrior",
-        "killedSoulTwister",
-        "MossKnight",
-        "MushroomBrawler",
-        "Zote1",
-        "VengeflyKingTrans",
-        "Zote2",
-        "ZoteKilled",
-        "CrossroadsStation",
-        "GreenpathStation",
-        "QueensStationStation",
-        "QueensGardensStation",
-        "StoreroomsStation",
-        "KingsStationStation",
-        "RestingGroundsStation",
-        "DeepnestStation",
-        "HiddenStationStation",
-        "StagnestStation",
-        "StagnestStationBuy",
-        "MrMushroom1",
-        "MrMushroom2",
-        "MrMushroom3",
-        "MrMushroom4",
-        "MrMushroom5",
-        "MrMushroom6",
-        "MrMushroom7",
-        "Abyss",
-        "CityOfTears",
-        "Colosseum",
-        "CrystalPeak",
-        "Deepnest",
-        "DeepnestSpa",
-        "Dirtmouth",
-        "FogCanyon",
-        "ForgottenCrossroads",
-        "FungalWastes",
-        "Godhome",
-        "Greenpath",
-        "Hive",
-        "InfectedCrossroads",
-        "KingdomsEdge",
-        "QueensGardens",
-        "RestingGrounds",
-        "RoyalWaterways",
-        "TeachersArchive",
-        "WhitePalace",
-        "WhitePalaceSecretRoom",
-        "AncestralMound",
-        "BasinEntry",
-        "BasinSpikePitExit",
-        "EnterBeastDen",
-        "BlueLake",
-        "BrettaHouse",
-        "BrettaHouseBubbles",
-        "BrettaHouseBumpers",
-        "BrettaHouseSwitches",
-        "BrettaHouseZippers",
-        "CatacombsEntry",
-        "CrystalPeakEntry",
-        "CrystalMoundExit",
-        "EnterCrossroads",
-        "EnterDeepnest",
-        "EnterDirtmouth",
-        "EnterAnyDream",
-        "FogCanyonEntry",
-        "FungalWastesEntry",
-        "TransGorgeousHusk",
-        "EnterGodhome",
-        "EnterGreenpath",
-        "EnterGreenpathWithOvercharm",
-        "EnterCrown",
-        "EnterRafters",
-        "LemmShopExit",
-        "SalubraExit",
-        "SpireBenchExit",
-        "TransClaw",
-        "TransVS",
-        "TransShadeSoul",
-        "TransDescendingDark",
-        "TransMapCrossroads",
-        "TransTear",
-        "TransTearWithGrub",
-        "EnterJunkPit",
-        "HiveEntry",
-        "KingsPass",
-        "KingsPassEnterFromTown",
-        "KingdomsEdgeEntry",
-        "KingdomsEdgeOvercharmedEntry",
-        "EnterNKG",
-        "EnterQueensGardensOrDeepnest",
-        "QueensGardensEntry",
-        "QueensGardensFrogsTrans",
-        "QueensGardensPostArenaTransition",
-        "EnterSanctum",
-        "EnterSanctumWithShadeSoul",
-        "EnterLoveTower",
-        "WaterwaysEntry",
-        "WhitePalaceEntry",
-        "EnterCityTollBenchRoom",
-        "BaldurShell",
-        "Dashmaster",
-        "DeepFocus",
-        "DefendersCrest",
-        "Dreamshield",
-        "DreamWielder",
-        "Flukenest",
-        "FragileGreed",
-        "FragileHeart",
-        "FragileStrength",
-        "FuryOfTheFallen",
-        "GatheringSwarm",
-        "GlowingWomb",
-        "Grimmchild",
-        "Grimmchild2",
-        "Grimmchild3",
-        "Grimmchild4",
-        "CarefreeMelody",
-        "GrubberflysElegy",
-        "Grubsong",
-        "HeavyBlow",
-        "Hiveblood",
-        "JonisBlessing",
-        "WhiteFragmentLeft",
-        "WhiteFragmentRight",
-        "Kingsoul",
-        "LifebloodCore",
-        "LifebloodHeart",
-        "Longnail",
-        "MarkOfPride",
-        "NailmastersGlory",
-        "QuickFocus",
-        "QuickSlash",
-        "ShamanStone",
-        "ShapeOfUnn",
-        "SharpShadow",
-        "SoulCatcher",
-        "SoulEater",
-        "SpellTwister",
-        "SporeShroom",
-        "Sprintmaster",
-        "StalwartShell",
-        "SteadyBody",
-        "ThornsOfAgony",
-        "UnbreakableGreed",
-        "UnbreakableHeart",
-        "UnbreakableStrength",
-        "VoidHeart",
-        "WaywardCompass",
-        "Weaversong",
-        "NotchShrumalOgres",
-        "NotchFogCanyon",
-        "NotchGrimm",
-        "NotchSalubra1",
-        "NotchSalubra2",
-        "NotchSalubra3",
-        "NotchSalubra4",
-        "Lemm2",
-        "AllCharmNotchesLemm2CP",
-        "MetGreyMourner",
-        "GreyMournerSeerAscended",
-        "ElderbugFlower",
-        "givenGodseekerFlower",
-        "givenOroFlower",
-        "givenWhiteLadyFlower",
-        "givenEmilitiaFlower",
-        "BrettaRescued",
-        "BrummFlame",
-        "LittleFool",
-        "SlyRescued",
-        "Flame1",
-        "Flame2",
-        "Flame3",
-        "TransFlame1",
-        "TransFlame2",
-        "TransFlame3",
-        "Ore1",
-        "Ore2",
-        "Ore3",
-        "Ore4",
-        "Ore5",
-        "Ore6",
-        "Grub1",
-        "Grub2",
-        "Grub3",
-        "Grub4",
-        "Grub5",
-        "Grub6",
-        "Grub7",
-        "Grub8",
-        "Grub9",
-        "Grub10",
-        "Grub11",
-        "Grub12",
-        "Grub13",
-        "Grub14",
-        "Grub15",
-        "Grub16",
-        "Grub17",
-        "Grub18",
-        "Grub19",
-        "Grub20",
-        "Grub21",
-        "Grub22",
-        "Grub23",
-        "Grub24",
-        "Grub25",
-        "Grub26",
-        "Grub27",
-        "Grub28",
-        "Grub29",
-        "Grub30",
-        "Grub31",
-        "Grub32",
-        "Grub33",
-        "Grub34",
-        "Grub35",
-        "Grub36",
-        "Grub37",
-        "Grub38",
-        "Grub39",
-        "Grub40",
-        "Grub41",
-        "Grub42",
-        "Grub43",
-        "Grub44",
-        "Grub45",
-        "Grub46",
-        "GrubBasinDive",
-        "GrubBasinWings",
-        "GrubCityBelowLoveTower",
-        "GrubCityBelowSanctum",
-        "GrubCityCollectorAll",
-        "GrubCityCollector",
-        "GrubCityGuardHouse",
-        "GrubCitySanctum",
-        "GrubCitySpire",
-        "GrubCliffsBaldurShell",
-        "GrubCrossroadsAcid",
-        "GrubCrossroadsGuarded",
-        "GrubCrossroadsSpikes",
-        "GrubCrossroadsVengefly",
-        "GrubCrossroadsWall",
-        "GrubCrystalPeaksBottomLever",
-        "GrubCrystalPeaksCrown",
-        "GrubCrystalPeaksCrushers",
-        "GrubCrystalPeaksCrystalHeart",
-        "GrubCrystalPeaksMimics",
-        "GrubCrystalPeaksMound",
-        "GrubCrystalPeaksSpikes",
-        "GrubDeepnestBeastsDen",
-        "GrubDeepnestDark",
-        "GrubDeepnestMimics",
-        "GrubDeepnestNosk",
-        "GrubDeepnestSpikes",
-        "GrubFogCanyonArchives",
-        "GrubFungalBouncy",
-        "GrubFungalSporeShroom",
-        "GrubGreenpathCornifer",
-        "GrubGreenpathHunter",
-        "GrubGreenpathMossKnight",
-        "GrubGreenpathVesselFragment",
-        "GrubHiveExternal",
-        "GrubHiveInternal",
-        "GrubKingdomsEdgeCenter",
-        "GrubKingdomsEdgeOro",
-        "GrubQueensGardensBelowStag",
-        "GrubQueensGardensUpper",
-        "GrubQueensGardensWhiteLady",
-        "GrubRestingGroundsCrypts",
-        "GrubWaterwaysCenter",
-        "GrubWaterwaysHwurmps",
-        "GrubWaterwaysIsma",
-        "Mimic1",
-        "Mimic2",
-        "Mimic3",
-        "Mimic4",
-        "Mimic5",
-        "TreeMound",
-        "TreeCity",
-        "TreePeak",
-        "TreeDeepnest",
-        "TreeCrossroads",
-        "TreeLegEater",
-        "TreeMantisVillage",
-        "TreeGreenpath",
-        "TreeHive",
-        "TreeCliffs",
-        "TreeKingdomsEdge",
-        "TreeQueensGardens",
-        "TreeRestingGrounds",
-        "TreeWaterways",
-        "TreeGlade",
-        "Essence100",
-        "Essence200",
-        "Essence300",
-        "Essence400",
-        "Essence500",
-        "Essence600",
-        "Essence700",
-        "Essence800",
-        "Essence900",
-        "Essence1000",
-        "Essence1100",
-        "Essence1200",
-        "Essence1300",
-        "Essence1400",
-        "Essence1500",
-        "Essence1600",
-        "Essence1700",
-        "Essence1800",
-        "Essence1900",
-        "Essence2000",
-        "Essence2100",
-        "Essence2200",
-        "Essence2300",
-        "Essence2400",
-        "BenchAny",
-        "BenchCrossroadsStag",
-        "BenchGreenpathStag",
-        "BenchQueensStation",
-        "BenchStorerooms",
-        "BenchSpire",
-        "BenchSpireGHS",
-        "BenchKingsStation",
-        "BenchHiddenStation",
-        "BenchRGStag",
-        "BenchQGStag",
-        "TollBenchQG",
-        "TollBenchCity",
-        "TollBenchBasin",
-        "WaterwaysManhole",
-        "TramDeepnest",
-        "WhitePalaceOrb1",
-        "WhitePalaceOrb3",
-        "WhitePalaceOrb2",
-        "WhitePalaceLowerEntry",
-        "WhitePalaceLowerOrb",
-        "WhitePalaceLeftEntry",
-        "WhitePalaceLeftWingMid",
-        "WhitePalaceRightEntry",
-        "WhitePalaceRightClimb",
-        "WhitePalaceRightSqueeze",
-        "WhitePalaceRightDone",
-        "WhitePalaceTopEntry",
-        "WhitePalaceTopClimb",
-        "WhitePalaceTopLeverRoom",
-        "WhitePalaceTopLastPlats",
-        "WhitePalaceThroneRoom",
-        "WhitePalaceAtrium",
-        "PathOfPainEntry",
-        "PathOfPainTransition1",
-        "PathOfPainTransition2",
-        "PathOfPainTransition3",
-        "PathOfPainRoom4DDark",
-        "DgateKingdomsEdgeAcid",
-        "GodhomeBench",
-        "GodhomeLoreRoom",
-        "Pantheon1to4Entry",
-        "Pantheon5Entry",
-        "Menu",
-        "MenuClaw",
-        "MenuCloak",
-        "MenuDashmaster",
-        "MenuDreamNail",
-        "MenuDreamGate",
-        "MenuDreamer3",
-        "MenuGorgeousHusk",
-        "MenuIsmasTear",
-        "MenuShadeSoul",
-        "MenuVoidHeart",
-        "MenuHegemol",
-        "MenuLurien",
-        "MenuMonomon",
-        "CorniferAtHome",
-        "AllSeals",
-        "AllEggs",
-        "SlySimpleKey",
-        "AllBreakables",
-        "AllUnbreakables",
-        "MetEmilitia",
-        "mapDirtmouth",
-        "mapCrossroads",
-        "mapGreenpath",
-        "mapFogCanyon",
-        "mapRoyalGardens",
-        "mapFungalWastes",
-        "mapCity",
-        "mapWaterways",
-        "mapMines",
-        "mapDeepnest",
-        "mapCliffs",
-        "mapOutskirts",
-        "mapRestingGrounds",
-        "mapAbyss",
-        "OnObtainGhostMarissa",
-        "OnObtainGhostCaelifFera",
-        "OnObtainGhostPoggy",
-        "OnObtainGhostGravedigger",
-        "OnObtainGhostJoni",
-        "OnObtainGhostCloth",
-        "OnObtainGhostVespa",
-        "OnObtainGhostRevek",
-        "OnObtainWanderersJournal",
-        "OnObtainHallownestSeal",
-        "OnObtainKingsIdol",
-        "ArcaneEgg8",
-        "OnObtainArcaneEgg",
-        "OnObtainCharmNotch",
-        "OnObtainRancidEgg",
-        "OnObtainMaskShard",
-        "OnObtainVesselFragment",
-        "OnObtainSimpleKey",
-        "OnUseSimpleKey",
-        "OnObtainGrub",
-        "OnObtainPaleOre",
-        "OnObtainWhiteFragment",
-        "Bronze1a",
-        "Bronze1b",
-        "Bronze1c",
-        "Bronze2",
-        "Bronze3a",
-        "Bronze3b",
-        "Bronze4",
-        "Bronze5",
-        "Bronze6",
-        "Bronze7",
-        "Bronze8a",
-        "Bronze8b",
-        "Bronze9",
-        "Bronze10",
-        "Bronze11a",
-        "Bronze11b",
-        "BronzeEnd",
-        "Silver1",
-        "Silver2",
-        "Silver3",
-        "Silver4",
-        "Silver5",
-        "Silver6",
-        "Silver7",
-        "Silver8",
-        "Silver9",
-        "Silver10",
-        "Silver11",
-        "Silver12",
-        "Silver13",
-        "Silver14",
-        "Silver15",
-        "Silver16",
-        "SilverEnd",
-        "Gold1",
-        "Gold3",
-        "Gold4",
-        "Gold5",
-        "Gold6",
-        "Gold7",
-        "Gold8a",
-        "Gold8",
-        "Gold9a",
-        "Gold9b",
-        "Gold10",
-        "Gold11",
-        "Gold12a",
-        "Gold12b",
-        "Gold14a",
-        "Gold14b",
-        "Gold15",
-        "Gold16",
-        "Gold17a",
-        "Gold17b",
-        "Gold17c",
-        "GoldEnd",
-        "AnyTransition",
-        "TransitionAfterSaveState",
-        "TransitionExcludingDiscontinuities",
-        "ManualSplit",
-        "OnGhostCoinsIncremented"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "StartPantheon"
+        },
+        {
+            "id": "RandoWake"
+        },
+        {
+            "id": "EndingSplit"
+        },
+        {
+            "id": "EndingA"
+        },
+        {
+            "id": "EndingB"
+        },
+        {
+            "id": "EndingC"
+        },
+        {
+            "id": "EndingD"
+        },
+        {
+            "id": "EndingE"
+        },
+        {
+            "id": "AbyssShriek"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "CycloneSlash"
+        },
+        {
+            "id": "DashSlash"
+        },
+        {
+            "id": "DescendingDark"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "DreamNail2"
+        },
+        {
+            "id": "DreamGate"
+        },
+        {
+            "id": "GreatSlash"
+        },
+        {
+            "id": "HowlingWraiths"
+        },
+        {
+            "id": "IsmasTear"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "MonarchWings"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "ShadeCloak"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "CityKey"
+        },
+        {
+            "id": "HasDelicateFlower"
+        },
+        {
+            "id": "ElegantKey"
+        },
+        {
+            "id": "ElegantKeyShoptimised"
+        },
+        {
+            "id": "GodTuner"
+        },
+        {
+            "id": "HuntersMark"
+        },
+        {
+            "id": "KingsBrand"
+        },
+        {
+            "id": "LoveKey"
+        },
+        {
+            "id": "LumaflyLantern"
+        },
+        {
+            "id": "PaleLurkerKey"
+        },
+        {
+            "id": "PaleOre"
+        },
+        {
+            "id": "SalubrasBlessing"
+        },
+        {
+            "id": "SimpleKey"
+        },
+        {
+            "id": "SlyKey"
+        },
+        {
+            "id": "TramPass"
+        },
+        {
+            "id": "MaskFragment1"
+        },
+        {
+            "id": "MaskFragment2"
+        },
+        {
+            "id": "MaskFragment3"
+        },
+        {
+            "id": "Mask1"
+        },
+        {
+            "id": "MaskFragment5"
+        },
+        {
+            "id": "MaskFragment6"
+        },
+        {
+            "id": "MaskFragment7"
+        },
+        {
+            "id": "Mask2"
+        },
+        {
+            "id": "MaskFragment9"
+        },
+        {
+            "id": "MaskFragment10"
+        },
+        {
+            "id": "MaskFragment11"
+        },
+        {
+            "id": "Mask3"
+        },
+        {
+            "id": "MaskFragment13"
+        },
+        {
+            "id": "MaskFragment14"
+        },
+        {
+            "id": "MaskFragment15"
+        },
+        {
+            "id": "Mask4"
+        },
+        {
+            "id": "Mask5"
+        },
+        {
+            "id": "NailUpgrade1"
+        },
+        {
+            "id": "NailUpgrade2"
+        },
+        {
+            "id": "NailUpgrade3"
+        },
+        {
+            "id": "NailUpgrade4"
+        },
+        {
+            "id": "NailUpgrade1Transition"
+        },
+        {
+            "id": "NailUpgrade2Transition"
+        },
+        {
+            "id": "NailUpgrade3Transition"
+        },
+        {
+            "id": "NailUpgrade4Transition"
+        },
+        {
+            "id": "VesselFragment1"
+        },
+        {
+            "id": "VesselFragment2"
+        },
+        {
+            "id": "Vessel1"
+        },
+        {
+            "id": "VesselFragment4"
+        },
+        {
+            "id": "VesselFragment5"
+        },
+        {
+            "id": "Vessel2"
+        },
+        {
+            "id": "VesselFragment7"
+        },
+        {
+            "id": "VesselFragment8"
+        },
+        {
+            "id": "Vessel3"
+        },
+        {
+            "id": "MaskShardMawlek"
+        },
+        {
+            "id": "MaskShardGrubfather"
+        },
+        {
+            "id": "MaskShardGoam"
+        },
+        {
+            "id": "MaskShardQueensStation"
+        },
+        {
+            "id": "MaskShardBretta"
+        },
+        {
+            "id": "MaskShardStoneSanctuary"
+        },
+        {
+            "id": "MaskShardWaterways"
+        },
+        {
+            "id": "MaskShardFungalCore"
+        },
+        {
+            "id": "MaskShardEnragedGuardian"
+        },
+        {
+            "id": "MaskShardHive"
+        },
+        {
+            "id": "MaskShardSeer"
+        },
+        {
+            "id": "MaskShardFlower"
+        },
+        {
+            "id": "VesselFragGreenpath"
+        },
+        {
+            "id": "VesselFragCrossroadsLift"
+        },
+        {
+            "id": "VesselFragKingsStation"
+        },
+        {
+            "id": "VesselFragGarpedes"
+        },
+        {
+            "id": "VesselFragStagNest"
+        },
+        {
+            "id": "VesselFragSeer"
+        },
+        {
+            "id": "VesselFragFountain"
+        },
+        {
+            "id": "BrokenVessel"
+        },
+        {
+            "id": "BrokenVesselTrans"
+        },
+        {
+            "id": "BroodingMawlek"
+        },
+        {
+            "id": "EnterBroodingMawlek"
+        },
+        {
+            "id": "Collector"
+        },
+        {
+            "id": "TransCollector"
+        },
+        {
+            "id": "CrystalGuardian1"
+        },
+        {
+            "id": "CrystalGuardian2"
+        },
+        {
+            "id": "DungDefender"
+        },
+        {
+            "id": "DungDefenderIdol"
+        },
+        {
+            "id": "GladeIdol"
+        },
+        {
+            "id": "ElderHu"
+        },
+        {
+            "id": "ElderHuEssence"
+        },
+        {
+            "id": "ElderHuTrans"
+        },
+        {
+            "id": "FalseKnight"
+        },
+        {
+            "id": "FailedKnight"
+        },
+        {
+            "id": "FailedChampionEssence"
+        },
+        {
+            "id": "Flukemarm"
+        },
+        {
+            "id": "Galien"
+        },
+        {
+            "id": "GalienEssence"
+        },
+        {
+            "id": "GodTamer"
+        },
+        {
+            "id": "Gorb"
+        },
+        {
+            "id": "GorbEssence"
+        },
+        {
+            "id": "GreyPrince"
+        },
+        {
+            "id": "GreyPrinceEssence"
+        },
+        {
+            "id": "OnDefeatGPZ"
+        },
+        {
+            "id": "GruzMother"
+        },
+        {
+            "id": "HiveKnight"
+        },
+        {
+            "id": "EnterHiveKnight"
+        },
+        {
+            "id": "Hornet1"
+        },
+        {
+            "id": "EnterHornet1"
+        },
+        {
+            "id": "Hornet2"
+        },
+        {
+            "id": "EnterHornet2"
+        },
+        {
+            "id": "LostKin"
+        },
+        {
+            "id": "LostKinEssence"
+        },
+        {
+            "id": "MantisLords"
+        },
+        {
+            "id": "Markoth"
+        },
+        {
+            "id": "MarkothEssence"
+        },
+        {
+            "id": "Marmu"
+        },
+        {
+            "id": "MarmuEssence"
+        },
+        {
+            "id": "MegaMossCharger"
+        },
+        {
+            "id": "MegaMossChargerTrans"
+        },
+        {
+            "id": "NightmareKingGrimm"
+        },
+        {
+            "id": "NoEyes"
+        },
+        {
+            "id": "NoEyesEssence"
+        },
+        {
+            "id": "Nosk"
+        },
+        {
+            "id": "EnterNosk"
+        },
+        {
+            "id": "KilledOblobbles"
+        },
+        {
+            "id": "MatoOroNailBros"
+        },
+        {
+            "id": "PureVessel"
+        },
+        {
+            "id": "RadianceBoss"
+        },
+        {
+            "id": "HollowKnightBoss"
+        },
+        {
+            "id": "SheoPaintmaster"
+        },
+        {
+            "id": "SlyNailsage"
+        },
+        {
+            "id": "SoulMaster"
+        },
+        {
+            "id": "SoulMasterPhase1"
+        },
+        {
+            "id": "EnterSoulMaster"
+        },
+        {
+            "id": "SoulMasterEncountered"
+        },
+        {
+            "id": "SoulSanctumSeal"
+        },
+        {
+            "id": "SoulTyrant"
+        },
+        {
+            "id": "SoulTyrantEssence"
+        },
+        {
+            "id": "SoulTyrantEssenceWithSanctumGrub"
+        },
+        {
+            "id": "TraitorLord"
+        },
+        {
+            "id": "TroupeMasterGrimm"
+        },
+        {
+            "id": "EnterTMG"
+        },
+        {
+            "id": "Uumuu"
+        },
+        {
+            "id": "UumuuEncountered"
+        },
+        {
+            "id": "BlackKnight"
+        },
+        {
+            "id": "BlackKnightTrans"
+        },
+        {
+            "id": "WhiteDefender"
+        },
+        {
+            "id": "WhiteDefenderEssence"
+        },
+        {
+            "id": "OnDefeatWhiteDefender"
+        },
+        {
+            "id": "Xero"
+        },
+        {
+            "id": "XeroEssence"
+        },
+        {
+            "id": "VengeflyKingP"
+        },
+        {
+            "id": "GruzMotherP"
+        },
+        {
+            "id": "FalseKnightP"
+        },
+        {
+            "id": "MassiveMossChargerP"
+        },
+        {
+            "id": "Hornet1P"
+        },
+        {
+            "id": "GorbP"
+        },
+        {
+            "id": "DungDefenderP"
+        },
+        {
+            "id": "SoulWarriorP"
+        },
+        {
+            "id": "BroodingMawlekP"
+        },
+        {
+            "id": "OroMatoNailBrosP"
+        },
+        {
+            "id": "XeroP"
+        },
+        {
+            "id": "CrystalGuardianP"
+        },
+        {
+            "id": "SoulMasterP"
+        },
+        {
+            "id": "OblobblesP"
+        },
+        {
+            "id": "MantisLordsP"
+        },
+        {
+            "id": "MarmuP"
+        },
+        {
+            "id": "NoskP"
+        },
+        {
+            "id": "FlukemarmP"
+        },
+        {
+            "id": "BrokenVesselP"
+        },
+        {
+            "id": "SheoPaintmasterP"
+        },
+        {
+            "id": "HiveKnightP"
+        },
+        {
+            "id": "ElderHuP"
+        },
+        {
+            "id": "CollectorP"
+        },
+        {
+            "id": "GodTamerP"
+        },
+        {
+            "id": "TroupeMasterGrimmP"
+        },
+        {
+            "id": "GalienP"
+        },
+        {
+            "id": "GreyPrinceZoteP"
+        },
+        {
+            "id": "UumuuP"
+        },
+        {
+            "id": "Hornet2P"
+        },
+        {
+            "id": "SlyP"
+        },
+        {
+            "id": "EnragedGuardianP"
+        },
+        {
+            "id": "LostKinP"
+        },
+        {
+            "id": "NoEyesP"
+        },
+        {
+            "id": "TraitorLordP"
+        },
+        {
+            "id": "WhiteDefenderP"
+        },
+        {
+            "id": "FailedChampionP"
+        },
+        {
+            "id": "MarkothP"
+        },
+        {
+            "id": "WatcherKnightsP"
+        },
+        {
+            "id": "SoulTyrantP"
+        },
+        {
+            "id": "PureVesselP"
+        },
+        {
+            "id": "NoskHornetP"
+        },
+        {
+            "id": "NightmareKingGrimmP"
+        },
+        {
+            "id": "RadianceP"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "Lurien"
+        },
+        {
+            "id": "Monomon"
+        },
+        {
+            "id": "HegemolDreamer"
+        },
+        {
+            "id": "LurienDreamer"
+        },
+        {
+            "id": "MonomonDreamer"
+        },
+        {
+            "id": "Dreamer1"
+        },
+        {
+            "id": "Dreamer2"
+        },
+        {
+            "id": "Dreamer3"
+        },
+        {
+            "id": "PreGrimmShop"
+        },
+        {
+            "id": "PreGrimmShopTrans"
+        },
+        {
+            "id": "SlyShopFinished"
+        },
+        {
+            "id": "AbyssDoor"
+        },
+        {
+            "id": "AbyssLighthouse"
+        },
+        {
+            "id": "CanOvercharm"
+        },
+        {
+            "id": "UnchainedHollowKnight"
+        },
+        {
+            "id": "WatcherChandelier"
+        },
+        {
+            "id": "CityGateOpen"
+        },
+        {
+            "id": "CityGateAndMantisLords"
+        },
+        {
+            "id": "PlayerDeath"
+        },
+        {
+            "id": "ShadeKilled"
+        },
+        {
+            "id": "LumaflyLanternTransition"
+        },
+        {
+            "id": "FlowerQuest"
+        },
+        {
+            "id": "FlowerRewardGiven"
+        },
+        {
+            "id": "HappyCouplePlayerDataEvent"
+        },
+        {
+            "id": "WhiteDefenderStatueUnlocked"
+        },
+        {
+            "id": "NailsmithKilled"
+        },
+        {
+            "id": "NailsmithChoice"
+        },
+        {
+            "id": "NightmareLantern"
+        },
+        {
+            "id": "NightmareLanternDestroyed"
+        },
+        {
+            "id": "HollowKnightDreamnail"
+        },
+        {
+            "id": "SeerDeparts"
+        },
+        {
+            "id": "SpiritGladeOpen"
+        },
+        {
+            "id": "BeastsDenTrapBench"
+        },
+        {
+            "id": "EternalOrdealUnlocked"
+        },
+        {
+            "id": "EternalOrdealAchieved"
+        },
+        {
+            "id": "RidingStag"
+        },
+        {
+            "id": "StagMoved"
+        },
+        {
+            "id": "SavedCloth"
+        },
+        {
+            "id": "MineLiftOpened"
+        },
+        {
+            "id": "PureSnail"
+        },
+        {
+            "id": "ColosseumBronzeUnlocked"
+        },
+        {
+            "id": "ColosseumSilverUnlocked"
+        },
+        {
+            "id": "ColosseumGoldUnlocked"
+        },
+        {
+            "id": "ColosseumBronze"
+        },
+        {
+            "id": "ColosseumSilver"
+        },
+        {
+            "id": "ColosseumGold"
+        },
+        {
+            "id": "ColosseumBronzeEntry"
+        },
+        {
+            "id": "ColosseumSilverEntry"
+        },
+        {
+            "id": "ColosseumGoldEntry"
+        },
+        {
+            "id": "ColosseumBronzeExit"
+        },
+        {
+            "id": "ColosseumSilverExit"
+        },
+        {
+            "id": "ColosseumGoldExit"
+        },
+        {
+            "id": "Pantheon1"
+        },
+        {
+            "id": "Pantheon2"
+        },
+        {
+            "id": "Pantheon3"
+        },
+        {
+            "id": "Pantheon4"
+        },
+        {
+            "id": "Pantheon5"
+        },
+        {
+            "id": "PathOfPain"
+        },
+        {
+            "id": "AspidHunter"
+        },
+        {
+            "id": "Aluba"
+        },
+        {
+            "id": "CrystalPeakHuntersNotes"
+        },
+        {
+            "id": "RollerHuntersNotes"
+        },
+        {
+            "id": "Maggots"
+        },
+        {
+            "id": "HuskMiner"
+        },
+        {
+            "id": "GreatHopper"
+        },
+        {
+            "id": "GreatHuskSentry"
+        },
+        {
+            "id": "GorgeousHusk"
+        },
+        {
+            "id": "MenderBug"
+        },
+        {
+            "id": "killedSanctumWarrior"
+        },
+        {
+            "id": "killedSoulTwister"
+        },
+        {
+            "id": "MossKnight"
+        },
+        {
+            "id": "MushroomBrawler"
+        },
+        {
+            "id": "Zote1"
+        },
+        {
+            "id": "VengeflyKingTrans"
+        },
+        {
+            "id": "Zote2"
+        },
+        {
+            "id": "ZoteKilled"
+        },
+        {
+            "id": "CrossroadsStation"
+        },
+        {
+            "id": "GreenpathStation"
+        },
+        {
+            "id": "QueensStationStation"
+        },
+        {
+            "id": "QueensGardensStation"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "KingsStationStation"
+        },
+        {
+            "id": "RestingGroundsStation"
+        },
+        {
+            "id": "DeepnestStation"
+        },
+        {
+            "id": "HiddenStationStation"
+        },
+        {
+            "id": "StagnestStation"
+        },
+        {
+            "id": "StagnestStationBuy"
+        },
+        {
+            "id": "MrMushroom1"
+        },
+        {
+            "id": "MrMushroom2"
+        },
+        {
+            "id": "MrMushroom3"
+        },
+        {
+            "id": "MrMushroom4"
+        },
+        {
+            "id": "MrMushroom5"
+        },
+        {
+            "id": "MrMushroom6"
+        },
+        {
+            "id": "MrMushroom7"
+        },
+        {
+            "id": "Abyss"
+        },
+        {
+            "id": "CityOfTears"
+        },
+        {
+            "id": "Colosseum"
+        },
+        {
+            "id": "CrystalPeak"
+        },
+        {
+            "id": "Deepnest"
+        },
+        {
+            "id": "DeepnestSpa"
+        },
+        {
+            "id": "Dirtmouth"
+        },
+        {
+            "id": "FogCanyon"
+        },
+        {
+            "id": "ForgottenCrossroads"
+        },
+        {
+            "id": "FungalWastes"
+        },
+        {
+            "id": "Godhome"
+        },
+        {
+            "id": "Greenpath"
+        },
+        {
+            "id": "Hive"
+        },
+        {
+            "id": "InfectedCrossroads"
+        },
+        {
+            "id": "KingdomsEdge"
+        },
+        {
+            "id": "QueensGardens"
+        },
+        {
+            "id": "RestingGrounds"
+        },
+        {
+            "id": "RoyalWaterways"
+        },
+        {
+            "id": "TeachersArchive"
+        },
+        {
+            "id": "WhitePalace"
+        },
+        {
+            "id": "WhitePalaceSecretRoom"
+        },
+        {
+            "id": "AncestralMound"
+        },
+        {
+            "id": "BasinEntry"
+        },
+        {
+            "id": "BasinSpikePitExit"
+        },
+        {
+            "id": "EnterBeastDen"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "BrettaHouse"
+        },
+        {
+            "id": "BrettaHouseBubbles"
+        },
+        {
+            "id": "BrettaHouseBumpers"
+        },
+        {
+            "id": "BrettaHouseSwitches"
+        },
+        {
+            "id": "BrettaHouseZippers"
+        },
+        {
+            "id": "CatacombsEntry"
+        },
+        {
+            "id": "CrystalPeakEntry"
+        },
+        {
+            "id": "CrystalMoundExit"
+        },
+        {
+            "id": "EnterCrossroads"
+        },
+        {
+            "id": "EnterDeepnest"
+        },
+        {
+            "id": "EnterDirtmouth"
+        },
+        {
+            "id": "EnterAnyDream"
+        },
+        {
+            "id": "FogCanyonEntry"
+        },
+        {
+            "id": "FungalWastesEntry"
+        },
+        {
+            "id": "TransGorgeousHusk"
+        },
+        {
+            "id": "EnterGodhome"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "EnterGreenpathWithOvercharm"
+        },
+        {
+            "id": "EnterCrown"
+        },
+        {
+            "id": "EnterRafters"
+        },
+        {
+            "id": "LemmShopExit"
+        },
+        {
+            "id": "SalubraExit"
+        },
+        {
+            "id": "SpireBenchExit"
+        },
+        {
+            "id": "TransClaw"
+        },
+        {
+            "id": "TransVS"
+        },
+        {
+            "id": "TransShadeSoul"
+        },
+        {
+            "id": "TransDescendingDark"
+        },
+        {
+            "id": "TransMapCrossroads"
+        },
+        {
+            "id": "TransTear"
+        },
+        {
+            "id": "TransTearWithGrub"
+        },
+        {
+            "id": "EnterJunkPit"
+        },
+        {
+            "id": "HiveEntry"
+        },
+        {
+            "id": "KingsPass"
+        },
+        {
+            "id": "KingsPassEnterFromTown"
+        },
+        {
+            "id": "KingdomsEdgeEntry"
+        },
+        {
+            "id": "KingdomsEdgeOvercharmedEntry"
+        },
+        {
+            "id": "EnterNKG"
+        },
+        {
+            "id": "EnterQueensGardensOrDeepnest"
+        },
+        {
+            "id": "QueensGardensEntry"
+        },
+        {
+            "id": "QueensGardensFrogsTrans"
+        },
+        {
+            "id": "QueensGardensPostArenaTransition"
+        },
+        {
+            "id": "EnterSanctum"
+        },
+        {
+            "id": "EnterSanctumWithShadeSoul"
+        },
+        {
+            "id": "EnterLoveTower"
+        },
+        {
+            "id": "WaterwaysEntry"
+        },
+        {
+            "id": "WhitePalaceEntry"
+        },
+        {
+            "id": "EnterCityTollBenchRoom"
+        },
+        {
+            "id": "BaldurShell"
+        },
+        {
+            "id": "Dashmaster"
+        },
+        {
+            "id": "DeepFocus"
+        },
+        {
+            "id": "DefendersCrest"
+        },
+        {
+            "id": "Dreamshield"
+        },
+        {
+            "id": "DreamWielder"
+        },
+        {
+            "id": "Flukenest"
+        },
+        {
+            "id": "FragileGreed"
+        },
+        {
+            "id": "FragileHeart"
+        },
+        {
+            "id": "FragileStrength"
+        },
+        {
+            "id": "FuryOfTheFallen"
+        },
+        {
+            "id": "GatheringSwarm"
+        },
+        {
+            "id": "GlowingWomb"
+        },
+        {
+            "id": "Grimmchild"
+        },
+        {
+            "id": "Grimmchild2"
+        },
+        {
+            "id": "Grimmchild3"
+        },
+        {
+            "id": "Grimmchild4"
+        },
+        {
+            "id": "CarefreeMelody"
+        },
+        {
+            "id": "GrubberflysElegy"
+        },
+        {
+            "id": "Grubsong"
+        },
+        {
+            "id": "HeavyBlow"
+        },
+        {
+            "id": "Hiveblood"
+        },
+        {
+            "id": "JonisBlessing"
+        },
+        {
+            "id": "WhiteFragmentLeft"
+        },
+        {
+            "id": "WhiteFragmentRight"
+        },
+        {
+            "id": "Kingsoul"
+        },
+        {
+            "id": "LifebloodCore"
+        },
+        {
+            "id": "LifebloodHeart"
+        },
+        {
+            "id": "Longnail"
+        },
+        {
+            "id": "MarkOfPride"
+        },
+        {
+            "id": "NailmastersGlory"
+        },
+        {
+            "id": "QuickFocus"
+        },
+        {
+            "id": "QuickSlash"
+        },
+        {
+            "id": "ShamanStone"
+        },
+        {
+            "id": "ShapeOfUnn"
+        },
+        {
+            "id": "SharpShadow"
+        },
+        {
+            "id": "SoulCatcher"
+        },
+        {
+            "id": "SoulEater"
+        },
+        {
+            "id": "SpellTwister"
+        },
+        {
+            "id": "SporeShroom"
+        },
+        {
+            "id": "Sprintmaster"
+        },
+        {
+            "id": "StalwartShell"
+        },
+        {
+            "id": "SteadyBody"
+        },
+        {
+            "id": "ThornsOfAgony"
+        },
+        {
+            "id": "UnbreakableGreed"
+        },
+        {
+            "id": "UnbreakableHeart"
+        },
+        {
+            "id": "UnbreakableStrength"
+        },
+        {
+            "id": "VoidHeart"
+        },
+        {
+            "id": "WaywardCompass"
+        },
+        {
+            "id": "Weaversong"
+        },
+        {
+            "id": "NotchShrumalOgres"
+        },
+        {
+            "id": "NotchFogCanyon"
+        },
+        {
+            "id": "NotchGrimm"
+        },
+        {
+            "id": "NotchSalubra1"
+        },
+        {
+            "id": "NotchSalubra2"
+        },
+        {
+            "id": "NotchSalubra3"
+        },
+        {
+            "id": "NotchSalubra4"
+        },
+        {
+            "id": "Lemm2"
+        },
+        {
+            "id": "AllCharmNotchesLemm2CP"
+        },
+        {
+            "id": "MetGreyMourner"
+        },
+        {
+            "id": "GreyMournerSeerAscended"
+        },
+        {
+            "id": "ElderbugFlower"
+        },
+        {
+            "id": "givenGodseekerFlower"
+        },
+        {
+            "id": "givenOroFlower"
+        },
+        {
+            "id": "givenWhiteLadyFlower"
+        },
+        {
+            "id": "givenEmilitiaFlower"
+        },
+        {
+            "id": "BrettaRescued"
+        },
+        {
+            "id": "BrummFlame"
+        },
+        {
+            "id": "LittleFool"
+        },
+        {
+            "id": "SlyRescued"
+        },
+        {
+            "id": "Flame1"
+        },
+        {
+            "id": "Flame2"
+        },
+        {
+            "id": "Flame3"
+        },
+        {
+            "id": "TransFlame1"
+        },
+        {
+            "id": "TransFlame2"
+        },
+        {
+            "id": "TransFlame3"
+        },
+        {
+            "id": "Ore1"
+        },
+        {
+            "id": "Ore2"
+        },
+        {
+            "id": "Ore3"
+        },
+        {
+            "id": "Ore4"
+        },
+        {
+            "id": "Ore5"
+        },
+        {
+            "id": "Ore6"
+        },
+        {
+            "id": "Grub1"
+        },
+        {
+            "id": "Grub2"
+        },
+        {
+            "id": "Grub3"
+        },
+        {
+            "id": "Grub4"
+        },
+        {
+            "id": "Grub5"
+        },
+        {
+            "id": "Grub6"
+        },
+        {
+            "id": "Grub7"
+        },
+        {
+            "id": "Grub8"
+        },
+        {
+            "id": "Grub9"
+        },
+        {
+            "id": "Grub10"
+        },
+        {
+            "id": "Grub11"
+        },
+        {
+            "id": "Grub12"
+        },
+        {
+            "id": "Grub13"
+        },
+        {
+            "id": "Grub14"
+        },
+        {
+            "id": "Grub15"
+        },
+        {
+            "id": "Grub16"
+        },
+        {
+            "id": "Grub17"
+        },
+        {
+            "id": "Grub18"
+        },
+        {
+            "id": "Grub19"
+        },
+        {
+            "id": "Grub20"
+        },
+        {
+            "id": "Grub21"
+        },
+        {
+            "id": "Grub22"
+        },
+        {
+            "id": "Grub23"
+        },
+        {
+            "id": "Grub24"
+        },
+        {
+            "id": "Grub25"
+        },
+        {
+            "id": "Grub26"
+        },
+        {
+            "id": "Grub27"
+        },
+        {
+            "id": "Grub28"
+        },
+        {
+            "id": "Grub29"
+        },
+        {
+            "id": "Grub30"
+        },
+        {
+            "id": "Grub31"
+        },
+        {
+            "id": "Grub32"
+        },
+        {
+            "id": "Grub33"
+        },
+        {
+            "id": "Grub34"
+        },
+        {
+            "id": "Grub35"
+        },
+        {
+            "id": "Grub36"
+        },
+        {
+            "id": "Grub37"
+        },
+        {
+            "id": "Grub38"
+        },
+        {
+            "id": "Grub39"
+        },
+        {
+            "id": "Grub40"
+        },
+        {
+            "id": "Grub41"
+        },
+        {
+            "id": "Grub42"
+        },
+        {
+            "id": "Grub43"
+        },
+        {
+            "id": "Grub44"
+        },
+        {
+            "id": "Grub45"
+        },
+        {
+            "id": "Grub46"
+        },
+        {
+            "id": "GrubBasinDive"
+        },
+        {
+            "id": "GrubBasinWings"
+        },
+        {
+            "id": "GrubCityBelowLoveTower"
+        },
+        {
+            "id": "GrubCityBelowSanctum"
+        },
+        {
+            "id": "GrubCityCollectorAll"
+        },
+        {
+            "id": "GrubCityCollector"
+        },
+        {
+            "id": "GrubCityGuardHouse"
+        },
+        {
+            "id": "GrubCitySanctum"
+        },
+        {
+            "id": "GrubCitySpire"
+        },
+        {
+            "id": "GrubCliffsBaldurShell"
+        },
+        {
+            "id": "GrubCrossroadsAcid"
+        },
+        {
+            "id": "GrubCrossroadsGuarded"
+        },
+        {
+            "id": "GrubCrossroadsSpikes"
+        },
+        {
+            "id": "GrubCrossroadsVengefly"
+        },
+        {
+            "id": "GrubCrossroadsWall"
+        },
+        {
+            "id": "GrubCrystalPeaksBottomLever"
+        },
+        {
+            "id": "GrubCrystalPeaksCrown"
+        },
+        {
+            "id": "GrubCrystalPeaksCrushers"
+        },
+        {
+            "id": "GrubCrystalPeaksCrystalHeart"
+        },
+        {
+            "id": "GrubCrystalPeaksMimics"
+        },
+        {
+            "id": "GrubCrystalPeaksMound"
+        },
+        {
+            "id": "GrubCrystalPeaksSpikes"
+        },
+        {
+            "id": "GrubDeepnestBeastsDen"
+        },
+        {
+            "id": "GrubDeepnestDark"
+        },
+        {
+            "id": "GrubDeepnestMimics"
+        },
+        {
+            "id": "GrubDeepnestNosk"
+        },
+        {
+            "id": "GrubDeepnestSpikes"
+        },
+        {
+            "id": "GrubFogCanyonArchives"
+        },
+        {
+            "id": "GrubFungalBouncy"
+        },
+        {
+            "id": "GrubFungalSporeShroom"
+        },
+        {
+            "id": "GrubGreenpathCornifer"
+        },
+        {
+            "id": "GrubGreenpathHunter"
+        },
+        {
+            "id": "GrubGreenpathMossKnight"
+        },
+        {
+            "id": "GrubGreenpathVesselFragment"
+        },
+        {
+            "id": "GrubHiveExternal"
+        },
+        {
+            "id": "GrubHiveInternal"
+        },
+        {
+            "id": "GrubKingdomsEdgeCenter"
+        },
+        {
+            "id": "GrubKingdomsEdgeOro"
+        },
+        {
+            "id": "GrubQueensGardensBelowStag"
+        },
+        {
+            "id": "GrubQueensGardensUpper"
+        },
+        {
+            "id": "GrubQueensGardensWhiteLady"
+        },
+        {
+            "id": "GrubRestingGroundsCrypts"
+        },
+        {
+            "id": "GrubWaterwaysCenter"
+        },
+        {
+            "id": "GrubWaterwaysHwurmps"
+        },
+        {
+            "id": "GrubWaterwaysIsma"
+        },
+        {
+            "id": "Mimic1"
+        },
+        {
+            "id": "Mimic2"
+        },
+        {
+            "id": "Mimic3"
+        },
+        {
+            "id": "Mimic4"
+        },
+        {
+            "id": "Mimic5"
+        },
+        {
+            "id": "TreeMound"
+        },
+        {
+            "id": "TreeCity"
+        },
+        {
+            "id": "TreePeak"
+        },
+        {
+            "id": "TreeDeepnest"
+        },
+        {
+            "id": "TreeCrossroads"
+        },
+        {
+            "id": "TreeLegEater"
+        },
+        {
+            "id": "TreeMantisVillage"
+        },
+        {
+            "id": "TreeGreenpath"
+        },
+        {
+            "id": "TreeHive"
+        },
+        {
+            "id": "TreeCliffs"
+        },
+        {
+            "id": "TreeKingdomsEdge"
+        },
+        {
+            "id": "TreeQueensGardens"
+        },
+        {
+            "id": "TreeRestingGrounds"
+        },
+        {
+            "id": "TreeWaterways"
+        },
+        {
+            "id": "TreeGlade"
+        },
+        {
+            "id": "Essence100"
+        },
+        {
+            "id": "Essence200"
+        },
+        {
+            "id": "Essence300"
+        },
+        {
+            "id": "Essence400"
+        },
+        {
+            "id": "Essence500"
+        },
+        {
+            "id": "Essence600"
+        },
+        {
+            "id": "Essence700"
+        },
+        {
+            "id": "Essence800"
+        },
+        {
+            "id": "Essence900"
+        },
+        {
+            "id": "Essence1000"
+        },
+        {
+            "id": "Essence1100"
+        },
+        {
+            "id": "Essence1200"
+        },
+        {
+            "id": "Essence1300"
+        },
+        {
+            "id": "Essence1400"
+        },
+        {
+            "id": "Essence1500"
+        },
+        {
+            "id": "Essence1600"
+        },
+        {
+            "id": "Essence1700"
+        },
+        {
+            "id": "Essence1800"
+        },
+        {
+            "id": "Essence1900"
+        },
+        {
+            "id": "Essence2000"
+        },
+        {
+            "id": "Essence2100"
+        },
+        {
+            "id": "Essence2200"
+        },
+        {
+            "id": "Essence2300"
+        },
+        {
+            "id": "Essence2400"
+        },
+        {
+            "id": "BenchAny"
+        },
+        {
+            "id": "BenchCrossroadsStag"
+        },
+        {
+            "id": "BenchGreenpathStag"
+        },
+        {
+            "id": "BenchQueensStation"
+        },
+        {
+            "id": "BenchStorerooms"
+        },
+        {
+            "id": "BenchSpire"
+        },
+        {
+            "id": "BenchSpireGHS"
+        },
+        {
+            "id": "BenchKingsStation"
+        },
+        {
+            "id": "BenchHiddenStation"
+        },
+        {
+            "id": "BenchRGStag"
+        },
+        {
+            "id": "BenchQGStag"
+        },
+        {
+            "id": "TollBenchQG"
+        },
+        {
+            "id": "TollBenchCity"
+        },
+        {
+            "id": "TollBenchBasin"
+        },
+        {
+            "id": "WaterwaysManhole"
+        },
+        {
+            "id": "TramDeepnest"
+        },
+        {
+            "id": "WhitePalaceOrb1"
+        },
+        {
+            "id": "WhitePalaceOrb3"
+        },
+        {
+            "id": "WhitePalaceOrb2"
+        },
+        {
+            "id": "WhitePalaceLowerEntry"
+        },
+        {
+            "id": "WhitePalaceLowerOrb"
+        },
+        {
+            "id": "WhitePalaceLeftEntry"
+        },
+        {
+            "id": "WhitePalaceLeftWingMid"
+        },
+        {
+            "id": "WhitePalaceRightEntry"
+        },
+        {
+            "id": "WhitePalaceRightClimb"
+        },
+        {
+            "id": "WhitePalaceRightSqueeze"
+        },
+        {
+            "id": "WhitePalaceRightDone"
+        },
+        {
+            "id": "WhitePalaceTopEntry"
+        },
+        {
+            "id": "WhitePalaceTopClimb"
+        },
+        {
+            "id": "WhitePalaceTopLeverRoom"
+        },
+        {
+            "id": "WhitePalaceTopLastPlats"
+        },
+        {
+            "id": "WhitePalaceThroneRoom"
+        },
+        {
+            "id": "WhitePalaceAtrium"
+        },
+        {
+            "id": "PathOfPainEntry"
+        },
+        {
+            "id": "PathOfPainTransition1"
+        },
+        {
+            "id": "PathOfPainTransition2"
+        },
+        {
+            "id": "PathOfPainTransition3"
+        },
+        {
+            "id": "PathOfPainRoom4DDark"
+        },
+        {
+            "id": "DgateKingdomsEdgeAcid"
+        },
+        {
+            "id": "GodhomeBench"
+        },
+        {
+            "id": "GodhomeLoreRoom"
+        },
+        {
+            "id": "Pantheon1to4Entry"
+        },
+        {
+            "id": "Pantheon5Entry"
+        },
+        {
+            "id": "Menu"
+        },
+        {
+            "id": "MenuClaw"
+        },
+        {
+            "id": "MenuCloak"
+        },
+        {
+            "id": "MenuDashmaster"
+        },
+        {
+            "id": "MenuDreamNail"
+        },
+        {
+            "id": "MenuDreamGate"
+        },
+        {
+            "id": "MenuDreamer3"
+        },
+        {
+            "id": "MenuGorgeousHusk"
+        },
+        {
+            "id": "MenuIsmasTear"
+        },
+        {
+            "id": "MenuShadeSoul"
+        },
+        {
+            "id": "MenuVoidHeart"
+        },
+        {
+            "id": "MenuHegemol"
+        },
+        {
+            "id": "MenuLurien"
+        },
+        {
+            "id": "MenuMonomon"
+        },
+        {
+            "id": "CorniferAtHome"
+        },
+        {
+            "id": "AllSeals"
+        },
+        {
+            "id": "AllEggs"
+        },
+        {
+            "id": "SlySimpleKey"
+        },
+        {
+            "id": "AllBreakables"
+        },
+        {
+            "id": "AllUnbreakables"
+        },
+        {
+            "id": "MetEmilitia"
+        },
+        {
+            "id": "mapDirtmouth"
+        },
+        {
+            "id": "mapCrossroads"
+        },
+        {
+            "id": "mapGreenpath"
+        },
+        {
+            "id": "mapFogCanyon"
+        },
+        {
+            "id": "mapRoyalGardens"
+        },
+        {
+            "id": "mapFungalWastes"
+        },
+        {
+            "id": "mapCity"
+        },
+        {
+            "id": "mapWaterways"
+        },
+        {
+            "id": "mapMines"
+        },
+        {
+            "id": "mapDeepnest"
+        },
+        {
+            "id": "mapCliffs"
+        },
+        {
+            "id": "mapOutskirts"
+        },
+        {
+            "id": "mapRestingGrounds"
+        },
+        {
+            "id": "mapAbyss"
+        },
+        {
+            "id": "OnObtainGhostMarissa"
+        },
+        {
+            "id": "OnObtainGhostCaelifFera"
+        },
+        {
+            "id": "OnObtainGhostPoggy"
+        },
+        {
+            "id": "OnObtainGhostGravedigger"
+        },
+        {
+            "id": "OnObtainGhostJoni"
+        },
+        {
+            "id": "OnObtainGhostCloth"
+        },
+        {
+            "id": "OnObtainGhostVespa"
+        },
+        {
+            "id": "OnObtainGhostRevek"
+        },
+        {
+            "id": "OnObtainWanderersJournal"
+        },
+        {
+            "id": "OnObtainHallownestSeal"
+        },
+        {
+            "id": "OnObtainKingsIdol"
+        },
+        {
+            "id": "ArcaneEgg8"
+        },
+        {
+            "id": "OnObtainArcaneEgg"
+        },
+        {
+            "id": "OnObtainCharmNotch"
+        },
+        {
+            "id": "OnObtainRancidEgg"
+        },
+        {
+            "id": "OnObtainMaskShard"
+        },
+        {
+            "id": "OnObtainVesselFragment"
+        },
+        {
+            "id": "OnObtainSimpleKey"
+        },
+        {
+            "id": "OnUseSimpleKey"
+        },
+        {
+            "id": "OnObtainGrub"
+        },
+        {
+            "id": "OnObtainPaleOre"
+        },
+        {
+            "id": "OnObtainWhiteFragment"
+        },
+        {
+            "id": "Bronze1a"
+        },
+        {
+            "id": "Bronze1b"
+        },
+        {
+            "id": "Bronze1c"
+        },
+        {
+            "id": "Bronze2"
+        },
+        {
+            "id": "Bronze3a"
+        },
+        {
+            "id": "Bronze3b"
+        },
+        {
+            "id": "Bronze4"
+        },
+        {
+            "id": "Bronze5"
+        },
+        {
+            "id": "Bronze6"
+        },
+        {
+            "id": "Bronze7"
+        },
+        {
+            "id": "Bronze8a"
+        },
+        {
+            "id": "Bronze8b"
+        },
+        {
+            "id": "Bronze9"
+        },
+        {
+            "id": "Bronze10"
+        },
+        {
+            "id": "Bronze11a"
+        },
+        {
+            "id": "Bronze11b"
+        },
+        {
+            "id": "BronzeEnd"
+        },
+        {
+            "id": "Silver1"
+        },
+        {
+            "id": "Silver2"
+        },
+        {
+            "id": "Silver3"
+        },
+        {
+            "id": "Silver4"
+        },
+        {
+            "id": "Silver5"
+        },
+        {
+            "id": "Silver6"
+        },
+        {
+            "id": "Silver7"
+        },
+        {
+            "id": "Silver8"
+        },
+        {
+            "id": "Silver9"
+        },
+        {
+            "id": "Silver10"
+        },
+        {
+            "id": "Silver11"
+        },
+        {
+            "id": "Silver12"
+        },
+        {
+            "id": "Silver13"
+        },
+        {
+            "id": "Silver14"
+        },
+        {
+            "id": "Silver15"
+        },
+        {
+            "id": "Silver16"
+        },
+        {
+            "id": "SilverEnd"
+        },
+        {
+            "id": "Gold1"
+        },
+        {
+            "id": "Gold3"
+        },
+        {
+            "id": "Gold4"
+        },
+        {
+            "id": "Gold5"
+        },
+        {
+            "id": "Gold6"
+        },
+        {
+            "id": "Gold7"
+        },
+        {
+            "id": "Gold8a"
+        },
+        {
+            "id": "Gold8"
+        },
+        {
+            "id": "Gold9a"
+        },
+        {
+            "id": "Gold9b"
+        },
+        {
+            "id": "Gold10"
+        },
+        {
+            "id": "Gold11"
+        },
+        {
+            "id": "Gold12a"
+        },
+        {
+            "id": "Gold12b"
+        },
+        {
+            "id": "Gold14a"
+        },
+        {
+            "id": "Gold14b"
+        },
+        {
+            "id": "Gold15"
+        },
+        {
+            "id": "Gold16"
+        },
+        {
+            "id": "Gold17a"
+        },
+        {
+            "id": "Gold17b"
+        },
+        {
+            "id": "Gold17c"
+        },
+        {
+            "id": "GoldEnd"
+        },
+        {
+            "id": "AnyTransition"
+        },
+        {
+            "id": "TransitionAfterSaveState"
+        },
+        {
+            "id": "TransitionExcludingDiscontinuities"
+        },
+        {
+            "id": "ManualSplit"
+        },
+        {
+            "id": "OnGhostCoinsIncremented"
+        }
     ],
     "endTriggeringAutosplit": false,
     "gameName": "Hollow Knight Category Extensions"

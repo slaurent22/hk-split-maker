@@ -1,13 +1,27 @@
 {
     "categoryName": "Any%",
-    "splitIds": [
-        "KingsPass",
-        "FungalWastesEntry",
-        "Dashmaster",
-        "QueensStationStation",
-        "MothwingCloak",
-        "DreamNail",
-        "Dreamer3"
+    "splits": [
+        {
+            "id": "KingsPass"
+        },
+        {
+            "id": "FungalWastesEntry"
+        },
+        {
+            "id": "Dashmaster"
+        },
+        {
+            "id": "QueensStationStation"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "Dreamer3"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

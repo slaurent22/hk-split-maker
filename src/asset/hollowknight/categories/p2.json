@@ -1,16 +1,36 @@
 {
     "categoryName": "Pantheon of the Artist",
-    "splitIds": [
-        "XeroP",
-        "CrystalGuardianP",
-        "SoulMasterP",
-        "OblobblesP",
-        "MantisLordsP",
-        "MarmuP",
-        "NoskP",
-        "FlukemarmP",
-        "BrokenVesselP",
-        "SheoPaintmasterP"
+    "splits": [
+        {
+            "id": "XeroP"
+        },
+        {
+            "id": "CrystalGuardianP"
+        },
+        {
+            "id": "SoulMasterP"
+        },
+        {
+            "id": "OblobblesP"
+        },
+        {
+            "id": "MantisLordsP"
+        },
+        {
+            "id": "MarmuP"
+        },
+        {
+            "id": "NoskP"
+        },
+        {
+            "id": "FlukemarmP"
+        },
+        {
+            "id": "BrokenVesselP"
+        },
+        {
+            "id": "SheoPaintmasterP"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight",

@@ -5,81 +5,181 @@
         "All Bosses Version": "1.0",
         "All Bosses Acts": "Act 2"
     },
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "FourthChorus",
-        "GreymoorBell",
-        "MoorwingTrans",
-        "ClingGripTrans",
-        "SisterSplinterTrans",
-        "Widow",
-        "EnterWeavenestAtla",
-        "Menu",
-        "EnterMist",
-        "LeaveMist",
-        "PhantomTrans",
-        "Act2Started",
-        "CogworkDancers",
-        "EnterSongclave",
-        "NeedleUpgrade2",
-        "TrobbioTrans",
-        "PostClawlineArenaTrans",
-        "EnterChoralChambers",
-        "EnterMountFay",
-        "FaydownCloakTrans",
-        "EnterBlastedSteps",
-        "LastJudge",
-        "NeedleStrikeTrans",
-        "VoltFilament",
-        "SecondSentinelAwoken",
-        "EnterHighHallsArena",
-        "ConductorsMelodyMenu",
-        "VaultkeepersMelodyMenu",
-        "EnterBilewater",
-        "SeenShakraBilewater",
-        "SavageBeastfly1",
-        "Lugoli",
-        "SkullTyrant1",
-        "TrailsEndTrans",
-        "SlabKeyApostate",
-        "FatherOfTheFlame",
-        "Forebrothers",
-        "SlabKeyHeretic",
-        "FirstSinner",
-        "TheUnravelled",
-        "SecondSentinel",
-        "Broodmother",
-        "EnterLace2",
-        "PostLace2ArenaTrans",
-        "EndingA"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "MossMotherTrans"
+        },
+        {
+            "id": "SilkSpearTrans"
+        },
+        {
+            "id": "MarrowBell"
+        },
+        {
+            "id": "SwiftStepTrans"
+        },
+        {
+            "id": "Lace1Trans"
+        },
+        {
+            "id": "DriftersCloakTrans"
+        },
+        {
+            "id": "FourthChorus"
+        },
+        {
+            "id": "GreymoorBell"
+        },
+        {
+            "id": "MoorwingTrans"
+        },
+        {
+            "id": "ClingGripTrans"
+        },
+        {
+            "id": "SisterSplinterTrans"
+        },
+        {
+            "id": "Widow"
+        },
+        {
+            "id": "EnterWeavenestAtla",
+            "name": "[2D] Enter Atla"
+        },
+        {
+            "id": "Menu",
+            "icon": "MossMotherTrans",
+            "name": "Moss Mother Duo"
+        },
+        {
+            "id": "EnterMist",
+            "name": "[2U] Enter the Mist"
+        },
+        {
+            "id": "LeaveMist"
+        },
+        {
+            "id": "PhantomTrans"
+        },
+        {
+            "id": "Act2Started"
+        },
+        {
+            "id": "CogworkDancers"
+        },
+        {
+            "id": "EnterSongclave"
+        },
+        {
+            "id": "NeedleUpgrade2",
+            "name": "[2U] Needle 2"
+        },
+        {
+            "id": "TrobbioTrans"
+        },
+        {
+            "id": "PostClawlineArenaTrans"
+        },
+        {
+            "id": "EnterChoralChambers",
+            "name": "The Stage Exit"
+        },
+        {
+            "id": "EnterMountFay"
+        },
+        {
+            "id": "FaydownCloakTrans"
+        },
+        {
+            "id": "EnterBlastedSteps",
+            "name": "[1D | 2U] Enter Blasted Steps"
+        },
+        {
+            "id": "LastJudge"
+        },
+        {
+            "id": "NeedleStrikeTrans"
+        },
+        {
+            "id": "VoltFilament"
+        },
+        {
+            "id": "SecondSentinelAwoken",
+            "name": "[1U] Second Sentinel Awoken"
+        },
+        {
+            "id": "EnterHighHallsArena"
+        },
+        {
+            "id": "ConductorsMelodyMenu"
+        },
+        {
+            "id": "VaultkeepersMelodyMenu"
+        },
+        {
+            "id": "EnterBilewater"
+        },
+        {
+            "id": "SeenShakraBilewater"
+        },
+        {
+            "id": "SavageBeastfly1",
+            "name": "[4D] Savage Beastfly 1"
+        },
+        {
+            "id": "Lugoli",
+            "name": "[4D] Lugoli"
+        },
+        {
+            "id": "SkullTyrant1"
+        },
+        {
+            "id": "TrailsEndTrans",
+            "name": "[4D] Trail's End"
+        },
+        {
+            "id": "SlabKeyApostate",
+            "name": "Apostate Key"
+        },
+        {
+            "id": "FatherOfTheFlame"
+        },
+        {
+            "id": "Forebrothers",
+            "name": "[1U] Forebrothers"
+        },
+        {
+            "id": "SlabKeyHeretic",
+            "name": "[2D] Heretic Key"
+        },
+        {
+            "id": "FirstSinner"
+        },
+        {
+            "id": "TheUnravelled",
+            "name": "[1D] The Unravelled"
+        },
+        {
+            "id": "SecondSentinel",
+            "name": "[2U | 1U] Second Sentinel"
+        },
+        {
+            "id": "Broodmother",
+            "name": "[1D | 1U] Broodmother"
+        },
+        {
+            "id": "EnterLace2"
+        },
+        {
+            "id": "PostLace2ArenaTrans"
+        },
+        {
+            "id": "EndingA",
+            "name": "Grand Mother Silk"
+        }
     ],
-    "names": {
-        "EnterWeavenestAtla": ["[2D] Enter Atla"],
-        "Menu": ["Moss Mother Duo"],
-        "EnterMist": ["[2U] Enter the Mist"],
-        "NeedleUpgrade2": ["[2U] Needle 2"],
-        "EnterChoralChambers": ["The Stage Exit"],
-        "EnterBlastedSteps": ["[1D | 2U] Enter Blasted Steps"],
-        "SecondSentinelAwoken": ["[1U] Second Sentinel Awoken"],
-        "SavageBeastfly1": ["[4D] Savage Beastfly 1"],
-        "Lugoli": ["[4D] Lugoli"],
-        "TrailsEndTrans": ["[4D] Trail's End"],
-        "SlabKeyApostate": ["Apostate Key"],
-        "Forebrothers": ["[1U] Forebrothers"],
-        "SlabKeyHeretic": ["[2D] Heretic Key"],
-        "TheUnravelled": ["[1D] The Unravelled"],
-        "SecondSentinel": ["[2U | 1U] Second Sentinel"],
-        "Broodmother": ["[1D | 1U] Broodmother"],
-        "EndingA": ["Grand Mother Silk"]
-    },
-    "icons": {
-        "Menu": ["MossMotherTrans"]
-    },
     "gameName": "Hollow Knight: Silksong"
 }

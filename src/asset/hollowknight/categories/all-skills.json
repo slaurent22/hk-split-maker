@@ -1,38 +1,84 @@
 {
     "categoryName": "All Skills",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MenuClaw",
-        "BlueLake",
-        "DreamNail",
-        "MenuGorgeousHusk",
-        "DashSlash",
-        "ShadeSoul",
-        "DesolateDive",
-        "BlackKnightTrans",
-        "KingsStationStation",
-        "CrystalHeart",
-        "DescendingDark",
-        "MenuIsmasTear",
-        "KingsBrand",
-        "BasinEntry",
-        "MonarchWings",
-        "ShadeCloak",
-        "CycloneSlash",
-        "EnterAnyDream",
-        "GreatSlash",
-        "HowlingWraiths",
-        "Hegemol",
-        "AbyssShriek"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MenuClaw"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "MenuGorgeousHusk"
+        },
+        {
+            "id": "DashSlash"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "BlackKnightTrans"
+        },
+        {
+            "id": "KingsStationStation"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "DescendingDark"
+        },
+        {
+            "id": "MenuIsmasTear"
+        },
+        {
+            "id": "KingsBrand"
+        },
+        {
+            "id": "BasinEntry"
+        },
+        {
+            "id": "MonarchWings"
+        },
+        {
+            "id": "ShadeCloak"
+        },
+        {
+            "id": "CycloneSlash"
+        },
+        {
+            "id": "EnterAnyDream",
+            "icon": "Monomon",
+            "name": "Enter Monomon"
+        },
+        {
+            "id": "GreatSlash"
+        },
+        {
+            "id": "HowlingWraiths"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "AbyssShriek"
+        }
     ],
-    "names": {
-        "EnterAnyDream": "Enter Monomon"
-    },
-    "icons": {
-        "EnterAnyDream": "Monomon"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Hollow Knight",
