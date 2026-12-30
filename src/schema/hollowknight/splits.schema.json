@@ -32,18 +32,6 @@
                 "Hollow Knight Mods"
             ]
         },
-        "icons": {
-            "additionalProperties": false,
-            "description": "Icon overrides for the splits. Map each autosplit id to a autosplit id or an array of autosplit ids.",
-            "properties": {},
-            "type": "object"
-        },
-        "names": {
-            "additionalProperties": false,
-            "description": "Name overrides for the splits. Map each autosplit id to a string or an array of strings.",
-            "properties": {},
-            "type": "object"
-        },
         "offset": {
             "description": "When time should start (formatted like 00:00:00 or 00:00:00.0000000)",
             "type": "string"
@@ -56,9 +44,26 @@
             "description": "Pause on Main Menu (Required false for All Glitches)",
             "type": "boolean"
         },
-        "splitIds": {
+        "splits": {
+            "description": "The autosplits in order.",
             "items": {
-                "oneOf": []
+                "additionalProperties": false,
+                "properties": {
+                    "icon": {
+                        "description": "Icon override: the autosplit id whose icon to use.",
+                        "type": "string"
+                    },
+                    "name": {
+                        "description": "Name override. %s is replaced with the default name.",
+                        "type": "string"
+                    },
+                    "splitId": {
+                        "description": "The autosplit id. Prefix with - to make it a subsplit.",
+                        "oneOf": []
+                    }
+                },
+                "required": ["splitId"],
+                "type": "object"
             },
             "type": "array"
         },
@@ -75,7 +80,7 @@
         "endTriggeringAutosplit",
         "categoryName",
         "gameName",
-        "splitIds"
+        "splits"
     ],
     "title": "HK Splits",
     "type": "object"
