@@ -1,31 +1,55 @@
 {
     "categoryName": "4 Mask Shards",
-    "splitIds": [
-        "KingsPass",
-        "Grub1",
-        "EnterBroodingMawlek",
-        "MaskFragment1",
-        "Grub2",
-        "MaskFragment2",
-        "GruzMother",
-        "SlyRescued",
-        "Grub3",
-        "Grub4",
-        "Grub5",
-        "MaskFragment3",
-        "Mask1"
+    "splits": [
+        {
+            "splitId": "KingsPass"
+        },
+        {
+            "name": "%s - Vengefly Pogo",
+            "splitId": "Grub1"
+        },
+        {
+            "splitId": "EnterBroodingMawlek"
+        },
+        {
+            "name": "Shard 1 - Mawlek",
+            "splitId": "MaskFragment1"
+        },
+        {
+            "name": "%s - Acid",
+            "splitId": "Grub2"
+        },
+        {
+            "name": "Shard 2 - Goams",
+            "splitId": "MaskFragment2"
+        },
+        {
+            "splitId": "GruzMother"
+        },
+        {
+            "splitId": "SlyRescued"
+        },
+        {
+            "name": "%s - Spikes",
+            "splitId": "Grub3"
+        },
+        {
+            "name": "%s - Wall",
+            "splitId": "Grub4"
+        },
+        {
+            "name": "%s - Guarded",
+            "splitId": "Grub5"
+        },
+        {
+            "name": "Shard 3 - Grubfather",
+            "splitId": "MaskFragment3"
+        },
+        {
+            "name": "Shard 4 - Sly",
+            "splitId": "Mask1"
+        }
     ],
-    "names": {
-        "Grub1": "%s - Vengefly Pogo",
-        "MaskFragment1": "Shard 1 - Mawlek",
-        "Grub2": "%s - Acid",
-        "MaskFragment2": "Shard 2 - Goams",
-        "Grub3": "%s - Spikes",
-        "Grub4": "%s - Wall",
-        "Grub5": "%s - Guarded",
-        "MaskFragment3": "Shard 3 - Grubfather",
-        "Mask1": "Shard 4 - Sly"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

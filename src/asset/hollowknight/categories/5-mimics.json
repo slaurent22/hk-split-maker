@@ -1,18 +1,42 @@
 {
     "categoryName": "5 Mimics",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "Mimic3",
-        "BlueLake",
-        "Lemm2",
-        "CrystalHeart",
-        "Mimic4",
-        "LittleFool",
-        "ColosseumBronze",
-        "Mimic5"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "Mimic3"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "Mimic4"
+        },
+        {
+            "splitId": "LittleFool"
+        },
+        {
+            "splitId": "ColosseumBronze"
+        },
+        {
+            "splitId": "Mimic5"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

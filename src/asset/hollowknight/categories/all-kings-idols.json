@@ -1,77 +1,187 @@
 {
     "categoryName": "All King's Idols",
-    "splitIds": [
-        "GrubCrossroadsWall",
-        "VengefulSpirit",
-        "MothwingCloak",
-        "MantisClaw",
-        "GrubFungalBouncy",
-        "GrubCityBelowSanctum",
-        "DesolateDive",
-        "GrubCitySanctum",
-        "GrubCrossroadsGuarded",
-        "GrubCrystalPeaksSpikes",
-        "OnObtainKingsIdol",
-        "CrystalHeart",
-        "GrubCrystalPeaksCrystalHeart",
-        "GrubCrystalPeaksCrushers",
-        "GrubCrystalPeaksBottomLever",
-        "GrubCrystalPeaksMound",
-        "DescendingDark",
-        "DreamNail",
-        "GrubRestingGroundsCrypts",
-        "ShamanStone",
-        "GrubCrossroadsSpikes",
-        "GrubCityGuardHouse",
-        "GrubCitySpire",
-        "Lemm2",
-        "GrubWaterwaysCenter",
-        "OnObtainKingsIdol",
-        "GrubWaterwaysIsma",
-        "GrubGreenpathMossKnight",
-        "GrubCliffsBaldurShell",
-        "OnObtainKingsIdol",
-        "GrubGreenpathHunter",
-        "GrubGreenpathCornifer",
-        "GrubGreenpathVesselFragment",
-        "GrubCrossroadsVengefly",
-        "GrubCrossroadsAcid",
-        "GrubFogCanyonArchives",
-        "GrubFungalSporeShroom",
-        "GrubDeepnestMimics",
-        "LoveKey",
-        "TollBenchQG",
-        "GrubQueensGardensBelowStag",
-        "GrubQueensGardensWhiteLady",
-        "GrubDeepnestDark",
-        "GalienEssence",
-        "TramPass",
-        "OnObtainKingsIdol",
-        "GrubDeepnestSpikes",
-        "GrubDeepnestNosk",
-        "GrubBasinDive",
-        "GrubHiveExternal",
-        "GrubKingdomsEdgeCenter",
-        "GrubCityBelowLoveTower",
-        "Grub38",
-        "OnObtainKingsIdol",
-        "OnObtainKingsIdol",
-        "OnObtainKingsIdol",
-        "OnObtainKingsIdol"
+    "splits": [
+        {
+            "splitId": "GrubCrossroadsWall"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "GrubFungalBouncy"
+        },
+        {
+            "splitId": "GrubCityBelowSanctum"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "GrubCitySanctum"
+        },
+        {
+            "splitId": "GrubCrossroadsGuarded"
+        },
+        {
+            "splitId": "GrubCrystalPeaksSpikes"
+        },
+        {
+            "name": "Idol in Crystal Peaks",
+            "splitId": "OnObtainKingsIdol"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "GrubCrystalPeaksCrystalHeart"
+        },
+        {
+            "splitId": "GrubCrystalPeaksCrushers"
+        },
+        {
+            "splitId": "GrubCrystalPeaksBottomLever"
+        },
+        {
+            "splitId": "GrubCrystalPeaksMound"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "GrubRestingGroundsCrypts"
+        },
+        {
+            "splitId": "ShamanStone"
+        },
+        {
+            "splitId": "GrubCrossroadsSpikes"
+        },
+        {
+            "splitId": "GrubCityGuardHouse"
+        },
+        {
+            "splitId": "GrubCitySpire"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "GrubWaterwaysCenter"
+        },
+        {
+            "name": "Idol after Dung Defender",
+            "splitId": "OnObtainKingsIdol"
+        },
+        {
+            "splitId": "GrubWaterwaysIsma"
+        },
+        {
+            "splitId": "GrubGreenpathMossKnight"
+        },
+        {
+            "splitId": "GrubCliffsBaldurShell"
+        },
+        {
+            "name": "Idol in Howling Cliffs",
+            "splitId": "OnObtainKingsIdol"
+        },
+        {
+            "splitId": "GrubGreenpathHunter"
+        },
+        {
+            "splitId": "GrubGreenpathCornifer"
+        },
+        {
+            "splitId": "GrubGreenpathVesselFragment"
+        },
+        {
+            "splitId": "GrubCrossroadsVengefly"
+        },
+        {
+            "splitId": "GrubCrossroadsAcid"
+        },
+        {
+            "splitId": "GrubFogCanyonArchives"
+        },
+        {
+            "splitId": "GrubFungalSporeShroom"
+        },
+        {
+            "splitId": "GrubDeepnestMimics"
+        },
+        {
+            "splitId": "LoveKey"
+        },
+        {
+            "splitId": "TollBenchQG"
+        },
+        {
+            "splitId": "GrubQueensGardensBelowStag"
+        },
+        {
+            "splitId": "GrubQueensGardensWhiteLady"
+        },
+        {
+            "splitId": "GrubDeepnestDark"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "name": "Idol below Zote Arena",
+            "splitId": "OnObtainKingsIdol"
+        },
+        {
+            "splitId": "GrubDeepnestSpikes"
+        },
+        {
+            "splitId": "GrubDeepnestNosk"
+        },
+        {
+            "splitId": "GrubBasinDive"
+        },
+        {
+            "splitId": "GrubHiveExternal"
+        },
+        {
+            "splitId": "GrubKingdomsEdgeCenter"
+        },
+        {
+            "splitId": "GrubCityBelowLoveTower"
+        },
+        {
+            "name": "%s - Collector",
+            "splitId": "Grub38"
+        },
+        {
+            "name": "Idol at Great Hopper",
+            "splitId": "OnObtainKingsIdol"
+        },
+        {
+            "name": "Idol at Pale Lurker",
+            "splitId": "OnObtainKingsIdol"
+        },
+        {
+            "name": "Idol in Spirit's Glade",
+            "splitId": "OnObtainKingsIdol"
+        },
+        {
+            "name": "Idol from Grubfather",
+            "splitId": "OnObtainKingsIdol"
+        }
     ],
-    "names": {
-        "Grub38": "%s - Collector",
-        "OnObtainKingsIdol": [
-            "Idol in Crystal Peaks",
-            "Idol after Dung Defender",
-            "Idol in Howling Cliffs",
-            "Idol below Zote Arena",
-            "Idol at Great Hopper",
-            "Idol at Pale Lurker",
-            "Idol in Spirit's Glade",
-            "Idol from Grubfather"
-        ]
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

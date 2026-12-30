@@ -1,24 +1,60 @@
 {
     "categoryName": "Spelless",
-    "splitIds": [
-        "SlyRescued",
-        "FalseKnight",
-        "LumaflyLantern",
-        "Dreamshield",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MegaMossCharger",
-        "FragileStrength",
-        "MantisClaw",
-        "CrystalHeart",
-        "GorgeousHusk",
-        "NailUpgrade1",
-        "BlackKnight",
-        "FogCanyonEntry",
-        "Uumuu",
-        "SporeShroom",
-        "BeastsDenTrapBench",
-        "Hegemol"
+    "splits": [
+        {
+            "splitId": "SlyRescued"
+        },
+        {
+            "splitId": "FalseKnight"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "Dreamshield"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MegaMossCharger"
+        },
+        {
+            "splitId": "FragileStrength"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "GorgeousHusk"
+        },
+        {
+            "splitId": "NailUpgrade1"
+        },
+        {
+            "splitId": "BlackKnight"
+        },
+        {
+            "splitId": "FogCanyonEntry"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "SporeShroom"
+        },
+        {
+            "splitId": "BeastsDenTrapBench"
+        },
+        {
+            "splitId": "Hegemol"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

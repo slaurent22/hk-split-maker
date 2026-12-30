@@ -1,149 +1,417 @@
 {
     "categoryName": "Godhome Ending",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "VengefulSpirit",
-        "SoulCatcher",
-        "MothwingCloak",
-        "NotchShrumalOgres",
-        "MantisClaw",
-        "Lemm2",
-        "SpellTwister",
-        "DesolateDive",
-        "SlyKey",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "NotchSalubra1",
-        "GruzMother",
-        "ShadeSoul",
-        "DungDefender",
-        "BrokenVessel",
-        "LostKinEssence",
-        "FailedChampionEssence",
-        "GorbEssence",
-        "Grimmchild",
-        "CrystalGuardian2",
-        "LumaflyLantern",
-        "MegaMossCharger",
-        "NoEyesEssence",
-        "HowlingWraiths",
-        "Grimmchild2",
-        "DreamGate",
-        "XeroEssence",
-        "KingsBrand",
-        "AbyssShriek",
-        "ShadeCloak",
-        "TroupeMasterGrimm",
-        "BroodingMawlek",
-        "FragileStrength",
-        "ElderHuEssence",
-        "MantisLords",
-        "Uumuu",
-        "LoveKey",
-        "MarmuEssence",
-        "TraitorLord",
-        "GalienEssence",
-        "Nosk",
-        "HiveKnight",
-        "MarkothEssence",
-        "Collector",
-        "ColosseumBronze",
-        "ColosseumSilver",
-        "DreamNail2",
-        "Kingsoul",
-        "VoidHeart",
-        "BlackKnight",
-        "NailUpgrade3",
-        "Flukemarm",
-        "EnterGodhome",
-        "-VengeflyKingP",
-        "-GruzMotherP",
-        "-FalseKnightP",
-        "-MassiveMossChargerP",
-        "-Hornet1P",
-        "-GorbP",
-        "-DungDefenderP",
-        "-SoulWarriorP",
-        "-BroodingMawlekP",
-        "OroMatoNailBrosP",
-        "-XeroP",
-        "-CrystalGuardianP",
-        "-SoulMasterP",
-        "-OblobblesP",
-        "-MantisLordsP",
-        "-MarmuP",
-        "-NoskP",
-        "-FlukemarmP",
-        "-BrokenVesselP",
-        "SheoPaintmasterP",
-        "-HiveKnightP",
-        "-ElderHuP",
-        "-CollectorP",
-        "-GodTamerP",
-        "-TroupeMasterGrimmP",
-        "-GalienP",
-        "-UumuuP",
-        "-Hornet2P",
-        "SlyP",
-        "-EnragedGuardianP",
-        "-LostKinP",
-        "-NoEyesP",
-        "-TraitorLordP",
-        "-WhiteDefenderP",
-        "-FailedChampionP",
-        "-MarkothP",
-        "-WatcherKnightsP",
-        "-SoulTyrantP",
-        "PureVesselP",
-        "-VengeflyKingP",
-        "-GruzMotherP",
-        "-FalseKnightP",
-        "-MassiveMossChargerP",
-        "-Hornet1P",
-        "-GorbP",
-        "-DungDefenderP",
-        "-SoulWarriorP",
-        "-BroodingMawlekP",
-        "-OroMatoNailBrosP",
-        "-XeroP",
-        "-CrystalGuardianP",
-        "-SoulMasterP",
-        "-OblobblesP",
-        "-MantisLordsP",
-        "-MarmuP",
-        "-FlukemarmP",
-        "-BrokenVesselP",
-        "-GalienP",
-        "-SheoPaintmasterP",
-        "-HiveKnightP",
-        "-ElderHuP",
-        "-CollectorP",
-        "-GodTamerP",
-        "-TroupeMasterGrimmP",
-        "-WatcherKnightsP",
-        "-UumuuP",
-        "-NoskHornetP",
-        "-SlyP",
-        "-Hornet2P",
-        "-EnragedGuardianP",
-        "-LostKinP",
-        "-NoEyesP",
-        "-TraitorLordP",
-        "-WhiteDefenderP",
-        "-SoulTyrantP",
-        "-MarkothP",
-        "-FailedChampionP",
-        "-NightmareKingGrimmP",
-        "-PureVesselP"
+    "splits": [
+        {
+            "splitId": "FuryOfTheFallen"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "SoulCatcher"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "NotchShrumalOgres"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "SpellTwister"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "SlyKey"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "NotchSalubra1"
+        },
+        {
+            "splitId": "GruzMother"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "DungDefender"
+        },
+        {
+            "splitId": "BrokenVessel"
+        },
+        {
+            "splitId": "LostKinEssence"
+        },
+        {
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "splitId": "GorbEssence"
+        },
+        {
+            "splitId": "Grimmchild"
+        },
+        {
+            "splitId": "CrystalGuardian2"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "MegaMossCharger"
+        },
+        {
+            "splitId": "NoEyesEssence"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "Grimmchild2"
+        },
+        {
+            "splitId": "DreamGate"
+        },
+        {
+            "splitId": "XeroEssence"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "AbyssShriek"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "TroupeMasterGrimm"
+        },
+        {
+            "splitId": "BroodingMawlek"
+        },
+        {
+            "splitId": "FragileStrength"
+        },
+        {
+            "splitId": "ElderHuEssence"
+        },
+        {
+            "splitId": "MantisLords"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "LoveKey"
+        },
+        {
+            "splitId": "MarmuEssence"
+        },
+        {
+            "splitId": "TraitorLord"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "splitId": "Nosk"
+        },
+        {
+            "splitId": "HiveKnight"
+        },
+        {
+            "splitId": "MarkothEssence"
+        },
+        {
+            "splitId": "Collector"
+        },
+        {
+            "splitId": "ColosseumBronze"
+        },
+        {
+            "splitId": "ColosseumSilver"
+        },
+        {
+            "splitId": "DreamNail2"
+        },
+        {
+            "name": "White Palace",
+            "splitId": "Kingsoul"
+        },
+        {
+            "splitId": "VoidHeart"
+        },
+        {
+            "splitId": "BlackKnight"
+        },
+        {
+            "splitId": "NailUpgrade3"
+        },
+        {
+            "splitId": "Flukemarm"
+        },
+        {
+            "splitId": "EnterGodhome"
+        },
+        {
+            "splitId": "-VengeflyKingP"
+        },
+        {
+            "splitId": "-GruzMotherP"
+        },
+        {
+            "splitId": "-FalseKnightP"
+        },
+        {
+            "splitId": "-MassiveMossChargerP"
+        },
+        {
+            "splitId": "-Hornet1P"
+        },
+        {
+            "splitId": "-GorbP"
+        },
+        {
+            "splitId": "-DungDefenderP"
+        },
+        {
+            "splitId": "-SoulWarriorP"
+        },
+        {
+            "splitId": "-BroodingMawlekP"
+        },
+        {
+            "name": "{Pantheon 1} %s",
+            "splitId": "OroMatoNailBrosP"
+        },
+        {
+            "splitId": "-XeroP"
+        },
+        {
+            "splitId": "-CrystalGuardianP"
+        },
+        {
+            "splitId": "-SoulMasterP"
+        },
+        {
+            "splitId": "-OblobblesP"
+        },
+        {
+            "splitId": "-MantisLordsP"
+        },
+        {
+            "splitId": "-MarmuP"
+        },
+        {
+            "splitId": "-NoskP"
+        },
+        {
+            "splitId": "-FlukemarmP"
+        },
+        {
+            "splitId": "-BrokenVesselP"
+        },
+        {
+            "name": "{Pantheon 2} %s",
+            "splitId": "SheoPaintmasterP"
+        },
+        {
+            "splitId": "-HiveKnightP"
+        },
+        {
+            "splitId": "-ElderHuP"
+        },
+        {
+            "splitId": "-CollectorP"
+        },
+        {
+            "splitId": "-GodTamerP"
+        },
+        {
+            "splitId": "-TroupeMasterGrimmP"
+        },
+        {
+            "splitId": "-GalienP"
+        },
+        {
+            "splitId": "-UumuuP"
+        },
+        {
+            "splitId": "-Hornet2P"
+        },
+        {
+            "name": "{Pantheon 3} %s",
+            "splitId": "SlyP"
+        },
+        {
+            "splitId": "-EnragedGuardianP"
+        },
+        {
+            "splitId": "-LostKinP"
+        },
+        {
+            "splitId": "-NoEyesP"
+        },
+        {
+            "splitId": "-TraitorLordP"
+        },
+        {
+            "splitId": "-WhiteDefenderP"
+        },
+        {
+            "splitId": "-FailedChampionP"
+        },
+        {
+            "splitId": "-MarkothP"
+        },
+        {
+            "splitId": "-WatcherKnightsP"
+        },
+        {
+            "splitId": "-SoulTyrantP"
+        },
+        {
+            "name": "{Pantheon 4} %s",
+            "splitId": "PureVesselP"
+        },
+        {
+            "splitId": "-VengeflyKingP"
+        },
+        {
+            "splitId": "-GruzMotherP"
+        },
+        {
+            "splitId": "-FalseKnightP"
+        },
+        {
+            "splitId": "-MassiveMossChargerP"
+        },
+        {
+            "splitId": "-Hornet1P"
+        },
+        {
+            "splitId": "-GorbP"
+        },
+        {
+            "splitId": "-DungDefenderP"
+        },
+        {
+            "splitId": "-SoulWarriorP"
+        },
+        {
+            "splitId": "-BroodingMawlekP"
+        },
+        {
+            "splitId": "-OroMatoNailBrosP"
+        },
+        {
+            "splitId": "-XeroP"
+        },
+        {
+            "splitId": "-CrystalGuardianP"
+        },
+        {
+            "splitId": "-SoulMasterP"
+        },
+        {
+            "splitId": "-OblobblesP"
+        },
+        {
+            "splitId": "-MantisLordsP"
+        },
+        {
+            "splitId": "-MarmuP"
+        },
+        {
+            "splitId": "-FlukemarmP"
+        },
+        {
+            "splitId": "-BrokenVesselP"
+        },
+        {
+            "splitId": "-GalienP"
+        },
+        {
+            "splitId": "-SheoPaintmasterP"
+        },
+        {
+            "splitId": "-HiveKnightP"
+        },
+        {
+            "splitId": "-ElderHuP"
+        },
+        {
+            "splitId": "-CollectorP"
+        },
+        {
+            "splitId": "-GodTamerP"
+        },
+        {
+            "splitId": "-TroupeMasterGrimmP"
+        },
+        {
+            "splitId": "-WatcherKnightsP"
+        },
+        {
+            "splitId": "-UumuuP"
+        },
+        {
+            "splitId": "-NoskHornetP"
+        },
+        {
+            "splitId": "-SlyP"
+        },
+        {
+            "splitId": "-Hornet2P"
+        },
+        {
+            "splitId": "-EnragedGuardianP"
+        },
+        {
+            "splitId": "-LostKinP"
+        },
+        {
+            "splitId": "-NoEyesP"
+        },
+        {
+            "splitId": "-TraitorLordP"
+        },
+        {
+            "splitId": "-WhiteDefenderP"
+        },
+        {
+            "splitId": "-SoulTyrantP"
+        },
+        {
+            "splitId": "-MarkothP"
+        },
+        {
+            "splitId": "-FailedChampionP"
+        },
+        {
+            "splitId": "-NightmareKingGrimmP"
+        },
+        {
+            "splitId": "-PureVesselP"
+        }
     ],
-    "names": {
-        "Kingsoul": "White Palace",
-        "OroMatoNailBrosP": ["{Pantheon 1} %s", "%s"],
-        "SheoPaintmasterP": ["{Pantheon 2} %s", "%s"],
-        "SlyP": ["{Pantheon 3} %s", "%s"],
-        "PureVesselP": ["{Pantheon 4} %s", "%s"]
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "{Embrace the Void} Radiance",

@@ -1,17 +1,39 @@
 {
     "categoryName": "4 Mask Shards",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MaskShard1",
-        "BellBeastTrans",
-        "MaskShard2",
-        "MaskShard3",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "Mask1"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MaskShard1"
+        },
+        {
+            "splitId": "BellBeastTrans"
+        },
+        {
+            "splitId": "MaskShard2"
+        },
+        {
+            "splitId": "MaskShard3"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "Mask1"
+        }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {

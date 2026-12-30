@@ -1,24 +1,58 @@
 {
     "categoryName": "Trial of the Warrior",
     "startTriggeringAutosplit": "ColosseumBronzeEntry",
-    "splitIds": [
-        "Bronze1a",
-        "Bronze1b",
-        "Bronze1c",
-        "Bronze2",
-        "Bronze3a",
-        "Bronze3b",
-        "Bronze4",
-        "Bronze5",
-        "Bronze6",
-        "Bronze7",
-        "Bronze8a",
-        "Bronze8b",
-        "Bronze9",
-        "Bronze10",
-        "Bronze11a",
-        "Bronze11b",
-        "BronzeEnd"
+    "splits": [
+        {
+            "splitId": "Bronze1a"
+        },
+        {
+            "splitId": "Bronze1b"
+        },
+        {
+            "splitId": "Bronze1c"
+        },
+        {
+            "splitId": "Bronze2"
+        },
+        {
+            "splitId": "Bronze3a"
+        },
+        {
+            "splitId": "Bronze3b"
+        },
+        {
+            "splitId": "Bronze4"
+        },
+        {
+            "splitId": "Bronze5"
+        },
+        {
+            "splitId": "Bronze6"
+        },
+        {
+            "splitId": "Bronze7"
+        },
+        {
+            "splitId": "Bronze8a"
+        },
+        {
+            "splitId": "Bronze8b"
+        },
+        {
+            "splitId": "Bronze9"
+        },
+        {
+            "splitId": "Bronze10"
+        },
+        {
+            "splitId": "Bronze11a"
+        },
+        {
+            "splitId": "Bronze11b"
+        },
+        {
+            "splitId": "BronzeEnd"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight",

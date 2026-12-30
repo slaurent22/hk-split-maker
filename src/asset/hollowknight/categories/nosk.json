@@ -1,12 +1,24 @@
 {
     "categoryName": "Nosk%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "DeepnestSpa",
-        "Nosk"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "DeepnestSpa"
+        },
+        {
+            "splitId": "Nosk"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

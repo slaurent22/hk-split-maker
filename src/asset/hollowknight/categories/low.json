@@ -1,23 +1,57 @@
 {
     "categoryName": "Low%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "FungalWastesEntry",
-        "TransClaw",
-        "DeepnestSpa",
-        "TramPass",
-        "DeepnestStation",
-        "DreamNail",
-        "WatcherChandelier",
-        "BlackKnightTrans",
-        "Lemm2",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "Uumuu",
-        "BeastsDenTrapBench",
-        "HegemolDreamer",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "FungalWastesEntry"
+        },
+        {
+            "splitId": "TransClaw"
+        },
+        {
+            "splitId": "DeepnestSpa"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "DeepnestStation"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "WatcherChandelier"
+        },
+        {
+            "splitId": "BlackKnightTrans"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "BeastsDenTrapBench"
+        },
+        {
+            "splitId": "HegemolDreamer"
+        },
+        {
+            "splitId": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

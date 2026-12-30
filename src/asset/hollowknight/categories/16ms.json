@@ -1,47 +1,129 @@
 {
     "categoryName": "16 Mask Shards",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BlueLake",
-        "DreamNail",
-        "XeroEssence",
-        "GorgeousHusk",
-        "GrubCityBelowSanctum",
-        "DesolateDive",
-        "GrubCitySanctum",
-        "GrubCrossroadsWall",
-        "SlyKey",
-        "CrystalHeart",
-        "SoulTyrantEssence",
-        "FailedChampionEssence",
-        "GrubFogCanyonArchives",
-        "MaskFragment1",
-        "GrubQueensGardensBelowStag",
-        "MarmuEssence",
-        "TramPass",
-        "GalienEssence",
-        "DreamGate",
-        "MaskFragment3",
-        "Mask1",
-        "KingsStationStation",
-        "BrokenVessel",
-        "MonarchWings",
-        "MaskFragment5",
-        "Lemm2",
-        "MaskFragment6",
-        "BrettaRescued",
-        "MaskFragment7",
-        "Mask2",
-        "MaskFragment9",
-        "GorbEssence",
-        "CrystalGuardian1",
-        "MaskFragment10",
-        "MaskFragment11",
-        "MaskFragment15",
-        "Mask4"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "XeroEssence"
+        },
+        {
+            "splitId": "GorgeousHusk"
+        },
+        {
+            "splitId": "GrubCityBelowSanctum"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "GrubCitySanctum"
+        },
+        {
+            "splitId": "GrubCrossroadsWall"
+        },
+        {
+            "splitId": "SlyKey"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "SoulTyrantEssence"
+        },
+        {
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "splitId": "GrubFogCanyonArchives"
+        },
+        {
+            "splitId": "MaskFragment1"
+        },
+        {
+            "splitId": "GrubQueensGardensBelowStag"
+        },
+        {
+            "splitId": "MarmuEssence"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "splitId": "DreamGate"
+        },
+        {
+            "splitId": "MaskFragment3"
+        },
+        {
+            "splitId": "Mask1"
+        },
+        {
+            "splitId": "KingsStationStation"
+        },
+        {
+            "splitId": "BrokenVessel"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "MaskFragment5"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "MaskFragment6"
+        },
+        {
+            "splitId": "BrettaRescued"
+        },
+        {
+            "splitId": "MaskFragment7"
+        },
+        {
+            "splitId": "Mask2"
+        },
+        {
+            "splitId": "MaskFragment9"
+        },
+        {
+            "splitId": "GorbEssence"
+        },
+        {
+            "splitId": "CrystalGuardian1"
+        },
+        {
+            "splitId": "MaskFragment10"
+        },
+        {
+            "splitId": "MaskFragment11"
+        },
+        {
+            "splitId": "MaskFragment15"
+        },
+        {
+            "splitId": "Mask4"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

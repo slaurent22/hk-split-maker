@@ -1,23 +1,57 @@
 {
     "categoryName": "Any%",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "PlayerDeath",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MenuClaw",
-        "BlueLake",
-        "DreamNail",
-        "NailUpgrade1",
-        "WatcherChandelier",
-        "BlackKnightTrans",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "Uumuu",
-        "QueensGardensEntry",
-        "BeastsDenTrapBench",
-        "HegemolDreamer",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "splitId": "FuryOfTheFallen"
+        },
+        {
+            "splitId": "PlayerDeath"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MenuClaw"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "NailUpgrade1"
+        },
+        {
+            "splitId": "WatcherChandelier"
+        },
+        {
+            "splitId": "BlackKnightTrans"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "QueensGardensEntry"
+        },
+        {
+            "splitId": "BeastsDenTrapBench"
+        },
+        {
+            "splitId": "HegemolDreamer"
+        },
+        {
+            "splitId": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

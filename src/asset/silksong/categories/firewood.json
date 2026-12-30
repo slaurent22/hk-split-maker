@@ -1,33 +1,78 @@
 {
     "categoryName": "Firewood%",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "-EnterHuntersMarch",
-        "-SavedFleaHuntersMarch",
-        "HuntersMarchPostMiddleArenaTransition",
-        "-Skarrgard2",
-        "-SavedFleaDeepDocksSprint",
-        "SwiftStepTrans",
-        "-DeepDocksStation",
-        "SavedFleaDeepDocksBellway",
-        "-BoneBottomSimpleKey",
-        "-BellwayTrans",
-        "Flintslate",
-        "-EnterFarFields",
-        "SavedFleaFarFieldsTrap",
-        "-BellwayTrans",
-        "SavedFleaMarrow",
-        "-CaravanTroupeGreymoor",
-        "EnterShellwood",
-        "-SisterSplinterEncountered",
-        "SisterSplinter"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "-EnterHuntersMarch"
+        },
+        {
+            "splitId": "-SavedFleaHuntersMarch"
+        },
+        {
+            "splitId": "HuntersMarchPostMiddleArenaTransition"
+        },
+        {
+            "splitId": "-Skarrgard2"
+        },
+        {
+            "splitId": "-SavedFleaDeepDocksSprint"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "-DeepDocksStation"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "splitId": "-BoneBottomSimpleKey"
+        },
+        {
+            "name": "Bellway To Deep Docks",
+            "splitId": "-BellwayTrans"
+        },
+        {
+            "splitId": "Flintslate"
+        },
+        {
+            "splitId": "-EnterFarFields"
+        },
+        {
+            "splitId": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "name": "Bellway To Marrow",
+            "splitId": "-BellwayTrans"
+        },
+        {
+            "splitId": "SavedFleaMarrow"
+        },
+        {
+            "splitId": "-CaravanTroupeGreymoor"
+        },
+        {
+            "splitId": "EnterShellwood"
+        },
+        {
+            "splitId": "-SisterSplinterEncountered"
+        },
+        {
+            "splitId": "SisterSplinter"
+        }
     ],
-    "names": {
-        "BellwayTrans": ["Bellway To Deep Docks", "Bellway To Marrow"]
-    },
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {
         "Firewood% Subcategory": "No Major Glitches"

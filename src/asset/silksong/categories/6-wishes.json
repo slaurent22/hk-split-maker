@@ -1,25 +1,51 @@
 {
     "categoryName": "6 Wishes",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "DeepDocksStation",
-        "SavedFleaDeepDocksBellway",
-        "SavedFleaMarrow",
-        "SavedFleaHuntersMarch",
-        "Lace1Trans",
-        "SavedFleaFarFieldsTrap",
-        "CaravanTroupeGreymoor",
-        "BellhartStation",
-        "ManualSplit"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "name": "Swift Step + Flea Exit",
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "DeepDocksStation"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "splitId": "SavedFleaMarrow"
+        },
+        {
+            "splitId": "SavedFleaHuntersMarch"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "splitId": "CaravanTroupeGreymoor"
+        },
+        {
+            "splitId": "BellhartStation"
+        },
+        {
+            "name": "A Lifesaving Bridge (%s)",
+            "splitId": "ManualSplit"
+        }
     ],
-    "names": {
-        "SwiftStepTrans": "Swift Step + Flea Exit",
-        "ManualSplit": "A Lifesaving Bridge (%s)"
-    },
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {
         "6 Wishes Subcategory": "No Major Glitches"

@@ -1,60 +1,120 @@
 {
     "categoryName": "True Ending",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "BlueLake",
-        "DreamNail",
-        "ElderHuEssence",
-        "MenuClaw",
-        "SpiritGladeOpen",
-        "TransGorgeousHusk",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "MenuShadeSoul",
-        "EnterAnyDream",
-        "TollBenchBasin",
-        "LostKinEssence",
-        "EnterAnyDream",
-        "FailedChampionEssence",
-        "KingsBrand",
-        "ShadeCloak",
-        "MarkothEssence",
-        "GorbEssence",
-        "EnterAnyDream",
-        "NoEyesEssence",
-        "TollBenchQG",
-        "MarmuEssence",
-        "WhiteFragmentLeft",
-        "GalienEssence",
-        "EnterAnyDream",
-        "WhitePalaceLowerEntry",
-        "WhiteFragmentRight",
-        "VoidHeart",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "ElderHuEssence"
+        },
+        {
+            "splitId": "MenuClaw"
+        },
+        {
+            "splitId": "SpiritGladeOpen"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "TransGorgeousHusk"
+        },
+        {
+            "name": "[2U] %s",
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "CrystalHeart"
+        },
+        {
+            "name": "[2D] Shade Soul",
+            "splitId": "MenuShadeSoul"
+        },
+        {
+            "icon": "Lurien",
+            "name": "Lurien",
+            "splitId": "EnterAnyDream"
+        },
+        {
+            "splitId": "TollBenchBasin"
+        },
+        {
+            "splitId": "LostKinEssence"
+        },
+        {
+            "name": "[1U 2U] Enter Failed Champ",
+            "splitId": "EnterAnyDream"
+        },
+        {
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "KingsBrand"
+        },
+        {
+            "name": "[2D] %s",
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "MarkothEssence"
+        },
+        {
+            "name": "[2U] %s",
+            "splitId": "GorbEssence"
+        },
+        {
+            "icon": "Monomon",
+            "name": "Monomon",
+            "splitId": "EnterAnyDream"
+        },
+        {
+            "splitId": "NoEyesEssence"
+        },
+        {
+            "splitId": "TollBenchQG"
+        },
+        {
+            "splitId": "MarmuEssence"
+        },
+        {
+            "splitId": "WhiteFragmentLeft"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "icon": "Hegemol",
+            "name": "Herrah",
+            "splitId": "EnterAnyDream"
+        },
+        {
+            "name": "[1U 2D] %s",
+            "splitId": "WhitePalaceLowerEntry"
+        },
+        {
+            "splitId": "WhiteFragmentRight"
+        },
+        {
+            "splitId": "VoidHeart"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "HollowKnightDreamnail"
+        }
     ],
-    "names": {
-        "EnterAnyDream": [
-            "Lurien",
-            "[1U 2U] Enter Failed Champ",
-            "Monomon",
-            "Herrah"
-        ],
-        "ElderHuEssence": "[1U] %s",
-        "TransGorgeousHusk": "[1U] %s",
-        "LumaflyLantern": "[2U] %s",
-        "CrystalHeart": "[1D] %s",
-        "MenuShadeSoul": "[2D] Shade Soul",
-        "KingsBrand": "[1U] %s",
-        "ShadeCloak": "[2D] %s",
-        "GorbEssence": "[2U] %s",
-        "WhitePalaceLowerEntry": "[1U 2D] %s",
-        "HollowKnightDreamnail": "[1D] %s"
-    },
-    "icons": {
-        "EnterAnyDream": ["Lurien", "EnterAnyDream", "Monomon", "Hegemol"]
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Radiance",

@@ -1,16 +1,26 @@
 {
     "categoryName": "Any%",
-    "splitIds": [
-        "StartNewGame",
-        "EnterBoneBottom",
-        "SwiftStepTrans",
-        "EnterBlastedSteps",
-        "ChoralChambersTube",
-        "EndingSplit"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "EnterBoneBottom"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "EnterBlastedSteps"
+        },
+        {
+            "splitId": "ChoralChambersTube"
+        },
+        {
+            "name": "Grand Mother Silk",
+            "splitId": "EndingSplit"
+        }
     ],
-    "names": {
-        "EndingSplit": "Grand Mother Silk"
-    },
     "gameName": "Hollow Knight: Silksong",
     "variables": {
         "Any% Subcategory": "All Glitches",

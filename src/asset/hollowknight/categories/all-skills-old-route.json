@@ -1,31 +1,81 @@
 {
     "categoryName": "All Skills",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MenuClaw",
-        "BlueLake",
-        "MenuGorgeousHusk",
-        "DashSlash",
-        "ShadeSoul",
-        "DesolateDive",
-        "KingsStationStation",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "Lurien",
-        "BasinEntry",
-        "MonarchWings",
-        "KingsBrand",
-        "CycloneSlash",
-        "Monomon",
-        "GreatSlash",
-        "HowlingWraiths",
-        "Hegemol",
-        "ShadeCloak",
-        "AbyssShriek",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MenuClaw"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "MenuGorgeousHusk"
+        },
+        {
+            "splitId": "DashSlash"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "KingsStationStation"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "BasinEntry"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "Monomon"
+        },
+        {
+            "splitId": "GreatSlash"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "AbyssShriek"
+        },
+        {
+            "splitId": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

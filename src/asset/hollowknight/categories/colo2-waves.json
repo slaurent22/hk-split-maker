@@ -1,24 +1,58 @@
 {
     "categoryName": "Trial of the Conqueror",
     "startTriggeringAutosplit": "ColosseumSilverEntry",
-    "splitIds": [
-        "Silver1",
-        "Silver2",
-        "Silver3",
-        "Silver4",
-        "Silver5",
-        "Silver6",
-        "Silver7",
-        "Silver8",
-        "Silver9",
-        "Silver10",
-        "Silver11",
-        "Silver12",
-        "Silver13",
-        "Silver14",
-        "Silver15",
-        "Silver16",
-        "SilverEnd"
+    "splits": [
+        {
+            "splitId": "Silver1"
+        },
+        {
+            "splitId": "Silver2"
+        },
+        {
+            "splitId": "Silver3"
+        },
+        {
+            "splitId": "Silver4"
+        },
+        {
+            "splitId": "Silver5"
+        },
+        {
+            "splitId": "Silver6"
+        },
+        {
+            "splitId": "Silver7"
+        },
+        {
+            "splitId": "Silver8"
+        },
+        {
+            "splitId": "Silver9"
+        },
+        {
+            "splitId": "Silver10"
+        },
+        {
+            "splitId": "Silver11"
+        },
+        {
+            "splitId": "Silver12"
+        },
+        {
+            "splitId": "Silver13"
+        },
+        {
+            "splitId": "Silver14"
+        },
+        {
+            "splitId": "Silver15"
+        },
+        {
+            "splitId": "Silver16"
+        },
+        {
+            "splitId": "SilverEnd"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight",

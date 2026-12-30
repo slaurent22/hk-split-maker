@@ -1,21 +1,51 @@
 {
     "categoryName": "All Unbreakable Charms",
-    "splitIds": [
-        "VengefulSpirit",
-        "MothwingCloak",
-        "MantisClaw",
-        "MantisLords",
-        "GruzMother",
-        "DreamNail",
-        "FragileStrength",
-        "GorbEssence",
-        "XeroEssence",
-        "KingdomsEdgeEntry",
-        "KingsStationStation",
-        "GorgeousHusk",
-        "BlackKnight",
-        "Lemm2",
-        "AllUnbreakables"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "MantisLords"
+        },
+        {
+            "splitId": "GruzMother"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "FragileStrength"
+        },
+        {
+            "splitId": "GorbEssence"
+        },
+        {
+            "splitId": "XeroEssence"
+        },
+        {
+            "splitId": "KingdomsEdgeEntry"
+        },
+        {
+            "splitId": "KingsStationStation"
+        },
+        {
+            "splitId": "GorgeousHusk"
+        },
+        {
+            "splitId": "BlackKnight"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "AllUnbreakables"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

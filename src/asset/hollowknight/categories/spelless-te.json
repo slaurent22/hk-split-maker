@@ -1,43 +1,117 @@
 {
     "categoryName": "Spelless TE",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "FalseKnight",
-        "Longnail",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MegaMossCharger",
-        "MantisClaw",
-        "DreamNail",
-        "CycloneSlash",
-        "GorbEssence",
-        "ElderHuEssence",
-        "XeroEssence",
-        "GorgeousHusk",
-        "Ore1",
-        "NailUpgrade2",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "TollBenchBasin",
-        "BrokenVessel",
-        "MonarchWings",
-        "FailedChampionEssence",
-        "DreamGate",
-        "KingsBrand",
-        "ShadeCloak",
-        "MarkothEssence",
-        "Lurien",
-        "Monomon",
-        "NoEyesEssence",
-        "TollBenchQG",
-        "MarmuEssence",
-        "WhiteFragmentLeft",
-        "GalienEssence",
-        "Hegemol",
-        "WhitePalaceEntry",
-        "Kingsoul",
-        "VoidHeart",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "splitId": "FuryOfTheFallen"
+        },
+        {
+            "splitId": "FalseKnight"
+        },
+        {
+            "splitId": "Longnail"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MegaMossCharger"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "GorbEssence"
+        },
+        {
+            "splitId": "ElderHuEssence"
+        },
+        {
+            "splitId": "XeroEssence"
+        },
+        {
+            "splitId": "GorgeousHusk"
+        },
+        {
+            "splitId": "Ore1"
+        },
+        {
+            "splitId": "NailUpgrade2"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "TollBenchBasin"
+        },
+        {
+            "splitId": "BrokenVessel"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "splitId": "DreamGate"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "MarkothEssence"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "Monomon"
+        },
+        {
+            "splitId": "NoEyesEssence"
+        },
+        {
+            "splitId": "TollBenchQG"
+        },
+        {
+            "splitId": "MarmuEssence"
+        },
+        {
+            "splitId": "WhiteFragmentLeft"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "WhitePalaceEntry"
+        },
+        {
+            "splitId": "Kingsoul"
+        },
+        {
+            "splitId": "VoidHeart"
+        },
+        {
+            "splitId": "HollowKnightDreamnail"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

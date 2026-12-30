@@ -1,47 +1,129 @@
 {
     "categoryName": "Salubra's Blessing% CMO",
-    "splitIds": [
-        "WaywardCompass",
-        "GatheringSwarm",
-        "StalwartShell",
-        "SoulCatcher",
-        "ShamanStone",
-        "SoulEater",
-        "Dashmaster",
-        "Sprintmaster",
-        "Grubsong",
-        "GrubberflysElegy",
-        "FragileHeart",
-        "FragileGreed",
-        "FragileStrength",
-        "SpellTwister",
-        "SteadyBody",
-        "HeavyBlow",
-        "QuickSlash",
-        "Longnail",
-        "MarkOfPride",
-        "FuryOfTheFallen",
-        "ThornsOfAgony",
-        "BaldurShell",
-        "Flukenest",
-        "DefendersCrest",
-        "GlowingWomb",
-        "QuickFocus",
-        "DeepFocus",
-        "LifebloodHeart",
-        "LifebloodCore",
-        "JonisBlessing",
-        "Hiveblood",
-        "SporeShroom",
-        "SharpShadow",
-        "ShapeOfUnn",
-        "NailmastersGlory",
-        "Weaversong",
-        "DreamWielder",
-        "Dreamshield",
-        "Grimmchild",
-        "Kingsoul",
-        "SalubrasBlessing"
+    "splits": [
+        {
+            "splitId": "WaywardCompass"
+        },
+        {
+            "splitId": "GatheringSwarm"
+        },
+        {
+            "splitId": "StalwartShell"
+        },
+        {
+            "splitId": "SoulCatcher"
+        },
+        {
+            "splitId": "ShamanStone"
+        },
+        {
+            "splitId": "SoulEater"
+        },
+        {
+            "splitId": "Dashmaster"
+        },
+        {
+            "splitId": "Sprintmaster"
+        },
+        {
+            "splitId": "Grubsong"
+        },
+        {
+            "splitId": "GrubberflysElegy"
+        },
+        {
+            "splitId": "FragileHeart"
+        },
+        {
+            "splitId": "FragileGreed"
+        },
+        {
+            "splitId": "FragileStrength"
+        },
+        {
+            "splitId": "SpellTwister"
+        },
+        {
+            "splitId": "SteadyBody"
+        },
+        {
+            "splitId": "HeavyBlow"
+        },
+        {
+            "splitId": "QuickSlash"
+        },
+        {
+            "splitId": "Longnail"
+        },
+        {
+            "splitId": "MarkOfPride"
+        },
+        {
+            "splitId": "FuryOfTheFallen"
+        },
+        {
+            "splitId": "ThornsOfAgony"
+        },
+        {
+            "splitId": "BaldurShell"
+        },
+        {
+            "splitId": "Flukenest"
+        },
+        {
+            "splitId": "DefendersCrest"
+        },
+        {
+            "splitId": "GlowingWomb"
+        },
+        {
+            "splitId": "QuickFocus"
+        },
+        {
+            "splitId": "DeepFocus"
+        },
+        {
+            "splitId": "LifebloodHeart"
+        },
+        {
+            "splitId": "LifebloodCore"
+        },
+        {
+            "splitId": "JonisBlessing"
+        },
+        {
+            "splitId": "Hiveblood"
+        },
+        {
+            "splitId": "SporeShroom"
+        },
+        {
+            "splitId": "SharpShadow"
+        },
+        {
+            "splitId": "ShapeOfUnn"
+        },
+        {
+            "splitId": "NailmastersGlory"
+        },
+        {
+            "splitId": "Weaversong"
+        },
+        {
+            "splitId": "DreamWielder"
+        },
+        {
+            "splitId": "Dreamshield"
+        },
+        {
+            "splitId": "Grimmchild"
+        },
+        {
+            "splitId": "Kingsoul"
+        },
+        {
+            "splitId": "SalubrasBlessing"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

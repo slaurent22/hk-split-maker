@@ -1,14 +1,30 @@
 {
     "categoryName": "All Broken Charms",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "NotchShrumalOgres",
-        "MantisClaw",
-        "MantisLords",
-        "AllBreakables"
+    "splits": [
+        {
+            "splitId": "FuryOfTheFallen"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "NotchShrumalOgres"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "MantisLords"
+        },
+        {
+            "splitId": "AllBreakables"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

@@ -1,44 +1,98 @@
 {
     "categoryName": "Twisted%",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "EnterWormways",
-        "ClingGripTrans",
-        "Widow",
-        "EnterShellwood",
-        "EnterGreymoor",
-        "EnterMist",
-        "LeaveMist",
-        "Act2Started",
-        "-CogworkDancers",
-        "EnterCogworkCore",
-        "EnterWhisperingVaults",
-        "TrobbioTrans",
-        "PostClawlineArenaTrans",
-        "VaultkeepersMelodyTrans",
-        "-TwistedBud",
-        "TransitionExcludingDiscontinuities",
-        "ArchitectsMelodyTrans",
-        "EnterHighHallsArena",
-        "ConductorsMelodyTrans",
-        "EnterLace2",
-        "PostLace2ArenaTrans",
-        "-GainedCurse",
-        "EnterTheCradle",
-        "EndingSplit"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "EnterWormways"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "Widow"
+        },
+        {
+            "splitId": "EnterShellwood"
+        },
+        {
+            "splitId": "EnterGreymoor"
+        },
+        {
+            "splitId": "EnterMist"
+        },
+        {
+            "splitId": "LeaveMist"
+        },
+        {
+            "splitId": "Act2Started"
+        },
+        {
+            "splitId": "-CogworkDancers"
+        },
+        {
+            "splitId": "EnterCogworkCore"
+        },
+        {
+            "splitId": "EnterWhisperingVaults"
+        },
+        {
+            "splitId": "TrobbioTrans"
+        },
+        {
+            "splitId": "PostClawlineArenaTrans"
+        },
+        {
+            "splitId": "VaultkeepersMelodyTrans"
+        },
+        {
+            "splitId": "-TwistedBud"
+        },
+        {
+            "icon": "TwistedBud",
+            "name": "Twisted Bud Exit",
+            "splitId": "TransitionExcludingDiscontinuities"
+        },
+        {
+            "splitId": "ArchitectsMelodyTrans"
+        },
+        {
+            "splitId": "EnterHighHallsArena"
+        },
+        {
+            "splitId": "ConductorsMelodyTrans"
+        },
+        {
+            "splitId": "EnterLace2"
+        },
+        {
+            "splitId": "PostLace2ArenaTrans"
+        },
+        {
+            "splitId": "-GainedCurse"
+        },
+        {
+            "icon": "GainedCurse",
+            "splitId": "EnterTheCradle"
+        },
+        {
+            "name": "Grand Mother Silk",
+            "splitId": "EndingSplit"
+        }
     ],
-    "names": {
-        "TransitionExcludingDiscontinuities": "Twisted Bud Exit",
-        "EndingSplit": "Grand Mother Silk"
-    },
-    "icons": {
-        "TransitionExcludingDiscontinuities": "TwistedBud",
-        "EnterTheCradle": "GainedCurse"
-    },
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {
         "Twisted% Subcategory": "No Major Glitches"

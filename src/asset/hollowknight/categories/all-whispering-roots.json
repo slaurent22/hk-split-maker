@@ -1,28 +1,72 @@
 {
     "categoryName": "All Whispering Roots",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "DreamNail",
-        "MantisClaw",
-        "TreeMantisVillage",
-        "TreeRestingGrounds",
-        "TreeWaterways",
-        "TreeCity",
-        "LumaflyLantern",
-        "TreePeak",
-        "CrystalHeart",
-        "TreeCliffs",
-        "TreeCrossroads",
-        "TreeMound",
-        "TreeLegEater",
-        "TreeGlade",
-        "TreeQueensGardens",
-        "TreeGreenpath",
-        "TreeDeepnest",
-        "TreeHive",
-        "TreeKingdomsEdge"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "TreeMantisVillage"
+        },
+        {
+            "splitId": "TreeRestingGrounds"
+        },
+        {
+            "splitId": "TreeWaterways"
+        },
+        {
+            "splitId": "TreeCity"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "TreePeak"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "TreeCliffs"
+        },
+        {
+            "splitId": "TreeCrossroads"
+        },
+        {
+            "splitId": "TreeMound"
+        },
+        {
+            "splitId": "TreeLegEater"
+        },
+        {
+            "splitId": "TreeGlade"
+        },
+        {
+            "splitId": "TreeQueensGardens"
+        },
+        {
+            "splitId": "TreeGreenpath"
+        },
+        {
+            "splitId": "TreeDeepnest"
+        },
+        {
+            "splitId": "TreeHive"
+        },
+        {
+            "splitId": "TreeKingdomsEdge"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

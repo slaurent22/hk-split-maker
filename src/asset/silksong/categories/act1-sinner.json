@@ -1,18 +1,42 @@
 {
     "categoryName": "Act 1",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "EnterWormways",
-        "ClingGripTrans",
-        "Widow",
-        "EnterGreymoor",
-        "EnterMist",
-        "LeaveMist",
-        "Act2Started"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "EnterWormways"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "Widow"
+        },
+        {
+            "splitId": "EnterGreymoor"
+        },
+        {
+            "splitId": "EnterMist"
+        },
+        {
+            "splitId": "LeaveMist"
+        },
+        {
+            "splitId": "Act2Started"
+        }
     ],
     "gameName": "Hollow Knight: Silksong",
     "variables": {

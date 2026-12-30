@@ -1,57 +1,159 @@
 {
     "categoryName": "Low% True Ending Dropless",
-    "splitIds": [
-        "-CrossroadsStation",
-        "VengefulSpirit",
-        "-EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "-DeepnestSpa",
-        "TramPass",
-        "-HiddenStationStation",
-        "-KingsStationStation",
-        "-DreamNail",
-        "SlyRescued",
-        "-TreeWaterways",
-        "-WatcherChandelier",
-        "-BlackKnight",
-        "Lurien",
-        "-Lemm2",
-        "-EnterSanctum",
-        "-SoulMaster",
-        "SoulTyrantEssence",
-        "-TreeCity",
-        "-LumaflyLantern",
-        "CrystalHeart",
-        "-EnterHornet2",
-        "KingsBrand",
-        "-TreeKingdomsEdge",
-        "-BenchRGStag",
-        "-BrokenVessel",
-        "LostKinEssence",
-        "-DreamWielder",
-        "FailedChampionEssence",
-        "-DreamGate",
-        "ShadeCloak",
-        "MarkothEssence",
-        "-OnObtainGhostGravedigger",
-        "-TreeCrossroads",
-        "-TreeMound",
-        "-TreeLegEater",
-        "-UumuuEncountered",
-        "Monomon",
-        "-QueensGardensEntry",
-        "-TreeQueensGardens",
-        "-QueensGardensPostArenaTransition",
-        "WhiteFragmentLeft",
-        "-TreeDeepnest",
-        "GalienEssence",
-        "-BeastsDenTrapBench",
-        "Hegemol",
-        "-DreamNail2",
-        "-Kingsoul",
-        "VoidHeart",
-        "-HollowKnightDreamnail"
+    "splits": [
+        {
+            "splitId": "-CrossroadsStation"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "-EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "-DeepnestSpa"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "-HiddenStationStation"
+        },
+        {
+            "splitId": "-KingsStationStation"
+        },
+        {
+            "splitId": "-DreamNail"
+        },
+        {
+            "splitId": "SlyRescued"
+        },
+        {
+            "splitId": "-TreeWaterways"
+        },
+        {
+            "splitId": "-WatcherChandelier"
+        },
+        {
+            "splitId": "-BlackKnight"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "-Lemm2"
+        },
+        {
+            "splitId": "-EnterSanctum"
+        },
+        {
+            "splitId": "-SoulMaster"
+        },
+        {
+            "splitId": "SoulTyrantEssence"
+        },
+        {
+            "splitId": "-TreeCity"
+        },
+        {
+            "splitId": "-LumaflyLantern"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "-EnterHornet2"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "-TreeKingdomsEdge"
+        },
+        {
+            "splitId": "-BenchRGStag"
+        },
+        {
+            "splitId": "-BrokenVessel"
+        },
+        {
+            "splitId": "LostKinEssence"
+        },
+        {
+            "splitId": "-DreamWielder"
+        },
+        {
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "splitId": "-DreamGate"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "MarkothEssence"
+        },
+        {
+            "splitId": "-OnObtainGhostGravedigger"
+        },
+        {
+            "splitId": "-TreeCrossroads"
+        },
+        {
+            "splitId": "-TreeMound"
+        },
+        {
+            "splitId": "-TreeLegEater"
+        },
+        {
+            "splitId": "-UumuuEncountered"
+        },
+        {
+            "splitId": "Monomon"
+        },
+        {
+            "splitId": "-QueensGardensEntry"
+        },
+        {
+            "splitId": "-TreeQueensGardens"
+        },
+        {
+            "splitId": "-QueensGardensPostArenaTransition"
+        },
+        {
+            "splitId": "WhiteFragmentLeft"
+        },
+        {
+            "splitId": "-TreeDeepnest"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "splitId": "-BeastsDenTrapBench"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "-DreamNail2"
+        },
+        {
+            "splitId": "-Kingsoul"
+        },
+        {
+            "splitId": "VoidHeart"
+        },
+        {
+            "splitId": "-HollowKnightDreamnail"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

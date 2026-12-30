@@ -1,33 +1,87 @@
 {
     "categoryName": "All Skills",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "ShamanStone",
-        "Lemm2",
-        "DesolateDive",
-        "StoreroomsStation",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "CycloneSlash",
-        "ShadeSoul",
-        "WaterwaysEntry",
-        "IsmasTear",
-        "KingdomsEdgeEntry",
-        "DashSlash",
-        "KingsBrand",
-        "BlackKnight",
-        "TollBenchBasin",
-        "MonarchWings",
-        "GreatSlash",
-        "Uumuu",
-        "HowlingWraiths",
-        "Hegemol",
-        "ShadeCloak",
-        "AbyssShriek",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "ShamanStone"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "StoreroomsStation"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "WaterwaysEntry"
+        },
+        {
+            "splitId": "IsmasTear"
+        },
+        {
+            "splitId": "KingdomsEdgeEntry"
+        },
+        {
+            "splitId": "DashSlash"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "BlackKnight"
+        },
+        {
+            "splitId": "TollBenchBasin"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "GreatSlash"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "AbyssShriek"
+        },
+        {
+            "splitId": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

@@ -1,69 +1,135 @@
 {
     "categoryName": "Kronk%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "CityGateOpen",
-        "EnterSanctum",
-        "EnterSoulMaster",
-        "DesolateDive",
-        "CrystalPeakEntry",
-        "CrystalHeart",
-        "DreamNail",
-        "XeroEssence",
-        "KingsStationStation",
-        "ShadeSoul",
-        "SoulTyrantEssence",
-        "FungalWastesEntry",
-        "MantisLords",
-        "DungDefender",
-        "TollBenchBasin",
-        "BrokenVessel",
-        "MonarchWings",
-        "GorbEssence",
-        "EnterHornet2",
-        "KingsBrand",
-        "ShadeCloak",
-        "MarkothEssence",
-        "FailedChampionEssence",
-        "QueensGardensEntry",
-        "QueensGardensPostArenaTransition",
-        "MarmuEssence",
-        "GalienEssence",
-        "WhitePalaceEntry",
-        "PathOfPainEntry",
-        "HuntersMark"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "name": "%s (1)",
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "name": "%s(3)",
+            "splitId": "MantisClaw"
+        },
+        {
+            "name": "%s (8)",
+            "splitId": "CityGateOpen"
+        },
+        {
+            "name": "%s (12)",
+            "splitId": "EnterSanctum"
+        },
+        {
+            "name": "%s (15)",
+            "splitId": "EnterSoulMaster"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "name": "%s (20)",
+            "splitId": "CrystalPeakEntry"
+        },
+        {
+            "name": "%s (24)",
+            "splitId": "CrystalHeart"
+        },
+        {
+            "name": "%s (28)",
+            "splitId": "DreamNail"
+        },
+        {
+            "name": "%s (30)",
+            "splitId": "XeroEssence"
+        },
+        {
+            "name": "[1D] %s (31)",
+            "splitId": "KingsStationStation"
+        },
+        {
+            "name": "%s (36)",
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "SoulTyrantEssence"
+        },
+        {
+            "name": "%s (38)",
+            "splitId": "FungalWastesEntry"
+        },
+        {
+            "name": "%s (41)",
+            "splitId": "MantisLords"
+        },
+        {
+            "splitId": "DungDefender"
+        },
+        {
+            "name": "%s (46)",
+            "splitId": "TollBenchBasin"
+        },
+        {
+            "splitId": "BrokenVessel"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "name": "[1U,2D] %s (47)",
+            "splitId": "GorbEssence"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "EnterHornet2"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "name": "[2D] %s (48)",
+            "splitId": "ShadeCloak"
+        },
+        {
+            "name": "%s (49)",
+            "splitId": "MarkothEssence"
+        },
+        {
+            "name": "[2U] %s",
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "name": "[3D,2U] %s (51)",
+            "splitId": "QueensGardensEntry"
+        },
+        {
+            "name": "%s (52)",
+            "splitId": "QueensGardensPostArenaTransition"
+        },
+        {
+            "name": "%s (53)",
+            "splitId": "MarmuEssence"
+        },
+        {
+            "name": "%s (54)",
+            "splitId": "GalienEssence"
+        },
+        {
+            "name": "[1D] %s (56)",
+            "splitId": "WhitePalaceEntry"
+        },
+        {
+            "name": "%s (62)",
+            "splitId": "PathOfPainEntry"
+        },
+        {
+            "name": "KRONK (63)",
+            "splitId": "HuntersMark"
+        }
     ],
-    "names": {
-        "EnterGreenpath": "%s (1)",
-        "MantisClaw": "%s(3)",
-        "CityGateOpen": "%s (8)",
-        "EnterSanctum": "%s (12)",
-        "EnterSoulMaster": "%s (15)",
-        "CrystalPeakEntry": "%s (20)",
-        "CrystalHeart": "%s (24)",
-        "DreamNail": "%s (28)",
-        "XeroEssence": "%s (30)",
-        "KingsStationStation": "[1D] %s (31)",
-        "ShadeSoul": "%s (36)",
-        "FungalWastesEntry": "%s (38)",
-        "MantisLords": "%s (41)",
-        "TollBenchBasin": "%s (46)",
-        "GorbEssence": "[1U,2D] %s (47)",
-        "EnterHornet2": "[1U] %s",
-        "ShadeCloak": "[2D] %s (48)",
-        "MarkothEssence": "%s (49)",
-        "FailedChampionEssence": "[2U] %s",
-        "QueensGardensEntry": "[3D,2U] %s (51)",
-        "QueensGardensPostArenaTransition": "%s (52)",
-        "MarmuEssence": "%s (53)",
-        "GalienEssence": "%s (54)",
-        "WhitePalaceEntry": "[1D] %s (56)",
-        "PathOfPainEntry": "%s (62)",
-        "HuntersMark": "KRONK (63)"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Mods",
     "pauseOnMainMenu": true

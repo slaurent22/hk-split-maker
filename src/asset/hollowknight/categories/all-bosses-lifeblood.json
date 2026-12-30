@@ -1,81 +1,221 @@
 {
     "categoryName": "All Bosses",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "VengefulSpirit",
-        "MothwingCloak",
-        "MantisClaw",
-        "BrettaRescued",
-        "CityGateOpen",
-        "EnterSanctum",
-        "DesolateDive",
-        "StoreroomsStation",
-        "SlyKey",
-        "CrystalHeart",
-        "ShamanStone",
-        "DreamNail",
-        "ElegantKey",
-        "GorbEssence",
-        "NightmareLantern",
-        "Grimmchild",
-        "ShadeSoul",
-        "SoulTyrantEssence",
-        "Flukenest",
-        "DungDefender",
-        "BasinEntry",
-        "BrokenVessel",
-        "MonarchWings",
-        "EnterAnyDream",
-        "FailedChampionEssence",
-        "LumaflyLantern",
-        "CrystalGuardian2",
-        "DreamGate",
-        "MegaMossCharger",
-        "HowlingWraiths",
-        "NoEyes",
-        "Grimmchild2",
-        "Xero",
-        "EnterHornet2",
-        "KingsBrand",
-        "AbyssShriek",
-        "ShadeCloak",
-        "NotchGrimm",
-        "BroodingMawlek",
-        "ElderHu",
-        "MantisLords",
-        "Uumuu",
-        "QueensGardensEntry",
-        "LoveKey",
-        "Marmu",
-        "TraitorLord",
-        "Hegemol",
-        "BrummFlame",
-        "GalienEssence",
-        "TramPass",
-        "Zote2",
-        "Nosk",
-        "HiveEntry",
-        "EnterHiveKnight",
-        "HiveKnight",
-        "Markoth",
-        "LittleFool",
-        "ColosseumBronze",
-        "ColosseumSilver",
-        "GodTamer",
-        "Collector",
-        "BlackKnight",
-        "WhiteDefenderEssence",
-        "GreyPrinceEssence",
-        "DreamNail2",
-        "WhitePalaceEntry",
-        "Kingsoul",
-        "VoidHeart",
-        "NightmareKingGrimm",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "splitId": "FuryOfTheFallen"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "BrettaRescued"
+        },
+        {
+            "splitId": "CityGateOpen"
+        },
+        {
+            "splitId": "EnterSanctum"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "StoreroomsStation"
+        },
+        {
+            "splitId": "SlyKey"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "ShamanStone"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "ElegantKey"
+        },
+        {
+            "splitId": "GorbEssence"
+        },
+        {
+            "splitId": "NightmareLantern"
+        },
+        {
+            "splitId": "Grimmchild"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "SoulTyrantEssence"
+        },
+        {
+            "splitId": "Flukenest"
+        },
+        {
+            "splitId": "DungDefender"
+        },
+        {
+            "splitId": "BasinEntry"
+        },
+        {
+            "splitId": "BrokenVessel"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "name": "Enter Failed Champ",
+            "splitId": "EnterAnyDream"
+        },
+        {
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "CrystalGuardian2"
+        },
+        {
+            "splitId": "DreamGate"
+        },
+        {
+            "splitId": "MegaMossCharger"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "NoEyes"
+        },
+        {
+            "splitId": "Grimmchild2"
+        },
+        {
+            "splitId": "Xero"
+        },
+        {
+            "splitId": "EnterHornet2"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "AbyssShriek"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "NotchGrimm"
+        },
+        {
+            "splitId": "BroodingMawlek"
+        },
+        {
+            "splitId": "ElderHu"
+        },
+        {
+            "splitId": "MantisLords"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "QueensGardensEntry"
+        },
+        {
+            "splitId": "LoveKey"
+        },
+        {
+            "splitId": "Marmu"
+        },
+        {
+            "splitId": "TraitorLord"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "BrummFlame"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "Zote2"
+        },
+        {
+            "splitId": "Nosk"
+        },
+        {
+            "splitId": "HiveEntry"
+        },
+        {
+            "splitId": "EnterHiveKnight"
+        },
+        {
+            "splitId": "HiveKnight"
+        },
+        {
+            "splitId": "Markoth"
+        },
+        {
+            "splitId": "LittleFool"
+        },
+        {
+            "splitId": "ColosseumBronze"
+        },
+        {
+            "splitId": "ColosseumSilver"
+        },
+        {
+            "splitId": "GodTamer"
+        },
+        {
+            "splitId": "Collector"
+        },
+        {
+            "splitId": "BlackKnight"
+        },
+        {
+            "splitId": "WhiteDefenderEssence"
+        },
+        {
+            "splitId": "GreyPrinceEssence"
+        },
+        {
+            "splitId": "DreamNail2"
+        },
+        {
+            "splitId": "WhitePalaceEntry"
+        },
+        {
+            "splitId": "Kingsoul"
+        },
+        {
+            "splitId": "VoidHeart"
+        },
+        {
+            "splitId": "NightmareKingGrimm"
+        },
+        {
+            "splitId": "HollowKnightDreamnail"
+        }
     ],
-    "names": {
-        "EnterAnyDream": "Enter Failed Champ"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Radiance",

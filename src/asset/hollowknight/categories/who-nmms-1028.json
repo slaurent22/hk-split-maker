@@ -1,9 +1,17 @@
 {
     "categoryName": "Who%",
-    "splitIds": ["KingsPass", "VengefulSpirit", "Grub1"],
-    "names": {
-        "Grub1": "Grub Queen's Gardens Upper"
-    },
+    "splits": [
+        {
+            "splitId": "KingsPass"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "name": "Grub Queen's Gardens Upper",
+            "splitId": "Grub1"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "variables": {

@@ -1,28 +1,52 @@
 {
     "categoryName": "Marissa Audience",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "SporeShroom",
-        "Weaversong",
-        "GlowingWomb",
-        "BlueLake",
-        "DreamNail",
-        "NightmareLantern",
-        "Grimmchild",
-        "Lemm2",
-        "KingsStationStation",
-        "ManualSplit"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "SporeShroom"
+        },
+        {
+            "splitId": "Weaversong"
+        },
+        {
+            "splitId": "GlowingWomb"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "NightmareLantern"
+        },
+        {
+            "splitId": "Grimmchild"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "KingsStationStation"
+        },
+        {
+            "icon": "OnObtainGhostMarissa",
+            "name": "Audience (manual split)",
+            "splitId": "ManualSplit"
+        }
     ],
     "endTriggeringAutosplit": true,
-    "names": {
-        "ManualSplit": "Audience (manual split)"
-    },
-    "icons": {
-        "ManualSplit": "OnObtainGhostMarissa"
-    },
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true
 }

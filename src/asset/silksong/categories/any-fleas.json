@@ -1,38 +1,90 @@
 {
     "categoryName": "Any%",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "SavedFleaFarFieldsTrap",
-        "SavedFleaDeepDocksBellway",
-        "SavedFleaHuntersMarch",
-        "SavedFleaMarrow",
-        "EnterShellwood",
-        "ClingGripTrans",
-        "BellhartBell",
-        "EnterMist",
-        "LeaveMist",
-        "Act2Started",
-        "CogworkDancers",
-        "EnterWhisperingVaults",
-        "TrobbioTrans",
-        "PostClawlineArenaTrans",
-        "VaultkeepersMelodyTrans",
-        "ArchitectsMelodyTrans",
-        "EnterHighHallsArena",
-        "ConductorsMelodyTrans",
-        "EnterLace2",
-        "PostLace2ArenaTrans",
-        "EndingSplit"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "name": "Swift Step + Flea Exit",
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "splitId": "SavedFleaHuntersMarch"
+        },
+        {
+            "splitId": "SavedFleaMarrow"
+        },
+        {
+            "splitId": "EnterShellwood"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "BellhartBell"
+        },
+        {
+            "splitId": "EnterMist"
+        },
+        {
+            "splitId": "LeaveMist"
+        },
+        {
+            "splitId": "Act2Started"
+        },
+        {
+            "splitId": "CogworkDancers"
+        },
+        {
+            "splitId": "EnterWhisperingVaults"
+        },
+        {
+            "splitId": "TrobbioTrans"
+        },
+        {
+            "splitId": "PostClawlineArenaTrans"
+        },
+        {
+            "splitId": "VaultkeepersMelodyTrans"
+        },
+        {
+            "splitId": "ArchitectsMelodyTrans"
+        },
+        {
+            "splitId": "EnterHighHallsArena"
+        },
+        {
+            "splitId": "ConductorsMelodyTrans"
+        },
+        {
+            "splitId": "EnterLace2"
+        },
+        {
+            "splitId": "PostLace2ArenaTrans"
+        },
+        {
+            "name": "Grand Mother Silk",
+            "splitId": "EndingSplit"
+        }
     ],
-    "names": {
-        "SwiftStepTrans": "Swift Step + Flea Exit",
-        "EndingSplit": "Grand Mother Silk"
-    },
     "gameName": "Hollow Knight: Silksong",
     "variables": {
         "Any% Subcategory": "No Major Glitches",

@@ -1,20 +1,48 @@
 {
     "categoryName": "0 Geo",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "DesolateDive",
-        "CrystalPeakEntry",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "Uumuu",
-        "BeastsDenTrapBench",
-        "Hegemol",
-        "TramPass",
-        "BlackKnight"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "CrystalPeakEntry"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "BeastsDenTrapBench"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "BlackKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

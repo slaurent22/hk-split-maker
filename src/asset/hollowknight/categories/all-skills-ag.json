@@ -1,23 +1,57 @@
 {
     "categoryName": "All Skills",
-    "splitIds": [
-        "CycloneSlash",
-        "MothwingCloak",
-        "MantisClaw",
-        "GreatSlash",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "ShadeSoul",
-        "HowlingWraiths",
-        "Dreamer1",
-        "Dreamer2",
-        "Dreamer3",
-        "DashSlash",
-        "IsmasTear",
-        "MonarchWings",
-        "AbyssShriek",
-        "ShadeCloak"
+    "splits": [
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "GreatSlash"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "Dreamer1"
+        },
+        {
+            "splitId": "Dreamer2"
+        },
+        {
+            "splitId": "Dreamer3"
+        },
+        {
+            "splitId": "DashSlash"
+        },
+        {
+            "splitId": "IsmasTear"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "AbyssShriek"
+        },
+        {
+            "splitId": "ShadeCloak"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

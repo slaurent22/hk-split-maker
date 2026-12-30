@@ -1,37 +1,89 @@
 {
     "categoryName": "Any%",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "GreymoorBell",
-        "EnterShellwood",
-        "ClingGripTrans",
-        "Widow",
-        "BellhartBell",
-        "ShellwoodBell",
-        "Act2Started",
-        "EnterCogworkDancers",
-        "-CogworkDancers",
-        "EnterCogworkCore",
-        "EnterWhisperingVaults",
-        "TrobbioTrans",
-        "PostClawlineArenaTrans",
-        "VaultkeepersMelodyTrans",
-        "ArchitectsMelodyTrans",
-        "EnterHighHallsArena",
-        "ConductorsMelodyTrans",
-        "EnterLace2",
-        "PostLace2ArenaTrans",
-        "EndingSplit"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "EnterShellwood"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "Widow"
+        },
+        {
+            "splitId": "BellhartBell"
+        },
+        {
+            "splitId": "ShellwoodBell"
+        },
+        {
+            "splitId": "Act2Started"
+        },
+        {
+            "splitId": "EnterCogworkDancers"
+        },
+        {
+            "splitId": "-CogworkDancers"
+        },
+        {
+            "splitId": "EnterCogworkCore"
+        },
+        {
+            "splitId": "EnterWhisperingVaults"
+        },
+        {
+            "splitId": "TrobbioTrans"
+        },
+        {
+            "splitId": "PostClawlineArenaTrans"
+        },
+        {
+            "splitId": "VaultkeepersMelodyTrans"
+        },
+        {
+            "splitId": "ArchitectsMelodyTrans"
+        },
+        {
+            "splitId": "EnterHighHallsArena"
+        },
+        {
+            "splitId": "ConductorsMelodyTrans"
+        },
+        {
+            "splitId": "EnterLace2"
+        },
+        {
+            "splitId": "PostLace2ArenaTrans"
+        },
+        {
+            "name": "Grand Mother Silk",
+            "splitId": "EndingSplit"
+        }
     ],
-    "names": {
-        "EndingSplit": "Grand Mother Silk"
-    },
     "gameName": "Hollow Knight: Silksong",
     "variables": {
         "Any% Subcategory": "No Major Glitches",

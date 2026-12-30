@@ -5,203 +5,461 @@
         "All Bosses Version": "1.1",
         "All Bosses Acts": "Act 2"
     },
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "BellBeastArenaExit",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "-FourthChorus",
-        "-FarFieldsStation",
-        "GreymoorBell",
-        "-Moorwing",
-        "EnterShellwood",
-        "-ShellwoodStation",
-        "ClingGripTrans",
-        "SisterSplinterTrans",
-        "Widow",
-        "BellhartBell",
-        "-NeedleUpgrade1",
-        "-BellhartStation",
-        "ShellwoodBell",
-        "-BlastedStepsStation",
-        "-LastJudge",
-        "EnterGrandGate",
-        "-CogheartPiece1",
-        "EnterCogworkDancers",
-        "-CogworkDancers",
-        "EnterCogworkCore",
-        "EnterWhisperingVaults",
-        "TrobbioTrans",
-        "PostClawlineArenaTrans",
-        "-CogheartPiece2",
-        "EnterSongclave",
-        "-CollectedWhitewardKey",
-        "-SongclaveBell",
-        "-Menu",
-        "-VaultkeepersMelody",
-        "PaleOil1",
-        "-GrandBellwayStation",
-        "-GrandBellwayTube",
-        "Menu",
-        "-SlabStation",
-        "EnterMountFay",
-        "FaydownCloakTrans",
-        "-GreatConchflies",
-        "EnterSandsOfKarak",
-        "-KarakSimpleKeyExit",
-        "RagingConchflyTrans",
-        "VoltFilament",
-        "-CogheartPiece3",
-        "EnterCogworkCore",
-        "-SecondSentinelAwoken",
-        "-HighHallsTube",
-        "EnterHighHallsArena",
-        "ConductorsMelodyMenu",
-        "-Menu",
-        "-PutrifiedDuctsStation",
-        "-SlabKeyApostate",
-        "EnterUpperPharloomBay",
-        "BoatbugTrans",
-        "-BoatbugTrans",
-        "BoatbugTrans",
-        "-BoatbugTrans",
-        "BoatbugTrans",
-        "-BoatbugTrans",
-        "BoatbugTrans",
-        "EnterResearchBasement",
-        "-PlasmalaxTrans",
-        "SubmarineTrans",
-        "SubmarineTrans",
-        "SubmarineTrans",
-        "SeafarerCrest",
-        "SubmarineTrans",
-        "-Linecaster",
-        "SubmarineTrans",
-        "SubmarineTrans",
-        "SubmarineTrans",
-        "-BayAmbush",
-        "SubmarineTrans",
-        "SubmarineTrans",
-        "-AbershamTheInsatiable",
-        "SubmarineTrans",
-        "SubmarineTrans",
-        "DreadclawArenaEncountered",
-        "SubmarineTrans",
-        "SubmarineTrans",
-        "EnterDauntilus",
-        "DestroyedDauntilusEngine",
-        "DauntilusEscape",
-        "-SeafarerCrestEvo",
-        "SubmarineTrans",
-        "-BilewaterStation",
-        "EnterMist",
-        "LeaveMist",
-        "EnterExhaustOrgan",
-        "PhantomTrans",
-        "Menu",
-        "-SeenShakraSinnersRoad",
-        "Menu",
-        "Menu",
-        "HuntersMarchPostMiddleArenaTransition",
-        "-ShakraMapBuyout",
-        "Menu",
-        "TrailsEndTrans",
-        "Menu",
-        "EnterWispThicket",
-        "Menu",
-        "Menu",
-        "-SlabKeyIndolent",
-        "SlabKeyHeretic",
-        "EnterFirstSinner",
-        "FirstSinnerArenaExit",
-        "-SavageBeastfly2",
-        "TransitionExcludingDiscontinuities",
-        "-Forebrothers",
-        "Menu",
-        "-BenchAny",
-        "CollectedSurgeonsKey",
-        "TheUnravelledArenaExit",
-        "EnterSecondSentinel",
-        "-SecondSentinel",
-        "TransitionExcludingDiscontinuities",
-        "Menu",
-        "SubmarineTrans",
-        "-LifebloodLure",
-        "SubmarineTrans",
-        "EncounteredPlasmidia",
-        "-Plasmidia",
-        "SubmarineTrans",
-        "Menu",
-        "Menu",
-        "ArchitectsMelodyTrans",
-        "EnterLace2",
-        "PostLace2ArenaTrans",
-        "EndingSplit"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "BellBeastArenaExit"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "-FourthChorus"
+        },
+        {
+            "splitId": "-FarFieldsStation"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "-Moorwing"
+        },
+        {
+            "splitId": "EnterShellwood"
+        },
+        {
+            "splitId": "-ShellwoodStation"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "SisterSplinterTrans"
+        },
+        {
+            "splitId": "Widow"
+        },
+        {
+            "splitId": "BellhartBell"
+        },
+        {
+            "splitId": "-NeedleUpgrade1"
+        },
+        {
+            "splitId": "-BellhartStation"
+        },
+        {
+            "name": "{%s} (1D) %s",
+            "splitId": "ShellwoodBell"
+        },
+        {
+            "splitId": "-BlastedStepsStation"
+        },
+        {
+            "splitId": "-LastJudge"
+        },
+        {
+            "splitId": "EnterGrandGate"
+        },
+        {
+            "splitId": "-CogheartPiece1"
+        },
+        {
+            "splitId": "EnterCogworkDancers"
+        },
+        {
+            "splitId": "-CogworkDancers"
+        },
+        {
+            "splitId": "EnterCogworkCore"
+        },
+        {
+            "splitId": "EnterWhisperingVaults"
+        },
+        {
+            "splitId": "TrobbioTrans"
+        },
+        {
+            "splitId": "PostClawlineArenaTrans"
+        },
+        {
+            "splitId": "-CogheartPiece2"
+        },
+        {
+            "splitId": "EnterSongclave"
+        },
+        {
+            "splitId": "-CollectedWhitewardKey"
+        },
+        {
+            "splitId": "-SongclaveBell"
+        },
+        {
+            "name": "Songclave Ventrica SQ",
+            "splitId": "-Menu"
+        },
+        {
+            "splitId": "-VaultkeepersMelody"
+        },
+        {
+            "splitId": "PaleOil1"
+        },
+        {
+            "splitId": "-GrandBellwayStation"
+        },
+        {
+            "splitId": "-GrandBellwayTube"
+        },
+        {
+            "name": "Needle 2 SQ",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "-SlabStation"
+        },
+        {
+            "splitId": "EnterMountFay"
+        },
+        {
+            "splitId": "FaydownCloakTrans"
+        },
+        {
+            "name": "(1D, 2U) %s",
+            "splitId": "-GreatConchflies"
+        },
+        {
+            "splitId": "EnterSandsOfKarak"
+        },
+        {
+            "splitId": "-KarakSimpleKeyExit"
+        },
+        {
+            "splitId": "RagingConchflyTrans"
+        },
+        {
+            "splitId": "VoltFilament"
+        },
+        {
+            "name": "(1U) %s",
+            "splitId": "-CogheartPiece3"
+        },
+        {
+            "splitId": "EnterCogworkCore"
+        },
+        {
+            "splitId": "-SecondSentinelAwoken"
+        },
+        {
+            "splitId": "-HighHallsTube"
+        },
+        {
+            "splitId": "EnterHighHallsArena"
+        },
+        {
+            "name": "%s SQ",
+            "splitId": "ConductorsMelodyMenu"
+        },
+        {
+            "name": "Songclave SQ",
+            "splitId": "-Menu"
+        },
+        {
+            "splitId": "-PutrifiedDuctsStation"
+        },
+        {
+            "splitId": "-SlabKeyApostate"
+        },
+        {
+            "splitId": "EnterUpperPharloomBay"
+        },
+        {
+            "name": "(1D) Enter Clambite Cove",
+            "splitId": "BoatbugTrans"
+        },
+        {
+            "name": "Return to Pharloom Bay",
+            "splitId": "-BoatbugTrans"
+        },
+        {
+            "name": "{Clambite Cove} (2D) Enter The Salty Shell",
+            "splitId": "BoatbugTrans"
+        },
+        {
+            "name": "Return to Pharloom Bay",
+            "splitId": "-BoatbugTrans"
+        },
+        {
+            "name": "{The Salty Shell} (3D) Enter Reeler's Raft",
+            "splitId": "BoatbugTrans"
+        },
+        {
+            "name": "Return to Pharloom Bay",
+            "splitId": "-BoatbugTrans"
+        },
+        {
+            "name": "{Reeler's Raft} (3D) Enter Gamorga",
+            "splitId": "BoatbugTrans"
+        },
+        {
+            "splitId": "EnterResearchBasement"
+        },
+        {
+            "splitId": "-PlasmalaxTrans"
+        },
+        {
+            "name": "{Gamorga} (2D) Enter Twin Isles",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "name": "(3D) Twin Isles",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "name": "(2D) Sharpshoal Reef",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "splitId": "SeafarerCrest"
+        },
+        {
+            "name": "(1D) Scourer's Fort",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "splitId": "-Linecaster"
+        },
+        {
+            "name": "{Saltbreak Manor} (3D) Enter Clambite Cove",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "name": "(2D) Clambite Cove Fishing",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "name": "(4D) Sharpshoal Reef Fishing",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "splitId": "-BayAmbush"
+        },
+        {
+            "name": "{Pharloom Bay} (3D) Enter The Salty Shell",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "name": "(2D) The Salty Shell",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "splitId": "-AbershamTheInsatiable"
+        },
+        {
+            "name": "{The Pillars} (2D) Enter Scourer's Fort",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "name": "(2D) Scourer's Fort",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "splitId": "DreadclawArenaEncountered"
+        },
+        {
+            "name": "(2U) Drowned Depths",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "name": "(3D) Scourer's Fort",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "splitId": "EnterDauntilus"
+        },
+        {
+            "splitId": "DestroyedDauntilusEngine"
+        },
+        {
+            "splitId": "DauntilusEscape"
+        },
+        {
+            "splitId": "-SeafarerCrestEvo"
+        },
+        {
+            "name": "{Hatchery Rock} (1D) Enter Pharloom Bay",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "splitId": "-BilewaterStation"
+        },
+        {
+            "splitId": "EnterMist"
+        },
+        {
+            "splitId": "LeaveMist"
+        },
+        {
+            "splitId": "EnterExhaustOrgan"
+        },
+        {
+            "splitId": "PhantomTrans"
+        },
+        {
+            "name": "(4U) Shellwood Fishing",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "-SeenShakraSinnersRoad"
+        },
+        {
+            "name": "Lugoli SQ",
+            "splitId": "Menu"
+        },
+        {
+            "name": "(2D) Moss Mother Duo SQ",
+            "splitId": "Menu"
+        },
+        {
+            "name": "(5U) %s",
+            "splitId": "HuntersMarchPostMiddleArenaTransition"
+        },
+        {
+            "splitId": "-ShakraMapBuyout"
+        },
+        {
+            "name": "Savage Beastfly 1 SQ",
+            "splitId": "Menu"
+        },
+        {
+            "name": "(5U) %s",
+            "splitId": "TrailsEndTrans"
+        },
+        {
+            "name": "Groal SQ",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "EnterWispThicket"
+        },
+        {
+            "name": "Father of the Flame SQ",
+            "splitId": "Menu"
+        },
+        {
+            "name": "Skull Tyrant SQ",
+            "splitId": "Menu"
+        },
+        {
+            "name": "(3D) %s",
+            "splitId": "-SlabKeyIndolent"
+        },
+        {
+            "splitId": "SlabKeyHeretic"
+        },
+        {
+            "splitId": "EnterFirstSinner"
+        },
+        {
+            "splitId": "FirstSinnerArenaExit"
+        },
+        {
+            "name": "(1D, 5D) %s",
+            "splitId": "-SavageBeastfly2"
+        },
+        {
+            "name": "Savage Beastfly 2 Exit",
+            "splitId": "TransitionExcludingDiscontinuities"
+        },
+        {
+            "splitId": "-Forebrothers"
+        },
+        {
+            "name": "Forebrothers SQ",
+            "splitId": "Menu"
+        },
+        {
+            "name": "Whiteward Bench",
+            "splitId": "-BenchAny"
+        },
+        {
+            "splitId": "CollectedSurgeonsKey"
+        },
+        {
+            "splitId": "TheUnravelledArenaExit"
+        },
+        {
+            "name": "(2U, 1U) %s",
+            "splitId": "EnterSecondSentinel"
+        },
+        {
+            "splitId": "-SecondSentinel"
+        },
+        {
+            "name": "Second Sentinel Exit",
+            "splitId": "TransitionExcludingDiscontinuities"
+        },
+        {
+            "name": "High Halls Fishing",
+            "splitId": "Menu"
+        },
+        {
+            "name": "(2D, 2D, 2U) Putrified Ducts Fishing",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "splitId": "-LifebloodLure"
+        },
+        {
+            "name": "{Saltbreak Manor} (1D) EQUIP THE LIFEBLOOD LURE",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "splitId": "EncounteredPlasmidia"
+        },
+        {
+            "splitId": "-Plasmidia"
+        },
+        {
+            "name": "{Drowned Depths} (1D) Enter Pharloom Bay",
+            "splitId": "SubmarineTrans"
+        },
+        {
+            "name": "(1U, 1U) Garmond and Zaza SQ",
+            "splitId": "Menu"
+        },
+        {
+            "name": "(1D, 1U) Broodmother SQ",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "ArchitectsMelodyTrans"
+        },
+        {
+            "splitId": "EnterLace2"
+        },
+        {
+            "splitId": "PostLace2ArenaTrans"
+        },
+        {
+            "name": "Grand Mother Silk",
+            "splitId": "EndingSplit"
+        }
     ],
-    "names": {
-        "ShellwoodBell": "{%s} (1D) %s",
-        "Menu": [
-            "Songclave Ventrica SQ",
-            "Needle 2 SQ",
-            "Songclave SQ",
-            "(4U) Shellwood Fishing",
-            "Lugoli SQ",
-            "(2D) Moss Mother Duo SQ",
-            "Savage Beastfly 1 SQ",
-            "Groal SQ",
-            "Father of the Flame SQ",
-            "Skull Tyrant SQ",
-            "Forebrothers SQ",
-            "High Halls Fishing",
-            "(1U, 1U) Garmond and Zaza SQ",
-            "(1D, 1U) Broodmother SQ"
-        ],
-        "GreatConchflies": "(1D, 2U) %s",
-        "CogheartPiece3": "(1U) %s",
-        "ConductorsMelodyMenu": "%s SQ",
-        "BoatbugTrans": [
-            "(1D) Enter Clambite Cove",
-            "Return to Pharloom Bay",
-            "{Clambite Cove} (2D) Enter The Salty Shell",
-            "Return to Pharloom Bay",
-            "{The Salty Shell} (3D) Enter Reeler's Raft",
-            "Return to Pharloom Bay",
-            "{Reeler's Raft} (3D) Enter Gamorga"
-        ],
-        "SubmarineTrans": [
-            "{Gamorga} (2D) Enter Twin Isles",
-            "(3D) Twin Isles",
-            "(2D) Sharpshoal Reef",
-            "(1D) Scourer's Fort",
-            "{Saltbreak Manor} (3D) Enter Clambite Cove",
-            "(2D) Clambite Cove Fishing",
-            "(4D) Sharpshoal Reef Fishing",
-            "{Pharloom Bay} (3D) Enter The Salty Shell",
-            "(2D) The Salty Shell",
-            "{The Pillars} (2D) Enter Scourer's Fort",
-            "(2D) Scourer's Fort",
-            "(2U) Drowned Depths",
-            "(3D) Scourer's Fort",
-            "{Hatchery Rock} (1D) Enter Pharloom Bay",
-            "(2D, 2D, 2U) Putrified Ducts Fishing",
-            "{Saltbreak Manor} (1D) EQUIP THE LIFEBLOOD LURE",
-            "{Drowned Depths} (1D) Enter Pharloom Bay"
-        ],
-        "HuntersMarchPostMiddleArenaTransition": "(5U) %s",
-        "TrailsEndTrans": "(5U) %s",
-        "SlabKeyIndolent": "(3D) %s",
-        "SavageBeastfly2": "(1D, 5D) %s",
-        "TransitionExcludingDiscontinuities": [
-            "Savage Beastfly 2 Exit",
-            "Second Sentinel Exit"
-        ],
-        "BenchAny": "Whiteward Bench",
-        "EnterSecondSentinel": "(2U, 1U) %s",
-        "EndingSplit": "Grand Mother Silk"
-    },
     "gameName": "Hollow Knight: Silksong",
     "pauseOnFileSelect": true
 }

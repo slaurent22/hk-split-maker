@@ -1,19 +1,45 @@
 {
     "categoryName": "Act 1",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "GreymoorBell",
-        "MoorwingTrans",
-        "ClingGripTrans",
-        "BellhartBell",
-        "ShellwoodBell",
-        "Act2Started"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "MoorwingTrans"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "BellhartBell"
+        },
+        {
+            "splitId": "ShellwoodBell"
+        },
+        {
+            "splitId": "Act2Started"
+        }
     ],
     "gameName": "Hollow Knight: Silksong",
     "variables": {

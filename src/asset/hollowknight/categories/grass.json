@@ -1,47 +1,129 @@
 {
     "categoryName": "Grass%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "BlueLake",
-        "RestingGroundsStation",
-        "ElderHuEssence",
-        "MantisClaw",
-        "XeroEssence",
-        "KingsStationStation",
-        "SpiritGladeOpen",
-        "GorgeousHusk",
-        "Lemm2",
-        "LumaflyLantern",
-        "SlyKey",
-        "CrystalHeart",
-        "ElegantKey",
-        "ShadeSoul",
-        "DesolateDive",
-        "SoulTyrantEssence",
-        "TollBenchBasin",
-        "BrokenVessel",
-        "MonarchWings",
-        "LostKinEssence",
-        "HiddenStationStation",
-        "FailedChampionEssence",
-        "DreamGate",
-        "KingdomsEdgeEntry",
-        "KingsBrand",
-        "ShadeCloak",
-        "MarkothEssence",
-        "FogCanyonEntry",
-        "TeachersArchive",
-        "NoEyesEssence",
-        "MegaMossCharger",
-        "HowlingWraiths",
-        "QueensGardensStation",
-        "MarmuEssence",
-        "TraitorLord",
-        "DreamNail2",
-        "WhitePalaceEntry",
-        "EnterGodhome"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "RestingGroundsStation"
+        },
+        {
+            "splitId": "ElderHuEssence"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "XeroEssence"
+        },
+        {
+            "splitId": "KingsStationStation"
+        },
+        {
+            "splitId": "SpiritGladeOpen"
+        },
+        {
+            "splitId": "GorgeousHusk"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "SlyKey"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "ElegantKey"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "SoulTyrantEssence"
+        },
+        {
+            "splitId": "TollBenchBasin"
+        },
+        {
+            "splitId": "BrokenVessel"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "LostKinEssence"
+        },
+        {
+            "splitId": "HiddenStationStation"
+        },
+        {
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "splitId": "DreamGate"
+        },
+        {
+            "splitId": "KingdomsEdgeEntry"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "MarkothEssence"
+        },
+        {
+            "splitId": "FogCanyonEntry"
+        },
+        {
+            "splitId": "TeachersArchive"
+        },
+        {
+            "splitId": "NoEyesEssence"
+        },
+        {
+            "splitId": "MegaMossCharger"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "QueensGardensStation"
+        },
+        {
+            "splitId": "MarmuEssence"
+        },
+        {
+            "splitId": "TraitorLord"
+        },
+        {
+            "splitId": "DreamNail2"
+        },
+        {
+            "splitId": "WhitePalaceEntry"
+        },
+        {
+            "splitId": "EnterGodhome"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

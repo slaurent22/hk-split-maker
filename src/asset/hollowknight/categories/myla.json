@@ -1,14 +1,30 @@
 {
     "categoryName": "Myla%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BlueLake",
-        "Lemm2",
-        "CrystalHeart",
-        "HuskMiner"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "HuskMiner"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

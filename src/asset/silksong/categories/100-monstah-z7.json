@@ -1,431 +1,1000 @@
 {
     "categoryName": "100%",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "-EnterHuntersMarch",
-        "-SavedFleaHuntersMarch",
-        "-SeenShakraHuntersMarch",
-        "-SavedFleaDeepDocksSprint",
-        "SwiftStepTrans",
-        "-SavedFleaDeepDocksBellway",
-        "-DeepDocksStation",
-        "-CraftingKit1",
-        "Lace1Trans",
-        "-SavedFleaFarFieldsTrap",
-        "-FarFieldsStation",
-        "-SavedFleaMarrow",
-        "-CaravanTroupeGreymoor",
-        "-FleaBrew",
-        "EnterShellwood",
-        "ClingGripTrans",
-        "-SavedFleaShellwood",
-        "-MaskShard1",
-        "-SavedFleaBellhart",
-        "-WidowEncountered",
-        "Widow",
-        "BellhartBell",
-        "-Longpin",
-        "-SoldRelic",
-        "-NeedleUpgrade1",
-        "EnterFarFields",
-        "-BenchAny",
-        "-SilkspeedAnklets",
-        "DriftersCloakTrans",
-        "-FourthChorus",
-        "-EnterGreymoor",
-        "-EnterSinnersRoad",
-        "EnterMist",
-        "-MistCrossing",
-        "LeaveMist",
-        "-SavedFleaBilewaterOrgan",
-        "-CrossStitch",
-        "Act2Started",
-        "-CollectedWhitewardKey",
-        "-SongclaveBell",
-        "EnterCogworkDancers",
-        "-CogworkDancers",
-        "EnterCogworkCore",
-        "-MaskShard2",
-        "MetMergwin",
-        "-SavedFleaChoralChambersCage",
-        "-SpoolFragment1",
-        "SlabStation",
-        "EnterWhisperingVaults",
-        "-TrobbioEncountered",
-        "TrobbioTrans",
-        "-SavedFleaUnderworksCauldron",
-        "-Clawline",
-        "PostClawlineArenaTrans",
-        "-SawtoothCirclet",
-        "-CraftingKit2",
-        "Spool1",
-        "-SpoolFragment3",
-        "MaskShard3",
-        "-SavedFleaSongclave",
-        "VaultkeepersMelodyTrans",
-        "-SavedFleaWhisperingVaults",
-        "-EnterChoralChambers",
-        "EnterMountFay",
-        "-UpperMountFayTrans",
-        "FaydownCloakTrans",
-        "-SavedFleaMountFay",
-        "-Mask1",
-        "MemoryCrystal",
-        "-NeedleUpgrade2",
-        "ShellwoodBell",
-        "-EnterBlastedSteps",
-        "-GreatConchflies",
-        "NeedleStrikeTrans",
-        "-SeenShakraSandsOfKarak",
-        "-SavedFleaBlastedSteps",
-        "-BlastedStepsStation",
-        "Spool2",
-        "-MagnetiteDice",
-        "-ThiefsMark",
-        "-CraftingKit3",
-        "EnterSandsOfKarak",
-        "-SavedFleaSandsOfKarak",
-        "-EnterVoltnest",
-        "VoltFilament",
-        "-EnterWormways",
-        "-DeadBugsPurse",
-        "-SavedFleaWormways",
-        "-MaskShard5",
-        "SharpdartTrans",
-        "-BenchAny",
-        "Menu",
-        "-PlasmiumPhial",
-        "WandererCrestTrans",
-        "-MagnetiteBrooch",
-        "EnterWeavenestAtla",
-        "-MaskShard6",
-        "-SpoolFragment5",
-        "-SnareSetter",
-        "Weavelight",
-        "-DruidsEye",
-        "ShardPendant",
-        "Menu",
-        "-MaskShard7",
-        "-EnterChoralChambers",
-        "EnterMemorium",
-        "-Voltvessels",
-        "-SavedFleaGiantFlea",
-        "Spool3",
-        "EnterHuntersMarch",
-        "-SavageBeastfly1",
-        "BeastCrestTrans",
-        "-Curveclaw",
-        "-FracturedMask",
-        "-EnterGreymoor",
-        "GreymoorBell",
-        "-SavedFleaGreymoorLake",
-        "ThreadStormTrans",
-        "-ThreefoldPin",
-        "-SpoolFragment7",
-        "-CraftingKit4",
-        "EnterHalfwayHomeBasement",
-        "-Menu",
-        "-SavedFleaKratt",
-        "EnterSinnersRoad",
-        "-BarbedBracelet",
-        "-Lugoli",
-        "SeenShakraSinnersRoad",
-        "-SinnersRoadSimpleKey",
-        "-SavedFleaSinnersRoad",
-        "-EnterBilewater",
-        "-SavedFleaBilewaterThieves",
-        "Menu",
-        "-ToolPouch1",
-        "-SavedFleaGreymoorRoof",
-        "ReaperCrestTrans",
-        "-EnterBellhart",
-        "EnterGreymoor",
-        "-EnterFatherOfTheFlame",
-        "WispfireLantern",
-        "-SavedFleaUnderworksWispThicket",
-        "-Scuttlebrace",
-        "ArchitectCrestTrans",
-        "-EnterChoralChambers",
-        "-EnterWhiteward",
-        "GreatTasteReward",
-        "-SecondSentinelAwoken",
-        "ArchitectsMelodyTrans",
-        "-BenchAny",
-        "-BellwayTrans",
-        "-LastJudgeEncountered",
-        "-LastJudge",
-        "Menu",
-        "-EnterBilewater",
-        "Compass",
-        "-SlabKeyApostate",
-        "-QuickSling",
-        "Mask2",
-        "-EnterCogworkCore",
-        "Spool4",
-        "-BellwayTrans",
-        "-NeedleUpgrade3",
-        "Menu",
-        "-SavedFleaFarFieldsPilgrimsRest",
-        "-SavageBeastfly2",
-        "WardingBell",
-        "-SpoolFragment9",
-        "SavedFleaDeepDocksArena",
-        "-Flintslate",
-        "-Forebrothers",
-        "Menu",
-        "-SavedFleaSlabBellway",
-        "-SavedFleaSlabCage",
-        "-SlabKeyIndolent",
-        "-SlabKeyHeretic",
-        "MaskShard9",
-        "-MaskShard10",
-        "MaskShard11",
-        "-EnterWhiteward",
-        "-InjectorBand",
-        "-Spool5",
-        "CollectedSurgeonsKey",
-        "-SavedFleaChoralChambersWind",
-        "EnterHighHalls",
-        "-SpoolFragment11",
-        "-Cogfly",
-        "EnterHighHallsArena",
-        "-HighHallsArenaExit",
-        "ConductorsMelodyTrans",
-        "EnterLace2",
-        "PostLace2ArenaTrans",
-        "-Mask3",
-        "-EnterHighHalls",
-        "RosaryCannon",
-        "-EnterSecondSentinel",
-        "Menu",
-        "-EnterMemorium",
-        "EnterPutrifiedDucts",
-        "-BenchAny",
-        "-SavedFleaBilewaterTrap",
-        "TrailsEndMenu",
-        "-SeenFleatopiaEmpty",
-        "-WreathofPurity",
-        "-SavedFleaVog",
-        "BellwayTrans",
-        "-MaskShard13",
-        "-Spool6",
-        "-Menu",
-        "-ToolPouch2",
-        "EggofFlealia",
-        "-EnterChoralChambers",
-        "SilkAndSoulOffered",
-        "-BellwayTrans",
-        "-BellwayTrans",
-        "-Menu",
-        "EnterTheCradle",
-        "EndingSplit",
-        "EnterDestroyedCogworks",
-        "-DestroyedCogworksVoidArena",
-        "SpoolFragment13",
-        "EnterBellEater",
-        "-BeastlingCall",
-        "FleaFestivalBegin",
-        "-FleaFestivalEnd",
-        "BellwayTrans",
-        "-BellwayTrans",
-        "-ToolPouch3",
-        "StraightPin",
-        "-MaskShard14",
-        "-MagmaBell",
-        "-BallowMoved",
-        "Spool7",
-        "EnterAbyss",
-        "SilkSoarTrans",
-        "AbyssEscape",
-        "-EnterShellwood",
-        "GainedCurse",
-        "-EnterBellhart",
-        "-NeedleUpgrade4",
-        "EnterGreymoor",
-        "-BenchAny",
-        "MaskShard15",
-        "-EnterSinnersRoad",
-        "-Tacks",
-        "WitchCrestTrans",
-        "-Pimpillo",
-        "PaleNailsTrans",
-        "-SpoolFragment15",
-        "TheUnravelledArenaExit",
-        "DelversDrill",
-        "-ElegyOfTheDeep",
-        "ShamanCrestTrans",
-        "-Sylphsong",
-        "BenchAny",
-        "Mask4",
-        "-BenchAny",
-        "-Menu",
-        "Spool8",
-        "-RagingConchfly",
-        "-Conchcutter",
-        "EnterKhannMemory",
-        "-KhannEncountered",
-        "HeartKhann",
-        "UpperMountFayTrans",
-        "-PinBadge",
-        "MaskShard17",
-        "-SpoolFragment17",
-        "EnterSeth",
-        "-Seth",
-        "EnterNylethMemory",
-        "HeartNyleth",
-        "-EnterFirstSinner",
-        "FirstSinnerArenaExit",
-        "-WeightedBelt",
-        "EnterSprintmasterCave",
-        "-MaskShard18",
-        "EnterKarmelitaMemory",
-        "HeartKarmelita",
-        "-Multibinder",
-        "-Spool9",
-        "-GurrTheOutcast",
-        "-Mask5",
-        "BellwayTrans",
-        "EnterRedMemory",
-        "RedMemory",
-        "-EnterAbyss",
-        "LostLaceEncountered",
-        "EndingSplit"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "-EnterHuntersMarch"
+        },
+        {
+            "splitId": "-SavedFleaHuntersMarch"
+        },
+        {
+            "splitId": "-SeenShakraHuntersMarch"
+        },
+        {
+            "splitId": "-SavedFleaDeepDocksSprint"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "-SavedFleaDeepDocksBellway"
+        },
+        {
+            "splitId": "-DeepDocksStation"
+        },
+        {
+            "splitId": "-CraftingKit1"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "-SavedFleaFarFieldsTrap"
+        },
+        {
+            "splitId": "-FarFieldsStation"
+        },
+        {
+            "name": "[2U] %s",
+            "splitId": "-SavedFleaMarrow"
+        },
+        {
+            "splitId": "-CaravanTroupeGreymoor"
+        },
+        {
+            "splitId": "-FleaBrew"
+        },
+        {
+            "splitId": "EnterShellwood"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "-SavedFleaShellwood"
+        },
+        {
+            "name": "Shellwood Mask Shard (1)",
+            "splitId": "-MaskShard1"
+        },
+        {
+            "splitId": "-SavedFleaBellhart"
+        },
+        {
+            "splitId": "-WidowEncountered"
+        },
+        {
+            "splitId": "Widow"
+        },
+        {
+            "splitId": "BellhartBell"
+        },
+        {
+            "splitId": "-Longpin"
+        },
+        {
+            "splitId": "-SoldRelic"
+        },
+        {
+            "splitId": "-NeedleUpgrade1"
+        },
+        {
+            "name": "{%s} [1U] %s",
+            "splitId": "EnterFarFields"
+        },
+        {
+            "name": "Seamstress Bench",
+            "splitId": "-BenchAny"
+        },
+        {
+            "splitId": "-SilkspeedAnklets"
+        },
+        {
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "-FourthChorus"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "-EnterGreymoor"
+        },
+        {
+            "name": "Locket+Criege",
+            "splitId": "-EnterSinnersRoad"
+        },
+        {
+            "splitId": "EnterMist"
+        },
+        {
+            "splitId": "-MistCrossing"
+        },
+        {
+            "splitId": "LeaveMist"
+        },
+        {
+            "splitId": "-SavedFleaBilewaterOrgan"
+        },
+        {
+            "splitId": "-CrossStitch"
+        },
+        {
+            "splitId": "Act2Started"
+        },
+        {
+            "splitId": "-CollectedWhitewardKey"
+        },
+        {
+            "splitId": "-SongclaveBell"
+        },
+        {
+            "splitId": "EnterCogworkDancers"
+        },
+        {
+            "name": "%s (SQ)",
+            "splitId": "-CogworkDancers"
+        },
+        {
+            "splitId": "EnterCogworkCore"
+        },
+        {
+            "name": "Cog Core Mask Shard (2)",
+            "splitId": "-MaskShard2"
+        },
+        {
+            "splitId": "MetMergwin"
+        },
+        {
+            "splitId": "-SavedFleaChoralChambersCage"
+        },
+        {
+            "name": "Slab Spool Fragment (1)",
+            "splitId": "-SpoolFragment1"
+        },
+        {
+            "name": "Slab Bellway (SQ)",
+            "splitId": "SlabStation"
+        },
+        {
+            "splitId": "EnterWhisperingVaults"
+        },
+        {
+            "splitId": "-TrobbioEncountered"
+        },
+        {
+            "splitId": "TrobbioTrans"
+        },
+        {
+            "splitId": "-SavedFleaUnderworksCauldron"
+        },
+        {
+            "splitId": "-Clawline"
+        },
+        {
+            "splitId": "PostClawlineArenaTrans"
+        },
+        {
+            "splitId": "-SawtoothCirclet"
+        },
+        {
+            "splitId": "-CraftingKit2"
+        },
+        {
+            "name": "Underworks Arena Spool Fragment (2)(SQ)",
+            "splitId": "Spool1"
+        },
+        {
+            "name": "Underworks Elevator Spool Fragment (3)",
+            "splitId": "-SpoolFragment3"
+        },
+        {
+            "name": "Whispering Vaults Mask Shard (3)",
+            "splitId": "MaskShard3"
+        },
+        {
+            "splitId": "-SavedFleaSongclave"
+        },
+        {
+            "splitId": "VaultkeepersMelodyTrans"
+        },
+        {
+            "splitId": "-SavedFleaWhisperingVaults"
+        },
+        {
+            "name": "Pale Oil Exit",
+            "splitId": "-EnterChoralChambers"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "EnterMountFay"
+        },
+        {
+            "splitId": "-UpperMountFayTrans"
+        },
+        {
+            "splitId": "FaydownCloakTrans"
+        },
+        {
+            "splitId": "-SavedFleaMountFay"
+        },
+        {
+            "name": "Mount Fay Mask Shard (4)",
+            "splitId": "-Mask1"
+        },
+        {
+            "name": "%s (SQ)",
+            "splitId": "MemoryCrystal"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "-NeedleUpgrade2"
+        },
+        {
+            "splitId": "ShellwoodBell"
+        },
+        {
+            "splitId": "-EnterBlastedSteps"
+        },
+        {
+            "splitId": "-GreatConchflies"
+        },
+        {
+            "splitId": "NeedleStrikeTrans"
+        },
+        {
+            "splitId": "-SeenShakraSandsOfKarak"
+        },
+        {
+            "splitId": "-SavedFleaBlastedSteps"
+        },
+        {
+            "splitId": "-BlastedStepsStation"
+        },
+        {
+            "name": "Mosshome Spool Fragment (4)(SQ)",
+            "splitId": "Spool2"
+        },
+        {
+            "name": "[1D] %s (SQ)",
+            "splitId": "-MagnetiteDice"
+        },
+        {
+            "splitId": "-ThiefsMark"
+        },
+        {
+            "splitId": "-CraftingKit3"
+        },
+        {
+            "splitId": "EnterSandsOfKarak"
+        },
+        {
+            "splitId": "-SavedFleaSandsOfKarak"
+        },
+        {
+            "splitId": "-EnterVoltnest"
+        },
+        {
+            "name": "%s (SQ)",
+            "splitId": "VoltFilament"
+        },
+        {
+            "splitId": "-EnterWormways"
+        },
+        {
+            "splitId": "-DeadBugsPurse"
+        },
+        {
+            "splitId": "-SavedFleaWormways"
+        },
+        {
+            "name": "Wormways Mask Shard (5)",
+            "splitId": "-MaskShard5"
+        },
+        {
+            "splitId": "SharpdartTrans"
+        },
+        {
+            "name": "Accept Alchemist's Assistant",
+            "splitId": "-BenchAny"
+        },
+        {
+            "name": "Alchemist's Assistant Complete (SQ)",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "-PlasmiumPhial"
+        },
+        {
+            "splitId": "WandererCrestTrans"
+        },
+        {
+            "splitId": "-MagnetiteBrooch"
+        },
+        {
+            "splitId": "EnterWeavenestAtla"
+        },
+        {
+            "name": "Weavenest Atla Mask Shard (6)",
+            "splitId": "-MaskShard6"
+        },
+        {
+            "name": "Weavenest Atla Spool Fragment (5)",
+            "splitId": "-SpoolFragment5"
+        },
+        {
+            "splitId": "-SnareSetter"
+        },
+        {
+            "name": "%s (SQ)",
+            "splitId": "Weavelight"
+        },
+        {
+            "splitId": "-DruidsEye"
+        },
+        {
+            "splitId": "ShardPendant"
+        },
+        {
+            "name": "Skull Tyrant (SQ)",
+            "splitId": "Menu"
+        },
+        {
+            "name": "Pebb Buyout! Mask Shard (7)",
+            "splitId": "-MaskShard7"
+        },
+        {
+            "name": "[3D, 4U] %s",
+            "splitId": "-EnterChoralChambers"
+        },
+        {
+            "splitId": "EnterMemorium"
+        },
+        {
+            "splitId": "-Voltvessels"
+        },
+        {
+            "splitId": "-SavedFleaGiantFlea"
+        },
+        {
+            "name": "Memorium Spool Fragment (6)(SQ)",
+            "splitId": "Spool3"
+        },
+        {
+            "splitId": "EnterHuntersMarch"
+        },
+        {
+            "splitId": "-SavageBeastfly1"
+        },
+        {
+            "splitId": "BeastCrestTrans"
+        },
+        {
+            "splitId": "-Curveclaw"
+        },
+        {
+            "name": "%s (SQ)",
+            "splitId": "-FracturedMask"
+        },
+        {
+            "name": "%s (Statue Skip)",
+            "splitId": "-EnterGreymoor"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "-SavedFleaGreymoorLake"
+        },
+        {
+            "splitId": "ThreadStormTrans"
+        },
+        {
+            "splitId": "-ThreefoldPin"
+        },
+        {
+            "name": "Greymoor Spool Fragment (7)",
+            "splitId": "-SpoolFragment7"
+        },
+        {
+            "splitId": "-CraftingKit4"
+        },
+        {
+            "splitId": "EnterHalfwayHomeBasement"
+        },
+        {
+            "name": "Vintage Nectar Arena (SQ)",
+            "splitId": "-Menu"
+        },
+        {
+            "splitId": "-SavedFleaKratt"
+        },
+        {
+            "splitId": "EnterSinnersRoad"
+        },
+        {
+            "splitId": "-BarbedBracelet"
+        },
+        {
+            "splitId": "-Lugoli"
+        },
+        {
+            "splitId": "SeenShakraSinnersRoad"
+        },
+        {
+            "splitId": "-SinnersRoadSimpleKey"
+        },
+        {
+            "splitId": "-SavedFleaSinnersRoad"
+        },
+        {
+            "splitId": "-EnterBilewater"
+        },
+        {
+            "splitId": "-SavedFleaBilewaterThieves"
+        },
+        {
+            "name": "Ruined Tool (SQ)",
+            "splitId": "Menu"
+        },
+        {
+            "name": "Nuu Tool Pouch 1",
+            "splitId": "-ToolPouch1"
+        },
+        {
+            "splitId": "-SavedFleaGreymoorRoof"
+        },
+        {
+            "splitId": "ReaperCrestTrans"
+        },
+        {
+            "splitId": "-EnterBellhart"
+        },
+        {
+            "name": "Rasher Started",
+            "splitId": "EnterGreymoor"
+        },
+        {
+            "splitId": "-EnterFatherOfTheFlame"
+        },
+        {
+            "splitId": "WispfireLantern"
+        },
+        {
+            "splitId": "-SavedFleaUnderworksWispThicket"
+        },
+        {
+            "name": "12th Architect Shop Buyout",
+            "splitId": "-Scuttlebrace"
+        },
+        {
+            "splitId": "ArchitectCrestTrans"
+        },
+        {
+            "splitId": "-EnterChoralChambers"
+        },
+        {
+            "splitId": "-EnterWhiteward"
+        },
+        {
+            "name": "GTOPR (Get the Oil)",
+            "splitId": "GreatTasteReward"
+        },
+        {
+            "splitId": "-SecondSentinelAwoken"
+        },
+        {
+            "splitId": "ArchitectsMelodyTrans"
+        },
+        {
+            "name": "Songclave Bench",
+            "splitId": "-BenchAny"
+        },
+        {
+            "name": "[2U] Bellway to Blasted Steps",
+            "splitId": "-BellwayTrans"
+        },
+        {
+            "splitId": "-LastJudgeEncountered"
+        },
+        {
+            "name": "%s Killed",
+            "splitId": "-LastJudge"
+        },
+        {
+            "name": "Last Judge (SQ)",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "-EnterBilewater"
+        },
+        {
+            "name": "{Shakra Map Buyout}%s",
+            "splitId": "Compass"
+        },
+        {
+            "splitId": "-SlabKeyApostate"
+        },
+        {
+            "splitId": "-QuickSling"
+        },
+        {
+            "name": "Bilewater Mask Shard (8)(SQ)",
+            "splitId": "Mask2"
+        },
+        {
+            "splitId": "-EnterCogworkCore"
+        },
+        {
+            "name": "Cogwork Core Spool Fragment (8)(SQ)",
+            "splitId": "Spool4"
+        },
+        {
+            "name": "[4U] Bellway to Far Fields",
+            "splitId": "-BellwayTrans"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "-NeedleUpgrade3"
+        },
+        {
+            "name": "Needle 3 Exit (SQ)",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "-SavedFleaFarFieldsPilgrimsRest"
+        },
+        {
+            "splitId": "-SavageBeastfly2"
+        },
+        {
+            "splitId": "WardingBell"
+        },
+        {
+            "name": "Deep Docks Spool Fragment (9)",
+            "splitId": "-SpoolFragment9"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksArena"
+        },
+        {
+            "splitId": "-Flintslate"
+        },
+        {
+            "splitId": "-Forebrothers"
+        },
+        {
+            "name": "Memory Locket (SQ)",
+            "splitId": "Menu"
+        },
+        {
+            "name": "[3D] %s Bench",
+            "splitId": "-SavedFleaSlabBellway"
+        },
+        {
+            "splitId": "-SavedFleaSlabCage"
+        },
+        {
+            "splitId": "-SlabKeyIndolent"
+        },
+        {
+            "splitId": "-SlabKeyHeretic"
+        },
+        {
+            "name": "Slab Mask Shard (9)(SQ)",
+            "splitId": "MaskShard9"
+        },
+        {
+            "name": "Far Fields Mask Shard (10)",
+            "splitId": "-MaskShard10"
+        },
+        {
+            "name": "Lava Cave Mask Shard (11)(SQ)",
+            "splitId": "MaskShard11"
+        },
+        {
+            "name": "[4U] %s",
+            "splitId": "-EnterWhiteward"
+        },
+        {
+            "splitId": "-InjectorBand"
+        },
+        {
+            "name": "Sherma Saved Spool Fragment (10)",
+            "splitId": "-Spool5"
+        },
+        {
+            "name": "Surgeon's Key (SQ)",
+            "splitId": "CollectedSurgeonsKey"
+        },
+        {
+            "splitId": "-SavedFleaChoralChambersWind"
+        },
+        {
+            "splitId": "EnterHighHalls"
+        },
+        {
+            "name": "High Halls Spool Fragment (11)",
+            "splitId": "-SpoolFragment11"
+        },
+        {
+            "splitId": "-Cogfly"
+        },
+        {
+            "splitId": "EnterHighHallsArena"
+        },
+        {
+            "splitId": "-HighHallsArenaExit"
+        },
+        {
+            "splitId": "ConductorsMelodyTrans"
+        },
+        {
+            "splitId": "EnterLace2"
+        },
+        {
+            "splitId": "PostLace2ArenaTrans"
+        },
+        {
+            "name": "Jubilana Mask Shard (12)",
+            "splitId": "-Mask3"
+        },
+        {
+            "splitId": "-EnterHighHalls"
+        },
+        {
+            "splitId": "RosaryCannon"
+        },
+        {
+            "splitId": "-EnterSecondSentinel"
+        },
+        {
+            "name": "Second Sentinel (SQ)",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "-EnterMemorium"
+        },
+        {
+            "splitId": "EnterPutrifiedDucts"
+        },
+        {
+            "name": "Huntress Bench",
+            "splitId": "-BenchAny"
+        },
+        {
+            "splitId": "-SavedFleaBilewaterTrap"
+        },
+        {
+            "name": "Trail's End (SQ)",
+            "splitId": "TrailsEndMenu"
+        },
+        {
+            "splitId": "-SeenFleatopiaEmpty"
+        },
+        {
+            "splitId": "-WreathofPurity"
+        },
+        {
+            "splitId": "-SavedFleaVog"
+        },
+        {
+            "name": "{Flea Vog}[4U] Bellway to Bellhart",
+            "splitId": "BellwayTrans"
+        },
+        {
+            "name": "Bellhart Wish I Mask Shard (13)",
+            "splitId": "-MaskShard13"
+        },
+        {
+            "name": "Caravan Spool Fragment (12)",
+            "splitId": "-Spool6"
+        },
+        {
+            "name": "Blasted Steps Craftmetal (SQ)",
+            "splitId": "-Menu"
+        },
+        {
+            "splitId": "-ToolPouch2"
+        },
+        {
+            "splitId": "EggofFlealia"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "-EnterChoralChambers"
+        },
+        {
+            "splitId": "SilkAndSoulOffered"
+        },
+        {
+            "name": "[3U] Bellway to Bellhart",
+            "splitId": "-BellwayTrans"
+        },
+        {
+            "name": "[4U] Bellway to Bone Bottom",
+            "splitId": "-BellwayTrans"
+        },
+        {
+            "name": "Maiden Soul (SQ)",
+            "splitId": "-Menu"
+        },
+        {
+            "splitId": "EnterTheCradle"
+        },
+        {
+            "name": "Grand Mother Silk",
+            "splitId": "EndingSplit"
+        },
+        {
+            "splitId": "EnterDestroyedCogworks"
+        },
+        {
+            "splitId": "-DestroyedCogworksVoidArena"
+        },
+        {
+            "name": "{Jubilana Shop Buyout}Spool Fragment (13)",
+            "splitId": "SpoolFragment13"
+        },
+        {
+            "splitId": "EnterBellEater"
+        },
+        {
+            "splitId": "-BeastlingCall"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "FleaFestivalBegin"
+        },
+        {
+            "name": "Festival Reward",
+            "splitId": "-FleaFestivalEnd"
+        },
+        {
+            "name": "[1D] Flea Festival End (BC)",
+            "splitId": "BellwayTrans"
+        },
+        {
+            "name": "[4D] Shamans Talked (BC)",
+            "splitId": "-BellwayTrans"
+        },
+        {
+            "name": "Tool Pouch 3",
+            "splitId": "-ToolPouch3"
+        },
+        {
+            "splitId": "StraightPin"
+        },
+        {
+            "name": "Deep Docks Arena Mask Shard (14)",
+            "splitId": "-MaskShard14"
+        },
+        {
+            "name": "Forge Daughter Buyout",
+            "splitId": "-MagmaBell"
+        },
+        {
+            "splitId": "-BallowMoved"
+        },
+        {
+            "name": "Deep Docks Spool Fragment (14)",
+            "splitId": "Spool7"
+        },
+        {
+            "splitId": "EnterAbyss"
+        },
+        {
+            "splitId": "SilkSoarTrans"
+        },
+        {
+            "splitId": "AbyssEscape"
+        },
+        {
+            "name": "%s (BC)",
+            "splitId": "-EnterShellwood"
+        },
+        {
+            "splitId": "GainedCurse"
+        },
+        {
+            "name": "%s (BC)",
+            "splitId": "-EnterBellhart"
+        },
+        {
+            "splitId": "-NeedleUpgrade4"
+        },
+        {
+            "splitId": "EnterGreymoor"
+        },
+        {
+            "name": "Wisp Thicket Bench",
+            "splitId": "-BenchAny"
+        },
+        {
+            "name": "Wisp Thicket Mask Shard (15)(SQ)",
+            "splitId": "MaskShard15"
+        },
+        {
+            "splitId": "-EnterSinnersRoad"
+        },
+        {
+            "name": "%s (SQ)",
+            "splitId": "-Tacks"
+        },
+        {
+            "splitId": "WitchCrestTrans"
+        },
+        {
+            "name": "%s (BC)",
+            "splitId": "-Pimpillo"
+        },
+        {
+            "name": "[3D] %s (BC)",
+            "splitId": "PaleNailsTrans"
+        },
+        {
+            "name": "Whiteward Spool Fragment (15)",
+            "splitId": "-SpoolFragment15"
+        },
+        {
+            "name": "The Unravelled Exit",
+            "splitId": "TheUnravelledArenaExit"
+        },
+        {
+            "name": "%s (BC)",
+            "splitId": "DelversDrill"
+        },
+        {
+            "name": "[2D] %s",
+            "splitId": "-ElegyOfTheDeep"
+        },
+        {
+            "splitId": "ShamanCrestTrans"
+        },
+        {
+            "name": "%s (BC)",
+            "splitId": "-Sylphsong"
+        },
+        {
+            "name": "[4U] Sylphsong Complete",
+            "splitId": "BenchAny"
+        },
+        {
+            "name": "Blasted Steps Mask Shard (16)(SQ)",
+            "splitId": "Mask4"
+        },
+        {
+            "name": "Bench",
+            "splitId": "-BenchAny"
+        },
+        {
+            "name": "Fatal Resolve Collected (SQ)",
+            "splitId": "-Menu"
+        },
+        {
+            "name": "{Grindle Shop Buyout}Spool Fragment (16)",
+            "splitId": "Spool8"
+        },
+        {
+            "splitId": "-RagingConchfly"
+        },
+        {
+            "splitId": "-Conchcutter"
+        },
+        {
+            "splitId": "EnterKhannMemory"
+        },
+        {
+            "splitId": "-KhannEncountered"
+        },
+        {
+            "name": "%s (BC)",
+            "splitId": "HeartKhann"
+        },
+        {
+            "name": "[1D] Enter Pinstress",
+            "splitId": "UpperMountFayTrans"
+        },
+        {
+            "splitId": "-PinBadge"
+        },
+        {
+            "name": "Brightvein Mask Shard (17)(SQ)",
+            "splitId": "MaskShard17"
+        },
+        {
+            "name": "Grand Gate Spool Fragment (17)",
+            "splitId": "-SpoolFragment17"
+        },
+        {
+            "splitId": "EnterSeth"
+        },
+        {
+            "splitId": "-Seth"
+        },
+        {
+            "splitId": "EnterNylethMemory"
+        },
+        {
+            "name": "%s (BC)",
+            "splitId": "HeartNyleth"
+        },
+        {
+            "splitId": "-EnterFirstSinner"
+        },
+        {
+            "name": "{First Sinner}Rune Rage Exit",
+            "splitId": "FirstSinnerArenaExit"
+        },
+        {
+            "name": "[3U] %s",
+            "splitId": "-WeightedBelt"
+        },
+        {
+            "splitId": "EnterSprintmasterCave"
+        },
+        {
+            "name": "Sprintmaster Mask Shard (18)",
+            "splitId": "-MaskShard18"
+        },
+        {
+            "splitId": "EnterKarmelitaMemory"
+        },
+        {
+            "name": "%s (BC)",
+            "splitId": "HeartKarmelita"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "-Multibinder"
+        },
+        {
+            "name": "Frey Spool Fragment (18)(SQ)",
+            "splitId": "-Spool9"
+        },
+        {
+            "name": "%s (BC)",
+            "splitId": "-GurrTheOutcast"
+        },
+        {
+            "name": "Bellhart Wish II Mask Shard (20)",
+            "splitId": "-Mask5"
+        },
+        {
+            "name": "{Gurr the Outcast}[4U] Bellway to Bone Bottom",
+            "splitId": "BellwayTrans"
+        },
+        {
+            "splitId": "EnterRedMemory"
+        },
+        {
+            "name": "%s (BC)",
+            "splitId": "RedMemory"
+        },
+        {
+            "name": "[2D] %s",
+            "splitId": "-EnterAbyss"
+        },
+        {
+            "splitId": "LostLaceEncountered"
+        },
+        {
+            "icon": "LostLace",
+            "name": "Lost Lace",
+            "splitId": "EndingSplit"
+        }
     ],
-    "names": {
-        "SavedFleaMarrow": "[2U] %s",
-        "EnterShellwood": ["%s", "%s (BC)"],
-        "MaskShard1": "Shellwood Mask Shard (1)",
-        "EnterFarFields": "{%s} [1U] %s",
-        "BenchAny": [
-            "Seamstress Bench",
-            "Accept Alchemist's Assistant",
-            "Songclave Bench",
-            "Huntress Bench",
-            "Wisp Thicket Bench",
-            "[4U] Sylphsong Complete",
-            "Bench"
-        ],
-        "EnterGreymoor": [
-            "[1D] %s",
-            "%s (Statue Skip)",
-            "Rasher Started",
-            "%s"
-        ],
-        "EnterSinnersRoad": ["Locket+Criege", "%s", "%s"],
-        "CogworkDancers": "%s (SQ)",
-        "MaskShard2": "Cog Core Mask Shard (2)",
-        "SpoolFragment1": "Slab Spool Fragment (1)",
-        "SlabStation": "Slab Bellway (SQ)",
-        "Spool1": "Underworks Arena Spool Fragment (2)(SQ)",
-        "SpoolFragment3": "Underworks Elevator Spool Fragment (3)",
-        "MaskShard3": "Whispering Vaults Mask Shard (3)",
-        "EnterChoralChambers": [
-            "Pale Oil Exit",
-            "[3D, 4U] %s",
-            "%s",
-            "[1U] %s"
-        ],
-        "EnterMountFay": "[1U] %s",
-        "UpperMountFayTrans": ["%s", "[1D] Enter Pinstress"],
-        "Mask1": "Mount Fay Mask Shard (4)",
-        "MemoryCrystal": "%s (SQ)",
-        "NeedleUpgrade2": "[1U] %s",
-        "Spool2": "Mosshome Spool Fragment (4)(SQ)",
-        "MagnetiteDice": "[1D] %s (SQ)",
-        "VoltFilament": "%s (SQ)",
-        "MaskShard5": "Wormways Mask Shard (5)",
-        "Menu": [
-            "Alchemist's Assistant Complete (SQ)",
-            "Skull Tyrant (SQ)",
-            "Vintage Nectar Arena (SQ)",
-            "Ruined Tool (SQ)",
-            "Last Judge (SQ)",
-            "Needle 3 Exit (SQ)",
-            "Memory Locket (SQ)",
-            "Second Sentinel (SQ)",
-            "Blasted Steps Craftmetal (SQ)",
-            "Maiden Soul (SQ)",
-            "Fatal Resolve Collected (SQ)"
-        ],
-        "MaskShard6": "Weavenest Atla Mask Shard (6)",
-        "SpoolFragment5": "Weavenest Atla Spool Fragment (5)",
-        "Weavelight": "%s (SQ)",
-        "MaskShard7": "Pebb Buyout! Mask Shard (7)",
-        "Spool3": "Memorium Spool Fragment (6)(SQ)",
-        "FracturedMask": "%s (SQ)",
-        "SpoolFragment7": "Greymoor Spool Fragment (7)",
-        "ToolPouch1": "Nuu Tool Pouch 1",
-        "EnterBellhart": ["%s", "%s (BC)"],
-        "Scuttlebrace": "12th Architect Shop Buyout",
-        "EnterWhiteward": ["%s", "[4U] %s"],
-        "GreatTasteReward": "GTOPR (Get the Oil)",
-        "BellwayTrans": [
-            "[2U] Bellway to Blasted Steps",
-            "[4U] Bellway to Far Fields",
-            "{Flea Vog}[4U] Bellway to Bellhart",
-            "[3U] Bellway to Bellhart",
-            "[4U] Bellway to Bone Bottom",
-            "[1D] Flea Festival End (BC)",
-            "[4D] Shamans Talked (BC)",
-            "{Gurr the Outcast}[4U] Bellway to Bone Bottom"
-        ],
-        "LastJudge": "%s Killed",
-        "Compass": "{Shakra Map Buyout}%s",
-        "Mask2": "Bilewater Mask Shard (8)(SQ)",
-        "Spool4": "Cogwork Core Spool Fragment (8)(SQ)",
-        "NeedleUpgrade3": "[1D] %s",
-        "SpoolFragment9": "Deep Docks Spool Fragment (9)",
-        "SavedFleaSlabBellway": "[3D] %s Bench",
-        "MaskShard9": "Slab Mask Shard (9)(SQ)",
-        "MaskShard10": "Far Fields Mask Shard (10)",
-        "MaskShard11": "Lava Cave Mask Shard (11)(SQ)",
-        "Spool5": "Sherma Saved Spool Fragment (10)",
-        "CollectedSurgeonsKey": "Surgeon's Key (SQ)",
-        "SpoolFragment11": "High Halls Spool Fragment (11)",
-        "Mask3": "Jubilana Mask Shard (12)",
-        "TrailsEndMenu": "Trail's End (SQ)",
-        "MaskShard13": "Bellhart Wish I Mask Shard (13)",
-        "Spool6": "Caravan Spool Fragment (12)",
-        "EndingSplit": ["Grand Mother Silk", "Lost Lace"],
-        "SpoolFragment13": "{Jubilana Shop Buyout}Spool Fragment (13)",
-        "FleaFestivalBegin": "[1D] %s",
-        "FleaFestivalEnd": "Festival Reward",
-        "ToolPouch3": "Tool Pouch 3",
-        "MaskShard14": "Deep Docks Arena Mask Shard (14)",
-        "MagmaBell": "Forge Daughter Buyout",
-        "Spool7": "Deep Docks Spool Fragment (14)",
-        "EnterAbyss": ["%s", "[2D] %s"],
-        "MaskShard15": "Wisp Thicket Mask Shard (15)(SQ)",
-        "Tacks": "%s (SQ)",
-        "Pimpillo": "%s (BC)",
-        "PaleNailsTrans": "[3D] %s (BC)",
-        "SpoolFragment15": "Whiteward Spool Fragment (15)",
-        "TheUnravelledArenaExit": "The Unravelled Exit",
-        "DelversDrill": "%s (BC)",
-        "ElegyOfTheDeep": "[2D] %s",
-        "Sylphsong": "%s (BC)",
-        "Mask4": "Blasted Steps Mask Shard (16)(SQ)",
-        "Spool8": "{Grindle Shop Buyout}Spool Fragment (16)",
-        "HeartKhann": "%s (BC)",
-        "MaskShard17": "Brightvein Mask Shard (17)(SQ)",
-        "SpoolFragment17": "Grand Gate Spool Fragment (17)",
-        "HeartNyleth": "%s (BC)",
-        "FirstSinnerArenaExit": "{First Sinner}Rune Rage Exit",
-        "WeightedBelt": "[3U] %s",
-        "MaskShard18": "Sprintmaster Mask Shard (18)",
-        "HeartKarmelita": "%s (BC)",
-        "Multibinder": "[1D] %s",
-        "Spool9": "Frey Spool Fragment (18)(SQ)",
-        "GurrTheOutcast": "%s (BC)",
-        "Mask5": "Bellhart Wish II Mask Shard (20)",
-        "RedMemory": "%s (BC)"
-    },
-    "icons": {
-        "EndingSplit": ["EndingSplit", "LostLace"]
-    },
     "gameName": "Hollow Knight: Silksong",
     "variables": {
         "100% Subcategory": "No Major Glitches"

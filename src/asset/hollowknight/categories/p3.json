@@ -1,16 +1,36 @@
 {
     "categoryName": "Pantheon of the Sage",
-    "splitIds": [
-        "HiveKnightP",
-        "ElderHuP",
-        "CollectorP",
-        "GodTamerP",
-        "TroupeMasterGrimmP",
-        "GalienP",
-        "GreyPrinceZoteP",
-        "UumuuP",
-        "Hornet2P",
-        "SlyP"
+    "splits": [
+        {
+            "splitId": "HiveKnightP"
+        },
+        {
+            "splitId": "ElderHuP"
+        },
+        {
+            "splitId": "CollectorP"
+        },
+        {
+            "splitId": "GodTamerP"
+        },
+        {
+            "splitId": "TroupeMasterGrimmP"
+        },
+        {
+            "splitId": "GalienP"
+        },
+        {
+            "splitId": "GreyPrinceZoteP"
+        },
+        {
+            "splitId": "UumuuP"
+        },
+        {
+            "splitId": "Hornet2P"
+        },
+        {
+            "splitId": "SlyP"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight",

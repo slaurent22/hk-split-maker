@@ -1,21 +1,51 @@
 {
     "categoryName": "GPZ%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "Zote1",
-        "MothwingCloak",
-        "MantisClaw",
-        "BrettaRescued",
-        "DeepnestSpa",
-        "Zote2",
-        "TramPass",
-        "NailUpgrade2",
-        "MonarchWings",
-        "LittleFool",
-        "ZoteKilled",
-        "DreamNail",
-        "GreyPrince"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "Zote1"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "BrettaRescued"
+        },
+        {
+            "splitId": "DeepnestSpa"
+        },
+        {
+            "splitId": "Zote2"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "NailUpgrade2"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "LittleFool"
+        },
+        {
+            "splitId": "ZoteKilled"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "GreyPrince"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

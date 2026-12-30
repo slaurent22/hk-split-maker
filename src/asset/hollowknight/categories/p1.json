@@ -1,16 +1,36 @@
 {
     "categoryName": "Pantheon of the Master",
-    "splitIds": [
-        "VengeflyKingP",
-        "GruzMotherP",
-        "FalseKnightP",
-        "MassiveMossChargerP",
-        "Hornet1P",
-        "GorbP",
-        "DungDefenderP",
-        "SoulWarriorP",
-        "BroodingMawlekP",
-        "OroMatoNailBrosP"
+    "splits": [
+        {
+            "splitId": "VengeflyKingP"
+        },
+        {
+            "splitId": "GruzMotherP"
+        },
+        {
+            "splitId": "FalseKnightP"
+        },
+        {
+            "splitId": "MassiveMossChargerP"
+        },
+        {
+            "splitId": "Hornet1P"
+        },
+        {
+            "splitId": "GorbP"
+        },
+        {
+            "splitId": "DungDefenderP"
+        },
+        {
+            "splitId": "SoulWarriorP"
+        },
+        {
+            "splitId": "BroodingMawlekP"
+        },
+        {
+            "splitId": "OroMatoNailBrosP"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight",

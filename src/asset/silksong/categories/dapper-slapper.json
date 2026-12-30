@@ -1,37 +1,89 @@
 {
     "categoryName": "Dapper Slapper",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "GreymoorBell",
-        "MoorwingTrans",
-        "ClingGripTrans",
-        "-WidowEncountered",
-        "Widow",
-        "EnterBellhart",
-        "EnterBlastedSteps",
-        "-LastJudgeEncountered",
-        "Act2Started",
-        "EnterCogworkDancers",
-        "-CogworkDancers",
-        "EnterCogworkCore",
-        "EnterWhisperingVaults",
-        "TrobbioTrans",
-        "PostClawlineArenaTrans",
-        "TwistedBud",
-        "GainedCurse",
-        "EnterHalfwayHome",
-        "Menu",
-        "YarnabySlap"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "MoorwingTrans"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "-WidowEncountered"
+        },
+        {
+            "splitId": "Widow"
+        },
+        {
+            "splitId": "EnterBellhart"
+        },
+        {
+            "splitId": "EnterBlastedSteps"
+        },
+        {
+            "splitId": "-LastJudgeEncountered"
+        },
+        {
+            "splitId": "Act2Started"
+        },
+        {
+            "splitId": "EnterCogworkDancers"
+        },
+        {
+            "splitId": "-CogworkDancers"
+        },
+        {
+            "splitId": "EnterCogworkCore"
+        },
+        {
+            "splitId": "EnterWhisperingVaults"
+        },
+        {
+            "splitId": "TrobbioTrans"
+        },
+        {
+            "splitId": "PostClawlineArenaTrans"
+        },
+        {
+            "splitId": "TwistedBud"
+        },
+        {
+            "splitId": "GainedCurse"
+        },
+        {
+            "splitId": "EnterHalfwayHome"
+        },
+        {
+            "name": "Steel Spines SQ",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "YarnabySlap"
+        }
     ],
-    "names": {
-        "Menu": "Steel Spines SQ"
-    },
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {
         "Dapper Slapper Subcategory": "No Major Glitches"

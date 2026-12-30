@@ -1,50 +1,138 @@
 {
     "categoryName": "Nice%",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "VengefulSpirit",
-        "SoulCatcher",
-        "MothwingCloak",
-        "MantisClaw",
-        "MantisLords",
-        "MarkOfPride",
-        "Dashmaster",
-        "GruzMother",
-        "ShamanStone",
-        "DashSlash",
-        "ShadeSoul",
-        "SpellTwister",
-        "DesolateDive",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "Dreamshield",
-        "Lurien",
-        "Flukenest",
-        "DefendersCrest",
-        "IsmasTear",
-        "MonarchWings",
-        "KingsBrand",
-        "CycloneSlash",
-        "Gorb",
-        "JonisBlessing",
-        "BaldurShell",
-        "GreatSlash",
-        "ThornsOfAgony",
-        "NailmastersGlory",
-        "WaywardCompass",
-        "Grubsong",
-        "Mask1",
-        "FragileStrength",
-        "ElderHu",
-        "Monomon",
-        "HowlingWraiths",
-        "Hegemol",
-        "Xero",
-        "SoulEater",
-        "QuickFocus",
-        "ShadeCloak",
-        "AbyssShriek"
+    "splits": [
+        {
+            "splitId": "FuryOfTheFallen"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "SoulCatcher"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "MantisLords"
+        },
+        {
+            "splitId": "MarkOfPride"
+        },
+        {
+            "splitId": "Dashmaster"
+        },
+        {
+            "splitId": "GruzMother"
+        },
+        {
+            "splitId": "ShamanStone"
+        },
+        {
+            "splitId": "DashSlash"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "SpellTwister"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "Dreamshield"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "Flukenest"
+        },
+        {
+            "splitId": "DefendersCrest"
+        },
+        {
+            "splitId": "IsmasTear"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "Gorb"
+        },
+        {
+            "splitId": "JonisBlessing"
+        },
+        {
+            "splitId": "BaldurShell"
+        },
+        {
+            "splitId": "GreatSlash"
+        },
+        {
+            "splitId": "ThornsOfAgony"
+        },
+        {
+            "splitId": "NailmastersGlory"
+        },
+        {
+            "splitId": "WaywardCompass"
+        },
+        {
+            "splitId": "Grubsong"
+        },
+        {
+            "splitId": "Mask1"
+        },
+        {
+            "splitId": "FragileStrength"
+        },
+        {
+            "splitId": "ElderHu"
+        },
+        {
+            "splitId": "Monomon"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "Xero"
+        },
+        {
+            "splitId": "SoulEater"
+        },
+        {
+            "splitId": "QuickFocus"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "AbyssShriek"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

@@ -1,31 +1,81 @@
 {
     "categoryName": "Round%",
-    "splitIds": [
-        "FalseKnight",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "EnterSanctum",
-        "SoulMaster",
-        "StoreroomsStation",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "ElegantKey",
-        "BlackKnight",
-        "ShadeSoul",
-        "SoulTyrant",
-        "ElderHu",
-        "FailedKnight",
-        "Uumuu",
-        "Galien",
-        "Hegemol",
-        "WaterwaysEntry",
-        "DungDefender",
-        "WhiteDefender",
-        "LittleFool",
-        "ColosseumBronze",
-        "KilledOblobbles"
+    "splits": [
+        {
+            "splitId": "FalseKnight"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "EnterSanctum"
+        },
+        {
+            "splitId": "SoulMaster"
+        },
+        {
+            "splitId": "StoreroomsStation"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "ElegantKey"
+        },
+        {
+            "splitId": "BlackKnight"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "SoulTyrant"
+        },
+        {
+            "splitId": "ElderHu"
+        },
+        {
+            "splitId": "FailedKnight"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "Galien"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "WaterwaysEntry"
+        },
+        {
+            "splitId": "DungDefender"
+        },
+        {
+            "splitId": "WhiteDefender"
+        },
+        {
+            "splitId": "LittleFool"
+        },
+        {
+            "splitId": "ColosseumBronze"
+        },
+        {
+            "splitId": "KilledOblobbles"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

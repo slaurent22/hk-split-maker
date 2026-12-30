@@ -1,27 +1,69 @@
 {
     "categoryName": "Egg",
-    "splitIds": [
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg",
-        "OnObtainRancidEgg"
+    "splits": [
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        },
+        {
+            "splitId": "OnObtainRancidEgg"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

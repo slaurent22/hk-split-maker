@@ -1,49 +1,102 @@
 {
     "categoryName": "Witness",
-    "splitIds": [
-        "ManualSplit",
-        "-VengefulSpirit",
-        "-EnterGreenpath",
-        "-MothwingCloak",
-        "ManualSplit",
-        "ManualSplit",
-        "-NotchShrumalOgres",
-        "-MantisClaw",
-        "ManualSplit",
-        "-TramPass",
-        "ManualSplit",
-        "-TramDeepnest",
-        "ManualSplit",
-        "-Lemm2",
-        "-KingsStationStation",
-        "-SlyRescued",
-        "-DreamNail",
-        "-LumaflyLantern",
-        "ManualSplit",
-        "-CrystalHeart",
-        "ManualSplit",
-        "-Monomon",
-        "ManualSplit",
-        "-QueensStationStation",
-        "ManualSplit"
+    "splits": [
+        {
+            "icon": "BlueLake",
+            "name": "Black Egg Temple",
+            "splitId": "ManualSplit"
+        },
+        {
+            "splitId": "-VengefulSpirit"
+        },
+        {
+            "splitId": "-EnterGreenpath"
+        },
+        {
+            "splitId": "-MothwingCloak"
+        },
+        {
+            "icon": "BlueLake",
+            "name": "Lake of Unn",
+            "splitId": "ManualSplit"
+        },
+        {
+            "icon": "BlueLake",
+            "name": "Queen's Station",
+            "splitId": "ManualSplit"
+        },
+        {
+            "splitId": "-NotchShrumalOgres"
+        },
+        {
+            "splitId": "-MantisClaw"
+        },
+        {
+            "icon": "BlueLake",
+            "name": "Mantis Village",
+            "splitId": "ManualSplit"
+        },
+        {
+            "splitId": "-TramPass"
+        },
+        {
+            "icon": "BlueLake",
+            "name": "Deepnest",
+            "splitId": "ManualSplit"
+        },
+        {
+            "splitId": "-TramDeepnest"
+        },
+        {
+            "icon": "BlueLake",
+            "name": "City of Tears",
+            "splitId": "ManualSplit"
+        },
+        {
+            "splitId": "-Lemm2"
+        },
+        {
+            "splitId": "-KingsStationStation"
+        },
+        {
+            "splitId": "-SlyRescued"
+        },
+        {
+            "splitId": "-DreamNail"
+        },
+        {
+            "splitId": "-LumaflyLantern"
+        },
+        {
+            "icon": "BlueLake",
+            "name": "Crystal Peak",
+            "splitId": "ManualSplit"
+        },
+        {
+            "splitId": "-CrystalHeart"
+        },
+        {
+            "icon": "BlueLake",
+            "name": "Fog Canyon",
+            "splitId": "ManualSplit"
+        },
+        {
+            "splitId": "-Monomon"
+        },
+        {
+            "icon": "BlueLake",
+            "name": "Teacher's Archive",
+            "splitId": "ManualSplit"
+        },
+        {
+            "splitId": "-QueensStationStation"
+        },
+        {
+            "icon": "BlueLake",
+            "name": "Witness",
+            "splitId": "ManualSplit"
+        }
     ],
-    "names": {
-        "ManualSplit": [
-            "Black Egg Temple",
-            "Lake of Unn",
-            "Queen's Station",
-            "Mantis Village",
-            "Deepnest",
-            "City of Tears",
-            "Crystal Peak",
-            "Fog Canyon",
-            "Teacher's Archive",
-            "Witness"
-        ]
-    },
-    "icons": {
-        "ManualSplit": "BlueLake"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

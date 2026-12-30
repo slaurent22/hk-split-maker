@@ -1,52 +1,105 @@
 {
     "categoryName": "NKG%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "NotchShrumalOgres",
-        "MantisClaw",
-        "BlueLake",
-        "DreamNail",
-        "NightmareLantern",
-        "Grimmchild",
-        "Flame1",
-        "GorgeousHusk",
-        "Lemm2",
-        "StoreroomsStation",
-        "CrystalGuardian1",
-        "CrystalHeart",
-        "ElegantKey",
-        "ShadeSoul",
-        "Grimmchild2",
-        "Flame1",
-        "Flame2",
-        "Flame3",
-        "TroupeMasterGrimm",
-        "Flame1",
-        "MonarchWings",
-        "Flame2",
-        "BrummFlame",
-        "EnterNKG",
-        "NightmareKingGrimm"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "NotchShrumalOgres"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "NightmareLantern"
+        },
+        {
+            "name": "[2U] %s",
+            "splitId": "Grimmchild"
+        },
+        {
+            "name": "(Seal) Greenpath Flame",
+            "splitId": "Flame1"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "GorgeousHusk"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "StoreroomsStation"
+        },
+        {
+            "name": "[3U, 1U] (Lantern) %s",
+            "splitId": "CrystalGuardian1"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "ElegantKey"
+        },
+        {
+            "name": "[3U] %s",
+            "splitId": "ShadeSoul"
+        },
+        {
+            "name": "[2D, 1D ] %s",
+            "splitId": "Grimmchild2"
+        },
+        {
+            "name": "King's Pass Flame",
+            "splitId": "Flame1"
+        },
+        {
+            "name": "Resting Grounds Flame",
+            "splitId": "Flame2"
+        },
+        {
+            "name": "[1U] Kingdom's Edge Flame",
+            "splitId": "Flame3"
+        },
+        {
+            "name": "[2D] %s",
+            "splitId": "TroupeMasterGrimm"
+        },
+        {
+            "name": "Ancient Basin Flame",
+            "splitId": "Flame1"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "name": "[2D] Fungal Core Flame",
+            "splitId": "Flame2"
+        },
+        {
+            "splitId": "BrummFlame"
+        },
+        {
+            "name": "Enter NKG",
+            "splitId": "EnterNKG"
+        },
+        {
+            "splitId": "NightmareKingGrimm"
+        }
     ],
-    "names": {
-        "NightmareLantern": "[1U] %s",
-        "Grimmchild": "[2U] %s",
-        "Flame1": [
-            "(Seal) Greenpath Flame",
-            "King's Pass Flame",
-            "Ancient Basin Flame"
-        ],
-        "GorgeousHusk": "[1D] %s",
-        "CrystalGuardian1": "[3U, 1U] (Lantern) %s",
-        "ShadeSoul": "[3U] %s",
-        "Grimmchild2": "[2D, 1D ] %s",
-        "Flame2": ["Resting Grounds Flame", "[2D] Fungal Core Flame"],
-        "Flame3": "[1U] Kingdom's Edge Flame",
-        "TroupeMasterGrimm": "[2D] %s",
-        "EnterNKG": "Enter NKG"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

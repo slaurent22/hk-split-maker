@@ -1,15 +1,33 @@
 {
     "categoryName": "Lifeblood Core%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BlueLake",
-        "GorgeousHusk",
-        "JonisBlessing",
-        "KingsBrand",
-        "LifebloodCore"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "GorgeousHusk"
+        },
+        {
+            "splitId": "JonisBlessing"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "LifebloodCore"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

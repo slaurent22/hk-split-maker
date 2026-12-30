@@ -1,15 +1,33 @@
 {
     "categoryName": "Zote%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "Zote1",
-        "MothwingCloak",
-        "MantisClaw",
-        "Zote2",
-        "TramPass",
-        "LittleFool",
-        "ZoteKilled"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "Zote1"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "Zote2"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "LittleFool"
+        },
+        {
+            "splitId": "ZoteKilled"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

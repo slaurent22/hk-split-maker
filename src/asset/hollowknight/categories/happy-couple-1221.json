@@ -1,65 +1,183 @@
 {
     "categoryName": "Happy Couple",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "GreenpathStation",
-        "MothwingCloak",
-        "Grub1",
-        "MantisClaw",
-        "Grub2",
-        "Grub3",
-        "BlueLake",
-        "GorgeousHusk",
-        "Grub4",
-        "Grub5",
-        "DashSlash",
-        "Grub6",
-        "ShadeSoul",
-        "DesolateDive",
-        "Grub7",
-        "Grub8",
-        "KingsStationStation",
-        "Grub9",
-        "Grub10",
-        "CrystalHeart",
-        "Grub11",
-        "Grub12",
-        "Grub13",
-        "Grub14",
-        "DescendingDark",
-        "DreamNail",
-        "Grub15",
-        "Grub16",
-        "Grub17",
-        "Grub18",
-        "Grub19",
-        "Grub20",
-        "Grub21",
-        "Ore1",
-        "Grub22",
-        "TramPass",
-        "Grub23",
-        "Ore2",
-        "MonarchWings",
-        "LostKin",
-        "Grub24",
-        "Grub25",
-        "Grub26",
-        "Grub27",
-        "LittleFool",
-        "ColosseumBronze",
-        "ColosseumSilver",
-        "Grub28",
-        "Grub29",
-        "Grub30",
-        "Grub31",
-        "Ore4",
-        "Ore5",
-        "Ore6",
-        "NailUpgrade4",
-        "GreatSlash",
-        "HappyCouplePlayerDataEvent"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "GreenpathStation"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "Grub1"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "Grub2"
+        },
+        {
+            "splitId": "Grub3"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "GorgeousHusk"
+        },
+        {
+            "splitId": "Grub4"
+        },
+        {
+            "splitId": "Grub5"
+        },
+        {
+            "splitId": "DashSlash"
+        },
+        {
+            "splitId": "Grub6"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "Grub7"
+        },
+        {
+            "splitId": "Grub8"
+        },
+        {
+            "splitId": "KingsStationStation"
+        },
+        {
+            "splitId": "Grub9"
+        },
+        {
+            "splitId": "Grub10"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "Grub11"
+        },
+        {
+            "splitId": "Grub12"
+        },
+        {
+            "splitId": "Grub13"
+        },
+        {
+            "splitId": "Grub14"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "Grub15"
+        },
+        {
+            "splitId": "Grub16"
+        },
+        {
+            "splitId": "Grub17"
+        },
+        {
+            "splitId": "Grub18"
+        },
+        {
+            "splitId": "Grub19"
+        },
+        {
+            "splitId": "Grub20"
+        },
+        {
+            "splitId": "Grub21"
+        },
+        {
+            "splitId": "Ore1"
+        },
+        {
+            "splitId": "Grub22"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "Grub23"
+        },
+        {
+            "splitId": "Ore2"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "LostKin"
+        },
+        {
+            "splitId": "Grub24"
+        },
+        {
+            "splitId": "Grub25"
+        },
+        {
+            "splitId": "Grub26"
+        },
+        {
+            "splitId": "Grub27"
+        },
+        {
+            "splitId": "LittleFool"
+        },
+        {
+            "splitId": "ColosseumBronze"
+        },
+        {
+            "splitId": "ColosseumSilver"
+        },
+        {
+            "splitId": "Grub28"
+        },
+        {
+            "splitId": "Grub29"
+        },
+        {
+            "splitId": "Grub30"
+        },
+        {
+            "splitId": "Grub31"
+        },
+        {
+            "splitId": "Ore4"
+        },
+        {
+            "splitId": "Ore5"
+        },
+        {
+            "splitId": "Ore6"
+        },
+        {
+            "splitId": "NailUpgrade4"
+        },
+        {
+            "splitId": "GreatSlash"
+        },
+        {
+            "splitId": "HappyCouplePlayerDataEvent"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

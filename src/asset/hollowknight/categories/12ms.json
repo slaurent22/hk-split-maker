@@ -1,22 +1,42 @@
 {
     "categoryName": "12 Mask Shards",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "FungalWastesEntry",
-        "MantisClaw",
-        "Lemm2",
-        "LumaflyLantern",
-        "KingsStationStation",
-        "MonarchWings",
-        "Mask1",
-        "Mask3"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "FungalWastesEntry"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "KingsStationStation"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "name": "Fungal Core Shard",
+            "splitId": "Mask1"
+        },
+        {
+            "name": "12 Mask Shards",
+            "splitId": "Mask3"
+        }
     ],
-    "names": {
-        "Mask1": "Fungal Core Shard",
-        "Mask3": "12 Mask Shards"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

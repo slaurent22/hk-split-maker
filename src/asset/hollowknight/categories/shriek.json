@@ -1,16 +1,36 @@
 {
     "categoryName": "Shriek%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "HowlingWraiths",
-        "BlueLake",
-        "KingdomsEdgeEntry",
-        "KingsBrand",
-        "BasinEntry",
-        "AbyssShriek"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "KingdomsEdgeEntry"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "BasinEntry"
+        },
+        {
+            "splitId": "AbyssShriek"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

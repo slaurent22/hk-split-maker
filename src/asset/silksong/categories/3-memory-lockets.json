@@ -1,28 +1,52 @@
 {
     "categoryName": "3 Memory Lockets",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SavedFleaHuntersMarch",
-        "OnObtainMemoryLocket",
-        "SavedFleaDeepDocksSprint",
-        "Lace1Trans",
-        "SavedFleaFarFieldsTrap",
-        "OnObtainMemoryLocket",
-        "SavedFleaDeepDocksBellway",
-        "SavedFleaMarrow",
-        "CaravanTroupeGreymoor",
-        "OnObtainMemoryLocket"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "SavedFleaHuntersMarch"
+        },
+        {
+            "name": "Hunter's March Locket",
+            "splitId": "OnObtainMemoryLocket"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksSprint"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "name": "Pilgrim's Rest Locket",
+            "splitId": "OnObtainMemoryLocket"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "splitId": "SavedFleaMarrow"
+        },
+        {
+            "splitId": "CaravanTroupeGreymoor"
+        },
+        {
+            "name": "Greymoor Locket",
+            "splitId": "OnObtainMemoryLocket"
+        }
     ],
-    "names": {
-        "OnObtainMemoryLocket": [
-            "Hunter's March Locket",
-            "Pilgrim's Rest Locket",
-            "Greymoor Locket"
-        ]
-    },
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {
         "3 Memory Lockets Subcategory": "No Major Glitches"

@@ -1,12 +1,24 @@
 {
     "categoryName": "Low%",
-    "splitIds": [
-        "KingsPass",
-        "FogCanyonEntry",
-        "Dreamer1",
-        "Dreamer2",
-        "Dreamer3",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "splitId": "KingsPass"
+        },
+        {
+            "splitId": "FogCanyonEntry"
+        },
+        {
+            "splitId": "Dreamer1"
+        },
+        {
+            "splitId": "Dreamer2"
+        },
+        {
+            "splitId": "Dreamer3"
+        },
+        {
+            "splitId": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

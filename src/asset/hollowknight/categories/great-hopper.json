@@ -1,6 +1,16 @@
 {
     "categoryName": "Great Hopper%",
-    "splitIds": ["VengefulSpirit", "BlueLake", "GreatHopper"],
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "GreatHopper"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

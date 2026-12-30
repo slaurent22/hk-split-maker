@@ -1,67 +1,175 @@
 {
     "categoryName": "Nice%",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "NotchShrumalOgres",
-        "Dashmaster",
-        "MantisClaw",
-        "CityGateOpen",
-        "EnterSanctum",
-        "SpellTwister",
-        "DesolateDive",
-        "SimpleKey",
-        "StoreroomsStation",
-        "SlyKey",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "Dreamshield",
-        "RestingGroundsStation",
-        "SoulEater",
-        "NotchSalubra1",
-        "SlyRescued",
-        "GruzMother",
-        "ElegantKey",
-        "CycloneSlash",
-        "GorbEssence",
-        "NightmareLantern",
-        "BaldurShell",
-        "XeroEssence",
-        "KingsStationStation",
-        "Lurien",
-        "ShadeSoul",
-        "DungDefenderIdol",
-        "IsmasTear",
-        "MonarchWings",
-        "Grimmchild",
-        "BroodingMawlek",
-        "FragileStrength",
-        "ElderHuEssence",
-        "Monomon",
-        "ThornsOfAgony",
-        "GreatSlash",
-        "HowlingWraiths",
-        "Hegemol",
-        "KingsBrand",
-        "ShadeCloak",
-        "AbyssShriek",
-        "MarkothEssence",
-        "DashSlash",
-        "DreamWielder",
-        "NailUpgrade2",
-        "GlowingWomb",
-        "QuickFocus",
-        "Sprintmaster",
-        "WaywardCompass"
+    "splits": [
+        {
+            "splitId": "FuryOfTheFallen"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "NotchShrumalOgres"
+        },
+        {
+            "splitId": "Dashmaster"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "CityGateOpen"
+        },
+        {
+            "splitId": "EnterSanctum"
+        },
+        {
+            "splitId": "SpellTwister"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "SimpleKey"
+        },
+        {
+            "splitId": "StoreroomsStation"
+        },
+        {
+            "splitId": "SlyKey"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "Dreamshield"
+        },
+        {
+            "splitId": "RestingGroundsStation"
+        },
+        {
+            "splitId": "SoulEater"
+        },
+        {
+            "splitId": "NotchSalubra1"
+        },
+        {
+            "splitId": "SlyRescued"
+        },
+        {
+            "splitId": "GruzMother"
+        },
+        {
+            "splitId": "ElegantKey"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "GorbEssence"
+        },
+        {
+            "splitId": "NightmareLantern"
+        },
+        {
+            "splitId": "BaldurShell"
+        },
+        {
+            "splitId": "XeroEssence"
+        },
+        {
+            "splitId": "KingsStationStation"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "DungDefenderIdol"
+        },
+        {
+            "splitId": "IsmasTear"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "Grimmchild"
+        },
+        {
+            "splitId": "BroodingMawlek"
+        },
+        {
+            "name": "Leg Eater",
+            "splitId": "FragileStrength"
+        },
+        {
+            "splitId": "ElderHuEssence"
+        },
+        {
+            "splitId": "Monomon"
+        },
+        {
+            "splitId": "ThornsOfAgony"
+        },
+        {
+            "splitId": "GreatSlash"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "AbyssShriek"
+        },
+        {
+            "splitId": "MarkothEssence"
+        },
+        {
+            "splitId": "DashSlash"
+        },
+        {
+            "splitId": "DreamWielder"
+        },
+        {
+            "splitId": "NailUpgrade2"
+        },
+        {
+            "splitId": "GlowingWomb"
+        },
+        {
+            "name": "Salubra",
+            "splitId": "QuickFocus"
+        },
+        {
+            "name": "Sly",
+            "splitId": "Sprintmaster"
+        },
+        {
+            "splitId": "WaywardCompass"
+        }
     ],
-    "names": {
-        "FragileStrength": "Leg Eater",
-        "QuickFocus": "Salubra",
-        "Sprintmaster": "Sly"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Hollow Knight",

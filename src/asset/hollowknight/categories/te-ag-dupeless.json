@@ -1,16 +1,24 @@
 {
     "categoryName": "True Ending (Dupeless)",
-    "splitIds": [
-        "KingsPass",
-        "QueensGardensEntry",
-        "Dreamer2",
-        "Dreamer3",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "splitId": "KingsPass"
+        },
+        {
+            "splitId": "QueensGardensEntry"
+        },
+        {
+            "name": "Herrah",
+            "splitId": "Dreamer2"
+        },
+        {
+            "name": "Lurien",
+            "splitId": "Dreamer3"
+        },
+        {
+            "splitId": "HollowKnightDreamnail"
+        }
     ],
-    "names": {
-        "Dreamer2": "Herrah",
-        "Dreamer3": "Lurien"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Radiance",

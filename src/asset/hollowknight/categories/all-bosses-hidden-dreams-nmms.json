@@ -1,64 +1,158 @@
 {
     "categoryName": "All Bosses",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "TransClaw",
-        "BrettaRescued",
-        "ShamanStone",
-        "RestingGroundsStation",
-        "XeroEssence",
-        "KingsStationStation",
-        "ShadeSoul",
-        "SoulMaster",
-        "SoulTyrantEssence",
-        "StoreroomsStation",
-        "CrystalGuardian2",
-        "CrystalHeart",
-        "NotchSalubra1",
-        "FailedChampionEssence",
-        "GorbEssence",
-        "CycloneSlash",
-        "DreamGate",
-        "IsmasTear",
-        "Flukenest",
-        "DungDefender",
-        "BrokenVessel",
-        "LostKin",
-        "VoidHeart",
-        "BroodingMawlek",
-        "ElderHu",
-        "MantisLords",
-        "NoEyes",
-        "Monomon",
-        "TraitorLord",
-        "Marmu",
-        "Nosk",
-        "Zote2",
-        "Galien",
-        "Hegemol",
-        "LittleFool",
-        "ColosseumSilverUnlocked",
-        "ColosseumGoldUnlocked",
-        "GodTamer",
-        "Hornet2",
-        "Markoth",
-        "Collector",
-        "Lurien",
-        "WhiteDefender",
-        "GreyPrince",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "TransClaw"
+        },
+        {
+            "splitId": "BrettaRescued"
+        },
+        {
+            "splitId": "ShamanStone"
+        },
+        {
+            "splitId": "RestingGroundsStation"
+        },
+        {
+            "splitId": "XeroEssence"
+        },
+        {
+            "splitId": "KingsStationStation"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "SoulMaster"
+        },
+        {
+            "name": "Soul Tyrant",
+            "splitId": "SoulTyrantEssence"
+        },
+        {
+            "splitId": "StoreroomsStation"
+        },
+        {
+            "splitId": "CrystalGuardian2"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "NotchSalubra1"
+        },
+        {
+            "name": "Failed Champion",
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "name": "Gorb x2",
+            "splitId": "GorbEssence"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "DreamGate"
+        },
+        {
+            "splitId": "IsmasTear"
+        },
+        {
+            "splitId": "Flukenest"
+        },
+        {
+            "splitId": "DungDefender"
+        },
+        {
+            "splitId": "BrokenVessel"
+        },
+        {
+            "splitId": "LostKin"
+        },
+        {
+            "splitId": "VoidHeart"
+        },
+        {
+            "splitId": "BroodingMawlek"
+        },
+        {
+            "splitId": "ElderHu"
+        },
+        {
+            "splitId": "MantisLords"
+        },
+        {
+            "splitId": "NoEyes"
+        },
+        {
+            "splitId": "Monomon"
+        },
+        {
+            "splitId": "TraitorLord"
+        },
+        {
+            "splitId": "Marmu"
+        },
+        {
+            "splitId": "Nosk"
+        },
+        {
+            "splitId": "Zote2"
+        },
+        {
+            "splitId": "Galien"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "LittleFool"
+        },
+        {
+            "name": "Colo 1",
+            "splitId": "ColosseumSilverUnlocked"
+        },
+        {
+            "name": "Colo 2",
+            "splitId": "ColosseumGoldUnlocked"
+        },
+        {
+            "name": "Colo 3",
+            "splitId": "GodTamer"
+        },
+        {
+            "splitId": "Hornet2"
+        },
+        {
+            "splitId": "Markoth"
+        },
+        {
+            "splitId": "Collector"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "WhiteDefender"
+        },
+        {
+            "splitId": "GreyPrince"
+        },
+        {
+            "name": "The Hollow Knight",
+            "splitId": "HollowKnightDreamnail"
+        }
     ],
-    "names": {
-        "SoulTyrantEssence": "Soul Tyrant",
-        "FailedChampionEssence": "Failed Champion",
-        "GorbEssence": "Gorb x2",
-        "ColosseumSilverUnlocked": "Colo 1",
-        "ColosseumGoldUnlocked": "Colo 2",
-        "GodTamer": "Colo 3",
-        "HollowKnightDreamnail": "The Hollow Knight"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Radiance",

@@ -1,37 +1,89 @@
 {
     "categoryName": "8 Craftmetals",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "SavedFleaDeepDocksBellway",
-        "SavedFleaFarFieldsTrap",
-        "SavedFleaHuntersMarch",
-        "SavedFleaMarrow",
-        "CaravanTroupeGreymoor",
-        "ClingGripTrans",
-        "BellhartBell",
-        "DriftersCloakTrans",
-        "GreymoorBell",
-        "ShellwoodBell",
-        "Act2Started",
-        "GrandBellwayTube",
-        "EnterWhiteward",
-        "SlabStation",
-        "PostClawlineArenaTrans",
-        "UnderworksTube",
-        "EnterMountFay",
-        "FaydownCloak",
-        "EnterWispThicket",
-        "EnterMemorium",
-        "EnterPutrifiedDucts",
-        "ManualSplit"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "name": "Swift Step + Flea Exit",
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "splitId": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "splitId": "SavedFleaHuntersMarch"
+        },
+        {
+            "splitId": "SavedFleaMarrow"
+        },
+        {
+            "splitId": "CaravanTroupeGreymoor"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "BellhartBell"
+        },
+        {
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "ShellwoodBell"
+        },
+        {
+            "splitId": "Act2Started"
+        },
+        {
+            "splitId": "GrandBellwayTube"
+        },
+        {
+            "splitId": "EnterWhiteward"
+        },
+        {
+            "splitId": "SlabStation"
+        },
+        {
+            "splitId": "PostClawlineArenaTrans"
+        },
+        {
+            "splitId": "UnderworksTube"
+        },
+        {
+            "splitId": "EnterMountFay"
+        },
+        {
+            "splitId": "FaydownCloak"
+        },
+        {
+            "splitId": "EnterWispThicket"
+        },
+        {
+            "splitId": "EnterMemorium"
+        },
+        {
+            "splitId": "EnterPutrifiedDucts"
+        },
+        {
+            "name": "8 Craftmetals (%s)",
+            "splitId": "ManualSplit"
+        }
     ],
-    "names": {
-        "SwiftStepTrans": "Swift Step + Flea Exit",
-        "ManualSplit": "8 Craftmetals (%s)"
-    },
     "gameName": "Hollow Knight: Silksong Category Extensions"
 }

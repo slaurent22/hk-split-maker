@@ -1,13 +1,13 @@
 {
     "categoryName": "Trial of the Conqueror",
     "startTriggeringAutosplit": "ColosseumSilverEntry",
-    "splitIds": ["ManualSplit"],
-    "names": {
-        "ManualSplit": "Conqueror (manual split)"
-    },
-    "icons": {
-        "ManualSplit": "ColosseumSilver"
-    },
+    "splits": [
+        {
+            "icon": "ColosseumSilver",
+            "name": "Conqueror (manual split)",
+            "splitId": "ManualSplit"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight",
     "pauseOnMainMenu": true

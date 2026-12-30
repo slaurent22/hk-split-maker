@@ -1,22 +1,54 @@
 {
     "categoryName": "Fool%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "NotchShrumalOgres",
-        "MantisClaw",
-        "CycloneSlash",
-        "BlueLake",
-        "GorgeousHusk",
-        "DashSlash",
-        "NailUpgrade1",
-        "ShadeSoul",
-        "SpellTwister",
-        "LittleFool",
-        "ColosseumBronze",
-        "ColosseumSilver",
-        "ColosseumGold"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "NotchShrumalOgres"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "GorgeousHusk"
+        },
+        {
+            "splitId": "DashSlash"
+        },
+        {
+            "splitId": "NailUpgrade1"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "SpellTwister"
+        },
+        {
+            "splitId": "LittleFool"
+        },
+        {
+            "splitId": "ColosseumBronze"
+        },
+        {
+            "splitId": "ColosseumSilver"
+        },
+        {
+            "splitId": "ColosseumGold"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

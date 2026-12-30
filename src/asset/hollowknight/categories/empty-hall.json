@@ -1,26 +1,66 @@
 {
     "categoryName": "Empty Hall",
-    "splitIds": [
-        "VengefulSpirit",
-        "SoulCatcher",
-        "EnterGreenpath",
-        "FungalWastesEntry",
-        "NotchShrumalOgres",
-        "PlayerDeath",
-        "MantisClaw",
-        "DeepnestSpa",
-        "TramPass",
-        "TramDeepnest",
-        "SlyRescued",
-        "DreamNail",
-        "Lemm2",
-        "EnterSanctum",
-        "DesolateDive",
-        "TollBenchCity",
-        "SimpleKey",
-        "SlySimpleKey",
-        "WaterwaysEntry",
-        "EnterGodhome"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "SoulCatcher"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "FungalWastesEntry"
+        },
+        {
+            "splitId": "NotchShrumalOgres"
+        },
+        {
+            "splitId": "PlayerDeath"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "DeepnestSpa"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "TramDeepnest"
+        },
+        {
+            "splitId": "SlyRescued"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "EnterSanctum"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "TollBenchCity"
+        },
+        {
+            "splitId": "SimpleKey"
+        },
+        {
+            "splitId": "SlySimpleKey"
+        },
+        {
+            "splitId": "WaterwaysEntry"
+        },
+        {
+            "splitId": "EnterGodhome"
+        }
     ],
     "endTriggeringAutosplit": false,
     "gameName": "Hollow Knight Category Extensions",

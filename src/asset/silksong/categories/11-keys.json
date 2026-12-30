@@ -1,48 +1,132 @@
 {
     "categoryName": "11 Keys",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SavedFleaHuntersMarch",
-        "SwiftStepTrans",
-        "SavedFleaDeepDocksSprint",
-        "SavedFleaDeepDocksBellway",
-        "Lace1Trans",
-        "SavedFleaFarFieldsTrap",
-        "FarFieldsStation",
-        "SavedFleaMarrow",
-        "CaravanTroupeGreymoor",
-        "ClingGripTrans",
-        "BellhartBell",
-        "BellhartStation",
-        "DriftersCloakTrans",
-        "GreymoorStation",
-        "GreymoorBell",
-        "ShellwoodBell",
-        "EnterLastJudge",
-        "Act2Started",
-        "SlabStation",
-        "CogworkDancers",
-        "EnterWhisperingVaults",
-        "CollectedWhitewardKey",
-        "TrobbioTrans",
-        "PostClawlineArenaTrans",
-        "FaydownCloak",
-        "EnterWhiteward",
-        "CollectedSurgeonsKey",
-        "JubilanaSimpleKey",
-        "RosaryCannon",
-        "SlabKeyApostate",
-        "BoneBottomSimpleKey",
-        "DruidsEye",
-        "Flintslate",
-        "SinnersRoadSimpleKey",
-        "BellhouseKeyConversation",
-        "SawtoothCirclet",
-        "SlabKeyIndolent",
-        "SlabKeyHeretic"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "SavedFleaHuntersMarch"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksSprint"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "splitId": "FarFieldsStation"
+        },
+        {
+            "splitId": "SavedFleaMarrow"
+        },
+        {
+            "splitId": "CaravanTroupeGreymoor"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "BellhartBell"
+        },
+        {
+            "splitId": "BellhartStation"
+        },
+        {
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "GreymoorStation"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "ShellwoodBell"
+        },
+        {
+            "splitId": "EnterLastJudge"
+        },
+        {
+            "splitId": "Act2Started"
+        },
+        {
+            "splitId": "SlabStation"
+        },
+        {
+            "splitId": "CogworkDancers"
+        },
+        {
+            "splitId": "EnterWhisperingVaults"
+        },
+        {
+            "splitId": "CollectedWhitewardKey"
+        },
+        {
+            "splitId": "TrobbioTrans"
+        },
+        {
+            "splitId": "PostClawlineArenaTrans"
+        },
+        {
+            "splitId": "FaydownCloak"
+        },
+        {
+            "splitId": "EnterWhiteward"
+        },
+        {
+            "splitId": "CollectedSurgeonsKey"
+        },
+        {
+            "splitId": "JubilanaSimpleKey"
+        },
+        {
+            "splitId": "RosaryCannon"
+        },
+        {
+            "splitId": "SlabKeyApostate"
+        },
+        {
+            "splitId": "BoneBottomSimpleKey"
+        },
+        {
+            "splitId": "DruidsEye"
+        },
+        {
+            "splitId": "Flintslate"
+        },
+        {
+            "splitId": "SinnersRoadSimpleKey"
+        },
+        {
+            "splitId": "BellhouseKeyConversation"
+        },
+        {
+            "splitId": "SawtoothCirclet"
+        },
+        {
+            "splitId": "SlabKeyIndolent"
+        },
+        {
+            "splitId": "SlabKeyHeretic"
+        }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions"
 }

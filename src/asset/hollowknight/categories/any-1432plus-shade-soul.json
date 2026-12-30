@@ -1,23 +1,57 @@
 {
     "categoryName": "Any%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "GruzMother",
-        "DreamNail",
-        "TransGorgeousHusk",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "ShadeSoul",
-        "BlackKnight",
-        "RidingStag",
-        "Uumuu",
-        "QueensGardensEntry",
-        "BeastsDenTrapBench",
-        "Hegemol",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "GruzMother"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "TransGorgeousHusk"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "BlackKnight"
+        },
+        {
+            "splitId": "RidingStag"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "QueensGardensEntry"
+        },
+        {
+            "splitId": "BeastsDenTrapBench"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

@@ -1,41 +1,68 @@
 {
     "categoryName": "White Palace IL (1.3.1.5+)",
     "startTriggeringAutosplit": "WhitePalaceEntry",
-    "splitIds": [
-        "WhitePalaceLowerEntry",
-        "WhitePalaceLowerOrb",
-        "WhitePalaceLowerEntry",
-        "WhitePalaceAtrium",
-        "WhitePalaceLeftEntry",
-        "WhitePalaceLeftWingMid",
-        "WhitePalaceAtrium",
-        "WhitePalaceRightEntry",
-        "WhitePalaceAtrium",
-        "WhitePalaceTopEntry",
-        "WhitePalaceTopClimb",
-        "WhitePalaceTopLeverRoom",
-        "WhitePalaceTopLastPlats",
-        "WhitePalaceThroneRoom",
-        "Kingsoul"
+    "splits": [
+        {
+            "name": "Palace Grounds",
+            "splitId": "WhitePalaceLowerEntry"
+        },
+        {
+            "name": "Lower Entry",
+            "splitId": "WhitePalaceLowerOrb"
+        },
+        {
+            "name": "Lower Orb Room",
+            "splitId": "WhitePalaceLowerEntry"
+        },
+        {
+            "name": "Lower Entry to Hub",
+            "splitId": "WhitePalaceAtrium"
+        },
+        {
+            "name": "Hub to Left Atrium",
+            "splitId": "WhitePalaceLeftEntry"
+        },
+        {
+            "name": "Left Atrium 1",
+            "splitId": "WhitePalaceLeftWingMid"
+        },
+        {
+            "name": "Left Atrium 2",
+            "splitId": "WhitePalaceAtrium"
+        },
+        {
+            "name": "Hub to Right Atrium",
+            "splitId": "WhitePalaceRightEntry"
+        },
+        {
+            "name": "Right Atrium",
+            "splitId": "WhitePalaceAtrium"
+        },
+        {
+            "name": "Hub to Balcony",
+            "splitId": "WhitePalaceTopEntry"
+        },
+        {
+            "name": "Balcony 1",
+            "splitId": "WhitePalaceTopClimb"
+        },
+        {
+            "name": "Balcony 2",
+            "splitId": "WhitePalaceTopLeverRoom"
+        },
+        {
+            "name": "Balcony 3",
+            "splitId": "WhitePalaceTopLastPlats"
+        },
+        {
+            "name": "Balcony 4",
+            "splitId": "WhitePalaceThroneRoom"
+        },
+        {
+            "name": "Throne Room",
+            "splitId": "Kingsoul"
+        }
     ],
-    "names": {
-        "WhitePalaceLowerEntry": ["Palace Grounds", "Lower Orb Room"],
-        "WhitePalaceLowerOrb": "Lower Entry",
-        "WhitePalaceAtrium": [
-            "Lower Entry to Hub",
-            "Left Atrium 2",
-            "Right Atrium"
-        ],
-        "WhitePalaceLeftEntry": "Hub to Left Atrium",
-        "WhitePalaceLeftWingMid": "Left Atrium 1",
-        "WhitePalaceRightEntry": "Hub to Right Atrium",
-        "WhitePalaceTopEntry": "Hub to Balcony",
-        "WhitePalaceTopClimb": "Balcony 1",
-        "WhitePalaceTopLeverRoom": "Balcony 2",
-        "WhitePalaceTopLastPlats": "Balcony 3",
-        "WhitePalaceThroneRoom": "Balcony 4",
-        "Kingsoul": "Throne Room"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight",
     "pauseOnMainMenu": true

@@ -1,13 +1,27 @@
 {
     "categoryName": "5 Tools",
-    "splitIds": [
-        "StartNewGame",
-        "EnterBoneBottom",
-        "SwiftStepTrans",
-        "WardingBell",
-        "Flintslate",
-        "FracturedMask",
-        "Compass"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "EnterBoneBottom"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "WardingBell"
+        },
+        {
+            "splitId": "Flintslate"
+        },
+        {
+            "splitId": "FracturedMask"
+        },
+        {
+            "splitId": "Compass"
+        }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {

@@ -1,33 +1,59 @@
 {
     "categoryName": "Grubsong%",
-    "splitIds": [
-        "GrubCrossroadsSpikes",
-        "GrubCrossroadsWall",
-        "GrubCrossroadsGuarded",
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "GrubGreenpathMossKnight",
-        "MothwingCloak",
-        "GrubGreenpathCornifer",
-        "GrubGreenpathHunter",
-        "GrubGreenpathVesselFragment",
-        "GrubCrossroadsAcid",
-        "GrubFungalBouncy",
-        "GrubCrossroadsVengefly",
-        "Grubsong"
+    "splits": [
+        {
+            "name": "Spike Grub",
+            "splitId": "GrubCrossroadsSpikes"
+        },
+        {
+            "name": "Wall Grub",
+            "splitId": "GrubCrossroadsWall"
+        },
+        {
+            "name": "Guarded Grub",
+            "splitId": "GrubCrossroadsGuarded"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "name": "Moss Knight Grub",
+            "splitId": "GrubGreenpathMossKnight"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "name": "Cornifer Grub",
+            "splitId": "GrubGreenpathCornifer"
+        },
+        {
+            "name": "Hunter Grub",
+            "splitId": "GrubGreenpathHunter"
+        },
+        {
+            "name": "Vessel Fragment Grub",
+            "splitId": "GrubGreenpathVesselFragment"
+        },
+        {
+            "name": "Acid Grub",
+            "splitId": "GrubCrossroadsAcid"
+        },
+        {
+            "name": "Bouncy Grub",
+            "splitId": "GrubFungalBouncy"
+        },
+        {
+            "name": "Vengefly Grub",
+            "splitId": "GrubCrossroadsVengefly"
+        },
+        {
+            "splitId": "Grubsong"
+        }
     ],
-    "names": {
-        "GrubCrossroadsSpikes": "Spike Grub",
-        "GrubCrossroadsWall": "Wall Grub",
-        "GrubCrossroadsGuarded": "Guarded Grub",
-        "GrubGreenpathMossKnight": "Moss Knight Grub",
-        "GrubGreenpathCornifer": "Cornifer Grub",
-        "GrubGreenpathHunter": "Hunter Grub",
-        "GrubGreenpathVesselFragment": "Vessel Fragment Grub",
-        "GrubCrossroadsAcid": "Acid Grub",
-        "GrubFungalBouncy": "Bouncy Grub",
-        "GrubCrossroadsVengefly": "Vengefly Grub"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

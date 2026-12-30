@@ -1,9 +1,17 @@
 {
     "categoryName": "Who%",
-    "splitIds": ["FungalWastesEntry", "QueensStationStation", "Grub1"],
-    "names": {
-        "Grub1": "Grub Queen's Gardens Upper"
-    },
+    "splits": [
+        {
+            "splitId": "FungalWastesEntry"
+        },
+        {
+            "splitId": "QueensStationStation"
+        },
+        {
+            "name": "Grub Queen's Gardens Upper",
+            "splitId": "Grub1"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "variables": {

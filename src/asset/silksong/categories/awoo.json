@@ -1,92 +1,160 @@
 {
     "categoryName": "Awoo%",
-    "splitIds": [
-        "StartNewGame",
-        "-MossMotherTrans",
-        "-SilkSpearTrans",
-        "-MarrowBell",
-        "SavedFleaDeepDocksSprint",
-        "SavedFleaDeepDocksBellway",
-        "SavedFleaFarFieldsTrap",
-        "SavedFleaHuntersMarch",
-        "SavedFleaMarrow",
-        "SavedFleaShellwood",
-        "-ClingGripTrans",
-        "SavedFleaBellhart",
-        "-Widow",
-        "-NeedleUpgrade1",
-        "-DriftersCloakTrans",
-        "SavedFleaGreymoorLake",
-        "-ShellwoodBell",
-        "SavedFleaWormways",
-        "-LastJudge",
-        "-SlabStation",
-        "SavedFleaChoralChambersCage",
-        "SavedFleaChoralChambersWind",
-        "-CogworkDancers",
-        "-TrobbioTrans",
-        "SavedFleaUnderworksCauldron",
-        "-Clawline",
-        "-FaydownCloak",
-        "SavedFleaMountFay",
-        "SavedFleaWhisperingVaults",
-        "SavedFleaSongclave",
-        "SavedFleaGiantFlea",
-        "-SeenFleatopiaEmpty",
-        "SavedFleaVog",
-        "SavedFleaSlabBellway",
-        "SavedFleaSlabCage",
-        "SavedFleaUnderworksWispThicket",
-        "SavedFleaGreymoorRoof",
-        "SavedFleaKratt",
-        "SavedFleaSinnersRoad",
-        "SavedFleaBilewaterThieves",
-        "SavedFleaBilewaterOrgan",
-        "SavedFleaBilewaterTrap",
-        "SavedFleaDeepDocksArena",
-        "SavedFleaFarFieldsPilgrimsRest",
-        "-GreatConchflies",
-        "SavedFleaBlastedSteps",
-        "SavedFleaSandsOfKarak",
-        "EggofFlealia"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "-MossMotherTrans"
+        },
+        {
+            "splitId": "-SilkSpearTrans"
+        },
+        {
+            "splitId": "-MarrowBell"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksSprint"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "splitId": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "SavedFleaHuntersMarch"
+        },
+        {
+            "splitId": "SavedFleaMarrow"
+        },
+        {
+            "splitId": "SavedFleaShellwood"
+        },
+        {
+            "splitId": "-ClingGripTrans"
+        },
+        {
+            "splitId": "SavedFleaBellhart"
+        },
+        {
+            "splitId": "-Widow"
+        },
+        {
+            "splitId": "-NeedleUpgrade1"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "-DriftersCloakTrans"
+        },
+        {
+            "splitId": "SavedFleaGreymoorLake"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "-ShellwoodBell"
+        },
+        {
+            "splitId": "SavedFleaWormways"
+        },
+        {
+            "splitId": "-LastJudge"
+        },
+        {
+            "splitId": "-SlabStation"
+        },
+        {
+            "splitId": "SavedFleaChoralChambersCage"
+        },
+        {
+            "splitId": "SavedFleaChoralChambersWind"
+        },
+        {
+            "splitId": "-CogworkDancers"
+        },
+        {
+            "splitId": "-TrobbioTrans"
+        },
+        {
+            "splitId": "SavedFleaUnderworksCauldron"
+        },
+        {
+            "splitId": "-Clawline"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "-FaydownCloak"
+        },
+        {
+            "splitId": "SavedFleaMountFay"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "SavedFleaWhisperingVaults"
+        },
+        {
+            "splitId": "SavedFleaSongclave"
+        },
+        {
+            "splitId": "SavedFleaGiantFlea"
+        },
+        {
+            "splitId": "-SeenFleatopiaEmpty"
+        },
+        {
+            "splitId": "SavedFleaVog"
+        },
+        {
+            "name": "[2U] %s",
+            "splitId": "SavedFleaSlabBellway"
+        },
+        {
+            "splitId": "SavedFleaSlabCage"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "SavedFleaUnderworksWispThicket"
+        },
+        {
+            "splitId": "SavedFleaGreymoorRoof"
+        },
+        {
+            "splitId": "SavedFleaKratt"
+        },
+        {
+            "splitId": "SavedFleaSinnersRoad"
+        },
+        {
+            "splitId": "SavedFleaBilewaterThieves"
+        },
+        {
+            "splitId": "SavedFleaBilewaterOrgan"
+        },
+        {
+            "splitId": "SavedFleaBilewaterTrap"
+        },
+        {
+            "name": "[4D] %s",
+            "splitId": "SavedFleaDeepDocksArena"
+        },
+        {
+            "splitId": "SavedFleaFarFieldsPilgrimsRest"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "-GreatConchflies"
+        },
+        {
+            "splitId": "SavedFleaBlastedSteps"
+        },
+        {
+            "splitId": "SavedFleaSandsOfKarak"
+        },
+        {
+            "splitId": "EggofFlealia"
+        }
     ],
-    "names": {
-        "SavedFleaDeepDocksSprint": "%s",
-        "SavedFleaDeepDocksBellway": "%s",
-        "SavedFleaFarFieldsTrap": "%s",
-        "SavedFleaHuntersMarch": "[1U] %s",
-        "SavedFleaMarrow": "%s",
-        "SavedFleaShellwood": "%s",
-        "SavedFleaBellhart": "%s",
-        "DriftersCloakTrans": "[1U] %s",
-        "SavedFleaGreymoorLake": "%s",
-        "ShellwoodBell": "[1D] %s",
-        "SavedFleaWormways": "%s",
-        "SavedFleaChoralChambersCage": "%s",
-        "SavedFleaChoralChambersWind": "%s",
-        "SavedFleaUnderworksCauldron": "%s",
-        "FaydownCloak": "[1U] %s",
-        "SavedFleaMountFay": "%s",
-        "SavedFleaWhisperingVaults": "[1D] %s",
-        "SavedFleaSongclave": "%s",
-        "SavedFleaGiantFlea": "%s",
-        "SavedFleaVog": "%s",
-        "SavedFleaSlabBellway": "[2U] %s",
-        "SavedFleaSlabCage": "%s",
-        "SavedFleaUnderworksWispThicket": "[1U] %s",
-        "SavedFleaGreymoorRoof": "%s",
-        "SavedFleaKratt": "%s",
-        "SavedFleaSinnersRoad": "%s",
-        "SavedFleaBilewaterThieves": "%s",
-        "SavedFleaBilewaterOrgan": "%s",
-        "SavedFleaBilewaterTrap": "%s",
-        "SavedFleaDeepDocksArena": "[4D] %s",
-        "SavedFleaFarFieldsPilgrimsRest": "%s",
-        "GreatConchflies": "[1D] %s",
-        "SavedFleaBlastedSteps": "%s",
-        "SavedFleaSandsOfKarak": "%s",
-        "EggofFlealia": "%s"
-    },
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {
         "Awoo% Subcategory": "No Major Glitches"

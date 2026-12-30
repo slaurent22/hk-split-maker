@@ -1,24 +1,60 @@
 {
     "categoryName": "Act 1",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "-SavedFleaDeepDocksSprint",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "SavedFleaFarFieldsTrap",
-        "SavedFleaDeepDocksBellway",
-        "SavedFleaHuntersMarch",
-        "SavedFleaMarrow",
-        "CaravanTroupeGreymoor",
-        "GreymoorBell",
-        "ClingGripTrans",
-        "BellhartBell",
-        "ShellwoodBell",
-        "EnterLastJudge",
-        "Act2Started"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "-SavedFleaDeepDocksSprint"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "splitId": "SavedFleaHuntersMarch"
+        },
+        {
+            "splitId": "SavedFleaMarrow"
+        },
+        {
+            "splitId": "CaravanTroupeGreymoor"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "BellhartBell"
+        },
+        {
+            "splitId": "ShellwoodBell"
+        },
+        {
+            "splitId": "EnterLastJudge"
+        },
+        {
+            "splitId": "Act2Started"
+        }
     ],
     "gameName": "Hollow Knight: Silksong",
     "variables": {

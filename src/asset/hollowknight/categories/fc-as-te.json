@@ -1,33 +1,87 @@
 {
     "categoryName": "Forgotten Corners AS TE",
-    "splitIds": [
-        "CrystalHeart",
-        "VengefulSpirit",
-        "MothwingCloak",
-        "IsmasTear",
-        "MantisClaw",
-        "DreamNail",
-        "MonarchWings",
-        "GalienEssence",
-        "Hegemol",
-        "ShamanStone",
-        "DesolateDive",
-        "DreamGate",
-        "DescendingDark",
-        "DashSlash",
-        "Lurien",
-        "ShadeCloak",
-        "LoveKey",
-        "Monomon",
-        "KingsBrand",
-        "CycloneSlash",
-        "ShadeSoul",
-        "GreatSlash",
-        "DreamNail2",
-        "HowlingWraiths",
-        "AbyssShriek",
-        "VoidHeart",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "IsmasTear"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "ShamanStone"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "DreamGate"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "DashSlash"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "LoveKey"
+        },
+        {
+            "splitId": "Monomon"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "GreatSlash"
+        },
+        {
+            "splitId": "DreamNail2"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "AbyssShriek"
+        },
+        {
+            "splitId": "VoidHeart"
+        },
+        {
+            "splitId": "HollowKnightDreamnail"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

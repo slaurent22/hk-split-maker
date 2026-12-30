@@ -4,142 +4,345 @@
         "Low% Subcategory": "No Major Glitches",
         "Low% Ending": "True Ending"
     },
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpear",
-        "BellBeast",
-        "MarrowBell",
-        "DeepDocksStation",
-        "SavedFleaDeepDocksBellway",
-        "Lace1",
-        "DriftersCloak",
-        "FourthChorus",
-        "FarFieldsStation",
-        "EnterGreymoor",
-        "GreymoorBell",
-        "Moorwing",
-        "SavedFleaShellwood",
-        "ClingGrip",
-        "SavedFleaBellhart",
-        "Widow",
-        "NeedleUpgrade1",
-        "BellhartStation",
-        "ShellwoodBell",
-        "SavedFleaWormways",
-        "BlastedStepsStation",
-        "LastJudge",
-        "SavedFleaChoralChambersCage",
-        "CogworkDancers",
-        "WhisperingVaultsArena",
-        "SongclaveTube",
-        "Trobbio",
-        "SavedFleaUnderworksCauldron",
-        "Clawline",
-        "SavedFleaWhisperingVaults",
-        "GrandBellwayStation",
-        "PostWhitewardElevatorTrans",
-        "JubilanaRescuedChoralChambers",
-        "SlabStation",
-        "FaydownCloak",
-        "SavedFleaMountFay",
-        "HunterCrestEvo1",
-        "GreatConchflies",
-        "SeenShakraSandsOfKarak",
-        "SavedFleaBlastedSteps",
-        "SavedFleaSandsOfKarak",
-        "BenchHalfwayHome",
-        "SavedFleaGreymoorLake",
-        "CraftingKit1",
-        "SavedFleaGreymoorRoof",
-        "SavedFleaKratt",
-        "UnlockedPrinceCage",
-        "SeenShakraSinnersRoad",
-        "SavedFleaSinnersRoad",
-        "SavedFleaBilewaterThieves",
-        "SeenShakraBilewater",
-        "BilewaterStation",
-        "VaultkeepersMelody",
-        "ShermaReturned",
-        "JubilanaRescuedMemorium",
-        "SlabKeyApostate",
-        "SeenFleatopiaEmpty",
-        "ArchitectsMelody",
-        "SavedFleaChoralChambersWind",
-        "EnterHighHallsArena",
-        "ConductorsMelody",
-        "Lace2",
-        "SavedFleaSlabBellway",
-        "SavedFleaSlabCage",
-        "EnterBellhart",
-        "EnterShellwood",
-        "EnterSongclave",
-        "SavageBeastfly2",
-        "Forebrothers",
-        "SavedFleaBilewaterTrap",
-        "TrailsEndTrans",
-        "Groal",
-        "BellhouseKeyConversation",
-        "ToolPouch1",
-        "Spool1",
-        "EnterBoneBottom",
-        "Broodmother",
-        "SilkAndSoulOffered",
-        "SoulSnareReady",
-        "EndingSplit",
-        "GreenPrinceInVerdania",
-        "BeastlingCall",
-        "BallowMoved",
-        "DivingBellAbyssTrans",
-        "SilkSoar",
-        "AbyssEscape",
-        "ElegyOfTheDeep",
-        "HuntersMarchPostMiddleArenaTransition",
-        "EnterKarmelitaMemory",
-        "HeartKarmelita",
-        "EnterVerdaniaMemory",
-        "Palestag",
-        "VerdaniaOrbsCollected",
-        "HeartClover",
-        "EnterSeth",
-        "Seth",
-        "HeartNyleth",
-        "EnterRedMemory",
-        "RedMemory",
-        "LastDiveTrans",
-        "EndingSplit"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpear"
+        },
+        {
+            "splitId": "BellBeast"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "DeepDocksStation"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "splitId": "Lace1"
+        },
+        {
+            "splitId": "DriftersCloak"
+        },
+        {
+            "splitId": "FourthChorus"
+        },
+        {
+            "splitId": "FarFieldsStation"
+        },
+        {
+            "splitId": "EnterGreymoor"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "Moorwing"
+        },
+        {
+            "splitId": "SavedFleaShellwood"
+        },
+        {
+            "splitId": "ClingGrip"
+        },
+        {
+            "splitId": "SavedFleaBellhart"
+        },
+        {
+            "splitId": "Widow"
+        },
+        {
+            "splitId": "NeedleUpgrade1"
+        },
+        {
+            "splitId": "BellhartStation"
+        },
+        {
+            "splitId": "ShellwoodBell"
+        },
+        {
+            "splitId": "SavedFleaWormways"
+        },
+        {
+            "splitId": "BlastedStepsStation"
+        },
+        {
+            "splitId": "LastJudge"
+        },
+        {
+            "splitId": "SavedFleaChoralChambersCage"
+        },
+        {
+            "splitId": "CogworkDancers"
+        },
+        {
+            "splitId": "WhisperingVaultsArena"
+        },
+        {
+            "splitId": "SongclaveTube"
+        },
+        {
+            "splitId": "Trobbio"
+        },
+        {
+            "splitId": "SavedFleaUnderworksCauldron"
+        },
+        {
+            "splitId": "Clawline"
+        },
+        {
+            "splitId": "SavedFleaWhisperingVaults"
+        },
+        {
+            "splitId": "GrandBellwayStation"
+        },
+        {
+            "name": "2U Whiteward Transition",
+            "splitId": "PostWhitewardElevatorTrans"
+        },
+        {
+            "splitId": "JubilanaRescuedChoralChambers"
+        },
+        {
+            "splitId": "SlabStation"
+        },
+        {
+            "splitId": "FaydownCloak"
+        },
+        {
+            "splitId": "SavedFleaMountFay"
+        },
+        {
+            "name": "2D Hunter Evolution",
+            "splitId": "HunterCrestEvo1"
+        },
+        {
+            "name": "3U Great Conchflies",
+            "splitId": "GreatConchflies"
+        },
+        {
+            "splitId": "SeenShakraSandsOfKarak"
+        },
+        {
+            "splitId": "SavedFleaBlastedSteps"
+        },
+        {
+            "splitId": "SavedFleaSandsOfKarak"
+        },
+        {
+            "name": "2U Halfway Home Bench",
+            "splitId": "BenchHalfwayHome"
+        },
+        {
+            "splitId": "SavedFleaGreymoorLake"
+        },
+        {
+            "splitId": "CraftingKit1"
+        },
+        {
+            "splitId": "SavedFleaGreymoorRoof"
+        },
+        {
+            "splitId": "SavedFleaKratt"
+        },
+        {
+            "splitId": "UnlockedPrinceCage"
+        },
+        {
+            "splitId": "SeenShakraSinnersRoad"
+        },
+        {
+            "splitId": "SavedFleaSinnersRoad"
+        },
+        {
+            "splitId": "SavedFleaBilewaterThieves"
+        },
+        {
+            "splitId": "SeenShakraBilewater"
+        },
+        {
+            "name": "1U Bilewater Station",
+            "splitId": "BilewaterStation"
+        },
+        {
+            "name": "1U Vaultkeeper's Melody",
+            "splitId": "VaultkeepersMelody"
+        },
+        {
+            "name": "1D Sherma Arena",
+            "splitId": "ShermaReturned"
+        },
+        {
+            "splitId": "JubilanaRescuedMemorium"
+        },
+        {
+            "splitId": "SlabKeyApostate"
+        },
+        {
+            "splitId": "SeenFleatopiaEmpty"
+        },
+        {
+            "name": "1201/3011/3010/3312 Architects Melody",
+            "splitId": "ArchitectsMelody"
+        },
+        {
+            "splitId": "SavedFleaChoralChambersWind"
+        },
+        {
+            "splitId": "EnterHighHallsArena"
+        },
+        {
+            "splitId": "ConductorsMelody"
+        },
+        {
+            "splitId": "Lace2"
+        },
+        {
+            "name": "1U 1U Slab Flea",
+            "splitId": "SavedFleaSlabBellway"
+        },
+        {
+            "splitId": "SavedFleaSlabCage"
+        },
+        {
+            "name": "2U Enter Bellhart",
+            "splitId": "EnterBellhart"
+        },
+        {
+            "name": "Bone Bottom + Pilgrims (HM) Deliveries",
+            "splitId": "EnterShellwood"
+        },
+        {
+            "name": "Songclave Delivery",
+            "splitId": "EnterSongclave"
+        },
+        {
+            "name": "1U Savage Beastfly 2",
+            "splitId": "SavageBeastfly2"
+        },
+        {
+            "splitId": "Forebrothers"
+        },
+        {
+            "name": "4D Bilewater Trap Flea",
+            "splitId": "SavedFleaBilewaterTrap"
+        },
+        {
+            "splitId": "TrailsEndTrans"
+        },
+        {
+            "splitId": "Groal"
+        },
+        {
+            "name": "4U Pavo Key",
+            "splitId": "BellhouseKeyConversation"
+        },
+        {
+            "splitId": "ToolPouch1"
+        },
+        {
+            "splitId": "Spool1"
+        },
+        {
+            "name": "4D Bone Bottom Donation",
+            "splitId": "EnterBoneBottom"
+        },
+        {
+            "name": "3U Broodmother",
+            "splitId": "Broodmother"
+        },
+        {
+            "name": "1D 1U Silk And Soul",
+            "splitId": "SilkAndSoulOffered"
+        },
+        {
+            "name": "1D 3U 4U Soul Snare Ready",
+            "splitId": "SoulSnareReady"
+        },
+        {
+            "name": "1U Grand Mother Silk",
+            "splitId": "EndingSplit"
+        },
+        {
+            "splitId": "GreenPrinceInVerdania"
+        },
+        {
+            "splitId": "BeastlingCall"
+        },
+        {
+            "name": "2D 2D Ballow Moved",
+            "splitId": "BallowMoved"
+        },
+        {
+            "splitId": "DivingBellAbyssTrans"
+        },
+        {
+            "splitId": "SilkSoar"
+        },
+        {
+            "splitId": "AbyssEscape"
+        },
+        {
+            "name": "2U Elegy Of The Deep",
+            "splitId": "ElegyOfTheDeep"
+        },
+        {
+            "name": "4D Hunters March Arena",
+            "splitId": "HuntersMarchPostMiddleArenaTransition"
+        },
+        {
+            "splitId": "EnterKarmelitaMemory"
+        },
+        {
+            "splitId": "HeartKarmelita"
+        },
+        {
+            "splitId": "EnterVerdaniaMemory"
+        },
+        {
+            "splitId": "Palestag"
+        },
+        {
+            "splitId": "VerdaniaOrbsCollected"
+        },
+        {
+            "splitId": "HeartClover"
+        },
+        {
+            "name": "1D Enter Seth",
+            "splitId": "EnterSeth"
+        },
+        {
+            "splitId": "Seth"
+        },
+        {
+            "splitId": "HeartNyleth"
+        },
+        {
+            "name": "4D Enter Red Memory",
+            "splitId": "EnterRedMemory"
+        },
+        {
+            "name": "RLL Red Memory",
+            "splitId": "RedMemory"
+        },
+        {
+            "name": "2D Last Dive",
+            "splitId": "LastDiveTrans"
+        },
+        {
+            "icon": "LostLace",
+            "name": "Lost Lace",
+            "splitId": "EndingSplit"
+        }
     ],
-    "names": {
-        "EndingSplit": ["1U Grand Mother Silk", "Lost Lace"],
-        "PostWhitewardElevatorTrans": "2U Whiteward Transition",
-        "HunterCrestEvo1": "2D Hunter Evolution",
-        "GreatConchflies": "3U Great Conchflies",
-        "BenchHalfwayHome": "2U Halfway Home Bench",
-        "BilewaterStation": "1U Bilewater Station",
-        "VaultkeepersMelody": "1U Vaultkeeper's Melody",
-        "ShermaReturned": "1D Sherma Arena",
-        "ArchitectsMelody": "1201/3011/3010/3312 Architects Melody",
-        "SavedFleaSlabBellway": "1U 1U Slab Flea",
-        "EnterBellhart": "2U Enter Bellhart",
-        "EnterShellwood": "Bone Bottom + Pilgrims (HM) Deliveries",
-        "EnterSongclave": "Songclave Delivery",
-        "SavageBeastfly2": "1U Savage Beastfly 2",
-        "SavedFleaBilewaterTrap": "4D Bilewater Trap Flea",
-        "BellhouseKeyConversation": "4U Pavo Key",
-        "EnterBoneBottom": "4D Bone Bottom Donation",
-        "Broodmother": "3U Broodmother",
-        "SilkAndSoulOffered": "1D 1U Silk And Soul",
-        "SoulSnareReady": "1D 3U 4U Soul Snare Ready",
-        "BallowMoved": "2D 2D Ballow Moved",
-        "ElegyOfTheDeep": "2U Elegy Of The Deep",
-        "HuntersMarchPostMiddleArenaTransition": "4D Hunters March Arena",
-        "EnterSeth": "1D Enter Seth",
-        "EnterRedMemory": "4D Enter Red Memory",
-        "RedMemory": "RLL Red Memory",
-        "LastDiveTrans": "2D Last Dive"
-    },
-    "icons": {
-        "EndingSplit": ["EndingSplit", "LostLace"]
-    },
     "gameName": "Hollow Knight: Silksong"
 }

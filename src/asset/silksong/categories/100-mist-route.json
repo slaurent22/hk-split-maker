@@ -1,185 +1,430 @@
 {
     "categoryName": "100%",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MagnetiteBrooch",
-        "MarrowBell",
-        "SavedFleaHuntersMarch",
-        "SwiftStepTrans",
-        "CraftingKit1",
-        "Lace1Trans",
-        "FarFieldsStation",
-        "CaravanTroupeGreymoor",
-        "ClingGripTrans",
-        "MaskShard1",
-        "Widow",
-        "NeedleUpgrade1",
-        "DriftersCloakTrans",
-        "FourthChorus",
-        "EnterSinnersRoad",
-        "EnterBilewater",
-        "SavedFleaBilewaterThieves",
-        "BilewaterStation",
-        "SavedFleaWormways",
-        "Sharpdart",
-        "PlasmiumPhial",
-        "WandererCrest",
-        "EnterMist",
-        "EnterExhaustOrgan",
-        "Phantom",
-        "Act2Started",
-        "SongclaveBell",
-        "SavedFleaChoralChambersCage",
-        "SlabStation",
-        "EnterWhiteward",
-        "Clawline",
-        "Spool1",
-        "EnterMountFay",
-        "FaydownCloak",
-        "SavedFleaMountFay",
-        "MemoryCrystal",
-        "EnterMemorium",
-        "SpoolFragment3",
-        "CogworkDancers",
-        "Spool2",
-        "EnterWhisperingVaults",
-        "SavedFleaWhisperingVaults",
-        "NeedleUpgrade2",
-        "MaskShard5",
-        "SpoolFragment5",
-        "ArchitectsMelody",
-        "Spool3",
-        "MaskShard6",
-        "NeedleStrike",
-        "VoltFilament",
-        "BlastedStepsStation",
-        "EnterWeavenestAtla",
-        "Weavelight",
-        "TrobbioTrans",
-        "SavedFleaSongclave",
-        "VaultkeepersMelodyTrans",
-        "Mask2",
-        "DruidsEye",
-        "Lugoli",
-        "GreymoorBell",
-        "ThreadStorm",
-        "MaskShard9",
-        "FatherOfTheFlame",
-        "ReaperCrest",
-        "SavedFleaUnderworksWispThicket",
-        "DeliveredCouriersRasher",
-        "SpoolFragment9",
-        "LastJudge",
-        "ConductorsMelody",
-        "SecondSentinel",
-        "EnterPutrifiedDucts",
-        "SavedFleaVog",
-        "Lace2",
-        "MaskShard10",
-        "BeastCrest",
-        "SavedFleaFarFieldsPilgrimsRest",
-        "SavageBeastfly2",
-        "Mask3",
-        "SavedFleaDeepDocksArena",
-        "Forebrothers",
-        "MaskShard13",
-        "TrailsEndTrans",
-        "Groal",
-        "BellhouseKeyConversation",
-        "Spool6",
-        "SilkAndSoulOffered",
-        "SoulSnareReady",
-        "EndingSplit",
-        "EnterDestroyedCogworks",
-        "BeastlingCall",
-        "FleaFestivalEnd",
-        "DivingBellAbyssTrans",
-        "SilkSoar",
-        "AbyssEscape",
-        "HuntersMarchPostMiddleArenaTransition",
-        "GainedCurse",
-        "NeedleUpgrade4",
-        "WitchCrest",
-        "PaleNails",
-        "ArchitectCrest",
-        "TheUnravelled",
-        "ShamanCrest",
-        "Sylphsong",
-        "EnterKarmelitaMemory",
-        "HeartKarmelita",
-        "GurrTheOutcast",
-        "MaskShard17",
-        "RagingConchfly",
-        "EnterKhannMemory",
-        "HeartKhann",
-        "EnterSeth",
-        "EnterNylethMemory",
-        "HeartNyleth",
-        "PinBadge",
-        "MaskShard18",
-        "RuneRage",
-        "EnterRedMemory",
-        "RedMemory",
-        "Spool9",
-        "LastDiveTrans",
-        "EndingSplit"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "MagnetiteBrooch"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "SavedFleaHuntersMarch"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "CraftingKit1"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "FarFieldsStation"
+        },
+        {
+            "name": "[2U] %s",
+            "splitId": "CaravanTroupeGreymoor"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "name": "Shellwood Mask Shard",
+            "splitId": "MaskShard1"
+        },
+        {
+            "splitId": "Widow"
+        },
+        {
+            "splitId": "NeedleUpgrade1"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "FourthChorus"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "EnterSinnersRoad"
+        },
+        {
+            "splitId": "EnterBilewater"
+        },
+        {
+            "splitId": "SavedFleaBilewaterThieves"
+        },
+        {
+            "splitId": "BilewaterStation"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "SavedFleaWormways"
+        },
+        {
+            "splitId": "Sharpdart"
+        },
+        {
+            "splitId": "PlasmiumPhial"
+        },
+        {
+            "splitId": "WandererCrest"
+        },
+        {
+            "name": "[1U] %s",
+            "splitId": "EnterMist"
+        },
+        {
+            "splitId": "EnterExhaustOrgan"
+        },
+        {
+            "splitId": "Phantom"
+        },
+        {
+            "splitId": "Act2Started"
+        },
+        {
+            "splitId": "SongclaveBell"
+        },
+        {
+            "splitId": "SavedFleaChoralChambersCage"
+        },
+        {
+            "splitId": "SlabStation"
+        },
+        {
+            "splitId": "EnterWhiteward"
+        },
+        {
+            "splitId": "Clawline"
+        },
+        {
+            "name": "Underworks Spool Fragment",
+            "splitId": "Spool1"
+        },
+        {
+            "name": "[1U, 1U] %s",
+            "splitId": "EnterMountFay"
+        },
+        {
+            "splitId": "FaydownCloak"
+        },
+        {
+            "splitId": "SavedFleaMountFay"
+        },
+        {
+            "splitId": "MemoryCrystal"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "EnterMemorium"
+        },
+        {
+            "name": "Memorium Spool Fragment",
+            "splitId": "SpoolFragment3"
+        },
+        {
+            "splitId": "CogworkDancers"
+        },
+        {
+            "name": "Cogwork Core Spool Fragment",
+            "splitId": "Spool2"
+        },
+        {
+            "splitId": "EnterWhisperingVaults"
+        },
+        {
+            "splitId": "SavedFleaWhisperingVaults"
+        },
+        {
+            "name": "[3U] %s",
+            "splitId": "NeedleUpgrade2"
+        },
+        {
+            "name": "Cogwork Core Mask Shard",
+            "splitId": "MaskShard5"
+        },
+        {
+            "name": "High Halls Spool Fragment",
+            "splitId": "SpoolFragment5"
+        },
+        {
+            "name": "Architect's Melody",
+            "splitId": "ArchitectsMelody"
+        },
+        {
+            "name": "[2U] Mosshome Spool Fragment",
+            "splitId": "Spool3"
+        },
+        {
+            "name": "Blasted Steps Mask Shard",
+            "splitId": "MaskShard6"
+        },
+        {
+            "splitId": "NeedleStrike"
+        },
+        {
+            "splitId": "VoltFilament"
+        },
+        {
+            "splitId": "BlastedStepsStation"
+        },
+        {
+            "name": "[2D, 2D] %s",
+            "splitId": "EnterWeavenestAtla"
+        },
+        {
+            "splitId": "Weavelight"
+        },
+        {
+            "splitId": "TrobbioTrans"
+        },
+        {
+            "splitId": "SavedFleaSongclave"
+        },
+        {
+            "splitId": "VaultkeepersMelodyTrans"
+        },
+        {
+            "name": "Bilewater Mask Shard",
+            "splitId": "Mask2"
+        },
+        {
+            "name": "[2D] %s",
+            "splitId": "DruidsEye"
+        },
+        {
+            "splitId": "Lugoli"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "ThreadStorm"
+        },
+        {
+            "name": "Wisp Thicket Mask Shard",
+            "splitId": "MaskShard9"
+        },
+        {
+            "splitId": "FatherOfTheFlame"
+        },
+        {
+            "splitId": "ReaperCrest"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "SavedFleaUnderworksWispThicket"
+        },
+        {
+            "splitId": "DeliveredCouriersRasher"
+        },
+        {
+            "name": "Sherma Rescue Spool Fragment",
+            "splitId": "SpoolFragment9"
+        },
+        {
+            "name": "[4D, 2U] %s",
+            "splitId": "LastJudge"
+        },
+        {
+            "splitId": "ConductorsMelody"
+        },
+        {
+            "splitId": "SecondSentinel"
+        },
+        {
+            "splitId": "EnterPutrifiedDucts"
+        },
+        {
+            "splitId": "SavedFleaVog"
+        },
+        {
+            "splitId": "Lace2"
+        },
+        {
+            "name": "[1D, 4U] Deep Docks Arena Mask Shard",
+            "splitId": "MaskShard10"
+        },
+        {
+            "splitId": "BeastCrest"
+        },
+        {
+            "splitId": "SavedFleaFarFieldsPilgrimsRest"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "SavageBeastfly2"
+        },
+        {
+            "name": "Far Fields Lava Mask Shard",
+            "splitId": "Mask3"
+        },
+        {
+            "splitId": "SavedFleaDeepDocksArena"
+        },
+        {
+            "splitId": "Forebrothers"
+        },
+        {
+            "name": "[4D] Slab Mask Shard",
+            "splitId": "MaskShard13"
+        },
+        {
+            "name": "[2D] Trail's End",
+            "splitId": "TrailsEndTrans"
+        },
+        {
+            "splitId": "Groal"
+        },
+        {
+            "name": "[5U] %s",
+            "splitId": "BellhouseKeyConversation"
+        },
+        {
+            "name": "Grand Gates Spool Fragment",
+            "splitId": "Spool6"
+        },
+        {
+            "name": "[2U] %s",
+            "splitId": "SilkAndSoulOffered"
+        },
+        {
+            "name": "[4U, 4U] %s",
+            "splitId": "SoulSnareReady"
+        },
+        {
+            "name": "[1U] Grand Mother Silk",
+            "splitId": "EndingSplit"
+        },
+        {
+            "splitId": "EnterDestroyedCogworks"
+        },
+        {
+            "splitId": "BeastlingCall"
+        },
+        {
+            "name": "[2D] %s",
+            "splitId": "FleaFestivalEnd"
+        },
+        {
+            "name": "[1D, 2D] Enter Abyss",
+            "splitId": "DivingBellAbyssTrans"
+        },
+        {
+            "splitId": "SilkSoar"
+        },
+        {
+            "splitId": "AbyssEscape"
+        },
+        {
+            "name": "[2D] Voided Hunter's March Arena",
+            "splitId": "HuntersMarchPostMiddleArenaTransition"
+        },
+        {
+            "splitId": "GainedCurse"
+        },
+        {
+            "splitId": "NeedleUpgrade4"
+        },
+        {
+            "splitId": "WitchCrest"
+        },
+        {
+            "name": "[4D] %s",
+            "splitId": "PaleNails"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "ArchitectCrest"
+        },
+        {
+            "splitId": "TheUnravelled"
+        },
+        {
+            "name": "[3D] %s",
+            "splitId": "ShamanCrest"
+        },
+        {
+            "splitId": "Sylphsong"
+        },
+        {
+            "name": "[3D] %s",
+            "splitId": "EnterKarmelitaMemory"
+        },
+        {
+            "splitId": "HeartKarmelita"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "GurrTheOutcast"
+        },
+        {
+            "name": "Sprintmaster's Mask Shard",
+            "splitId": "MaskShard17"
+        },
+        {
+            "name": "[2D] %s",
+            "splitId": "RagingConchfly"
+        },
+        {
+            "splitId": "EnterKhannMemory"
+        },
+        {
+            "splitId": "HeartKhann"
+        },
+        {
+            "splitId": "EnterSeth"
+        },
+        {
+            "splitId": "EnterNylethMemory"
+        },
+        {
+            "splitId": "HeartNyleth"
+        },
+        {
+            "name": "[1D] %s",
+            "splitId": "PinBadge"
+        },
+        {
+            "name": "Brightvein Mask Shard",
+            "splitId": "MaskShard18"
+        },
+        {
+            "splitId": "RuneRage"
+        },
+        {
+            "name": "[3U, 4U] %s",
+            "splitId": "EnterRedMemory"
+        },
+        {
+            "splitId": "RedMemory"
+        },
+        {
+            "name": "[2D] Deep Docks Spool Fragment",
+            "splitId": "Spool9"
+        },
+        {
+            "splitId": "LastDiveTrans"
+        },
+        {
+            "icon": "LostLace",
+            "name": "Sister of the Void",
+            "splitId": "EndingSplit"
+        }
     ],
-    "names": {
-        "MagnetiteBrooch": "[1U] %s",
-        "CaravanTroupeGreymoor": "[2U] %s",
-        "MaskShard1": "Shellwood Mask Shard",
-        "DriftersCloakTrans": "[1U] %s",
-        "EnterSinnersRoad": "[1D] %s",
-        "SavedFleaWormways": "[1U] %s",
-        "EnterMist": "[1U] %s",
-        "Spool1": "Underworks Spool Fragment",
-        "EnterMountFay": "[1U, 1U] %s",
-        "EnterMemorium": "[1D] %s",
-        "SpoolFragment3": "Memorium Spool Fragment",
-        "Spool2": "Cogwork Core Spool Fragment",
-        "NeedleUpgrade2": "[3U] %s",
-        "MaskShard5": "Cogwork Core Mask Shard",
-        "SpoolFragment5": "High Halls Spool Fragment",
-        "ArchitectsMelody": "Architect's Melody",
-        "Spool3": "[2U] Mosshome Spool Fragment",
-        "MaskShard6": "Blasted Steps Mask Shard",
-        "EnterWeavenestAtla": "[2D, 2D] %s",
-        "Mask2": "Bilewater Mask Shard",
-        "DruidsEye": "[2D] %s",
-        "MaskShard9": "Wisp Thicket Mask Shard",
-        "SavedFleaUnderworksWispThicket": "[1D] %s",
-        "SpoolFragment9": "Sherma Rescue Spool Fragment",
-        "LastJudge": "[4D, 2U] %s",
-        "MaskShard10": "[1D, 4U] Deep Docks Arena Mask Shard",
-        "SavageBeastfly2": "[1D] %s",
-        "Mask3": "Far Fields Lava Mask Shard",
-        "MaskShard13": "[4D] Slab Mask Shard",
-        "TrailsEndTrans": "[2D] Trail's End",
-        "BellhouseKeyConversation": "[5U] %s",
-        "Spool6": "Grand Gates Spool Fragment",
-        "SilkAndSoulOffered": "[2U] %s",
-        "SoulSnareReady": "[4U, 4U] %s",
-        "EndingSplit": ["[1U] Grand Mother Silk", "Sister of the Void"],
-        "FleaFestivalEnd": "[2D] %s",
-        "DivingBellAbyssTrans": "[1D, 2D] Enter Abyss",
-        "HuntersMarchPostMiddleArenaTransition": "[2D] Voided Hunter's March Arena",
-        "PaleNails": "[4D] %s",
-        "ArchitectCrest": "[1D] %s",
-        "ShamanCrest": "[3D] %s",
-        "EnterKarmelitaMemory": "[3D] %s",
-        "GurrTheOutcast": "[1D] %s",
-        "MaskShard17": "Sprintmaster's Mask Shard",
-        "RagingConchfly": "[2D] %s",
-        "PinBadge": "[1D] %s",
-        "MaskShard18": "Brightvein Mask Shard",
-        "EnterRedMemory": "[3U, 4U] %s",
-        "Spool9": "[2D] Deep Docks Spool Fragment"
-    },
-    "icons": {
-        "EndingSplit": ["EndingSplit", "LostLace"]
-    },
     "gameName": "Hollow Knight: Silksong",
     "variables": {
         "100% Subcategory": "No Major Glitches"

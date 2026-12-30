@@ -1,24 +1,60 @@
 {
     "categoryName": "Cartographer",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "mapCliffs",
-        "BlueLake",
-        "DreamNail",
-        "Lemm2",
-        "mapCity",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "mapWaterways",
-        "mapOutskirts",
-        "mapAbyss",
-        "mapFogCanyon",
-        "mapRoyalGardens",
-        "mapDeepnest",
-        "CorniferAtHome"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "mapCliffs"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "Lemm2"
+        },
+        {
+            "splitId": "mapCity"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "mapWaterways"
+        },
+        {
+            "splitId": "mapOutskirts"
+        },
+        {
+            "splitId": "mapAbyss"
+        },
+        {
+            "splitId": "mapFogCanyon"
+        },
+        {
+            "splitId": "mapRoyalGardens"
+        },
+        {
+            "splitId": "mapDeepnest"
+        },
+        {
+            "splitId": "CorniferAtHome"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

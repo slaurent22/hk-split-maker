@@ -1,15 +1,33 @@
 {
     "categoryName": "Low% All Bindings",
-    "splitIds": [
-        "GruzMother",
-        "DreamNail",
-        "MantisClaw",
-        "Hegemol",
-        "BlackKnight",
-        "Lurien",
-        "CrystalHeart",
-        "Uumuu",
-        "Monomon"
+    "splits": [
+        {
+            "splitId": "GruzMother"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "BlackKnight"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "Monomon"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

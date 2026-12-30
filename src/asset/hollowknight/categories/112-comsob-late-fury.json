@@ -1,151 +1,329 @@
 {
     "categoryName": "112% APB",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BrettaRescued",
-        "CityGateOpen",
-        "EnterSanctum",
-        "EnterSoulMaster",
-        "DesolateDive",
-        "StoreroomsStation",
-        "CrystalHeart",
-        "TransDescendingDark",
-        "CatacombsEntry",
-        "SlyRescued",
-        "ShadeSoul",
-        "Flukenest",
-        "DungDefenderIdol",
-        "BrokenVessel",
-        "GrubBasinWings",
-        "CycloneSlash",
-        "Grimmchild",
-        "MaskFragment2",
-        "Ore1",
-        "DeepFocus",
-        "EnterAnyDream",
-        "FailedChampionEssence",
-        "VesselFragment2",
-        "ThornsOfAgony",
-        "VesselFragment4",
-        "HowlingWraiths",
-        "MaskFragment3",
-        "Vessel2",
-        "EnterHornet2",
-        "KingsBrand",
-        "AbyssShriek",
-        "ShadeCloak",
-        "EnterTMG",
-        "NotchGrimm",
-        "MaskFragment5",
-        "ElderHuEssence",
-        "MantisLords",
-        "MaskFragment6",
-        "TeachersArchive",
-        "Monomon",
-        "LoveKey",
-        "QueensGardensPostArenaTransition",
-        "MarmuEssence",
-        "Hegemol",
-        "GalienEssence",
-        "Zote2",
-        "Ore3",
-        "Ore4",
-        "MarkothEssence",
-        "QuickSlash",
-        "EnterHiveKnight",
-        "Hiveblood",
-        "Collector",
-        "GrubCitySpire",
-        "Lurien",
-        "NailUpgrade3",
-        "WhiteDefenderEssence",
-        "ColosseumBronzeUnlocked",
-        "ColosseumSilverUnlocked",
-        "ColosseumGoldUnlocked",
-        "ColosseumGoldExit",
-        "MaskFragment9",
-        "NightmareLanternDestroyed",
-        "GreyMournerSeerAscended",
-        "FlowerQuest",
-        "Grub46",
-        "GrubberflysElegy",
-        "WhitePalaceEntry",
-        "Kingsoul",
-        "LifebloodCore",
-        "VoidHeart",
-        "NailUpgrade4",
-        "Pantheon1to4Entry",
-        "GodhomeBench",
-        "Pantheon1",
-        "GodhomeBench",
-        "Pantheon2",
-        "GodhomeBench",
-        "Pantheon3",
-        "GodhomeBench",
-        "Pantheon4",
-        "Pantheon5Entry",
-        "GodhomeBench",
-        "GodhomeBench",
-        "GodhomeBench",
-        "GodhomeLoreRoom",
-        "GodhomeBench",
-        "GodhomeLoreRoom",
-        "GodhomeLoreRoom"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "BrettaRescued"
+        },
+        {
+            "splitId": "CityGateOpen"
+        },
+        {
+            "splitId": "EnterSanctum"
+        },
+        {
+            "splitId": "EnterSoulMaster"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "StoreroomsStation"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "TransDescendingDark"
+        },
+        {
+            "splitId": "CatacombsEntry"
+        },
+        {
+            "splitId": "SlyRescued"
+        },
+        {
+            "name": "[1U 2U] %s",
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "Flukenest"
+        },
+        {
+            "splitId": "DungDefenderIdol"
+        },
+        {
+            "splitId": "BrokenVessel"
+        },
+        {
+            "splitId": "GrubBasinWings"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "Grimmchild"
+        },
+        {
+            "name": "Enraged Guardian",
+            "splitId": "MaskFragment2"
+        },
+        {
+            "name": "Crown Pale Ore",
+            "splitId": "Ore1"
+        },
+        {
+            "splitId": "DeepFocus"
+        },
+        {
+            "name": "Enter Failed Champion",
+            "splitId": "EnterAnyDream"
+        },
+        {
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "name": "Storerooms Fragment",
+            "splitId": "VesselFragment2"
+        },
+        {
+            "splitId": "ThornsOfAgony"
+        },
+        {
+            "name": "Greenpath Fragment",
+            "splitId": "VesselFragment4"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "name": "No Eyes Shard",
+            "splitId": "MaskFragment3"
+        },
+        {
+            "name": "King's Station Fragment",
+            "splitId": "Vessel2"
+        },
+        {
+            "splitId": "EnterHornet2"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "AbyssShriek"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "name": "Enter Grimm",
+            "splitId": "EnterTMG"
+        },
+        {
+            "name": "Troupe Master Grimm",
+            "splitId": "NotchGrimm"
+        },
+        {
+            "name": "Brooding Mawlek",
+            "splitId": "MaskFragment5"
+        },
+        {
+            "splitId": "ElderHuEssence"
+        },
+        {
+            "splitId": "MantisLords"
+        },
+        {
+            "name": "Fungal Core Shard",
+            "splitId": "MaskFragment6"
+        },
+        {
+            "splitId": "TeachersArchive"
+        },
+        {
+            "splitId": "Monomon"
+        },
+        {
+            "splitId": "LoveKey"
+        },
+        {
+            "splitId": "QueensGardensPostArenaTransition"
+        },
+        {
+            "splitId": "MarmuEssence"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "splitId": "Zote2"
+        },
+        {
+            "name": "Nosk Pale Ore",
+            "splitId": "Ore3"
+        },
+        {
+            "name": "Basin Pale Ore",
+            "splitId": "Ore4"
+        },
+        {
+            "splitId": "MarkothEssence"
+        },
+        {
+            "splitId": "QuickSlash"
+        },
+        {
+            "splitId": "EnterHiveKnight"
+        },
+        {
+            "splitId": "Hiveblood"
+        },
+        {
+            "splitId": "Collector"
+        },
+        {
+            "splitId": "GrubCitySpire"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "NailUpgrade3"
+        },
+        {
+            "splitId": "WhiteDefenderEssence"
+        },
+        {
+            "name": "Begin Colosseum Trials",
+            "splitId": "ColosseumBronzeUnlocked"
+        },
+        {
+            "name": "Trial of the Warrior",
+            "splitId": "ColosseumSilverUnlocked"
+        },
+        {
+            "name": "Trial of the Conqueror",
+            "splitId": "ColosseumGoldUnlocked"
+        },
+        {
+            "name": "Trial of the Fool",
+            "splitId": "ColosseumGoldExit"
+        },
+        {
+            "name": "Bretta Shard",
+            "splitId": "MaskFragment9"
+        },
+        {
+            "splitId": "NightmareLanternDestroyed"
+        },
+        {
+            "splitId": "GreyMournerSeerAscended"
+        },
+        {
+            "splitId": "FlowerQuest"
+        },
+        {
+            "name": "(%s) White Lady Grub",
+            "splitId": "Grub46"
+        },
+        {
+            "splitId": "GrubberflysElegy"
+        },
+        {
+            "splitId": "WhitePalaceEntry"
+        },
+        {
+            "splitId": "Kingsoul"
+        },
+        {
+            "splitId": "LifebloodCore"
+        },
+        {
+            "splitId": "VoidHeart"
+        },
+        {
+            "splitId": "NailUpgrade4"
+        },
+        {
+            "name": "Enter Pantheon 1",
+            "splitId": "Pantheon1to4Entry"
+        },
+        {
+            "icon": "GorbP",
+            "name": "Enter Gorb",
+            "splitId": "GodhomeBench"
+        },
+        {
+            "splitId": "Pantheon1"
+        },
+        {
+            "icon": "MarmuP",
+            "name": "Enter Marmu",
+            "splitId": "GodhomeBench"
+        },
+        {
+            "splitId": "Pantheon2"
+        },
+        {
+            "icon": "GalienP",
+            "name": "Enter Galien",
+            "splitId": "GodhomeBench"
+        },
+        {
+            "splitId": "Pantheon3"
+        },
+        {
+            "icon": "FailedChampionP",
+            "name": "Enter Failed Champion",
+            "splitId": "GodhomeBench"
+        },
+        {
+            "splitId": "Pantheon4"
+        },
+        {
+            "splitId": "Pantheon5Entry"
+        },
+        {
+            "icon": "XeroP",
+            "name": "Enter Xero",
+            "splitId": "GodhomeBench"
+        },
+        {
+            "icon": "MarmuP",
+            "name": "Enter Marmu",
+            "splitId": "GodhomeBench"
+        },
+        {
+            "icon": "HiveKnightP",
+            "name": "Enter Hive Knight",
+            "splitId": "GodhomeBench"
+        },
+        {
+            "icon": "WatcherKnightsP",
+            "name": "Enter Watcher Knights",
+            "splitId": "GodhomeLoreRoom"
+        },
+        {
+            "icon": "EnragedGuardianP",
+            "name": "Enter Enraged Guardian",
+            "splitId": "GodhomeBench"
+        },
+        {
+            "icon": "SoulTyrantP",
+            "name": "Enter Soul Tyrant",
+            "splitId": "GodhomeLoreRoom"
+        },
+        {
+            "icon": "PureVesselP",
+            "name": "Enter Pure Vessel",
+            "splitId": "GodhomeLoreRoom"
+        }
     ],
-    "names": {
-        "ShadeSoul": "[1U 2U] %s",
-        "MaskFragment2": "Enraged Guardian",
-        "Ore1": "Crown Pale Ore",
-        "EnterAnyDream": "Enter Failed Champion",
-        "VesselFragment2": "Storerooms Fragment",
-        "VesselFragment4": "Greenpath Fragment",
-        "MaskFragment3": "No Eyes Shard",
-        "Vessel2": "King's Station Fragment",
-        "EnterTMG": "Enter Grimm",
-        "NotchGrimm": "Troupe Master Grimm",
-        "MaskFragment5": "Brooding Mawlek",
-        "MaskFragment6": "Fungal Core Shard",
-        "Ore3": "Nosk Pale Ore",
-        "Ore4": "Basin Pale Ore",
-        "ColosseumBronzeUnlocked": "Begin Colosseum Trials",
-        "ColosseumSilverUnlocked": "Trial of the Warrior",
-        "ColosseumGoldUnlocked": "Trial of the Conqueror",
-        "ColosseumGoldExit": "Trial of the Fool",
-        "MaskFragment9": "Bretta Shard",
-        "Grub46": "(%s) White Lady Grub",
-        "Pantheon1to4Entry": "Enter Pantheon 1",
-        "GodhomeBench": [
-            "Enter Gorb",
-            "Enter Marmu",
-            "Enter Galien",
-            "Enter Failed Champion",
-            "Enter Xero",
-            "Enter Marmu",
-            "Enter Hive Knight",
-            "Enter Enraged Guardian"
-        ],
-        "GodhomeLoreRoom": [
-            "Enter Watcher Knights",
-            "Enter Soul Tyrant",
-            "Enter Pure Vessel"
-        ]
-    },
-    "icons": {
-        "GodhomeBench": [
-            "GorbP",
-            "MarmuP",
-            "GalienP",
-            "FailedChampionP",
-            "XeroP",
-            "MarmuP",
-            "HiveKnightP",
-            "EnragedGuardianP"
-        ],
-        "GodhomeLoreRoom": ["WatcherKnightsP", "SoulTyrantP", "PureVesselP"]
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Embrace The Void",

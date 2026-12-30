@@ -1,26 +1,66 @@
 {
     "categoryName": "10 Achievements",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpear",
-        "MaskShard1",
-        "SpoolFragment1",
-        "BellBeastTrans",
-        "MaskShard2",
-        "SwiftStep",
-        "Spool1",
-        "Lace1Trans",
-        "WardingBell",
-        "DriftersCloak",
-        "MaskShard3",
-        "FourthChorus",
-        "EnterGreymoor",
-        "ReaperCrest",
-        "MoorwingTrans",
-        "Mask1",
-        "ClingGrip",
-        "Widow"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpear"
+        },
+        {
+            "splitId": "MaskShard1"
+        },
+        {
+            "splitId": "SpoolFragment1"
+        },
+        {
+            "splitId": "BellBeastTrans"
+        },
+        {
+            "splitId": "MaskShard2"
+        },
+        {
+            "splitId": "SwiftStep"
+        },
+        {
+            "splitId": "Spool1"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "WardingBell"
+        },
+        {
+            "splitId": "DriftersCloak"
+        },
+        {
+            "splitId": "MaskShard3"
+        },
+        {
+            "splitId": "FourthChorus"
+        },
+        {
+            "splitId": "EnterGreymoor"
+        },
+        {
+            "splitId": "ReaperCrest"
+        },
+        {
+            "splitId": "MoorwingTrans"
+        },
+        {
+            "splitId": "Mask1"
+        },
+        {
+            "splitId": "ClingGrip"
+        },
+        {
+            "splitId": "Widow"
+        }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {

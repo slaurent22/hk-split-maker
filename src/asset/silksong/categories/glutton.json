@@ -1,29 +1,75 @@
 {
     "categoryName": "Glutton%",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "GreymoorBell",
-        "MoorwingTrans",
-        "ClingGripTrans",
-        "Widow",
-        "ShellwoodBell",
-        "Act2Started",
-        "MetMergwin",
-        "CollectedWhitewardKey",
-        "Clawline",
-        "Crustnut",
-        "BeastCrest",
-        "MossberryStew",
-        "VintageNectar",
-        "PickledMuckmaggot",
-        "DeliveredCouriersRasher",
-        "GreatTasteReward"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "MoorwingTrans"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "Widow"
+        },
+        {
+            "splitId": "ShellwoodBell"
+        },
+        {
+            "splitId": "Act2Started"
+        },
+        {
+            "splitId": "MetMergwin"
+        },
+        {
+            "splitId": "CollectedWhitewardKey"
+        },
+        {
+            "splitId": "Clawline"
+        },
+        {
+            "splitId": "Crustnut"
+        },
+        {
+            "splitId": "BeastCrest"
+        },
+        {
+            "splitId": "MossberryStew"
+        },
+        {
+            "splitId": "VintageNectar"
+        },
+        {
+            "splitId": "PickledMuckmaggot"
+        },
+        {
+            "splitId": "DeliveredCouriersRasher"
+        },
+        {
+            "splitId": "GreatTasteReward"
+        }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {

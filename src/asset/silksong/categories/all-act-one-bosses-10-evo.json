@@ -5,38 +5,84 @@
         "All Bosses Version": "1.0",
         "All Bosses Acts": "Act 1"
     },
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "GreymoorBell",
-        "MoorwingTrans",
-        "ClingGripTrans",
-        "SisterSplinterTrans",
-        "Widow",
-        "BellhartStation",
-        "HunterCrestEvo1",
-        "Menu",
-        "SkullTyrant1",
-        "HuntersMarchPostMiddleArenaTransition",
-        "SavageBeastfly1",
-        "ShellwoodBell",
-        "GreatConchfliesTrans",
-        "LastJudge",
-        "EnterMist",
-        "LeaveMist",
-        "Phantom",
-        "Act2Started"
+    "splits": [
+        {
+            "splitId": "StartNewGame"
+        },
+        {
+            "splitId": "MossMotherTrans"
+        },
+        {
+            "splitId": "SilkSpearTrans"
+        },
+        {
+            "splitId": "MarrowBell"
+        },
+        {
+            "splitId": "SwiftStepTrans"
+        },
+        {
+            "splitId": "Lace1Trans"
+        },
+        {
+            "splitId": "DriftersCloakTrans"
+        },
+        {
+            "splitId": "GreymoorBell"
+        },
+        {
+            "splitId": "MoorwingTrans"
+        },
+        {
+            "splitId": "ClingGripTrans"
+        },
+        {
+            "splitId": "SisterSplinterTrans"
+        },
+        {
+            "splitId": "Widow"
+        },
+        {
+            "splitId": "BellhartStation"
+        },
+        {
+            "splitId": "HunterCrestEvo1"
+        },
+        {
+            "icon": "MossMother",
+            "name": "Moss Mothers (%s)",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "SkullTyrant1"
+        },
+        {
+            "splitId": "HuntersMarchPostMiddleArenaTransition"
+        },
+        {
+            "splitId": "SavageBeastfly1"
+        },
+        {
+            "splitId": "ShellwoodBell"
+        },
+        {
+            "splitId": "GreatConchfliesTrans"
+        },
+        {
+            "splitId": "LastJudge"
+        },
+        {
+            "splitId": "EnterMist"
+        },
+        {
+            "splitId": "LeaveMist"
+        },
+        {
+            "splitId": "Phantom"
+        },
+        {
+            "splitId": "Act2Started"
+        }
     ],
-    "names": {
-        "Menu": ["Moss Mothers (%s)"]
-    },
-    "icons": {
-        "Menu": "MossMother"
-    },
     "gameName": "Hollow Knight: Silksong"
 }

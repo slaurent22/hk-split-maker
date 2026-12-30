@@ -1,13 +1,27 @@
 {
     "categoryName": "Hiveblood%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "TramPass",
-        "HiveEntry",
-        "Hiveblood"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "HiveEntry"
+        },
+        {
+            "splitId": "Hiveblood"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

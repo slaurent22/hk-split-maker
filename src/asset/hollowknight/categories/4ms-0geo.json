@@ -1,18 +1,42 @@
 {
     "categoryName": "4 Mask Shards 0 Geo",
-    "splitIds": [
-        "KingsPass",
-        "GrubCrossroadsVengefly",
-        "MaskFragment1",
-        "GrubCrossroadsWall",
-        "GrubCrossroadsSpikes",
-        "VengefulSpirit",
-        "MaskFragment2",
-        "EnterGreenpath",
-        "GrubGreenpathCornifer",
-        "GrubGreenpathHunter",
-        "MaskFragment3",
-        "Mask1"
+    "splits": [
+        {
+            "splitId": "KingsPass"
+        },
+        {
+            "splitId": "GrubCrossroadsVengefly"
+        },
+        {
+            "splitId": "MaskFragment1"
+        },
+        {
+            "splitId": "GrubCrossroadsWall"
+        },
+        {
+            "splitId": "GrubCrossroadsSpikes"
+        },
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "MaskFragment2"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "GrubGreenpathCornifer"
+        },
+        {
+            "splitId": "GrubGreenpathHunter"
+        },
+        {
+            "splitId": "MaskFragment3"
+        },
+        {
+            "splitId": "Mask1"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

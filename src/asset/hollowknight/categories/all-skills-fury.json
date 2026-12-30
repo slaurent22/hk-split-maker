@@ -1,41 +1,91 @@
 {
     "categoryName": "All Skills",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "PlayerDeath",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MenuClaw",
-        "CycloneSlash",
-        "BlueLake",
-        "DreamNail",
-        "Menu",
-        "DashSlash",
-        "ShadeSoul",
-        "DesolateDive",
-        "BlackKnightTrans",
-        "KingsStationStation",
-        "CrystalHeart",
-        "DescendingDark",
-        "MenuIsmasTear",
-        "KingsBrand",
-        "BasinEntry",
-        "MonarchWings",
-        "ShadeCloak",
-        "HiddenStationStation",
-        "EnterAnyDream",
-        "GreatSlash",
-        "HowlingWraiths",
-        "Hegemol",
-        "AbyssShriek"
+    "splits": [
+        {
+            "splitId": "FuryOfTheFallen"
+        },
+        {
+            "splitId": "PlayerDeath"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MenuClaw"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "name": "Lemm Quitout",
+            "splitId": "Menu"
+        },
+        {
+            "splitId": "DashSlash"
+        },
+        {
+            "splitId": "ShadeSoul"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "splitId": "BlackKnightTrans"
+        },
+        {
+            "splitId": "KingsStationStation"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "DescendingDark"
+        },
+        {
+            "splitId": "MenuIsmasTear"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "BasinEntry"
+        },
+        {
+            "splitId": "MonarchWings"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "HiddenStationStation"
+        },
+        {
+            "icon": "Monomon",
+            "name": "Enter Monomon",
+            "splitId": "EnterAnyDream"
+        },
+        {
+            "splitId": "GreatSlash"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "AbyssShriek"
+        }
     ],
-    "names": {
-        "Menu": "Lemm Quitout",
-        "EnterAnyDream": "Enter Monomon"
-    },
-    "icons": {
-        "EnterAnyDream": "Monomon"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Hollow Knight",

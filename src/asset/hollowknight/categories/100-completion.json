@@ -1,195 +1,379 @@
 {
     "categoryName": "100% Completion",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "FalseKnight",
-        "VengefulSpirit",
-        "SoulCatcher",
-        "Hornet1",
-        "MothwingCloak",
-        "MantisClaw",
-        "SpellTwister",
-        "SoulMaster",
-        "DesolateDive",
-        "CrystalHeart",
-        "DescendingDark",
-        "DreamNail",
-        "SoulEater",
-        "ShamanStone",
-        "GruzMother",
-        "ShadeSoul",
-        "Flukenest",
-        "DungDefender",
-        "DefendersCrest",
-        "BrokenVessel",
-        "MonarchWings",
-        "GlowingWomb",
-        "CycloneSlash",
-        "Gorb",
-        "JonisBlessing",
-        "Grimmchild",
-        "Xero",
-        "Dreamshield",
-        "DreamWielder",
-        "Vessel1",
-        "DeepFocus",
-        "GreatSlash",
-        "ThornsOfAgony",
-        "HowlingWraiths",
-        "NoEyes",
-        "IsmasTear",
-        "Hornet2",
-        "KingsBrand",
-        "AbyssShriek",
-        "ShadeCloak",
-        "Dashmaster",
-        "MantisLords",
-        "MarkOfPride",
-        "TroupeMasterGrimm",
-        "Mask1",
-        "Grubsong",
-        "BroodingMawlek",
-        "FragileHeart",
-        "FragileGreed",
-        "FragileStrength",
-        "ElderHu",
-        "Uumuu",
-        "Monomon",
-        "SporeShroom",
-        "Marmu",
-        "TraitorLord",
-        "Hegemol",
-        "Weaversong",
-        "Galien",
-        "Nosk",
-        "SharpShadow",
-        "Mask2",
-        "HiveKnight",
-        "Hiveblood",
-        "Markoth",
-        "DashSlash",
-        "QuickSlash",
-        "ColosseumBronze",
-        "Collector",
-        "BlackKnight",
-        "Lurien",
-        "NailUpgrade1",
-        "NailUpgrade2",
-        "NailUpgrade3",
-        "GodTuner",
-        "BaldurShell",
-        "NightmareLanternDestroyed",
-        "ShapeOfUnn",
-        "DreamNail2",
-        "LifebloodHeart",
-        "Longnail",
-        "SteadyBody",
-        "QuickFocus",
-        "LifebloodCore",
-        "NailmastersGlory",
-        "GatheringSwarm",
-        "StalwartShell",
-        "HeavyBlow",
-        "Sprintmaster",
-        "Vessel2",
-        "WaywardCompass",
-        "Mask3"
+    "splits": [
+        {
+            "name": "1%",
+            "splitId": "FuryOfTheFallen"
+        },
+        {
+            "name": "2%",
+            "splitId": "FalseKnight"
+        },
+        {
+            "name": "3%",
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "name": "4%",
+            "splitId": "SoulCatcher"
+        },
+        {
+            "name": "5%",
+            "splitId": "Hornet1"
+        },
+        {
+            "name": "7%",
+            "splitId": "MothwingCloak"
+        },
+        {
+            "name": "9%",
+            "splitId": "MantisClaw"
+        },
+        {
+            "name": "10%",
+            "splitId": "SpellTwister"
+        },
+        {
+            "name": "11%",
+            "splitId": "SoulMaster"
+        },
+        {
+            "name": "12%",
+            "splitId": "DesolateDive"
+        },
+        {
+            "name": "14%",
+            "splitId": "CrystalHeart"
+        },
+        {
+            "name": "15%",
+            "splitId": "DescendingDark"
+        },
+        {
+            "name": "16%",
+            "splitId": "DreamNail"
+        },
+        {
+            "name": "17%",
+            "splitId": "SoulEater"
+        },
+        {
+            "name": "18%",
+            "splitId": "ShamanStone"
+        },
+        {
+            "name": "19%",
+            "splitId": "GruzMother"
+        },
+        {
+            "name": "20%",
+            "splitId": "ShadeSoul"
+        },
+        {
+            "name": "21%",
+            "splitId": "Flukenest"
+        },
+        {
+            "name": "22%",
+            "splitId": "DungDefender"
+        },
+        {
+            "name": "23%",
+            "splitId": "DefendersCrest"
+        },
+        {
+            "name": "24%",
+            "splitId": "BrokenVessel"
+        },
+        {
+            "name": "26%",
+            "splitId": "MonarchWings"
+        },
+        {
+            "name": "27%",
+            "splitId": "GlowingWomb"
+        },
+        {
+            "name": "28%",
+            "splitId": "CycloneSlash"
+        },
+        {
+            "name": "29%",
+            "splitId": "Gorb"
+        },
+        {
+            "name": "30%",
+            "splitId": "JonisBlessing"
+        },
+        {
+            "name": "31%",
+            "splitId": "Grimmchild"
+        },
+        {
+            "name": "32%",
+            "splitId": "Xero"
+        },
+        {
+            "name": "33%",
+            "splitId": "Dreamshield"
+        },
+        {
+            "name": "34%",
+            "splitId": "DreamWielder"
+        },
+        {
+            "name": "35%",
+            "splitId": "Vessel1"
+        },
+        {
+            "name": "36%",
+            "splitId": "DeepFocus"
+        },
+        {
+            "name": "37%",
+            "splitId": "GreatSlash"
+        },
+        {
+            "name": "38%",
+            "splitId": "ThornsOfAgony"
+        },
+        {
+            "name": "39%",
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "name": "40%",
+            "splitId": "NoEyes"
+        },
+        {
+            "name": "42%",
+            "splitId": "IsmasTear"
+        },
+        {
+            "name": "43%",
+            "splitId": "Hornet2"
+        },
+        {
+            "name": "45%",
+            "splitId": "KingsBrand"
+        },
+        {
+            "name": "46%",
+            "splitId": "AbyssShriek"
+        },
+        {
+            "name": "48%",
+            "splitId": "ShadeCloak"
+        },
+        {
+            "name": "49%",
+            "splitId": "Dashmaster"
+        },
+        {
+            "name": "50%",
+            "splitId": "MantisLords"
+        },
+        {
+            "name": "51%",
+            "splitId": "MarkOfPride"
+        },
+        {
+            "name": "52%",
+            "splitId": "TroupeMasterGrimm"
+        },
+        {
+            "name": "53%",
+            "splitId": "Mask1"
+        },
+        {
+            "name": "54%",
+            "splitId": "Grubsong"
+        },
+        {
+            "name": "55%",
+            "splitId": "BroodingMawlek"
+        },
+        {
+            "name": "56%",
+            "splitId": "FragileHeart"
+        },
+        {
+            "name": "57%",
+            "splitId": "FragileGreed"
+        },
+        {
+            "name": "58%",
+            "splitId": "FragileStrength"
+        },
+        {
+            "name": "59%",
+            "splitId": "ElderHu"
+        },
+        {
+            "name": "60%",
+            "splitId": "Uumuu"
+        },
+        {
+            "name": "61%",
+            "splitId": "Monomon"
+        },
+        {
+            "name": "62%",
+            "splitId": "SporeShroom"
+        },
+        {
+            "name": "63%",
+            "splitId": "Marmu"
+        },
+        {
+            "name": "64%",
+            "splitId": "TraitorLord"
+        },
+        {
+            "name": "65%",
+            "splitId": "Hegemol"
+        },
+        {
+            "name": "66%",
+            "splitId": "Weaversong"
+        },
+        {
+            "name": "67%",
+            "splitId": "Galien"
+        },
+        {
+            "name": "68%",
+            "splitId": "Nosk"
+        },
+        {
+            "name": "69%",
+            "splitId": "SharpShadow"
+        },
+        {
+            "name": "70%",
+            "splitId": "Mask2"
+        },
+        {
+            "name": "71%",
+            "splitId": "HiveKnight"
+        },
+        {
+            "name": "72%",
+            "splitId": "Hiveblood"
+        },
+        {
+            "name": "73%",
+            "splitId": "Markoth"
+        },
+        {
+            "name": "74%",
+            "splitId": "DashSlash"
+        },
+        {
+            "name": "75%",
+            "splitId": "QuickSlash"
+        },
+        {
+            "name": "76%",
+            "splitId": "ColosseumBronze"
+        },
+        {
+            "name": "77%",
+            "splitId": "Collector"
+        },
+        {
+            "name": "78%",
+            "splitId": "BlackKnight"
+        },
+        {
+            "name": "79%",
+            "splitId": "Lurien"
+        },
+        {
+            "name": "80%",
+            "splitId": "NailUpgrade1"
+        },
+        {
+            "name": "81%",
+            "splitId": "NailUpgrade2"
+        },
+        {
+            "name": "82%",
+            "splitId": "NailUpgrade3"
+        },
+        {
+            "name": "83%",
+            "splitId": "GodTuner"
+        },
+        {
+            "name": "84%",
+            "splitId": "BaldurShell"
+        },
+        {
+            "name": "85%",
+            "splitId": "NightmareLanternDestroyed"
+        },
+        {
+            "name": "86%",
+            "splitId": "ShapeOfUnn"
+        },
+        {
+            "name": "87%",
+            "splitId": "DreamNail2"
+        },
+        {
+            "name": "88%",
+            "splitId": "LifebloodHeart"
+        },
+        {
+            "name": "89%",
+            "splitId": "Longnail"
+        },
+        {
+            "name": "90%",
+            "splitId": "SteadyBody"
+        },
+        {
+            "name": "91%",
+            "splitId": "QuickFocus"
+        },
+        {
+            "name": "92%",
+            "splitId": "LifebloodCore"
+        },
+        {
+            "name": "93%",
+            "splitId": "NailmastersGlory"
+        },
+        {
+            "name": "94%",
+            "splitId": "GatheringSwarm"
+        },
+        {
+            "name": "95%",
+            "splitId": "StalwartShell"
+        },
+        {
+            "name": "96%",
+            "splitId": "HeavyBlow"
+        },
+        {
+            "name": "97%",
+            "splitId": "Sprintmaster"
+        },
+        {
+            "name": "98%",
+            "splitId": "Vessel2"
+        },
+        {
+            "name": "99%",
+            "splitId": "WaywardCompass"
+        },
+        {
+            "name": "100%",
+            "splitId": "Mask3"
+        }
     ],
-    "names": {
-        "FuryOfTheFallen": "1%",
-        "FalseKnight": "2%",
-        "VengefulSpirit": "3%",
-        "SoulCatcher": "4%",
-        "Hornet1": "5%",
-        "MothwingCloak": "7%",
-        "MantisClaw": "9%",
-        "SpellTwister": "10%",
-        "SoulMaster": "11%",
-        "DesolateDive": "12%",
-        "CrystalHeart": "14%",
-        "DescendingDark": "15%",
-        "DreamNail": "16%",
-        "SoulEater": "17%",
-        "ShamanStone": "18%",
-        "GruzMother": "19%",
-        "ShadeSoul": "20%",
-        "Flukenest": "21%",
-        "DungDefender": "22%",
-        "DefendersCrest": "23%",
-        "BrokenVessel": "24%",
-        "MonarchWings": "26%",
-        "GlowingWomb": "27%",
-        "CycloneSlash": "28%",
-        "Gorb": "29%",
-        "JonisBlessing": "30%",
-        "Grimmchild": "31%",
-        "Xero": "32%",
-        "Dreamshield": "33%",
-        "DreamWielder": "34%",
-        "Vessel1": "35%",
-        "DeepFocus": "36%",
-        "GreatSlash": "37%",
-        "ThornsOfAgony": "38%",
-        "HowlingWraiths": "39%",
-        "NoEyes": "40%",
-        "IsmasTear": "42%",
-        "Hornet2": "43%",
-        "KingsBrand": "45%",
-        "AbyssShriek": "46%",
-        "ShadeCloak": "48%",
-        "Dashmaster": "49%",
-        "MantisLords": "50%",
-        "MarkOfPride": "51%",
-        "TroupeMasterGrimm": "52%",
-        "Mask1": "53%",
-        "Grubsong": "54%",
-        "BroodingMawlek": "55%",
-        "FragileHeart": "56%",
-        "FragileGreed": "57%",
-        "FragileStrength": "58%",
-        "ElderHu": "59%",
-        "Uumuu": "60%",
-        "Monomon": "61%",
-        "SporeShroom": "62%",
-        "Marmu": "63%",
-        "TraitorLord": "64%",
-        "Hegemol": "65%",
-        "Weaversong": "66%",
-        "Galien": "67%",
-        "Nosk": "68%",
-        "SharpShadow": "69%",
-        "Mask2": "70%",
-        "HiveKnight": "71%",
-        "Hiveblood": "72%",
-        "Markoth": "73%",
-        "DashSlash": "74%",
-        "QuickSlash": "75%",
-        "ColosseumBronze": "76%",
-        "Collector": "77%",
-        "BlackKnight": "78%",
-        "Lurien": "79%",
-        "NailUpgrade1": "80%",
-        "NailUpgrade2": "81%",
-        "NailUpgrade3": "82%",
-        "GodTuner": "83%",
-        "BaldurShell": "84%",
-        "NightmareLanternDestroyed": "85%",
-        "ShapeOfUnn": "86%",
-        "DreamNail2": "87%",
-        "LifebloodHeart": "88%",
-        "Longnail": "89%",
-        "SteadyBody": "90%",
-        "QuickFocus": "91%",
-        "LifebloodCore": "92%",
-        "NailmastersGlory": "93%",
-        "GatheringSwarm": "94%",
-        "StalwartShell": "95%",
-        "HeavyBlow": "96%",
-        "Sprintmaster": "97%",
-        "Vessel2": "98%",
-        "WaywardCompass": "99%",
-        "Mask3": "100%"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Completion",

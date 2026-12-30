@@ -1,6 +1,13 @@
 {
     "categoryName": "Who%",
-    "splitIds": ["BenchAny", "GrubQueensGardensUpper"],
+    "splits": [
+        {
+            "splitId": "BenchAny"
+        },
+        {
+            "splitId": "GrubQueensGardensUpper"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "variables": {

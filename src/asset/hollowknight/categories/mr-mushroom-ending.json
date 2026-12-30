@@ -1,20 +1,48 @@
 {
     "categoryName": "Mr. Mushroom Ending",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BlueLake",
-        "DreamNail",
-        "BlackKnight",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "Uumuu",
-        "SporeShroom",
-        "Hegemol",
-        "MrMushroom1",
-        "MrMushroom7"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "BlackKnight"
+        },
+        {
+            "splitId": "LumaflyLantern"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "Uumuu"
+        },
+        {
+            "splitId": "SporeShroom"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "MrMushroom1"
+        },
+        {
+            "splitId": "MrMushroom7"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

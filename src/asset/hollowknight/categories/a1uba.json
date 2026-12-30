@@ -1,6 +1,19 @@
 {
     "categoryName": "A1uba%",
-    "splitIds": ["VengefulSpirit", "EnterGreenpath", "MothwingCloak", "Aluba"],
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "Aluba"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

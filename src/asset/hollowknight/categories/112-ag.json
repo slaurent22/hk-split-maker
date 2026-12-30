@@ -1,73 +1,152 @@
 {
     "categoryName": "112% APB",
-    "splitIds": [
-        "FungalWastesEntry",
-        "MenuClaw",
-        "MothwingCloak",
-        "DreamNail",
-        "SeerDeparts",
-        "NightmareLantern",
-        "Grimmchild",
-        "TransFlame3",
-        "Grimmchild2",
-        "TransFlame3",
-        "NightmareKingGrimm",
-        "CatacombsEntry",
-        "Lurien",
-        "Collector",
-        "KingsBrand",
-        "LittleFool",
-        "ColosseumSilverUnlocked",
-        "ColosseumGoldUnlocked",
-        "ColosseumGold",
-        "FalseKnight",
-        "Monomon",
-        "MantisLords",
-        "HegemolDreamer",
-        "Pantheon1to4Entry",
-        "-GodhomeBench",
-        "Pantheon1",
-        "-GodhomeBench",
-        "Pantheon2",
-        "-GodhomeBench",
-        "Pantheon3",
-        "-GodhomeBench",
-        "Pantheon4",
-        "Pantheon5Entry",
-        "-GodhomeBench",
-        "-GodhomeBench",
-        "-GodhomeBench",
-        "-GodhomeLoreRoom",
-        "-GodhomeBench",
-        "-GodhomeLoreRoom",
-        "-GodhomeLoreRoom",
-        "RadianceP",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "splitId": "FungalWastesEntry"
+        },
+        {
+            "splitId": "MenuClaw"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "SeerDeparts"
+        },
+        {
+            "splitId": "NightmareLantern"
+        },
+        {
+            "splitId": "Grimmchild"
+        },
+        {
+            "name": "Grimmkin Novice Exit",
+            "splitId": "TransFlame3"
+        },
+        {
+            "splitId": "Grimmchild2"
+        },
+        {
+            "name": "Grimmkin Master Exit",
+            "splitId": "TransFlame3"
+        },
+        {
+            "splitId": "NightmareKingGrimm"
+        },
+        {
+            "splitId": "CatacombsEntry"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "Collector"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "LittleFool"
+        },
+        {
+            "name": "Trial of the Warrior",
+            "splitId": "ColosseumSilverUnlocked"
+        },
+        {
+            "name": "Trial of the Conqueror",
+            "splitId": "ColosseumGoldUnlocked"
+        },
+        {
+            "name": "Trial of the Fool",
+            "splitId": "ColosseumGold"
+        },
+        {
+            "splitId": "FalseKnight"
+        },
+        {
+            "splitId": "Monomon"
+        },
+        {
+            "splitId": "MantisLords"
+        },
+        {
+            "splitId": "HegemolDreamer"
+        },
+        {
+            "name": "Enter Pantheon 1",
+            "splitId": "Pantheon1to4Entry"
+        },
+        {
+            "name": "Enter Gorb",
+            "splitId": "-GodhomeBench"
+        },
+        {
+            "splitId": "Pantheon1"
+        },
+        {
+            "name": "Enter Marmu",
+            "splitId": "-GodhomeBench"
+        },
+        {
+            "splitId": "Pantheon2"
+        },
+        {
+            "name": "Enter Galien",
+            "splitId": "-GodhomeBench"
+        },
+        {
+            "splitId": "Pantheon3"
+        },
+        {
+            "name": "Enter Failed Champion",
+            "splitId": "-GodhomeBench"
+        },
+        {
+            "splitId": "Pantheon4"
+        },
+        {
+            "splitId": "Pantheon5Entry"
+        },
+        {
+            "name": "Enter Xero",
+            "splitId": "-GodhomeBench"
+        },
+        {
+            "name": "Enter Marmu",
+            "splitId": "-GodhomeBench"
+        },
+        {
+            "name": "Enter Hive Knight",
+            "splitId": "-GodhomeBench"
+        },
+        {
+            "name": "Enter Watcher Knights",
+            "splitId": "-GodhomeLoreRoom"
+        },
+        {
+            "name": "Enter Enraged Guardian",
+            "splitId": "-GodhomeBench"
+        },
+        {
+            "name": "Enter Soul Tyrant",
+            "splitId": "-GodhomeLoreRoom"
+        },
+        {
+            "name": "Enter Pure Vessel",
+            "splitId": "-GodhomeLoreRoom"
+        },
+        {
+            "name": "Pantheon of Hallownest",
+            "splitId": "RadianceP"
+        },
+        {
+            "name": "Hollow Knight Scream",
+            "splitId": "UnchainedHollowKnight"
+        }
     ],
-    "names": {
-        "TransFlame3": ["Grimmkin Novice Exit", "Grimmkin Master Exit"],
-        "ColosseumSilverUnlocked": "Trial of the Warrior",
-        "ColosseumGoldUnlocked": "Trial of the Conqueror",
-        "ColosseumGold": "Trial of the Fool",
-        "Pantheon1to4Entry": "Enter Pantheon 1",
-        "GodhomeBench": [
-            "Enter Gorb",
-            "Enter Marmu",
-            "Enter Galien",
-            "Enter Failed Champion",
-            "Enter Xero",
-            "Enter Marmu",
-            "Enter Hive Knight",
-            "Enter Enraged Guardian"
-        ],
-        "GodhomeLoreRoom": [
-            "Enter Watcher Knights",
-            "Enter Soul Tyrant",
-            "Enter Pure Vessel"
-        ],
-        "RadianceP": "Pantheon of Hallownest",
-        "UnchainedHollowKnight": "Hollow Knight Scream"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Hollow Knight",

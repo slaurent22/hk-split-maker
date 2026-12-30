@@ -1,44 +1,96 @@
 {
     "categoryName": "Ghostbusters",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BlueLake",
-        "RestingGroundsStation",
-        "BenchAny",
-        "GalienEssence",
-        "TramPass",
-        "SavedCloth",
-        "SimpleKey",
-        "EnterHiveKnight",
-        "OnObtainGhostVespa",
-        "EnterHornet2",
-        "KingsBrand",
-        "OnObtainGhostPoggy",
-        "AbyssDoor",
-        "ShadeCloak",
-        "HiddenStationStation",
-        "SpiritGladeOpen",
-        "Menu",
-        "OnObtainGhostGravedigger",
-        "OnObtainGhostJoni",
-        "QueensGardensEntry",
-        "OnObtainGhostCaelifFera",
-        "QueensGardensPostArenaTransition",
-        "OnObtainGhostCloth"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "name": "Blue Lake (1U)",
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "RestingGroundsStation"
+        },
+        {
+            "name": "Deepnest Spa Bench (1U) (Any Bench)",
+            "splitId": "BenchAny"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "name": "Save Cloth (B)",
+            "splitId": "SavedCloth"
+        },
+        {
+            "name": "Simple Key",
+            "splitId": "SimpleKey"
+        },
+        {
+            "splitId": "EnterHiveKnight"
+        },
+        {
+            "splitId": "OnObtainGhostVespa"
+        },
+        {
+            "splitId": "EnterHornet2"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "OnObtainGhostPoggy"
+        },
+        {
+            "splitId": "AbyssDoor"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "HiddenStationStation"
+        },
+        {
+            "name": "Sprit Glade Door (1U, B)",
+            "splitId": "SpiritGladeOpen"
+        },
+        {
+            "name": "Glade Cleared (Main Menu)",
+            "splitId": "Menu"
+        },
+        {
+            "name": "Gravedigger (1U, B, 2U)",
+            "splitId": "OnObtainGhostGravedigger"
+        },
+        {
+            "splitId": "OnObtainGhostJoni"
+        },
+        {
+            "splitId": "QueensGardensEntry"
+        },
+        {
+            "splitId": "OnObtainGhostCaelifFera"
+        },
+        {
+            "name": "QG Arena Exit",
+            "splitId": "QueensGardensPostArenaTransition"
+        },
+        {
+            "splitId": "OnObtainGhostCloth"
+        }
     ],
-    "names": {
-        "BlueLake": "Blue Lake (1U)",
-        "BenchAny": "Deepnest Spa Bench (1U) (Any Bench)",
-        "SavedCloth": "Save Cloth (B)",
-        "SimpleKey": "Simple Key",
-        "SpiritGladeOpen": "Sprit Glade Door (1U, B)",
-        "Menu": "Glade Cleared (Main Menu)",
-        "OnObtainGhostGravedigger": "Gravedigger (1U, B, 2U)",
-        "QueensGardensPostArenaTransition": "QG Arena Exit"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "variables": {

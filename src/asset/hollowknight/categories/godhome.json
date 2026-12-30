@@ -1,100 +1,265 @@
 {
     "categoryName": "Godhome",
-    "splitIds": [
-        "Pantheon1to4Entry",
-        "-VengeflyKingP",
-        "-GruzMotherP",
-        "-FalseKnightP",
-        "-MassiveMossChargerP",
-        "-Hornet1P",
-        "-GorbP",
-        "-DungDefenderP",
-        "-SoulWarriorP",
-        "-BroodingMawlekP",
-        "OroMatoNailBrosP",
-        "-XeroP",
-        "-CrystalGuardianP",
-        "-SoulMasterP",
-        "-OblobblesP",
-        "-MantisLordsP",
-        "-MarmuP",
-        "-NoskP",
-        "-FlukemarmP",
-        "-BrokenVesselP",
-        "SheoPaintmasterP",
-        "-HiveKnightP",
-        "-ElderHuP",
-        "-CollectorP",
-        "-GodTamerP",
-        "-TroupeMasterGrimmP",
-        "-GalienP",
-        "-GreyPrinceZoteP",
-        "-UumuuP",
-        "-Hornet2P",
-        "SlyP",
-        "-EnragedGuardianP",
-        "-LostKinP",
-        "-NoEyesP",
-        "-TraitorLordP",
-        "-WhiteDefenderP",
-        "-FailedChampionP",
-        "-MarkothP",
-        "-WatcherKnightsP",
-        "-SoulTyrantP",
-        "PureVesselP",
-        "Pantheon5Entry",
-        "-VengeflyKingP",
-        "-GruzMotherP",
-        "-FalseKnightP",
-        "-MassiveMossChargerP",
-        "-Hornet1P",
-        "-GorbP",
-        "-DungDefenderP",
-        "-SoulWarriorP",
-        "-BroodingMawlekP",
-        "-OroMatoNailBrosP",
-        "-XeroP",
-        "-CrystalGuardianP",
-        "-SoulMasterP",
-        "-OblobblesP",
-        "-MantisLordsP",
-        "-MarmuP",
-        "-FlukemarmP",
-        "-BrokenVesselP",
-        "-GalienP",
-        "-SheoPaintmasterP",
-        "-HiveKnightP",
-        "-ElderHuP",
-        "-CollectorP",
-        "-GodTamerP",
-        "-TroupeMasterGrimmP",
-        "-WatcherKnightsP",
-        "-UumuuP",
-        "-NoskHornetP",
-        "-SlyP",
-        "-Hornet2P",
-        "-EnragedGuardianP",
-        "-LostKinP",
-        "-NoEyesP",
-        "-TraitorLordP",
-        "-WhiteDefenderP",
-        "-SoulTyrantP",
-        "-MarkothP",
-        "-GreyPrinceZoteP",
-        "-FailedChampionP",
-        "-NightmareKingGrimmP",
-        "-PureVesselP"
+    "splits": [
+        {
+            "name": "Enter Pantheon 1",
+            "splitId": "Pantheon1to4Entry"
+        },
+        {
+            "splitId": "-VengeflyKingP"
+        },
+        {
+            "splitId": "-GruzMotherP"
+        },
+        {
+            "splitId": "-FalseKnightP"
+        },
+        {
+            "splitId": "-MassiveMossChargerP"
+        },
+        {
+            "splitId": "-Hornet1P"
+        },
+        {
+            "splitId": "-GorbP"
+        },
+        {
+            "splitId": "-DungDefenderP"
+        },
+        {
+            "splitId": "-SoulWarriorP"
+        },
+        {
+            "splitId": "-BroodingMawlekP"
+        },
+        {
+            "name": "{Pantheon of the Master} Oro & Mato",
+            "splitId": "OroMatoNailBrosP"
+        },
+        {
+            "splitId": "-XeroP"
+        },
+        {
+            "splitId": "-CrystalGuardianP"
+        },
+        {
+            "splitId": "-SoulMasterP"
+        },
+        {
+            "splitId": "-OblobblesP"
+        },
+        {
+            "splitId": "-MantisLordsP"
+        },
+        {
+            "splitId": "-MarmuP"
+        },
+        {
+            "splitId": "-NoskP"
+        },
+        {
+            "splitId": "-FlukemarmP"
+        },
+        {
+            "splitId": "-BrokenVesselP"
+        },
+        {
+            "name": "{Pantheon of the Artist} Sheo",
+            "splitId": "SheoPaintmasterP"
+        },
+        {
+            "splitId": "-HiveKnightP"
+        },
+        {
+            "splitId": "-ElderHuP"
+        },
+        {
+            "splitId": "-CollectorP"
+        },
+        {
+            "splitId": "-GodTamerP"
+        },
+        {
+            "splitId": "-TroupeMasterGrimmP"
+        },
+        {
+            "splitId": "-GalienP"
+        },
+        {
+            "splitId": "-GreyPrinceZoteP"
+        },
+        {
+            "splitId": "-UumuuP"
+        },
+        {
+            "splitId": "-Hornet2P"
+        },
+        {
+            "name": "{Pantheon of the Sage} Sly",
+            "splitId": "SlyP"
+        },
+        {
+            "splitId": "-EnragedGuardianP"
+        },
+        {
+            "splitId": "-LostKinP"
+        },
+        {
+            "splitId": "-NoEyesP"
+        },
+        {
+            "splitId": "-TraitorLordP"
+        },
+        {
+            "splitId": "-WhiteDefenderP"
+        },
+        {
+            "splitId": "-FailedChampionP"
+        },
+        {
+            "splitId": "-MarkothP"
+        },
+        {
+            "splitId": "-WatcherKnightsP"
+        },
+        {
+            "splitId": "-SoulTyrantP"
+        },
+        {
+            "name": "{Pantheon of the Knight} Pure Vessel",
+            "splitId": "PureVesselP"
+        },
+        {
+            "splitId": "Pantheon5Entry"
+        },
+        {
+            "splitId": "-VengeflyKingP"
+        },
+        {
+            "splitId": "-GruzMotherP"
+        },
+        {
+            "splitId": "-FalseKnightP"
+        },
+        {
+            "splitId": "-MassiveMossChargerP"
+        },
+        {
+            "splitId": "-Hornet1P"
+        },
+        {
+            "splitId": "-GorbP"
+        },
+        {
+            "splitId": "-DungDefenderP"
+        },
+        {
+            "splitId": "-SoulWarriorP"
+        },
+        {
+            "splitId": "-BroodingMawlekP"
+        },
+        {
+            "name": "Oro & Mato",
+            "splitId": "-OroMatoNailBrosP"
+        },
+        {
+            "splitId": "-XeroP"
+        },
+        {
+            "splitId": "-CrystalGuardianP"
+        },
+        {
+            "splitId": "-SoulMasterP"
+        },
+        {
+            "splitId": "-OblobblesP"
+        },
+        {
+            "splitId": "-MantisLordsP"
+        },
+        {
+            "splitId": "-MarmuP"
+        },
+        {
+            "splitId": "-FlukemarmP"
+        },
+        {
+            "splitId": "-BrokenVesselP"
+        },
+        {
+            "splitId": "-GalienP"
+        },
+        {
+            "name": "Sheo",
+            "splitId": "-SheoPaintmasterP"
+        },
+        {
+            "splitId": "-HiveKnightP"
+        },
+        {
+            "splitId": "-ElderHuP"
+        },
+        {
+            "splitId": "-CollectorP"
+        },
+        {
+            "splitId": "-GodTamerP"
+        },
+        {
+            "splitId": "-TroupeMasterGrimmP"
+        },
+        {
+            "splitId": "-WatcherKnightsP"
+        },
+        {
+            "splitId": "-UumuuP"
+        },
+        {
+            "splitId": "-NoskHornetP"
+        },
+        {
+            "name": "Sly",
+            "splitId": "-SlyP"
+        },
+        {
+            "splitId": "-Hornet2P"
+        },
+        {
+            "splitId": "-EnragedGuardianP"
+        },
+        {
+            "splitId": "-LostKinP"
+        },
+        {
+            "splitId": "-NoEyesP"
+        },
+        {
+            "splitId": "-TraitorLordP"
+        },
+        {
+            "splitId": "-WhiteDefenderP"
+        },
+        {
+            "splitId": "-SoulTyrantP"
+        },
+        {
+            "splitId": "-MarkothP"
+        },
+        {
+            "splitId": "-GreyPrinceZoteP"
+        },
+        {
+            "splitId": "-FailedChampionP"
+        },
+        {
+            "splitId": "-NightmareKingGrimmP"
+        },
+        {
+            "name": "Pure Vessel",
+            "splitId": "-PureVesselP"
+        }
     ],
-    "names": {
-        "Pantheon1to4Entry": "Enter Pantheon 1",
-        "OroMatoNailBrosP": [
-            "{Pantheon of the Master} Oro & Mato",
-            "Oro & Mato"
-        ],
-        "SheoPaintmasterP": ["{Pantheon of the Artist} Sheo", "Sheo"],
-        "SlyP": ["{Pantheon of the Sage} Sly", "Sly"],
-        "PureVesselP": ["{Pantheon of the Knight} Pure Vessel", "Pure Vessel"]
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Absolute Radiance",

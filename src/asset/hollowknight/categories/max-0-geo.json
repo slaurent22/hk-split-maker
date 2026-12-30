@@ -1,101 +1,278 @@
 {
     "categoryName": "Max% 0 Geo",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "MaskShardGoam",
-        "BlueLake",
-        "DreamNail",
-        "CycloneSlash",
-        "GorbEssence",
-        "NightmareLantern",
-        "JonisBlessing",
-        "Grimmchild",
-        "EnterSanctum",
-        "SpellTwister",
-        "DesolateDive",
-        "Flame1",
-        "ElderHuEssence",
-        "MaskShardQueensStation",
-        "HowlingWraiths",
-        "Flame2",
-        "ThornsOfAgony",
-        "SoulTyrantEssence",
-        "CrystalGuardian1",
-        "CrystalHeart",
-        "TransDescendingDark",
-        "XeroEssence",
-        "DeepFocus",
-        "Flame3",
-        "Grimmchild2",
-        "Flame1",
-        "MaskShardGrubfather",
-        "FailedChampionEssence",
-        "GlowingWomb",
-        "Dreamshield",
-        "Flame2",
-        "IsmasTear",
-        "Flame3",
-        "KingsBrand",
-        "BrokenVessel",
-        "LostKinEssence",
-        "AbyssShriek",
-        "ShadeCloak",
-        "MaskShardWaterways",
-        "Dashmaster",
-        "BrettaRescued",
-        "MarkOfPride",
-        "MaskShardFungalCore",
-        "DefendersCrest",
-        "TroupeMasterGrimm",
-        "MaskShardEnragedGuardian",
-        "MaskShardBretta",
-        "MaskShardMawlek",
-        "Monomon",
-        "VesselFragGreenpath",
-        "GreatSlash",
-        "MaskShardStoneSanctuary",
-        "LoveKey",
-        "SporeShroom",
-        "MarmuEssence",
-        "Hegemol",
-        "BrummFlame",
-        "Weaversong",
-        "GalienEssence",
-        "TramPass",
-        "Nosk",
-        "SharpShadow",
-        "VesselFragGarpedes",
-        "MaskShardHive",
-        "Hiveblood",
-        "MarkothEssence",
-        "QuickSlash",
-        "Collector",
-        "Lurien",
-        "WhiteDefenderEssence",
-        "SoulEater",
-        "FlowerQuest",
-        "WhiteFragmentLeft",
-        "SeerDeparts",
-        "NightmareLanternDestroyed",
-        "BaldurShell",
-        "ShapeOfUnn",
-        "LifebloodCore",
-        "Kingsoul",
-        "Flukenest",
-        "Pantheon1to4Entry",
-        "OroMatoNailBrosP",
-        "SlyP",
-        "GrubberflysElegy"
+    "splits": [
+        {
+            "splitId": "VengefulSpirit"
+        },
+        {
+            "splitId": "EnterGreenpath"
+        },
+        {
+            "splitId": "MothwingCloak"
+        },
+        {
+            "splitId": "MantisClaw"
+        },
+        {
+            "splitId": "MaskShardGoam"
+        },
+        {
+            "splitId": "BlueLake"
+        },
+        {
+            "splitId": "DreamNail"
+        },
+        {
+            "splitId": "CycloneSlash"
+        },
+        {
+            "splitId": "GorbEssence"
+        },
+        {
+            "splitId": "NightmareLantern"
+        },
+        {
+            "splitId": "JonisBlessing"
+        },
+        {
+            "splitId": "Grimmchild"
+        },
+        {
+            "splitId": "EnterSanctum"
+        },
+        {
+            "splitId": "SpellTwister"
+        },
+        {
+            "splitId": "DesolateDive"
+        },
+        {
+            "name": "Storerooms Flame",
+            "splitId": "Flame1"
+        },
+        {
+            "splitId": "ElderHuEssence"
+        },
+        {
+            "splitId": "MaskShardQueensStation"
+        },
+        {
+            "splitId": "HowlingWraiths"
+        },
+        {
+            "name": "Greenpath Flame",
+            "splitId": "Flame2"
+        },
+        {
+            "splitId": "ThornsOfAgony"
+        },
+        {
+            "splitId": "SoulTyrantEssence"
+        },
+        {
+            "splitId": "CrystalGuardian1"
+        },
+        {
+            "splitId": "CrystalHeart"
+        },
+        {
+            "splitId": "TransDescendingDark"
+        },
+        {
+            "splitId": "XeroEssence"
+        },
+        {
+            "splitId": "DeepFocus"
+        },
+        {
+            "name": "Peak Flame",
+            "splitId": "Flame3"
+        },
+        {
+            "splitId": "Grimmchild2"
+        },
+        {
+            "name": "King's Pass Flame",
+            "splitId": "Flame1"
+        },
+        {
+            "splitId": "MaskShardGrubfather"
+        },
+        {
+            "splitId": "FailedChampionEssence"
+        },
+        {
+            "splitId": "GlowingWomb"
+        },
+        {
+            "splitId": "Dreamshield"
+        },
+        {
+            "name": "Resting Grounds Flame",
+            "splitId": "Flame2"
+        },
+        {
+            "splitId": "IsmasTear"
+        },
+        {
+            "name": "Kingdom's Edge Flame",
+            "splitId": "Flame3"
+        },
+        {
+            "splitId": "KingsBrand"
+        },
+        {
+            "splitId": "BrokenVessel"
+        },
+        {
+            "splitId": "LostKinEssence"
+        },
+        {
+            "splitId": "AbyssShriek"
+        },
+        {
+            "splitId": "ShadeCloak"
+        },
+        {
+            "splitId": "MaskShardWaterways"
+        },
+        {
+            "splitId": "Dashmaster"
+        },
+        {
+            "splitId": "BrettaRescued"
+        },
+        {
+            "splitId": "MarkOfPride"
+        },
+        {
+            "splitId": "MaskShardFungalCore"
+        },
+        {
+            "splitId": "DefendersCrest"
+        },
+        {
+            "splitId": "TroupeMasterGrimm"
+        },
+        {
+            "splitId": "MaskShardEnragedGuardian"
+        },
+        {
+            "splitId": "MaskShardBretta"
+        },
+        {
+            "splitId": "MaskShardMawlek"
+        },
+        {
+            "splitId": "Monomon"
+        },
+        {
+            "splitId": "VesselFragGreenpath"
+        },
+        {
+            "splitId": "GreatSlash"
+        },
+        {
+            "splitId": "MaskShardStoneSanctuary"
+        },
+        {
+            "splitId": "LoveKey"
+        },
+        {
+            "splitId": "SporeShroom"
+        },
+        {
+            "splitId": "MarmuEssence"
+        },
+        {
+            "splitId": "Hegemol"
+        },
+        {
+            "splitId": "BrummFlame"
+        },
+        {
+            "splitId": "Weaversong"
+        },
+        {
+            "splitId": "GalienEssence"
+        },
+        {
+            "splitId": "TramPass"
+        },
+        {
+            "splitId": "Nosk"
+        },
+        {
+            "splitId": "SharpShadow"
+        },
+        {
+            "splitId": "VesselFragGarpedes"
+        },
+        {
+            "splitId": "MaskShardHive"
+        },
+        {
+            "splitId": "Hiveblood"
+        },
+        {
+            "splitId": "MarkothEssence"
+        },
+        {
+            "splitId": "QuickSlash"
+        },
+        {
+            "splitId": "Collector"
+        },
+        {
+            "splitId": "Lurien"
+        },
+        {
+            "splitId": "WhiteDefenderEssence"
+        },
+        {
+            "splitId": "SoulEater"
+        },
+        {
+            "splitId": "FlowerQuest"
+        },
+        {
+            "splitId": "WhiteFragmentLeft"
+        },
+        {
+            "splitId": "SeerDeparts"
+        },
+        {
+            "splitId": "NightmareLanternDestroyed"
+        },
+        {
+            "splitId": "BaldurShell"
+        },
+        {
+            "splitId": "ShapeOfUnn"
+        },
+        {
+            "splitId": "LifebloodCore"
+        },
+        {
+            "splitId": "Kingsoul"
+        },
+        {
+            "splitId": "Flukenest"
+        },
+        {
+            "name": "Enter Pantheon 1",
+            "splitId": "Pantheon1to4Entry"
+        },
+        {
+            "splitId": "OroMatoNailBrosP"
+        },
+        {
+            "splitId": "SlyP"
+        },
+        {
+            "splitId": "GrubberflysElegy"
+        }
     ],
-    "names": {
-        "Flame1": ["Storerooms Flame", "King's Pass Flame"],
-        "Flame2": ["Greenpath Flame", "Resting Grounds Flame"],
-        "Flame3": ["Peak Flame", "Kingdom's Edge Flame"],
-        "Pantheon1to4Entry": "Enter Pantheon 1"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Hollow Knight",
