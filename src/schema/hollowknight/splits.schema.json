@@ -65,7 +65,9 @@
                     },
                     "splitId": {
                         "description": "The autosplit id. Prefix with - to make it a subsplit.",
-                        "oneOf": []
+                        "enum": [],
+                        "enumDescriptions": [],
+                        "type": "string"
                     }
                 },
                 "required": ["splitId"],
