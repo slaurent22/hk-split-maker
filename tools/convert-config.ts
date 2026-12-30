@@ -189,7 +189,7 @@ function getSplitsWithCustomConfig({
   return result;
 }
 
-async function convertConfig(path: string, game: Game): Promise<void> {
+export async function convertConfig(path: string, game: Game): Promise<void> {
   const config = (await readJSON(path)) as Partial<OldConfig>;
   if (!config) {
     console.error(`Failed to read from ${path}`);
@@ -214,22 +214,22 @@ async function convertConfig(path: string, game: Game): Promise<void> {
   await writeJSON(path, newConfig);
 }
 
-async function main(): Promise<void> {
-  const [path, game] = process.argv.slice(2);
-  if (!path) {
-    console.error(
-      "Usage: convert-config.ts <file.json> [hollowknight|silksong]",
-    );
-    process.exit(1);
-  }
-  if (!["hollowknight", "silksong"].includes(game)) {
-    console.error(
-      "Usage: convert-config.ts <file.json> [hollowknight|silksong]",
-    );
-    process.exit(1);
-  }
+// async function main(): Promise<void> {
+//   const [path, game] = process.argv.slice(2);
+//   if (!path) {
+//     console.error(
+//       "Usage: convert-config.ts <file.json> [hollowknight|silksong]",
+//     );
+//     process.exit(1);
+//   }
+//   if (!["hollowknight", "silksong"].includes(game)) {
+//     console.error(
+//       "Usage: convert-config.ts <file.json> [hollowknight|silksong]",
+//     );
+//     process.exit(1);
+//   }
 
-  await convertConfig(path, game as Game);
-}
+//   await convertConfig(path, game as Game);
+// }
 
-await main();
+// await main();

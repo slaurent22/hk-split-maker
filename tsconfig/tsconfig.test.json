@@ -8,6 +8,6 @@
         "../tests",
         "../e2e",
         "../tools/print-lss.ts",
-        "../tools/convert-config.ts"
+        "../tools/convert-config*.ts"
     ]
 }
