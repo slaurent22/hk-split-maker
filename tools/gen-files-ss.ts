@@ -17,10 +17,7 @@ async function createEvery(parsedSplits: Array<ParsedSplit>): Promise<void> {
   // biome-ignore assist/source/useSortedKeys: maintain output order for every.json
   const every = {
     categoryName: "EVERY AUTOSPLIT",
-    splits: [
-      { splitId: "StartNewGame" },
-      ...parsedSplits.map(({ id }) => ({ splitId: id })),
-    ],
+    splits: [{ id: "StartNewGame" }, ...parsedSplits.map(({ id }) => ({ id }))],
     gameName: "Hollow Knight: Silksong Category Extensions",
   };
   await writeJSON(FILE.EVERY, every);
