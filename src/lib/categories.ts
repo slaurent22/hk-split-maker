@@ -5,6 +5,7 @@
 */
 import HKCategoryDirectory from "../asset/hollowknight/category-directory.json";
 import SSCategoryDirectory from "../asset/silksong/category-directory.json";
+import { stringifyConfig } from "../components/SplitMaker/utils/stringifyConfig";
 import type { Game } from "../lib/game-param";
 
 export interface CategoryDefinition {
@@ -47,5 +48,5 @@ export async function getCategoryConfigJSON(
   if (!load) {
     throw new Error(`Unknown category "${fileName}" for game "${game}"`);
   }
-  return JSON.stringify(await load(), null, 4);
+  return stringifyConfig(await load());
 }

@@ -12,6 +12,7 @@ import type { SplitOption } from "./SplitSelectOption";
 import "react-tabs/style/react-tabs.css";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
+import { stringifyConfig } from "../SplitMaker/utils/stringifyConfig";
 import AddFirstAutosplit from "./AddFirstAutosplit";
 import EndTriggeringAutosplit from "./EndTriggeringAutosplit";
 import SingleAutosplitSelect from "./SingleAutosplitSelect";
@@ -60,7 +61,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
   };
 
   const onChangeParsedConfig = (value: Partial<Config>): void => {
-    onChange(JSON.stringify(value, null, 4));
+    onChange(stringifyConfig(value));
   };
 
   const onChangeSplitSelect = (split: SplitOption | null): void => {
@@ -75,7 +76,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
     try {
       const currentConfig = JSON5.parse<Config>(currentValue);
       currentConfig.splits.push({ splitId: split.value });
-      editorRef.current.setValue(`${JSON.stringify(currentConfig, null, 4)}\n`);
+      editorRef.current.setValue(`${stringifyConfig(currentConfig)}\n`);
     } catch (e) {
       console.error("Failed to parse config from editor:", e);
     }

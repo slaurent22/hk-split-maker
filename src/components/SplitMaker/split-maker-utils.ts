@@ -20,6 +20,7 @@ import {
   isAutosplitIdSubsplit,
 } from "../../lib/lss";
 import { splitsFunctions } from "../../lib/splits";
+import { stringifyConfig } from "./utils/stringifyConfig";
 
 const OUTDATED_HOLLOWKNIGHT_BUILTINS: Set<string> = new Set([]);
 const OUTDATED_SILKSONG_BUILTINS: Set<string> = new Set([]);
@@ -60,7 +61,7 @@ export function getInitialConfigJSON(
   const config = searchParams.get("config") ?? undefined;
   const parsedConfig = config ? tryParseConfig(atob(config)) : null;
   if (parsedConfig) {
-    return Promise.resolve(JSON.stringify(parsedConfig, null, 4));
+    return Promise.resolve(stringifyConfig(parsedConfig));
   }
 
   return getCategoryConfigJSON(
@@ -145,7 +146,7 @@ export function onImportGenerator({
               message:
                 "Would you like to enable the pause on main menu setting?",
               onCancel: () => {
-                setConfigInput(JSON.stringify(jsonConfig, null, 4));
+                setConfigInput(stringifyConfig(jsonConfig));
                 modalAPI.closeModal();
               },
               onConfirm: () => {
@@ -154,13 +155,13 @@ export function onImportGenerator({
                 } else {
                   jsonConfig.pauseOnFileSelect = true;
                 }
-                setConfigInput(JSON.stringify(jsonConfig, null, 4));
+                setConfigInput(stringifyConfig(jsonConfig));
                 modalAPI.closeModal();
               },
               title: "Pause on Main Menu Missing",
             });
           } else {
-            setConfigInput(JSON.stringify(jsonConfig, null, 4));
+            setConfigInput(stringifyConfig(jsonConfig));
           }
         } catch (e) {
           console.error(e);
@@ -465,7 +466,7 @@ export function onToggleAct1StartGenerator({
       return;
     }
 
-    setConfigInput(JSON.stringify(newConfig, null, 4));
+    setConfigInput(stringifyConfig(newConfig));
   };
 }
 
