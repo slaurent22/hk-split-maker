@@ -4,6 +4,7 @@ import {
   getCategoryDirectory,
 } from "../src/lib/categories";
 import { VALID_GAMES } from "../src/lib/game-param";
+import type { Split } from "../src/lib/lss";
 
 const cases = VALID_GAMES.flatMap((game) =>
   Object.values(getCategoryDirectory(game))
@@ -23,10 +24,10 @@ describe("getCategoryConfigJSON", () => {
       expect(json).toBeTypeOf("string");
 
       const parsed = JSON.parse(json);
-      expect(parsed).toMatchObject({ splitIds: expect.any(Array) });
-      const { splitIds } = parsed;
+      expect(parsed).toMatchObject({ splits: expect.any(Array) });
+      const { splits } = parsed;
       expect(
-        splitIds.filter((id: string) => typeof id !== "string"),
+        splits.filter((split: Split) => typeof split.splitId !== "string"),
       ).toStrictEqual([]);
     },
   );
