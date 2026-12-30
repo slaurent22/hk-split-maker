@@ -224,8 +224,16 @@ function validateAutosplits(
     return !splitDefinitions.has(autosplitId);
   });
   if (undefinedSplitIds.length > 0) {
+    const undefinedSplitsDisplay = undefinedSplitIds
+      .map(({ id }) => {
+        if (!id) {
+          return "undefined";
+        }
+        return id;
+      })
+      .join(", ");
     return {
-      message: `One or more split ids are unknown: ${undefinedSplitIds.join(", ")}`,
+      message: `One or more split ids are unknown: ${undefinedSplitsDisplay}`,
       ok: true,
       warning: true,
     };
