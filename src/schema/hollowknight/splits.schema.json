@@ -17,6 +17,7 @@
             "properties": {
                 "icon": {
                     "description": "The autosplit name whose icon to use (e.g. RadianceBoss, HollowKnightBoss)",
+                    "enum": [],
                     "type": "string"
                 },
                 "name": {
@@ -57,6 +58,7 @@
                 "properties": {
                     "icon": {
                         "description": "Icon override: the autosplit id whose icon to use.",
+                        "enum": [],
                         "type": "string"
                     },
                     "name": {

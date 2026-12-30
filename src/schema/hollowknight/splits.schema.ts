@@ -1,3 +1,4 @@
+import icons from "../../asset/hollowknight/icons/icons";
 import { hkParseSplitsDefinitions } from "../../lib/splits";
 import type { SplitDefinition } from "../../lib/splits-shared";
 import SplitConfigSchemaSource from "./splits.schema.json";
@@ -31,6 +32,17 @@ const splitId = SplitConfigSchemaSource.properties.splits.items.properties
 const allSplits = SPLITS_SCHEMA.concat(SUBSPLITS_SCHEMA);
 splitId.enum = allSplits.map(({ id }) => id);
 splitId.enumDescriptions = allSplits.map(({ documentation }) => documentation);
+
+// biome-ignore lint/nursery/useExplicitType: I can't be bothered
+const { endingSplit, splits } = SplitConfigSchemaSource.properties;
+const iconSchemas = [
+  endingSplit.properties.icon,
+  splits.items.properties.icon,
+] as Array<{ enum: Array<string> }>;
+
+for (const iconSchema of iconSchemas) {
+  iconSchema.enum = Object.keys(icons);
+}
 
 // biome-ignore lint/plugin: re-exporting a mutated import, no inline form exists
 export default SplitConfigSchemaSource;

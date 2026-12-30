@@ -1,3 +1,4 @@
+import icons from "../../asset/silksong/icons/icons";
 import { ssParseSplitsDefinitions } from "../../lib/splits";
 import type { SplitDefinition } from "../../lib/splits-shared";
 import SplitConfigSchemaSource from "./splits.schema.json";
@@ -24,6 +25,11 @@ const splitId = SplitConfigSchemaSource.properties.splits.items.properties
 const allSplits = SPLITS_SCHEMA.concat(SUBSPLITS_SCHEMA);
 splitId.enum = allSplits.map(({ id }) => id);
 splitId.enumDescriptions = allSplits.map(({ documentation }) => documentation);
+
+// biome-ignore lint/nursery/useExplicitType: I can't be bothered
+const { splits } = SplitConfigSchemaSource.properties;
+const iconSchema = splits.items.properties.icon as { enum: Array<string> };
+iconSchema.enum = Object.keys(icons);
 
 // biome-ignore lint/plugin: re-exporting a mutated import, no inline form exists
 export default SplitConfigSchemaSource;
