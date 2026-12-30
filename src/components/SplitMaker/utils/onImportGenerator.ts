@@ -3,6 +3,7 @@ import type { ModalAPI } from "../../../hooks/useModal";
 import type { Game } from "../../../lib/game-param";
 import type { Config } from "../../../lib/lss";
 import { importSplitsXml } from "../../../lib/lss";
+import { stringifyConfig } from "./stringifyConfig";
 
 interface OnImportOptions {
   game: Game;
@@ -41,7 +42,7 @@ export default function onImportGenerator({
               message:
                 "Would you like to enable the pause on main menu setting?",
               onCancel: () => {
-                setConfigInput(JSON.stringify(jsonConfig, null, 4));
+                setConfigInput(stringifyConfig(jsonConfig));
                 modalAPI.closeModal();
               },
               onConfirm: () => {
@@ -50,13 +51,13 @@ export default function onImportGenerator({
                 } else {
                   jsonConfig.pauseOnFileSelect = true;
                 }
-                setConfigInput(JSON.stringify(jsonConfig, null, 4));
+                setConfigInput(stringifyConfig(jsonConfig));
                 modalAPI.closeModal();
               },
               title: "Pause on Main Menu Missing",
             });
           } else {
-            setConfigInput(JSON.stringify(jsonConfig, null, 4));
+            setConfigInput(stringifyConfig(jsonConfig));
           }
         } catch (e) {
           console.error(e);

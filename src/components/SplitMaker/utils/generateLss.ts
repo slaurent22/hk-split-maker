@@ -42,7 +42,7 @@ function validateAutosplits(
   configObject: Config,
 ): ValidateAutosplitsResults {
   if (game === "hollowknight") {
-    if (!configObject.splitIds?.length) {
+    if (!configObject.splits?.length) {
       return {
         message: "For Hollow Knight, you need at least one autosplit.",
         success: false,
@@ -50,7 +50,7 @@ function validateAutosplits(
     }
   } else if (
     game === "silksong" &&
-    (!configObject.splitIds || configObject.splitIds.length < 2)
+    (!configObject.splits || configObject.splits.length < 2)
   ) {
     return {
       message:
@@ -62,8 +62,8 @@ function validateAutosplits(
   const { parseSplitsDefinitions } = splitsFunctions(game);
   const splitDefinitions = parseSplitsDefinitions();
 
-  const undefinedSplitIds = configObject.splitIds.filter((splitId) => {
-    const { autosplitId } = isAutosplitIdSubsplit(splitId);
+  const undefinedSplitIds = configObject.splits.filter((split) => {
+    const { autosplitId } = isAutosplitIdSubsplit(split);
     return !splitDefinitions.has(autosplitId);
   });
   if (undefinedSplitIds.length > 0) {

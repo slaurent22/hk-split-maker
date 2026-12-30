@@ -1,5 +1,6 @@
 import { getCategoryConfigJSON } from "../../../lib/categories";
 import type { Game } from "../../../lib/game-param";
+import { stringifyConfig } from "./stringifyConfig";
 import tryParseConfig from "./tryParseConfig";
 
 export default function getInitialConfigJSON(
@@ -9,7 +10,7 @@ export default function getInitialConfigJSON(
   const config = searchParams.get("config") ?? undefined;
   const parsedConfig = config ? tryParseConfig(atob(config)) : null;
   if (parsedConfig) {
-    return Promise.resolve(JSON.stringify(parsedConfig, null, 4));
+    return Promise.resolve(stringifyConfig(parsedConfig));
   }
 
   return getCategoryConfigJSON(

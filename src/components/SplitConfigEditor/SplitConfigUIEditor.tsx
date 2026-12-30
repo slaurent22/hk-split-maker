@@ -2,27 +2,32 @@ import type { ReactNode } from "react";
 import type { ItemInterface } from "react-sortablejs";
 import { ReactSortable } from "react-sortablejs";
 import type { Game } from "../../lib/game-param";
-import type { Config } from "../../lib/lss";
-import { splitsFunctions } from "../../lib/splits";
-import getSplitsWithCustomConfig from "../SplitMaker/utils/getSplitsWithCustomConfig";
+import type { Config, Split } from "../../lib/lss";
 import AddAutosplit from "./AddAutosplit";
 import AddFirstAutosplit from "./AddFirstAutosplit";
 import EndTriggeringAutosplit from "./EndTriggeringAutosplit";
 import SingleAutosplitSelect from "./SingleAutosplitSelect";
 
-type SplitIdItemInterface = ItemInterface & { splitId: string };
+type SplitIdItemInterface = ItemInterface & { split: Split };
 
 function getItemInterfaceArr(
-  splitIds: Array<string>,
+  splits: Array<Split>,
 ): Array<SplitIdItemInterface> {
-  return splitIds.map((splitId, index) => ({
+  return splits.map((split, index) => ({
     id: index,
-    splitId,
+    split,
   }));
 }
 
 function hasSplits(parsedConfig: Partial<Config>): parsedConfig is Config {
-  return parsedConfig.splitIds ? parsedConfig.splitIds.length > 0 : false;
+  return parsedConfig.splits ? parsedConfig.splits.length > 0 : false;
+}
+
+function splitsAreTheSame(a: Split, b: Split | undefined): boolean {
+  if (!b) {
+    return false;
+  }
+  return a.id === b.id && a.name === b.name && a.icon === b.icon;
 }
 
 function shouldPreventDrag(event: Event): boolean {
@@ -49,26 +54,17 @@ export default function SplitConfigUIEditor({
   game,
 }: Props): ReactNode {
   const sortableSetList = (items: Array<SplitIdItemInterface>): void => {
-    const splitIds = items.map(({ splitId }) => splitId);
+    const splits = items.map(({ split }) => split);
     // ReactSortable also calls setList on mount, which is not a user edit
     const unchanged =
-      splitIds.length === config.splitIds?.length &&
-      splitIds.every((id, i) => id === config.splitIds?.[i]);
+      splits.length === config.splits?.length &&
+      splits.every((split, i) => splitsAreTheSame(split, config.splits?.[i]));
     if (unchanged) {
       return;
     }
     // only invoke onChange if the order changed. Otherwise, merely opening the UI tab enables the Share button.
-    onChange({ ...config, splitIds });
+    onChange({ ...config, splits });
   };
-
-  const { parseSplitsDefinitions } = splitsFunctions(game);
-  const splitDefinitions = parseSplitsDefinitions();
-
-  const splitIdsWithCustomConfig = getSplitsWithCustomConfig({
-    config,
-    game,
-    splitDefinitions,
-  });
 
   return (
     <>
@@ -91,11 +87,11 @@ export default function SplitConfigUIEditor({
             dragClass="bg-frosted"
             filter={shouldPreventDrag}
             ghostClass="bg-frosted"
-            list={getItemInterfaceArr(config.splitIds)}
+            list={getItemInterfaceArr(config.splits)}
             preventOnFilter={false}
             setList={sortableSetList}
           >
-            {splitIdsWithCustomConfig.map((split, index) => (
+            {config.splits.map((split, index) => (
               <SingleAutosplitSelect
                 disabled={disabled}
                 id={`single-autosplit-select-${index}`}

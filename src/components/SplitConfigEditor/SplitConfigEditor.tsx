@@ -51,7 +51,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
   };
 
   const onChangeParsedConfig = (value: Partial<Config>): void => {
-    onChange(JSON.stringify(value, null, 4));
+    onChange(stringifyConfig(value));
   };
 
   const onChangeSplitSelect = (split: SplitOption | null): void => {

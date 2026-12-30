@@ -3,13 +3,12 @@ import { useCallback, useState } from "react";
 import { LuPencil } from "react-icons/lu";
 import { useCurrentGame } from "../../hooks";
 import { cn } from "../../lib/cn";
-import type { Config } from "../../lib/lss";
+import type { Config, Split } from "../../lib/lss";
 import { SUB_SPLIT_RE } from "../../lib/lss";
 import {
   hkParseSplitsDefinitions,
   ssParseSplitsDefinitions,
 } from "../../lib/splits";
-import type { SplitWithCustomConfig } from "../SplitMaker/utils/getSplitsWithCustomConfig";
 import Tooltip from "../Tooltip";
 import AddAutosplit from "./AddAutosplit";
 import DeleteAutosplit from "./DeleteAutosplit";
@@ -60,7 +59,7 @@ interface Props {
   index: number;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
-  split: SplitWithCustomConfig;
+  split: Split;
 }
 
 export default function SingleAutosplitSelect({
@@ -71,7 +70,7 @@ export default function SingleAutosplitSelect({
   parsedConfig,
   split,
 }: Props): ReactNode {
-  const splitId = split.splitId;
+  const splitId = split.id;
   const value = useSplitOption(splitId);
   const [isEditing, setIsEditing] = useState(false);
   const splitSelectOnChange = useCallback(
