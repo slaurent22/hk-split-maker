@@ -15,8 +15,14 @@
         "endingSplit": {
             "description": "Info for the last split if it's a game-ending split rather than an autosplit",
             "properties": {
-                "icon": "The autosplit name whose icon to use (e.g. RadianceBoss, HollowKnightBoss)",
-                "name": "The name to appear in the LiveSplit UI"
+                "icon": {
+                    "description": "The autosplit name whose icon to use (e.g. RadianceBoss, HollowKnightBoss)",
+                    "type": "string"
+                },
+                "name": {
+                    "description": "The name to appear in the LiveSplit UI",
+                    "type": "string"
+                }
             },
             "type": "object"
         },
