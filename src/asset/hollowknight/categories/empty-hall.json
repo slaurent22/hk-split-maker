@@ -2,64 +2,64 @@
     "categoryName": "Empty Hall",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "SoulCatcher"
+            "id": "SoulCatcher"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "FungalWastesEntry"
+            "id": "FungalWastesEntry"
         },
         {
-            "splitId": "NotchShrumalOgres"
+            "id": "NotchShrumalOgres"
         },
         {
-            "splitId": "PlayerDeath"
+            "id": "PlayerDeath"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "DeepnestSpa"
+            "id": "DeepnestSpa"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "splitId": "TramDeepnest"
+            "id": "TramDeepnest"
         },
         {
-            "splitId": "SlyRescued"
+            "id": "SlyRescued"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "TollBenchCity"
+            "id": "TollBenchCity"
         },
         {
-            "splitId": "SimpleKey"
+            "id": "SimpleKey"
         },
         {
-            "splitId": "SlySimpleKey"
+            "id": "SlySimpleKey"
         },
         {
-            "splitId": "WaterwaysEntry"
+            "id": "WaterwaysEntry"
         },
         {
-            "splitId": "EnterGodhome"
+            "id": "EnterGodhome"
         }
     ],
     "endTriggeringAutosplit": false,

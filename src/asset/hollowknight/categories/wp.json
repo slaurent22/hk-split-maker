@@ -3,19 +3,19 @@
     "startTriggeringAutosplit": "WhitePalaceEntry",
     "splits": [
         {
-            "splitId": "WhitePalaceOrb1"
+            "id": "WhitePalaceOrb1"
         },
         {
-            "splitId": "WhitePalaceOrb3"
+            "id": "WhitePalaceOrb3"
         },
         {
-            "splitId": "WhitePalaceOrb2"
+            "id": "WhitePalaceOrb2"
         },
         {
-            "splitId": "WhitePalaceTopLeverRoom"
+            "id": "WhitePalaceTopLeverRoom"
         },
         {
-            "splitId": "Kingsoul"
+            "id": "Kingsoul"
         }
     ],
     "endTriggeringAutosplit": true,

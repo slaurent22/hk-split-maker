@@ -2,34 +2,34 @@
     "categoryName": "Pantheon of the Master",
     "splits": [
         {
-            "splitId": "VengeflyKingP"
+            "id": "VengeflyKingP"
         },
         {
-            "splitId": "GruzMotherP"
+            "id": "GruzMotherP"
         },
         {
-            "splitId": "FalseKnightP"
+            "id": "FalseKnightP"
         },
         {
-            "splitId": "MassiveMossChargerP"
+            "id": "MassiveMossChargerP"
         },
         {
-            "splitId": "Hornet1P"
+            "id": "Hornet1P"
         },
         {
-            "splitId": "GorbP"
+            "id": "GorbP"
         },
         {
-            "splitId": "DungDefenderP"
+            "id": "DungDefenderP"
         },
         {
-            "splitId": "SoulWarriorP"
+            "id": "SoulWarriorP"
         },
         {
-            "splitId": "BroodingMawlekP"
+            "id": "BroodingMawlekP"
         },
         {
-            "splitId": "OroMatoNailBrosP"
+            "id": "OroMatoNailBrosP"
         }
     ],
     "endTriggeringAutosplit": true,

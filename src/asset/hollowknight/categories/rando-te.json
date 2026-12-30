@@ -3,7 +3,7 @@
     "startTriggeringAutosplit": "RandoWake",
     "splits": [
         {
-            "splitId": "HollowKnightDreamnail"
+            "id": "HollowKnightDreamnail"
         }
     ],
     "endTriggeringAutosplit": false,

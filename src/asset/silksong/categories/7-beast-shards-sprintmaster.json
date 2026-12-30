@@ -2,83 +2,83 @@
     "categoryName": "7 Beast Shards",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "SavedFleaHuntersMarch"
+            "id": "SavedFleaHuntersMarch"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "SavedFleaDeepDocksBellway"
+            "id": "SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "SavedFleaFarFieldsTrap"
+            "id": "SavedFleaFarFieldsTrap"
         },
         {
-            "splitId": "FarFieldsStation"
+            "id": "FarFieldsStation"
         },
         {
-            "splitId": "SavedFleaMarrow"
+            "id": "SavedFleaMarrow"
         },
         {
-            "splitId": "EnterBellhart"
+            "id": "EnterBellhart"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "splitId": "BellhartBell"
+            "id": "BellhartBell"
         },
         {
-            "splitId": "DriftersCloakTrans"
+            "id": "DriftersCloakTrans"
         },
         {
-            "splitId": "GreymoorBell"
+            "id": "GreymoorBell"
         },
         {
-            "splitId": "EnterLastJudge"
+            "id": "EnterLastJudge"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "splitId": "SlabStation"
+            "id": "SlabStation"
         },
         {
-            "splitId": "EnterWhiteward"
+            "id": "EnterWhiteward"
         },
         {
-            "splitId": "PostClawlineArenaTrans"
+            "id": "PostClawlineArenaTrans"
         },
         {
-            "splitId": "FaydownCloak"
+            "id": "FaydownCloak"
         },
         {
-            "splitId": "Voltvessels"
+            "id": "Voltvessels"
         },
         {
-            "splitId": "Moorwing"
+            "id": "Moorwing"
         },
         {
-            "splitId": "SnareSetter"
+            "id": "SnareSetter"
         },
         {
-            "name": "7 Beast Shards",
-            "splitId": "ManualSplit"
+            "id": "ManualSplit",
+            "name": "7 Beast Shards"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions"

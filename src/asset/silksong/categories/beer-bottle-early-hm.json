@@ -2,52 +2,52 @@
     "categoryName": "Beer Bottle%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMother"
+            "id": "MossMother"
         },
         {
-            "splitId": "SilkSpear"
+            "id": "SilkSpear"
         },
         {
-            "splitId": "BellBeast"
+            "id": "BellBeast"
         },
         {
-            "splitId": "EnterHuntersMarch"
+            "id": "EnterHuntersMarch"
         },
         {
-            "splitId": "SavedFleaHuntersMarch"
+            "id": "SavedFleaHuntersMarch"
         },
         {
-            "splitId": "HuntersMarchPostMiddleArenaTransition"
+            "id": "HuntersMarchPostMiddleArenaTransition"
         },
         {
-            "splitId": "SwiftStep"
+            "id": "SwiftStep"
         },
         {
-            "splitId": "SavedFleaDeepDocksSprint"
+            "id": "SavedFleaDeepDocksSprint"
         },
         {
-            "splitId": "DeepDocksStation"
+            "id": "DeepDocksStation"
         },
         {
-            "splitId": "SavedFleaDeepDocksBellway"
+            "id": "SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "BoneBottomSimpleKey"
+            "id": "BoneBottomSimpleKey"
         },
         {
-            "splitId": "SavedFleaWormways"
+            "id": "SavedFleaWormways"
         },
         {
-            "splitId": "SavedFleaMarrow"
+            "id": "SavedFleaMarrow"
         },
         {
-            "splitId": "CaravanTroupeGreymoor"
+            "id": "CaravanTroupeGreymoor"
         },
         {
-            "splitId": "Lace1"
+            "id": "Lace1"
         }
     ],
     "gameName": "Hollow Knight: Silksong",

@@ -3,55 +3,55 @@
     "startTriggeringAutosplit": "ColosseumBronzeEntry",
     "splits": [
         {
-            "splitId": "Bronze1a"
+            "id": "Bronze1a"
         },
         {
-            "splitId": "Bronze1b"
+            "id": "Bronze1b"
         },
         {
-            "splitId": "Bronze1c"
+            "id": "Bronze1c"
         },
         {
-            "splitId": "Bronze2"
+            "id": "Bronze2"
         },
         {
-            "splitId": "Bronze3a"
+            "id": "Bronze3a"
         },
         {
-            "splitId": "Bronze3b"
+            "id": "Bronze3b"
         },
         {
-            "splitId": "Bronze4"
+            "id": "Bronze4"
         },
         {
-            "splitId": "Bronze5"
+            "id": "Bronze5"
         },
         {
-            "splitId": "Bronze6"
+            "id": "Bronze6"
         },
         {
-            "splitId": "Bronze7"
+            "id": "Bronze7"
         },
         {
-            "splitId": "Bronze8a"
+            "id": "Bronze8a"
         },
         {
-            "splitId": "Bronze8b"
+            "id": "Bronze8b"
         },
         {
-            "splitId": "Bronze9"
+            "id": "Bronze9"
         },
         {
-            "splitId": "Bronze10"
+            "id": "Bronze10"
         },
         {
-            "splitId": "Bronze11a"
+            "id": "Bronze11a"
         },
         {
-            "splitId": "Bronze11b"
+            "id": "Bronze11b"
         },
         {
-            "splitId": "BronzeEnd"
+            "id": "BronzeEnd"
         }
     ],
     "endTriggeringAutosplit": true,

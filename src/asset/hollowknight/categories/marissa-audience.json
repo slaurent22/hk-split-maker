@@ -2,48 +2,48 @@
     "categoryName": "Marissa Audience",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "SporeShroom"
+            "id": "SporeShroom"
         },
         {
-            "splitId": "Weaversong"
+            "id": "Weaversong"
         },
         {
-            "splitId": "GlowingWomb"
+            "id": "GlowingWomb"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern"
         },
         {
-            "splitId": "Grimmchild"
+            "id": "Grimmchild"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation"
         },
         {
+            "id": "ManualSplit",
             "icon": "OnObtainGhostMarissa",
-            "name": "Audience (manual split)",
-            "splitId": "ManualSplit"
+            "name": "Audience (manual split)"
         }
     ],
     "endTriggeringAutosplit": true,

@@ -2,124 +2,124 @@
     "categoryName": "True Ending",
     "splits": [
         {
-            "splitId": "FuryOfTheFallen"
+            "id": "FuryOfTheFallen"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "SoulCatcher"
+            "id": "SoulCatcher"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "NotchShrumalOgres"
+            "id": "NotchShrumalOgres"
         },
         {
-            "splitId": "TransClaw"
+            "id": "TransClaw"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "splitId": "SpellTwister"
+            "id": "SpellTwister"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "splitId": "SlyKey"
+            "id": "SlyKey"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "Dreamshield"
+            "id": "Dreamshield"
         },
         {
-            "splitId": "NotchSalubra1"
+            "id": "NotchSalubra1"
         },
         {
-            "splitId": "ElegantKey"
+            "id": "ElegantKey"
         },
         {
-            "splitId": "EnterSanctumWithShadeSoul"
+            "id": "EnterSanctumWithShadeSoul"
         },
         {
-            "splitId": "SoulTyrantEssence"
+            "id": "SoulTyrantEssence"
         },
         {
-            "splitId": "Flukenest"
+            "id": "Flukenest"
         },
         {
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel"
         },
         {
-            "splitId": "LostKinEssence"
+            "id": "LostKinEssence"
         },
         {
-            "splitId": "FailedChampionEssence"
+            "id": "FailedChampionEssence"
         },
         {
-            "splitId": "DreamGate"
+            "id": "DreamGate"
         },
         {
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak"
         },
         {
-            "splitId": "Markoth"
+            "id": "Markoth"
         },
         {
-            "splitId": "Lurien"
+            "id": "Lurien"
         },
         {
-            "splitId": "LumaflyLantern"
+            "id": "LumaflyLantern"
         },
         {
-            "splitId": "Monomon"
+            "id": "Monomon"
         },
         {
-            "splitId": "NoEyesEssence"
+            "id": "NoEyesEssence"
         },
         {
-            "splitId": "TollBenchQG"
+            "id": "TollBenchQG"
         },
         {
-            "splitId": "MarmuEssence"
+            "id": "MarmuEssence"
         },
         {
-            "splitId": "WhiteFragmentLeft"
+            "id": "WhiteFragmentLeft"
         },
         {
-            "splitId": "GalienEssence"
+            "id": "GalienEssence"
         },
         {
-            "splitId": "Hegemol"
+            "id": "Hegemol"
         },
         {
-            "splitId": "WhitePalaceEntry"
+            "id": "WhitePalaceEntry"
         },
         {
-            "splitId": "Kingsoul"
+            "id": "Kingsoul"
         },
         {
-            "splitId": "VoidHeart"
+            "id": "VoidHeart"
         },
         {
-            "splitId": "HollowKnightDreamnail"
+            "id": "HollowKnightDreamnail"
         }
     ],
     "endTriggeringAutosplit": false,

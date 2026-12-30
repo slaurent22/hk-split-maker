@@ -2,56 +2,56 @@
     "categoryName": "Grubsong%",
     "splits": [
         {
-            "name": "Spike Grub",
-            "splitId": "GrubCrossroadsSpikes"
+            "id": "GrubCrossroadsSpikes",
+            "name": "Spike Grub"
         },
         {
-            "name": "Wall Grub",
-            "splitId": "GrubCrossroadsWall"
+            "id": "GrubCrossroadsWall",
+            "name": "Wall Grub"
         },
         {
-            "name": "Guarded Grub",
-            "splitId": "GrubCrossroadsGuarded"
+            "id": "GrubCrossroadsGuarded",
+            "name": "Guarded Grub"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "name": "Moss Knight Grub",
-            "splitId": "GrubGreenpathMossKnight"
+            "id": "GrubGreenpathMossKnight",
+            "name": "Moss Knight Grub"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "name": "Cornifer Grub",
-            "splitId": "GrubGreenpathCornifer"
+            "id": "GrubGreenpathCornifer",
+            "name": "Cornifer Grub"
         },
         {
-            "name": "Hunter Grub",
-            "splitId": "GrubGreenpathHunter"
+            "id": "GrubGreenpathHunter",
+            "name": "Hunter Grub"
         },
         {
-            "name": "Vessel Fragment Grub",
-            "splitId": "GrubGreenpathVesselFragment"
+            "id": "GrubGreenpathVesselFragment",
+            "name": "Vessel Fragment Grub"
         },
         {
-            "name": "Acid Grub",
-            "splitId": "GrubCrossroadsAcid"
+            "id": "GrubCrossroadsAcid",
+            "name": "Acid Grub"
         },
         {
-            "name": "Bouncy Grub",
-            "splitId": "GrubFungalBouncy"
+            "id": "GrubFungalBouncy",
+            "name": "Bouncy Grub"
         },
         {
-            "name": "Vengefly Grub",
-            "splitId": "GrubCrossroadsVengefly"
+            "id": "GrubCrossroadsVengefly",
+            "name": "Vengefly Grub"
         },
         {
-            "splitId": "Grubsong"
+            "id": "Grubsong"
         }
     ],
     "endTriggeringAutosplit": true,

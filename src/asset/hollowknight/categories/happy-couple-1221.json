@@ -2,181 +2,181 @@
     "categoryName": "Happy Couple",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "GreenpathStation"
+            "id": "GreenpathStation"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "Grub1"
+            "id": "Grub1"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "Grub2"
+            "id": "Grub2"
         },
         {
-            "splitId": "Grub3"
+            "id": "Grub3"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "GorgeousHusk"
+            "id": "GorgeousHusk"
         },
         {
-            "splitId": "Grub4"
+            "id": "Grub4"
         },
         {
-            "splitId": "Grub5"
+            "id": "Grub5"
         },
         {
-            "splitId": "DashSlash"
+            "id": "DashSlash"
         },
         {
-            "splitId": "Grub6"
+            "id": "Grub6"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "Grub7"
+            "id": "Grub7"
         },
         {
-            "splitId": "Grub8"
+            "id": "Grub8"
         },
         {
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation"
         },
         {
-            "splitId": "Grub9"
+            "id": "Grub9"
         },
         {
-            "splitId": "Grub10"
+            "id": "Grub10"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "Grub11"
+            "id": "Grub11"
         },
         {
-            "splitId": "Grub12"
+            "id": "Grub12"
         },
         {
-            "splitId": "Grub13"
+            "id": "Grub13"
         },
         {
-            "splitId": "Grub14"
+            "id": "Grub14"
         },
         {
-            "splitId": "DescendingDark"
+            "id": "DescendingDark"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "Grub15"
+            "id": "Grub15"
         },
         {
-            "splitId": "Grub16"
+            "id": "Grub16"
         },
         {
-            "splitId": "Grub17"
+            "id": "Grub17"
         },
         {
-            "splitId": "Grub18"
+            "id": "Grub18"
         },
         {
-            "splitId": "Grub19"
+            "id": "Grub19"
         },
         {
-            "splitId": "Grub20"
+            "id": "Grub20"
         },
         {
-            "splitId": "Grub21"
+            "id": "Grub21"
         },
         {
-            "splitId": "Ore1"
+            "id": "Ore1"
         },
         {
-            "splitId": "Grub22"
+            "id": "Grub22"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "splitId": "Grub23"
+            "id": "Grub23"
         },
         {
-            "splitId": "Ore2"
+            "id": "Ore2"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "splitId": "LostKin"
+            "id": "LostKin"
         },
         {
-            "splitId": "Grub24"
+            "id": "Grub24"
         },
         {
-            "splitId": "Grub25"
+            "id": "Grub25"
         },
         {
-            "splitId": "Grub26"
+            "id": "Grub26"
         },
         {
-            "splitId": "Grub27"
+            "id": "Grub27"
         },
         {
-            "splitId": "LittleFool"
+            "id": "LittleFool"
         },
         {
-            "splitId": "ColosseumBronze"
+            "id": "ColosseumBronze"
         },
         {
-            "splitId": "ColosseumSilver"
+            "id": "ColosseumSilver"
         },
         {
-            "splitId": "Grub28"
+            "id": "Grub28"
         },
         {
-            "splitId": "Grub29"
+            "id": "Grub29"
         },
         {
-            "splitId": "Grub30"
+            "id": "Grub30"
         },
         {
-            "splitId": "Grub31"
+            "id": "Grub31"
         },
         {
-            "splitId": "Ore4"
+            "id": "Ore4"
         },
         {
-            "splitId": "Ore5"
+            "id": "Ore5"
         },
         {
-            "splitId": "Ore6"
+            "id": "Ore6"
         },
         {
-            "splitId": "NailUpgrade4"
+            "id": "NailUpgrade4"
         },
         {
-            "splitId": "GreatSlash"
+            "id": "GreatSlash"
         },
         {
-            "splitId": "HappyCouplePlayerDataEvent"
+            "id": "HappyCouplePlayerDataEvent"
         }
     ],
     "endTriggeringAutosplit": true,

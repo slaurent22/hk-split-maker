@@ -2,58 +2,58 @@
     "categoryName": "Spelless",
     "splits": [
         {
-            "splitId": "SlyRescued"
+            "id": "SlyRescued"
         },
         {
-            "splitId": "FalseKnight"
+            "id": "FalseKnight"
         },
         {
-            "splitId": "LumaflyLantern"
+            "id": "LumaflyLantern"
         },
         {
-            "splitId": "Dreamshield"
+            "id": "Dreamshield"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MegaMossCharger"
+            "id": "MegaMossCharger"
         },
         {
-            "splitId": "FragileStrength"
+            "id": "FragileStrength"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "GorgeousHusk"
+            "id": "GorgeousHusk"
         },
         {
-            "splitId": "NailUpgrade1"
+            "id": "NailUpgrade1"
         },
         {
-            "splitId": "BlackKnight"
+            "id": "BlackKnight"
         },
         {
-            "splitId": "FogCanyonEntry"
+            "id": "FogCanyonEntry"
         },
         {
-            "splitId": "Uumuu"
+            "id": "Uumuu"
         },
         {
-            "splitId": "SporeShroom"
+            "id": "SporeShroom"
         },
         {
-            "splitId": "BeastsDenTrapBench"
+            "id": "BeastsDenTrapBench"
         },
         {
-            "splitId": "Hegemol"
+            "id": "Hegemol"
         }
     ],
     "endTriggeringAutosplit": false,

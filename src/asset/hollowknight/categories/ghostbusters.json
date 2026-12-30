@@ -2,93 +2,93 @@
     "categoryName": "Ghostbusters",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "name": "Blue Lake (1U)",
-            "splitId": "BlueLake"
+            "id": "BlueLake",
+            "name": "Blue Lake (1U)"
         },
         {
-            "splitId": "RestingGroundsStation"
+            "id": "RestingGroundsStation"
         },
         {
-            "name": "Deepnest Spa Bench (1U) (Any Bench)",
-            "splitId": "BenchAny"
+            "id": "BenchAny",
+            "name": "Deepnest Spa Bench (1U) (Any Bench)"
         },
         {
-            "splitId": "GalienEssence"
+            "id": "GalienEssence"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "name": "Save Cloth (B)",
-            "splitId": "SavedCloth"
+            "id": "SavedCloth",
+            "name": "Save Cloth (B)"
         },
         {
-            "name": "Simple Key",
-            "splitId": "SimpleKey"
+            "id": "SimpleKey",
+            "name": "Simple Key"
         },
         {
-            "splitId": "EnterHiveKnight"
+            "id": "EnterHiveKnight"
         },
         {
-            "splitId": "OnObtainGhostVespa"
+            "id": "OnObtainGhostVespa"
         },
         {
-            "splitId": "EnterHornet2"
+            "id": "EnterHornet2"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "splitId": "OnObtainGhostPoggy"
+            "id": "OnObtainGhostPoggy"
         },
         {
-            "splitId": "AbyssDoor"
+            "id": "AbyssDoor"
         },
         {
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak"
         },
         {
-            "splitId": "HiddenStationStation"
+            "id": "HiddenStationStation"
         },
         {
-            "name": "Sprit Glade Door (1U, B)",
-            "splitId": "SpiritGladeOpen"
+            "id": "SpiritGladeOpen",
+            "name": "Sprit Glade Door (1U, B)"
         },
         {
-            "name": "Glade Cleared (Main Menu)",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Glade Cleared (Main Menu)"
         },
         {
-            "name": "Gravedigger (1U, B, 2U)",
-            "splitId": "OnObtainGhostGravedigger"
+            "id": "OnObtainGhostGravedigger",
+            "name": "Gravedigger (1U, B, 2U)"
         },
         {
-            "splitId": "OnObtainGhostJoni"
+            "id": "OnObtainGhostJoni"
         },
         {
-            "splitId": "QueensGardensEntry"
+            "id": "QueensGardensEntry"
         },
         {
-            "splitId": "OnObtainGhostCaelifFera"
+            "id": "OnObtainGhostCaelifFera"
         },
         {
-            "name": "QG Arena Exit",
-            "splitId": "QueensGardensPostArenaTransition"
+            "id": "QueensGardensPostArenaTransition",
+            "name": "QG Arena Exit"
         },
         {
-            "splitId": "OnObtainGhostCloth"
+            "id": "OnObtainGhostCloth"
         }
     ],
     "endTriggeringAutosplit": true,

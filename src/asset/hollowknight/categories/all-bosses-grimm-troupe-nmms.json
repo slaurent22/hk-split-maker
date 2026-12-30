@@ -2,167 +2,167 @@
     "categoryName": "All Bosses",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "TransClaw"
+            "id": "TransClaw"
         },
         {
-            "splitId": "BrettaRescued"
+            "id": "BrettaRescued"
         },
         {
-            "splitId": "ShamanStone"
+            "id": "ShamanStone"
         },
         {
-            "splitId": "RestingGroundsStation"
+            "id": "RestingGroundsStation"
         },
         {
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "SoulMaster"
+            "id": "SoulMaster"
         },
         {
-            "name": "Soul Tyrant",
-            "splitId": "SoulTyrantEssence"
+            "id": "SoulTyrantEssence",
+            "name": "Soul Tyrant"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "splitId": "CrystalGuardian2"
+            "id": "CrystalGuardian2"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "name": "Failed Champion",
-            "splitId": "FailedChampionEssence"
+            "id": "FailedChampionEssence",
+            "name": "Failed Champion"
         },
         {
-            "name": "Gorb x2",
-            "splitId": "GorbEssence"
+            "id": "GorbEssence",
+            "name": "Gorb x2"
         },
         {
-            "splitId": "CycloneSlash"
+            "id": "CycloneSlash"
         },
         {
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern"
         },
         {
-            "splitId": "Flame3"
+            "id": "Flame3"
         },
         {
-            "splitId": "XeroEssence"
+            "id": "XeroEssence"
         },
         {
-            "splitId": "Flame3"
+            "id": "Flame3"
         },
         {
-            "splitId": "DreamGate"
+            "id": "DreamGate"
         },
         {
-            "splitId": "IsmasTear"
+            "id": "IsmasTear"
         },
         {
-            "splitId": "Flukenest"
+            "id": "Flukenest"
         },
         {
-            "splitId": "DungDefender"
+            "id": "DungDefender"
         },
         {
-            "splitId": "TroupeMasterGrimm"
+            "id": "TroupeMasterGrimm"
         },
         {
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel"
         },
         {
-            "splitId": "LostKin"
+            "id": "LostKin"
         },
         {
-            "splitId": "VoidHeart"
+            "id": "VoidHeart"
         },
         {
-            "splitId": "BroodingMawlek"
+            "id": "BroodingMawlek"
         },
         {
-            "splitId": "ElderHu"
+            "id": "ElderHu"
         },
         {
-            "splitId": "MantisLords"
+            "id": "MantisLords"
         },
         {
-            "splitId": "NoEyes"
+            "id": "NoEyes"
         },
         {
-            "splitId": "Monomon"
+            "id": "Monomon"
         },
         {
-            "splitId": "TraitorLord"
+            "id": "TraitorLord"
         },
         {
-            "splitId": "Marmu"
+            "id": "Marmu"
         },
         {
-            "splitId": "Nosk"
+            "id": "Nosk"
         },
         {
-            "splitId": "Zote2"
+            "id": "Zote2"
         },
         {
-            "splitId": "Galien"
+            "id": "Galien"
         },
         {
-            "splitId": "Hegemol"
+            "id": "Hegemol"
         },
         {
-            "splitId": "LittleFool"
+            "id": "LittleFool"
         },
         {
-            "name": "Colo 1",
-            "splitId": "ColosseumSilverUnlocked"
+            "id": "ColosseumSilverUnlocked",
+            "name": "Colo 1"
         },
         {
-            "name": "Colo 2",
-            "splitId": "ColosseumGoldUnlocked"
+            "id": "ColosseumGoldUnlocked",
+            "name": "Colo 2"
         },
         {
-            "name": "Colo 3",
-            "splitId": "GodTamer"
+            "id": "GodTamer",
+            "name": "Colo 3"
         },
         {
-            "splitId": "Hornet2"
+            "id": "Hornet2"
         },
         {
-            "splitId": "Markoth"
+            "id": "Markoth"
         },
         {
-            "splitId": "Collector"
+            "id": "Collector"
         },
         {
-            "splitId": "Lurien"
+            "id": "Lurien"
         },
         {
-            "splitId": "WhiteDefender"
+            "id": "WhiteDefender"
         },
         {
-            "splitId": "NightmareKingGrimm"
+            "id": "NightmareKingGrimm"
         },
         {
-            "splitId": "GreyPrince"
+            "id": "GreyPrince"
         },
         {
-            "name": "The Hollow Knight",
-            "splitId": "HollowKnightDreamnail"
+            "id": "HollowKnightDreamnail",
+            "name": "The Hollow Knight"
         }
     ],
     "endTriggeringAutosplit": false,

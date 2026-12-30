@@ -2,17 +2,17 @@
     "categoryName": "True Ending",
     "splits": [
         {
-            "icon": "VoidHeart",
-            "splitId": "KingsPass"
+            "id": "KingsPass",
+            "icon": "VoidHeart"
         },
         {
-            "splitId": "CrossroadsStation"
+            "id": "CrossroadsStation"
         },
         {
-            "splitId": "Dreamer3"
+            "id": "Dreamer3"
         },
         {
-            "splitId": "HollowKnightDreamnail"
+            "id": "HollowKnightDreamnail"
         }
     ],
     "endTriggeringAutosplit": false,

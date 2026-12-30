@@ -2,127 +2,127 @@
     "categoryName": "Grass%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "RestingGroundsStation"
+            "id": "RestingGroundsStation"
         },
         {
-            "splitId": "ElderHuEssence"
+            "id": "ElderHuEssence"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "XeroEssence"
+            "id": "XeroEssence"
         },
         {
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation"
         },
         {
-            "splitId": "SpiritGladeOpen"
+            "id": "SpiritGladeOpen"
         },
         {
-            "splitId": "GorgeousHusk"
+            "id": "GorgeousHusk"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "splitId": "LumaflyLantern"
+            "id": "LumaflyLantern"
         },
         {
-            "splitId": "SlyKey"
+            "id": "SlyKey"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "ElegantKey"
+            "id": "ElegantKey"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "SoulTyrantEssence"
+            "id": "SoulTyrantEssence"
         },
         {
-            "splitId": "TollBenchBasin"
+            "id": "TollBenchBasin"
         },
         {
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "splitId": "LostKinEssence"
+            "id": "LostKinEssence"
         },
         {
-            "splitId": "HiddenStationStation"
+            "id": "HiddenStationStation"
         },
         {
-            "splitId": "FailedChampionEssence"
+            "id": "FailedChampionEssence"
         },
         {
-            "splitId": "DreamGate"
+            "id": "DreamGate"
         },
         {
-            "splitId": "KingdomsEdgeEntry"
+            "id": "KingdomsEdgeEntry"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak"
         },
         {
-            "splitId": "MarkothEssence"
+            "id": "MarkothEssence"
         },
         {
-            "splitId": "FogCanyonEntry"
+            "id": "FogCanyonEntry"
         },
         {
-            "splitId": "TeachersArchive"
+            "id": "TeachersArchive"
         },
         {
-            "splitId": "NoEyesEssence"
+            "id": "NoEyesEssence"
         },
         {
-            "splitId": "MegaMossCharger"
+            "id": "MegaMossCharger"
         },
         {
-            "splitId": "HowlingWraiths"
+            "id": "HowlingWraiths"
         },
         {
-            "splitId": "QueensGardensStation"
+            "id": "QueensGardensStation"
         },
         {
-            "splitId": "MarmuEssence"
+            "id": "MarmuEssence"
         },
         {
-            "splitId": "TraitorLord"
+            "id": "TraitorLord"
         },
         {
-            "splitId": "DreamNail2"
+            "id": "DreamNail2"
         },
         {
-            "splitId": "WhitePalaceEntry"
+            "id": "WhitePalaceEntry"
         },
         {
-            "splitId": "EnterGodhome"
+            "id": "EnterGodhome"
         }
     ],
     "endTriggeringAutosplit": false,

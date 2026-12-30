@@ -2,149 +2,149 @@
     "categoryName": "112% APB",
     "splits": [
         {
-            "splitId": "FungalWastesEntry"
+            "id": "FungalWastesEntry"
         },
         {
-            "splitId": "MenuClaw"
+            "id": "MenuClaw"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "SeerDeparts"
+            "id": "SeerDeparts"
         },
         {
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern"
         },
         {
-            "splitId": "Grimmchild"
+            "id": "Grimmchild"
         },
         {
-            "name": "Grimmkin Novice Exit",
-            "splitId": "TransFlame3"
+            "id": "TransFlame3",
+            "name": "Grimmkin Novice Exit"
         },
         {
-            "splitId": "Grimmchild2"
+            "id": "Grimmchild2"
         },
         {
-            "name": "Grimmkin Master Exit",
-            "splitId": "TransFlame3"
+            "id": "TransFlame3",
+            "name": "Grimmkin Master Exit"
         },
         {
-            "splitId": "NightmareKingGrimm"
+            "id": "NightmareKingGrimm"
         },
         {
-            "splitId": "CatacombsEntry"
+            "id": "CatacombsEntry"
         },
         {
-            "splitId": "Lurien"
+            "id": "Lurien"
         },
         {
-            "splitId": "Collector"
+            "id": "Collector"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "splitId": "LittleFool"
+            "id": "LittleFool"
         },
         {
-            "name": "Trial of the Warrior",
-            "splitId": "ColosseumSilverUnlocked"
+            "id": "ColosseumSilverUnlocked",
+            "name": "Trial of the Warrior"
         },
         {
-            "name": "Trial of the Conqueror",
-            "splitId": "ColosseumGoldUnlocked"
+            "id": "ColosseumGoldUnlocked",
+            "name": "Trial of the Conqueror"
         },
         {
-            "name": "Trial of the Fool",
-            "splitId": "ColosseumGold"
+            "id": "ColosseumGold",
+            "name": "Trial of the Fool"
         },
         {
-            "splitId": "FalseKnight"
+            "id": "FalseKnight"
         },
         {
-            "splitId": "Monomon"
+            "id": "Monomon"
         },
         {
-            "splitId": "MantisLords"
+            "id": "MantisLords"
         },
         {
-            "splitId": "HegemolDreamer"
+            "id": "HegemolDreamer"
         },
         {
-            "name": "Enter Pantheon 1",
-            "splitId": "Pantheon1to4Entry"
+            "id": "Pantheon1to4Entry",
+            "name": "Enter Pantheon 1"
         },
         {
-            "name": "Enter Gorb",
-            "splitId": "-GodhomeBench"
+            "id": "-GodhomeBench",
+            "name": "Enter Gorb"
         },
         {
-            "splitId": "Pantheon1"
+            "id": "Pantheon1"
         },
         {
-            "name": "Enter Marmu",
-            "splitId": "-GodhomeBench"
+            "id": "-GodhomeBench",
+            "name": "Enter Marmu"
         },
         {
-            "splitId": "Pantheon2"
+            "id": "Pantheon2"
         },
         {
-            "name": "Enter Galien",
-            "splitId": "-GodhomeBench"
+            "id": "-GodhomeBench",
+            "name": "Enter Galien"
         },
         {
-            "splitId": "Pantheon3"
+            "id": "Pantheon3"
         },
         {
-            "name": "Enter Failed Champion",
-            "splitId": "-GodhomeBench"
+            "id": "-GodhomeBench",
+            "name": "Enter Failed Champion"
         },
         {
-            "splitId": "Pantheon4"
+            "id": "Pantheon4"
         },
         {
-            "splitId": "Pantheon5Entry"
+            "id": "Pantheon5Entry"
         },
         {
-            "name": "Enter Xero",
-            "splitId": "-GodhomeBench"
+            "id": "-GodhomeBench",
+            "name": "Enter Xero"
         },
         {
-            "name": "Enter Marmu",
-            "splitId": "-GodhomeBench"
+            "id": "-GodhomeBench",
+            "name": "Enter Marmu"
         },
         {
-            "name": "Enter Hive Knight",
-            "splitId": "-GodhomeBench"
+            "id": "-GodhomeBench",
+            "name": "Enter Hive Knight"
         },
         {
-            "name": "Enter Watcher Knights",
-            "splitId": "-GodhomeLoreRoom"
+            "id": "-GodhomeLoreRoom",
+            "name": "Enter Watcher Knights"
         },
         {
-            "name": "Enter Enraged Guardian",
-            "splitId": "-GodhomeBench"
+            "id": "-GodhomeBench",
+            "name": "Enter Enraged Guardian"
         },
         {
-            "name": "Enter Soul Tyrant",
-            "splitId": "-GodhomeLoreRoom"
+            "id": "-GodhomeLoreRoom",
+            "name": "Enter Soul Tyrant"
         },
         {
-            "name": "Enter Pure Vessel",
-            "splitId": "-GodhomeLoreRoom"
+            "id": "-GodhomeLoreRoom",
+            "name": "Enter Pure Vessel"
         },
         {
-            "name": "Pantheon of Hallownest",
-            "splitId": "RadianceP"
+            "id": "RadianceP",
+            "name": "Pantheon of Hallownest"
         },
         {
-            "name": "Hollow Knight Scream",
-            "splitId": "UnchainedHollowKnight"
+            "id": "UnchainedHollowKnight",
+            "name": "Hollow Knight Scream"
         }
     ],
     "endTriggeringAutosplit": false,

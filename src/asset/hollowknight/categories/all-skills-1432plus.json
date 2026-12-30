@@ -2,85 +2,85 @@
     "categoryName": "All Skills",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "HowlingWraiths"
+            "id": "HowlingWraiths"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "TransGorgeousHusk"
+            "id": "TransGorgeousHusk"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "DescendingDark"
+            "id": "DescendingDark"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "CycloneSlash"
+            "id": "CycloneSlash"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "BlackKnightTrans"
+            "id": "BlackKnightTrans"
         },
         {
-            "splitId": "EnterHornet2"
+            "id": "EnterHornet2"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "splitId": "DashSlash"
+            "id": "DashSlash"
         },
         {
-            "splitId": "TransTear"
+            "id": "TransTear"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak"
         },
         {
-            "splitId": "AbyssShriek"
+            "id": "AbyssShriek"
         },
         {
-            "splitId": "GreatSlash"
+            "id": "GreatSlash"
         },
         {
-            "splitId": "Monomon"
+            "id": "Monomon"
         },
         {
-            "splitId": "Hegemol"
+            "id": "Hegemol"
         },
         {
-            "splitId": "UnchainedHollowKnight"
+            "id": "UnchainedHollowKnight"
         }
     ],
     "endTriggeringAutosplit": false,

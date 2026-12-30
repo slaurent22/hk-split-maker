@@ -2,99 +2,99 @@
     "categoryName": "Witness",
     "splits": [
         {
+            "id": "ManualSplit",
             "icon": "BlueLake",
-            "name": "Black Egg Temple",
-            "splitId": "ManualSplit"
+            "name": "Black Egg Temple"
         },
         {
-            "splitId": "-VengefulSpirit"
+            "id": "-VengefulSpirit"
         },
         {
-            "splitId": "-EnterGreenpath"
+            "id": "-EnterGreenpath"
         },
         {
-            "splitId": "-MothwingCloak"
+            "id": "-MothwingCloak"
         },
         {
+            "id": "ManualSplit",
             "icon": "BlueLake",
-            "name": "Lake of Unn",
-            "splitId": "ManualSplit"
+            "name": "Lake of Unn"
         },
         {
+            "id": "ManualSplit",
             "icon": "BlueLake",
-            "name": "Queen's Station",
-            "splitId": "ManualSplit"
+            "name": "Queen's Station"
         },
         {
-            "splitId": "-NotchShrumalOgres"
+            "id": "-NotchShrumalOgres"
         },
         {
-            "splitId": "-MantisClaw"
+            "id": "-MantisClaw"
         },
         {
+            "id": "ManualSplit",
             "icon": "BlueLake",
-            "name": "Mantis Village",
-            "splitId": "ManualSplit"
+            "name": "Mantis Village"
         },
         {
-            "splitId": "-TramPass"
+            "id": "-TramPass"
         },
         {
+            "id": "ManualSplit",
             "icon": "BlueLake",
-            "name": "Deepnest",
-            "splitId": "ManualSplit"
+            "name": "Deepnest"
         },
         {
-            "splitId": "-TramDeepnest"
+            "id": "-TramDeepnest"
         },
         {
+            "id": "ManualSplit",
             "icon": "BlueLake",
-            "name": "City of Tears",
-            "splitId": "ManualSplit"
+            "name": "City of Tears"
         },
         {
-            "splitId": "-Lemm2"
+            "id": "-Lemm2"
         },
         {
-            "splitId": "-KingsStationStation"
+            "id": "-KingsStationStation"
         },
         {
-            "splitId": "-SlyRescued"
+            "id": "-SlyRescued"
         },
         {
-            "splitId": "-DreamNail"
+            "id": "-DreamNail"
         },
         {
-            "splitId": "-LumaflyLantern"
+            "id": "-LumaflyLantern"
         },
         {
+            "id": "ManualSplit",
             "icon": "BlueLake",
-            "name": "Crystal Peak",
-            "splitId": "ManualSplit"
+            "name": "Crystal Peak"
         },
         {
-            "splitId": "-CrystalHeart"
+            "id": "-CrystalHeart"
         },
         {
+            "id": "ManualSplit",
             "icon": "BlueLake",
-            "name": "Fog Canyon",
-            "splitId": "ManualSplit"
+            "name": "Fog Canyon"
         },
         {
-            "splitId": "-Monomon"
+            "id": "-Monomon"
         },
         {
+            "id": "ManualSplit",
             "icon": "BlueLake",
-            "name": "Teacher's Archive",
-            "splitId": "ManualSplit"
+            "name": "Teacher's Archive"
         },
         {
-            "splitId": "-QueensStationStation"
+            "id": "-QueensStationStation"
         },
         {
+            "id": "ManualSplit",
             "icon": "BlueLake",
-            "name": "Witness",
-            "splitId": "ManualSplit"
+            "name": "Witness"
         }
     ],
     "endTriggeringAutosplit": true,

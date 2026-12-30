@@ -2,55 +2,55 @@
     "categoryName": "Any%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MenuClaw"
+            "id": "MenuClaw"
         },
         {
-            "splitId": "GruzMother"
+            "id": "GruzMother"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "DashSlash"
+            "id": "DashSlash"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "WatcherChandelier"
+            "id": "WatcherChandelier"
         },
         {
-            "splitId": "BlackKnightTrans"
+            "id": "BlackKnightTrans"
         },
         {
-            "splitId": "LumaflyLantern"
+            "id": "LumaflyLantern"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "Uumuu"
+            "id": "Uumuu"
         },
         {
-            "splitId": "QueensGardensEntry"
+            "id": "QueensGardensEntry"
         },
         {
-            "splitId": "BeastsDenTrapBench"
+            "id": "BeastsDenTrapBench"
         },
         {
-            "splitId": "Hegemol"
+            "id": "Hegemol"
         },
         {
-            "splitId": "UnchainedHollowKnight"
+            "id": "UnchainedHollowKnight"
         }
     ],
     "endTriggeringAutosplit": false,

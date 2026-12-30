@@ -2,21 +2,21 @@
     "categoryName": "True Ending (Dupeless)",
     "splits": [
         {
-            "splitId": "KingsPass"
+            "id": "KingsPass"
         },
         {
-            "splitId": "QueensGardensEntry"
+            "id": "QueensGardensEntry"
         },
         {
-            "name": "Herrah",
-            "splitId": "Dreamer2"
+            "id": "Dreamer2",
+            "name": "Herrah"
         },
         {
-            "name": "Lurien",
-            "splitId": "Dreamer3"
+            "id": "Dreamer3",
+            "name": "Lurien"
         },
         {
-            "splitId": "HollowKnightDreamnail"
+            "id": "HollowKnightDreamnail"
         }
     ],
     "endTriggeringAutosplit": false,

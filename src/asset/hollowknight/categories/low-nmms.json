@@ -2,33 +2,33 @@
     "categoryName": "Low%",
     "splits": [
         {
-            "splitId": "CrossroadsStation"
+            "id": "CrossroadsStation"
         },
         {
-            "splitId": "QueensStationStation"
+            "id": "QueensStationStation"
         },
         {
-            "splitId": "GreenpathStation"
+            "id": "GreenpathStation"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation"
         },
         {
-            "splitId": "MaskFragment1"
+            "id": "MaskFragment1"
         },
         {
-            "name": "Enter Lurien",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "Enter Lurien"
         },
         {
-            "icon": "Lurien",
-            "splitId": "Dreamer3"
+            "id": "Dreamer3",
+            "icon": "Lurien"
         }
     ],
     "endTriggeringAutosplit": false,

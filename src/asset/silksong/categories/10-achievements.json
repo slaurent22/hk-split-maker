@@ -2,64 +2,64 @@
     "categoryName": "10 Achievements",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpear"
+            "id": "SilkSpear"
         },
         {
-            "splitId": "MaskShard1"
+            "id": "MaskShard1"
         },
         {
-            "splitId": "SpoolFragment1"
+            "id": "SpoolFragment1"
         },
         {
-            "splitId": "BellBeastTrans"
+            "id": "BellBeastTrans"
         },
         {
-            "splitId": "MaskShard2"
+            "id": "MaskShard2"
         },
         {
-            "splitId": "SwiftStep"
+            "id": "SwiftStep"
         },
         {
-            "splitId": "Spool1"
+            "id": "Spool1"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "WardingBell"
+            "id": "WardingBell"
         },
         {
-            "splitId": "DriftersCloak"
+            "id": "DriftersCloak"
         },
         {
-            "splitId": "MaskShard3"
+            "id": "MaskShard3"
         },
         {
-            "splitId": "FourthChorus"
+            "id": "FourthChorus"
         },
         {
-            "splitId": "EnterGreymoor"
+            "id": "EnterGreymoor"
         },
         {
-            "splitId": "ReaperCrest"
+            "id": "ReaperCrest"
         },
         {
-            "splitId": "MoorwingTrans"
+            "id": "MoorwingTrans"
         },
         {
-            "splitId": "Mask1"
+            "id": "Mask1"
         },
         {
-            "splitId": "ClingGrip"
+            "id": "ClingGrip"
         },
         {
-            "splitId": "Widow"
+            "id": "Widow"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

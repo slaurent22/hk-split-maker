@@ -2,127 +2,127 @@
     "categoryName": "Pantheon of Hallownest",
     "splits": [
         {
-            "splitId": "VengeflyKingP"
+            "id": "VengeflyKingP"
         },
         {
-            "splitId": "GruzMotherP"
+            "id": "GruzMotherP"
         },
         {
-            "splitId": "FalseKnightP"
+            "id": "FalseKnightP"
         },
         {
-            "splitId": "MassiveMossChargerP"
+            "id": "MassiveMossChargerP"
         },
         {
-            "splitId": "Hornet1P"
+            "id": "Hornet1P"
         },
         {
-            "splitId": "GorbP"
+            "id": "GorbP"
         },
         {
-            "splitId": "DungDefenderP"
+            "id": "DungDefenderP"
         },
         {
-            "splitId": "SoulWarriorP"
+            "id": "SoulWarriorP"
         },
         {
-            "splitId": "BroodingMawlekP"
+            "id": "BroodingMawlekP"
         },
         {
-            "splitId": "OroMatoNailBrosP"
+            "id": "OroMatoNailBrosP"
         },
         {
-            "splitId": "XeroP"
+            "id": "XeroP"
         },
         {
-            "splitId": "CrystalGuardianP"
+            "id": "CrystalGuardianP"
         },
         {
-            "splitId": "SoulMasterP"
+            "id": "SoulMasterP"
         },
         {
-            "splitId": "OblobblesP"
+            "id": "OblobblesP"
         },
         {
-            "splitId": "MantisLordsP"
+            "id": "MantisLordsP"
         },
         {
-            "splitId": "MarmuP"
+            "id": "MarmuP"
         },
         {
-            "splitId": "FlukemarmP"
+            "id": "FlukemarmP"
         },
         {
-            "splitId": "BrokenVesselP"
+            "id": "BrokenVesselP"
         },
         {
-            "splitId": "GalienP"
+            "id": "GalienP"
         },
         {
-            "splitId": "SheoPaintmasterP"
+            "id": "SheoPaintmasterP"
         },
         {
-            "splitId": "HiveKnightP"
+            "id": "HiveKnightP"
         },
         {
-            "splitId": "ElderHuP"
+            "id": "ElderHuP"
         },
         {
-            "splitId": "CollectorP"
+            "id": "CollectorP"
         },
         {
-            "splitId": "GodTamerP"
+            "id": "GodTamerP"
         },
         {
-            "splitId": "TroupeMasterGrimmP"
+            "id": "TroupeMasterGrimmP"
         },
         {
-            "splitId": "WatcherKnightsP"
+            "id": "WatcherKnightsP"
         },
         {
-            "splitId": "UumuuP"
+            "id": "UumuuP"
         },
         {
-            "splitId": "NoskHornetP"
+            "id": "NoskHornetP"
         },
         {
-            "splitId": "SlyP"
+            "id": "SlyP"
         },
         {
-            "splitId": "Hornet2P"
+            "id": "Hornet2P"
         },
         {
-            "splitId": "EnragedGuardianP"
+            "id": "EnragedGuardianP"
         },
         {
-            "splitId": "LostKinP"
+            "id": "LostKinP"
         },
         {
-            "splitId": "NoEyesP"
+            "id": "NoEyesP"
         },
         {
-            "splitId": "TraitorLordP"
+            "id": "TraitorLordP"
         },
         {
-            "splitId": "WhiteDefenderP"
+            "id": "WhiteDefenderP"
         },
         {
-            "splitId": "SoulTyrantP"
+            "id": "SoulTyrantP"
         },
         {
-            "splitId": "MarkothP"
+            "id": "MarkothP"
         },
         {
-            "splitId": "GreyPrinceZoteP"
+            "id": "GreyPrinceZoteP"
         },
         {
-            "splitId": "FailedChampionP"
+            "id": "FailedChampionP"
         },
         {
-            "splitId": "NightmareKingGrimmP"
+            "id": "NightmareKingGrimmP"
         },
         {
-            "splitId": "PureVesselP"
+            "id": "PureVesselP"
         }
     ],
     "endTriggeringAutosplit": false,

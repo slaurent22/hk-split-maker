@@ -2,25 +2,25 @@
     "categoryName": "Hiveblood%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "splitId": "HiveEntry"
+            "id": "HiveEntry"
         },
         {
-            "splitId": "Hiveblood"
+            "id": "Hiveblood"
         }
     ],
     "endTriggeringAutosplit": true,

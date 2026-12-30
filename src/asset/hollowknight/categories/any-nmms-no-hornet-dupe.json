@@ -2,25 +2,25 @@
     "categoryName": "Any%",
     "splits": [
         {
-            "splitId": "FuryOfTheFallen"
+            "id": "FuryOfTheFallen"
         },
         {
-            "splitId": "FungalWastesEntry"
+            "id": "FungalWastesEntry"
         },
         {
-            "splitId": "Dashmaster"
+            "id": "Dashmaster"
         },
         {
-            "splitId": "BenchQueensStation"
+            "id": "BenchQueensStation"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "Dreamer3"
+            "id": "Dreamer3"
         }
     ],
     "endTriggeringAutosplit": false,

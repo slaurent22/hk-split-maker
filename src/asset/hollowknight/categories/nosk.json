@@ -2,22 +2,22 @@
     "categoryName": "Nosk%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "DeepnestSpa"
+            "id": "DeepnestSpa"
         },
         {
-            "splitId": "Nosk"
+            "id": "Nosk"
         }
     ],
     "endTriggeringAutosplit": true,

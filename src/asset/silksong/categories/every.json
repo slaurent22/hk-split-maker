@@ -2,1543 +2,1543 @@
     "categoryName": "EVERY AUTOSPLIT",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "ManualSplit"
+            "id": "ManualSplit"
         },
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "Act1Start"
+            "id": "Act1Start"
         },
         {
-            "splitId": "EndingSplit"
+            "id": "EndingSplit"
         },
         {
-            "splitId": "EndingA"
+            "id": "EndingA"
         },
         {
-            "splitId": "Menu"
+            "id": "Menu"
         },
         {
-            "splitId": "BenchAny"
+            "id": "BenchAny"
         },
         {
-            "splitId": "PlayerDeath"
+            "id": "PlayerDeath"
         },
         {
-            "splitId": "MaggotsRemoved"
+            "id": "MaggotsRemoved"
         },
         {
-            "splitId": "AnyTransition"
+            "id": "AnyTransition"
         },
         {
-            "splitId": "TransitionExcludingDiscontinuities"
+            "id": "TransitionExcludingDiscontinuities"
         },
         {
-            "splitId": "MossMother"
+            "id": "MossMother"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "EnterBoneBottom"
+            "id": "EnterBoneBottom"
         },
         {
-            "splitId": "EnterMosshome"
+            "id": "EnterMosshome"
         },
         {
-            "splitId": "SilkSpear"
+            "id": "SilkSpear"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "BoneBottomSimpleKey"
+            "id": "BoneBottomSimpleKey"
         },
         {
-            "splitId": "EnterWeavenestAtla"
+            "id": "EnterWeavenestAtla"
         },
         {
-            "splitId": "EnterMarrow"
+            "id": "EnterMarrow"
         },
         {
-            "splitId": "BellBeast"
+            "id": "BellBeast"
         },
         {
-            "splitId": "BellBeastTrans"
+            "id": "BellBeastTrans"
         },
         {
-            "splitId": "BellBeastArenaExit"
+            "id": "BellBeastArenaExit"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "MarrowBellExit"
+            "id": "MarrowBellExit"
         },
         {
-            "splitId": "EnterDeepDocks"
+            "id": "EnterDeepDocks"
         },
         {
-            "splitId": "SwiftStep"
+            "id": "SwiftStep"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "Lace1"
+            "id": "Lace1"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "DeepDocksBell"
+            "id": "DeepDocksBell"
         },
         {
-            "splitId": "DeepDocksBellExit"
+            "id": "DeepDocksBellExit"
         },
         {
-            "splitId": "EnterWormways"
+            "id": "EnterWormways"
         },
         {
-            "splitId": "EnterUpperWormways"
+            "id": "EnterUpperWormways"
         },
         {
-            "splitId": "Sharpdart"
+            "id": "Sharpdart"
         },
         {
-            "splitId": "SharpdartTrans"
+            "id": "SharpdartTrans"
         },
         {
-            "splitId": "PlasmifiedZangoEncountered"
+            "id": "PlasmifiedZangoEncountered"
         },
         {
-            "splitId": "EnterHuntersMarch"
+            "id": "EnterHuntersMarch"
         },
         {
-            "splitId": "HuntersMarchPostMiddleArenaTransition"
+            "id": "HuntersMarchPostMiddleArenaTransition"
         },
         {
-            "splitId": "Skarrgard2"
+            "id": "Skarrgard2"
         },
         {
-            "splitId": "EnterFarFields"
+            "id": "EnterFarFields"
         },
         {
-            "splitId": "DriftersCloak"
+            "id": "DriftersCloak"
         },
         {
-            "splitId": "DriftersCloakTrans"
+            "id": "DriftersCloakTrans"
         },
         {
-            "splitId": "FourthChorus"
+            "id": "FourthChorus"
         },
         {
-            "splitId": "GurrTheOutcastEncountered"
+            "id": "GurrTheOutcastEncountered"
         },
         {
-            "splitId": "GurrTheOutcast"
+            "id": "GurrTheOutcast"
         },
         {
-            "splitId": "Skarrgard3"
+            "id": "Skarrgard3"
         },
         {
-            "splitId": "EnterSprintmasterCave"
+            "id": "EnterSprintmasterCave"
         },
         {
-            "splitId": "SprintmasterMemento"
+            "id": "SprintmasterMemento"
         },
         {
-            "splitId": "EnterGreymoor"
+            "id": "EnterGreymoor"
         },
         {
-            "splitId": "GreymoorBell"
+            "id": "GreymoorBell"
         },
         {
-            "splitId": "GreymoorBellExit"
+            "id": "GreymoorBellExit"
         },
         {
-            "splitId": "GreymoorHalfwayArena"
+            "id": "GreymoorHalfwayArena"
         },
         {
-            "splitId": "GreymoorHalfwayArenaExit"
+            "id": "GreymoorHalfwayArenaExit"
         },
         {
-            "splitId": "Moorwing"
+            "id": "Moorwing"
         },
         {
-            "splitId": "MoorwingTrans"
+            "id": "MoorwingTrans"
         },
         {
-            "splitId": "ThreadStorm"
+            "id": "ThreadStorm"
         },
         {
-            "splitId": "ThreadStormTrans"
+            "id": "ThreadStormTrans"
         },
         {
-            "splitId": "EnterHalfwayHome"
+            "id": "EnterHalfwayHome"
         },
         {
-            "splitId": "BenchHalfwayHome"
+            "id": "BenchHalfwayHome"
         },
         {
-            "splitId": "EnterHalfwayHomeBasement"
+            "id": "EnterHalfwayHomeBasement"
         },
         {
-            "splitId": "YarnabySlap"
+            "id": "YarnabySlap"
         },
         {
-            "splitId": "EnterCrawCourtroom"
+            "id": "EnterCrawCourtroom"
         },
         {
-            "splitId": "Crawfather"
+            "id": "Crawfather"
         },
         {
-            "splitId": "CrawMemento"
+            "id": "CrawMemento"
         },
         {
-            "splitId": "HuntersMemento"
+            "id": "HuntersMemento"
         },
         {
-            "splitId": "EnterWispThicket"
+            "id": "EnterWispThicket"
         },
         {
-            "splitId": "EnterFatherOfTheFlame"
+            "id": "EnterFatherOfTheFlame"
         },
         {
-            "splitId": "FatherOfTheFlame"
+            "id": "FatherOfTheFlame"
         },
         {
-            "splitId": "EnterShellwood"
+            "id": "EnterShellwood"
         },
         {
-            "splitId": "SisterSplinterEncountered"
+            "id": "SisterSplinterEncountered"
         },
         {
-            "splitId": "SisterSplinter"
+            "id": "SisterSplinter"
         },
         {
-            "splitId": "SisterSplinterTrans"
+            "id": "SisterSplinterTrans"
         },
         {
-            "splitId": "ClingGrip"
+            "id": "ClingGrip"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "splitId": "ShellwoodBell"
+            "id": "ShellwoodBell"
         },
         {
-            "splitId": "ShellwoodBellExit"
+            "id": "ShellwoodBellExit"
         },
         {
-            "splitId": "EnterBellhart"
+            "id": "EnterBellhart"
         },
         {
-            "splitId": "WidowEncountered"
+            "id": "WidowEncountered"
         },
         {
-            "splitId": "Widow"
+            "id": "Widow"
         },
         {
-            "splitId": "MenuNeedolinMemory"
+            "id": "MenuNeedolinMemory"
         },
         {
-            "splitId": "BellhartBell"
+            "id": "BellhartBell"
         },
         {
-            "splitId": "BellhartBellExit"
+            "id": "BellhartBellExit"
         },
         {
-            "splitId": "EnterBlastedSteps"
+            "id": "EnterBlastedSteps"
         },
         {
-            "splitId": "GreatConchflies"
+            "id": "GreatConchflies"
         },
         {
-            "splitId": "GreatConchfliesTrans"
+            "id": "GreatConchfliesTrans"
         },
         {
-            "splitId": "EnterGreatConchflies"
+            "id": "EnterGreatConchflies"
         },
         {
-            "splitId": "NeedleStrike"
+            "id": "NeedleStrike"
         },
         {
-            "splitId": "NeedleStrikeTrans"
+            "id": "NeedleStrikeTrans"
         },
         {
-            "splitId": "EnterLastJudge"
+            "id": "EnterLastJudge"
         },
         {
-            "splitId": "LastJudgeEncountered"
+            "id": "LastJudgeEncountered"
         },
         {
-            "splitId": "LastJudge"
+            "id": "LastJudge"
         },
         {
-            "splitId": "LostGarmond"
+            "id": "LostGarmond"
         },
         {
-            "splitId": "EnterSinnersRoad"
+            "id": "EnterSinnersRoad"
         },
         {
-            "splitId": "SinnersRoadSimpleKey"
+            "id": "SinnersRoadSimpleKey"
         },
         {
-            "splitId": "Lugoli"
+            "id": "Lugoli"
         },
         {
-            "splitId": "EnterMist"
+            "id": "EnterMist"
         },
         {
-            "splitId": "MistCrossing"
+            "id": "MistCrossing"
         },
         {
-            "splitId": "LeaveMist"
+            "id": "LeaveMist"
         },
         {
-            "splitId": "EnterBilewater"
+            "id": "EnterBilewater"
         },
         {
-            "splitId": "EnterExhaustOrgan"
+            "id": "EnterExhaustOrgan"
         },
         {
-            "splitId": "Phantom"
+            "id": "Phantom"
         },
         {
-            "splitId": "PhantomTrans"
+            "id": "PhantomTrans"
         },
         {
-            "splitId": "CrossStitch"
+            "id": "CrossStitch"
         },
         {
-            "splitId": "CrossStitchTrans"
+            "id": "CrossStitchTrans"
         },
         {
-            "splitId": "EnterQuickSling"
+            "id": "EnterQuickSling"
         },
         {
-            "splitId": "EnterGroal"
+            "id": "EnterGroal"
         },
         {
-            "splitId": "TrailsEndTrans"
+            "id": "TrailsEndTrans"
         },
         {
-            "splitId": "TrailsEndMenu"
+            "id": "TrailsEndMenu"
         },
         {
-            "splitId": "EnterTheSlab"
+            "id": "EnterTheSlab"
         },
         {
-            "splitId": "WardenflyCaptureTrans"
+            "id": "WardenflyCaptureTrans"
         },
         {
-            "splitId": "SlabKeyIndolent"
+            "id": "SlabKeyIndolent"
         },
         {
-            "splitId": "SlabKeyHeretic"
+            "id": "SlabKeyHeretic"
         },
         {
-            "splitId": "SlabKeyApostate"
+            "id": "SlabKeyApostate"
         },
         {
-            "splitId": "Broodmother"
+            "id": "Broodmother"
         },
         {
-            "splitId": "EnterFirstSinner"
+            "id": "EnterFirstSinner"
         },
         {
-            "splitId": "FirstSinnerEncountered"
+            "id": "FirstSinnerEncountered"
         },
         {
-            "splitId": "FirstSinner"
+            "id": "FirstSinner"
         },
         {
-            "splitId": "RuneRage"
+            "id": "RuneRage"
         },
         {
-            "splitId": "RuneRageTrans"
+            "id": "RuneRageTrans"
         },
         {
-            "splitId": "FirstSinnerArenaExit"
+            "id": "FirstSinnerArenaExit"
         },
         {
-            "splitId": "EnterMountFay"
+            "id": "EnterMountFay"
         },
         {
-            "splitId": "EnterBrightvein"
+            "id": "EnterBrightvein"
         },
         {
-            "splitId": "UpperMountFayTrans"
+            "id": "UpperMountFayTrans"
         },
         {
-            "splitId": "FaydownCloak"
+            "id": "FaydownCloak"
         },
         {
-            "splitId": "FaydownCloakTrans"
+            "id": "FaydownCloakTrans"
         },
         {
-            "splitId": "EnterSandsOfKarak"
+            "id": "EnterSandsOfKarak"
         },
         {
-            "splitId": "KarakSimpleKeyExit"
+            "id": "KarakSimpleKeyExit"
         },
         {
-            "splitId": "EnterVoltnest"
+            "id": "EnterVoltnest"
         },
         {
-            "splitId": "Voltvyrm"
+            "id": "Voltvyrm"
         },
         {
-            "splitId": "RagingConchfly"
+            "id": "RagingConchfly"
         },
         {
-            "splitId": "RagingConchflyTrans"
+            "id": "RagingConchflyTrans"
         },
         {
-            "splitId": "WatcherAtTheEdge"
+            "id": "WatcherAtTheEdge"
         },
         {
-            "splitId": "GreyMemento"
+            "id": "GreyMemento"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "splitId": "EnterCogworkDancers"
+            "id": "EnterCogworkDancers"
         },
         {
-            "splitId": "CogworkDancersEncountered"
+            "id": "CogworkDancersEncountered"
         },
         {
-            "splitId": "CogworkDancers"
+            "id": "CogworkDancers"
         },
         {
-            "splitId": "EnterCogworkCore"
+            "id": "EnterCogworkCore"
         },
         {
-            "splitId": "SecondSentinelAwoken"
+            "id": "SecondSentinelAwoken"
         },
         {
-            "splitId": "EnterWhisperingVaults"
+            "id": "EnterWhisperingVaults"
         },
         {
-            "splitId": "WhisperingVaultsArena"
+            "id": "WhisperingVaultsArena"
         },
         {
-            "splitId": "EnterGrandGate"
+            "id": "EnterGrandGate"
         },
         {
-            "splitId": "EnterChoralChambers"
+            "id": "EnterChoralChambers"
         },
         {
-            "splitId": "EnterSongclave"
+            "id": "EnterSongclave"
         },
         {
-            "splitId": "JubilanaSimpleKey"
+            "id": "JubilanaSimpleKey"
         },
         {
-            "splitId": "BenchChoralChambersBelowDining"
+            "id": "BenchChoralChambersBelowDining"
         },
         {
-            "splitId": "TrobbioEncountered"
+            "id": "TrobbioEncountered"
         },
         {
-            "splitId": "Trobbio"
+            "id": "Trobbio"
         },
         {
-            "splitId": "TrobbioTrans"
+            "id": "TrobbioTrans"
         },
         {
-            "splitId": "TormentedTrobbioEncountered"
+            "id": "TormentedTrobbioEncountered"
         },
         {
-            "splitId": "TormentedTrobbio"
+            "id": "TormentedTrobbio"
         },
         {
-            "splitId": "TormentedTrobbioTrans"
+            "id": "TormentedTrobbioTrans"
         },
         {
-            "splitId": "MetMergwin"
+            "id": "MetMergwin"
         },
         {
-            "splitId": "DeliveredCouriersRasher"
+            "id": "DeliveredCouriersRasher"
         },
         {
-            "splitId": "GreatTasteReward"
+            "id": "GreatTasteReward"
         },
         {
-            "splitId": "EnterUnderworks"
+            "id": "EnterUnderworks"
         },
         {
-            "splitId": "Clawline"
+            "id": "Clawline"
         },
         {
-            "splitId": "PostClawlineArenaTrans"
+            "id": "PostClawlineArenaTrans"
         },
         {
-            "splitId": "EnterHighHalls"
+            "id": "EnterHighHalls"
         },
         {
-            "splitId": "EnterHighHallsArena"
+            "id": "EnterHighHallsArena"
         },
         {
-            "splitId": "HighHallsArena"
+            "id": "HighHallsArena"
         },
         {
-            "splitId": "HighHallsArenaExit"
+            "id": "HighHallsArenaExit"
         },
         {
-            "splitId": "EnterSecondSentinel"
+            "id": "EnterSecondSentinel"
         },
         {
-            "splitId": "SecondSentinelBossEncountered"
+            "id": "SecondSentinelBossEncountered"
         },
         {
-            "splitId": "SecondSentinel"
+            "id": "SecondSentinel"
         },
         {
-            "splitId": "EnterWhiteward"
+            "id": "EnterWhiteward"
         },
         {
-            "splitId": "PostWhitewardElevatorTrans"
+            "id": "PostWhitewardElevatorTrans"
         },
         {
-            "splitId": "SeenWhiteward"
+            "id": "SeenWhiteward"
         },
         {
-            "splitId": "CollectedWhitewardKey"
+            "id": "CollectedWhitewardKey"
         },
         {
-            "splitId": "CollectedSurgeonsKey"
+            "id": "CollectedSurgeonsKey"
         },
         {
-            "splitId": "TheUnravelledEncountered"
+            "id": "TheUnravelledEncountered"
         },
         {
-            "splitId": "TheUnravelled"
+            "id": "TheUnravelled"
         },
         {
-            "splitId": "TheUnravelledArenaExit"
+            "id": "TheUnravelledArenaExit"
         },
         {
-            "splitId": "EnterMemorium"
+            "id": "EnterMemorium"
         },
         {
-            "splitId": "EnterPutrifiedDucts"
+            "id": "EnterPutrifiedDucts"
         },
         {
-            "splitId": "FleaFestivalBegin"
+            "id": "FleaFestivalBegin"
         },
         {
-            "splitId": "FleaFestivalEnd"
+            "id": "FleaFestivalEnd"
         },
         {
-            "splitId": "GuardiansMemento"
+            "id": "GuardiansMemento"
         },
         {
-            "splitId": "EnterLace2"
+            "id": "EnterLace2"
         },
         {
-            "splitId": "Lace2"
+            "id": "Lace2"
         },
         {
-            "splitId": "PostLace2ArenaTrans"
+            "id": "PostLace2ArenaTrans"
         },
         {
-            "splitId": "EnterTheCradle"
+            "id": "EnterTheCradle"
         },
         {
-            "splitId": "PaleNails"
+            "id": "PaleNails"
         },
         {
-            "splitId": "PaleNailsTrans"
+            "id": "PaleNailsTrans"
         },
         {
-            "splitId": "VaultkeepersMelody"
+            "id": "VaultkeepersMelody"
         },
         {
-            "splitId": "VaultkeepersMelodyTrans"
+            "id": "VaultkeepersMelodyTrans"
         },
         {
-            "splitId": "VaultkeepersMelodyMenu"
+            "id": "VaultkeepersMelodyMenu"
         },
         {
-            "splitId": "ArchitectsMelody"
+            "id": "ArchitectsMelody"
         },
         {
-            "splitId": "ArchitectsMelodyTrans"
+            "id": "ArchitectsMelodyTrans"
         },
         {
-            "splitId": "ConductorsMelody"
+            "id": "ConductorsMelody"
         },
         {
-            "splitId": "ConductorsMelodyTrans"
+            "id": "ConductorsMelodyTrans"
         },
         {
-            "splitId": "ConductorsMelodyMenu"
+            "id": "ConductorsMelodyMenu"
         },
         {
-            "splitId": "UnlockedMelodyLift"
+            "id": "UnlockedMelodyLift"
         },
         {
-            "splitId": "NeedleUpgrade1"
+            "id": "NeedleUpgrade1"
         },
         {
-            "splitId": "NeedleUpgrade2"
+            "id": "NeedleUpgrade2"
         },
         {
-            "splitId": "NeedleUpgrade3"
+            "id": "NeedleUpgrade3"
         },
         {
-            "splitId": "NeedleUpgrade4"
+            "id": "NeedleUpgrade4"
         },
         {
-            "splitId": "OnObtainMaskShard"
+            "id": "OnObtainMaskShard"
         },
         {
-            "splitId": "MaskShard1"
+            "id": "MaskShard1"
         },
         {
-            "splitId": "MaskShard2"
+            "id": "MaskShard2"
         },
         {
-            "splitId": "MaskShard3"
+            "id": "MaskShard3"
         },
         {
-            "splitId": "Mask1"
+            "id": "Mask1"
         },
         {
-            "splitId": "MaskShard5"
+            "id": "MaskShard5"
         },
         {
-            "splitId": "MaskShard6"
+            "id": "MaskShard6"
         },
         {
-            "splitId": "MaskShard7"
+            "id": "MaskShard7"
         },
         {
-            "splitId": "Mask2"
+            "id": "Mask2"
         },
         {
-            "splitId": "MaskShard9"
+            "id": "MaskShard9"
         },
         {
-            "splitId": "MaskShard10"
+            "id": "MaskShard10"
         },
         {
-            "splitId": "MaskShard11"
+            "id": "MaskShard11"
         },
         {
-            "splitId": "Mask3"
+            "id": "Mask3"
         },
         {
-            "splitId": "MaskShard13"
+            "id": "MaskShard13"
         },
         {
-            "splitId": "MaskShard14"
+            "id": "MaskShard14"
         },
         {
-            "splitId": "MaskShard15"
+            "id": "MaskShard15"
         },
         {
-            "splitId": "Mask4"
+            "id": "Mask4"
         },
         {
-            "splitId": "MaskShard17"
+            "id": "MaskShard17"
         },
         {
-            "splitId": "MaskShard18"
+            "id": "MaskShard18"
         },
         {
-            "splitId": "MaskShard19"
+            "id": "MaskShard19"
         },
         {
-            "splitId": "Mask5"
+            "id": "Mask5"
         },
         {
-            "splitId": "OnObtainSpoolFragment"
+            "id": "OnObtainSpoolFragment"
         },
         {
-            "splitId": "SpoolFragment1"
+            "id": "SpoolFragment1"
         },
         {
-            "splitId": "Spool1"
+            "id": "Spool1"
         },
         {
-            "splitId": "SpoolFragment3"
+            "id": "SpoolFragment3"
         },
         {
-            "splitId": "Spool2"
+            "id": "Spool2"
         },
         {
-            "splitId": "SpoolFragment5"
+            "id": "SpoolFragment5"
         },
         {
-            "splitId": "Spool3"
+            "id": "Spool3"
         },
         {
-            "splitId": "SpoolFragment7"
+            "id": "SpoolFragment7"
         },
         {
-            "splitId": "Spool4"
+            "id": "Spool4"
         },
         {
-            "splitId": "SpoolFragment9"
+            "id": "SpoolFragment9"
         },
         {
-            "splitId": "Spool5"
+            "id": "Spool5"
         },
         {
-            "splitId": "SpoolFragment11"
+            "id": "SpoolFragment11"
         },
         {
-            "splitId": "Spool6"
+            "id": "Spool6"
         },
         {
-            "splitId": "SpoolFragment13"
+            "id": "SpoolFragment13"
         },
         {
-            "splitId": "Spool7"
+            "id": "Spool7"
         },
         {
-            "splitId": "SpoolFragment15"
+            "id": "SpoolFragment15"
         },
         {
-            "splitId": "Spool8"
+            "id": "Spool8"
         },
         {
-            "splitId": "SpoolFragment17"
+            "id": "SpoolFragment17"
         },
         {
-            "splitId": "Spool9"
+            "id": "Spool9"
         },
         {
-            "splitId": "ToolPouch1"
+            "id": "ToolPouch1"
         },
         {
-            "splitId": "ToolPouch2"
+            "id": "ToolPouch2"
         },
         {
-            "splitId": "ToolPouch3"
+            "id": "ToolPouch3"
         },
         {
-            "splitId": "ToolPouch4"
+            "id": "ToolPouch4"
         },
         {
-            "splitId": "CraftingKit1"
+            "id": "CraftingKit1"
         },
         {
-            "splitId": "CraftingKit2"
+            "id": "CraftingKit2"
         },
         {
-            "splitId": "CraftingKit3"
+            "id": "CraftingKit3"
         },
         {
-            "splitId": "CraftingKit4"
+            "id": "CraftingKit4"
         },
         {
-            "splitId": "ReaperCrest"
+            "id": "ReaperCrest"
         },
         {
-            "splitId": "ReaperCrestTrans"
+            "id": "ReaperCrestTrans"
         },
         {
-            "splitId": "WandererCrest"
+            "id": "WandererCrest"
         },
         {
-            "splitId": "WandererCrestTrans"
+            "id": "WandererCrestTrans"
         },
         {
-            "splitId": "BeastCrest"
+            "id": "BeastCrest"
         },
         {
-            "splitId": "BeastCrestTrans"
+            "id": "BeastCrestTrans"
         },
         {
-            "splitId": "ArchitectCrest"
+            "id": "ArchitectCrest"
         },
         {
-            "splitId": "ArchitectCrestTrans"
+            "id": "ArchitectCrestTrans"
         },
         {
-            "splitId": "CurseCrest"
+            "id": "CurseCrest"
         },
         {
-            "splitId": "GainedCurse"
+            "id": "GainedCurse"
         },
         {
-            "splitId": "WitchCrest"
+            "id": "WitchCrest"
         },
         {
-            "splitId": "WitchCrestTrans"
+            "id": "WitchCrestTrans"
         },
         {
-            "splitId": "ShamanCrest"
+            "id": "ShamanCrest"
         },
         {
-            "splitId": "ShamanCrestTrans"
+            "id": "ShamanCrestTrans"
         },
         {
-            "splitId": "HunterCrestEvo1"
+            "id": "HunterCrestEvo1"
         },
         {
-            "splitId": "VesticrestYellowSlot"
+            "id": "VesticrestYellowSlot"
         },
         {
-            "splitId": "VesticrestBlueSlot"
+            "id": "VesticrestBlueSlot"
         },
         {
-            "splitId": "HunterCrestEvo2"
+            "id": "HunterCrestEvo2"
         },
         {
-            "splitId": "Sylphsong"
+            "id": "Sylphsong"
         },
         {
-            "splitId": "SylphsongTrans"
+            "id": "SylphsongTrans"
         },
         {
-            "splitId": "SeafarerCrest"
+            "id": "SeafarerCrest"
         },
         {
-            "splitId": "SeafarerCrestTrans"
+            "id": "SeafarerCrestTrans"
         },
         {
-            "splitId": "SeafarerCrestEvo"
+            "id": "SeafarerCrestEvo"
         },
         {
-            "splitId": "SavedFleaHuntersMarch"
+            "id": "SavedFleaHuntersMarch"
         },
         {
-            "splitId": "SavedFleaBellhart"
+            "id": "SavedFleaBellhart"
         },
         {
-            "splitId": "SavedFleaMarrow"
+            "id": "SavedFleaMarrow"
         },
         {
-            "splitId": "SavedFleaDeepDocksSprint"
+            "id": "SavedFleaDeepDocksSprint"
         },
         {
-            "splitId": "SavedFleaFarFieldsPilgrimsRest"
+            "id": "SavedFleaFarFieldsPilgrimsRest"
         },
         {
-            "splitId": "SavedFleaFarFieldsTrap"
+            "id": "SavedFleaFarFieldsTrap"
         },
         {
-            "splitId": "SavedFleaSandsOfKarak"
+            "id": "SavedFleaSandsOfKarak"
         },
         {
-            "splitId": "SavedFleaBlastedSteps"
+            "id": "SavedFleaBlastedSteps"
         },
         {
-            "splitId": "SavedFleaWormways"
+            "id": "SavedFleaWormways"
         },
         {
-            "splitId": "SavedFleaDeepDocksArena"
+            "id": "SavedFleaDeepDocksArena"
         },
         {
-            "splitId": "SavedFleaDeepDocksBellway"
+            "id": "SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "SavedFleaBilewaterOrgan"
+            "id": "SavedFleaBilewaterOrgan"
         },
         {
-            "splitId": "SavedFleaSinnersRoad"
+            "id": "SavedFleaSinnersRoad"
         },
         {
-            "splitId": "SavedFleaGreymoorRoof"
+            "id": "SavedFleaGreymoorRoof"
         },
         {
-            "splitId": "SavedFleaGreymoorLake"
+            "id": "SavedFleaGreymoorLake"
         },
         {
-            "splitId": "SavedFleaWhisperingVaults"
+            "id": "SavedFleaWhisperingVaults"
         },
         {
-            "splitId": "SavedFleaSongclave"
+            "id": "SavedFleaSongclave"
         },
         {
-            "splitId": "SavedFleaMountFay"
+            "id": "SavedFleaMountFay"
         },
         {
-            "splitId": "SavedFleaBilewaterTrap"
+            "id": "SavedFleaBilewaterTrap"
         },
         {
-            "splitId": "SavedFleaBilewaterThieves"
+            "id": "SavedFleaBilewaterThieves"
         },
         {
-            "splitId": "SavedFleaShellwood"
+            "id": "SavedFleaShellwood"
         },
         {
-            "splitId": "SavedFleaSlabBellway"
+            "id": "SavedFleaSlabBellway"
         },
         {
-            "splitId": "SavedFleaSlabCage"
+            "id": "SavedFleaSlabCage"
         },
         {
-            "splitId": "SavedFleaChoralChambersWind"
+            "id": "SavedFleaChoralChambersWind"
         },
         {
-            "splitId": "SavedFleaChoralChambersCage"
+            "id": "SavedFleaChoralChambersCage"
         },
         {
-            "splitId": "SavedFleaUnderworksCauldron"
+            "id": "SavedFleaUnderworksCauldron"
         },
         {
-            "splitId": "SavedFleaUnderworksWispThicket"
+            "id": "SavedFleaUnderworksWispThicket"
         },
         {
-            "splitId": "SavedFleaGiantFlea"
+            "id": "SavedFleaGiantFlea"
         },
         {
-            "splitId": "SavedFleaVog"
+            "id": "SavedFleaVog"
         },
         {
-            "splitId": "SavedFleaKratt"
+            "id": "SavedFleaKratt"
         },
         {
-            "splitId": "PutrifiedDuctsStation"
+            "id": "PutrifiedDuctsStation"
         },
         {
-            "splitId": "BellhartStation"
+            "id": "BellhartStation"
         },
         {
-            "splitId": "FarFieldsStation"
+            "id": "FarFieldsStation"
         },
         {
-            "splitId": "GrandBellwayStation"
+            "id": "GrandBellwayStation"
         },
         {
-            "splitId": "BlastedStepsStation"
+            "id": "BlastedStepsStation"
         },
         {
-            "splitId": "DeepDocksStation"
+            "id": "DeepDocksStation"
         },
         {
-            "splitId": "GreymoorStation"
+            "id": "GreymoorStation"
         },
         {
-            "splitId": "SlabStation"
+            "id": "SlabStation"
         },
         {
-            "splitId": "BilewaterStation"
+            "id": "BilewaterStation"
         },
         {
-            "splitId": "ShellwoodStation"
+            "id": "ShellwoodStation"
         },
         {
-            "splitId": "BellwayTrans"
+            "id": "BellwayTrans"
         },
         {
-            "splitId": "ChoralChambersTube"
+            "id": "ChoralChambersTube"
         },
         {
-            "splitId": "UnderworksTube"
+            "id": "UnderworksTube"
         },
         {
-            "splitId": "GrandBellwayTube"
+            "id": "GrandBellwayTube"
         },
         {
-            "splitId": "HighHallsTube"
+            "id": "HighHallsTube"
         },
         {
-            "splitId": "SongclaveTube"
+            "id": "SongclaveTube"
         },
         {
-            "splitId": "MemoriumTube"
+            "id": "MemoriumTube"
         },
         {
-            "splitId": "VentricaTrans"
+            "id": "VentricaTrans"
         },
         {
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans"
         },
         {
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans"
         },
         {
-            "splitId": "UnlockSubmarine"
+            "id": "UnlockSubmarine"
         },
         {
-            "splitId": "EnterResearchBasement"
+            "id": "EnterResearchBasement"
         },
         {
-            "splitId": "EnterResearchLab"
+            "id": "EnterResearchLab"
         },
         {
-            "splitId": "PlasmalaxEncountered"
+            "id": "PlasmalaxEncountered"
         },
         {
-            "splitId": "PlasmalaxTrans"
+            "id": "PlasmalaxTrans"
         },
         {
-            "splitId": "CaptainBluebloodEncountered"
+            "id": "CaptainBluebloodEncountered"
         },
         {
-            "splitId": "AbershamTheInsatiable"
+            "id": "AbershamTheInsatiable"
         },
         {
-            "splitId": "AbershamTheInsatiableMenu"
+            "id": "AbershamTheInsatiableMenu"
         },
         {
-            "splitId": "EnterDauntilus"
+            "id": "EnterDauntilus"
         },
         {
-            "splitId": "DestroyedDauntilusEngine"
+            "id": "DestroyedDauntilusEngine"
         },
         {
-            "splitId": "DauntilusEscape"
+            "id": "DauntilusEscape"
         },
         {
-            "splitId": "EnterPharloomBay"
+            "id": "EnterPharloomBay"
         },
         {
-            "splitId": "EnterUpperPharloomBay"
+            "id": "EnterUpperPharloomBay"
         },
         {
-            "splitId": "BayAmbush"
+            "id": "BayAmbush"
         },
         {
-            "splitId": "DreadclawArenaEncountered"
+            "id": "DreadclawArenaEncountered"
         },
         {
-            "splitId": "Dreadclaw"
+            "id": "Dreadclaw"
         },
         {
-            "splitId": "EncounteredPlasmidia"
+            "id": "EncounteredPlasmidia"
         },
         {
-            "splitId": "Plasmidia"
+            "id": "Plasmidia"
         },
         {
-            "splitId": "PlasmidiaMenu"
+            "id": "PlasmidiaMenu"
         },
         {
-            "splitId": "ReelersMemento"
+            "id": "ReelersMemento"
         },
         {
-            "splitId": "SeenShakraBonebottom"
+            "id": "SeenShakraBonebottom"
         },
         {
-            "splitId": "SeenShakraMarrow"
+            "id": "SeenShakraMarrow"
         },
         {
-            "splitId": "SeenShakraDeepDocks"
+            "id": "SeenShakraDeepDocks"
         },
         {
-            "splitId": "SeenShakraFarFields"
+            "id": "SeenShakraFarFields"
         },
         {
-            "splitId": "SeenShakraWormways"
+            "id": "SeenShakraWormways"
         },
         {
-            "splitId": "SeenShakraGreymoor"
+            "id": "SeenShakraGreymoor"
         },
         {
-            "splitId": "SeenShakraBellhart"
+            "id": "SeenShakraBellhart"
         },
         {
-            "splitId": "SeenShakraShellwood"
+            "id": "SeenShakraShellwood"
         },
         {
-            "splitId": "SeenShakraHuntersMarch"
+            "id": "SeenShakraHuntersMarch"
         },
         {
-            "splitId": "SeenShakraBlastedSteps"
+            "id": "SeenShakraBlastedSteps"
         },
         {
-            "splitId": "SeenShakraSinnersRoad"
+            "id": "SeenShakraSinnersRoad"
         },
         {
-            "splitId": "SeenShakraMountFay"
+            "id": "SeenShakraMountFay"
         },
         {
-            "splitId": "SeenShakraBilewater"
+            "id": "SeenShakraBilewater"
         },
         {
-            "splitId": "SeenShakraSandsOfKarak"
+            "id": "SeenShakraSandsOfKarak"
         },
         {
-            "splitId": "ShakraMapBuyout"
+            "id": "ShakraMapBuyout"
         },
         {
-            "splitId": "MetJubilanaEnclave"
+            "id": "MetJubilanaEnclave"
         },
         {
-            "splitId": "MetShermaEnclave"
+            "id": "MetShermaEnclave"
         },
         {
-            "splitId": "UnlockedPrinceCage"
+            "id": "UnlockedPrinceCage"
         },
         {
-            "splitId": "GreenPrinceInVerdania"
+            "id": "GreenPrinceInVerdania"
         },
         {
-            "splitId": "SeenFleatopiaEmpty"
+            "id": "SeenFleatopiaEmpty"
         },
         {
-            "splitId": "EnterBellEater"
+            "id": "EnterBellEater"
         },
         {
-            "splitId": "BeastlingCall"
+            "id": "BeastlingCall"
         },
         {
-            "splitId": "SilkSoar"
+            "id": "SilkSoar"
         },
         {
-            "splitId": "SilkSoarTrans"
+            "id": "SilkSoarTrans"
         },
         {
-            "splitId": "ElegyOfTheDeep"
+            "id": "ElegyOfTheDeep"
         },
         {
-            "splitId": "EnterNylethMemory"
+            "id": "EnterNylethMemory"
         },
         {
-            "splitId": "NylethEncountered"
+            "id": "NylethEncountered"
         },
         {
-            "splitId": "Nyleth"
+            "id": "Nyleth"
         },
         {
-            "splitId": "HeartNyleth"
+            "id": "HeartNyleth"
         },
         {
-            "splitId": "EnterKhannMemory"
+            "id": "EnterKhannMemory"
         },
         {
-            "splitId": "KhannEncountered"
+            "id": "KhannEncountered"
         },
         {
-            "splitId": "CrustKingKhann"
+            "id": "CrustKingKhann"
         },
         {
-            "splitId": "HeartKhann"
+            "id": "HeartKhann"
         },
         {
-            "splitId": "EnterKarmelitaMemory"
+            "id": "EnterKarmelitaMemory"
         },
         {
-            "splitId": "SkarrsingerKarmelita"
+            "id": "SkarrsingerKarmelita"
         },
         {
-            "splitId": "HeartKarmelita"
+            "id": "HeartKarmelita"
         },
         {
-            "splitId": "EnterVerdaniaMemory"
+            "id": "EnterVerdaniaMemory"
         },
         {
-            "splitId": "EnterVerdaniaCastle"
+            "id": "EnterVerdaniaCastle"
         },
         {
-            "splitId": "Palestag"
+            "id": "Palestag"
         },
         {
-            "splitId": "PalestagTrans"
+            "id": "PalestagTrans"
         },
         {
-            "splitId": "CloverDancersEncountered"
+            "id": "CloverDancersEncountered"
         },
         {
-            "splitId": "CloverDancers"
+            "id": "CloverDancers"
         },
         {
-            "splitId": "HeartClover"
+            "id": "HeartClover"
         },
         {
-            "splitId": "EnterRedMemory"
+            "id": "EnterRedMemory"
         },
         {
-            "splitId": "RedMemory"
+            "id": "RedMemory"
         },
         {
-            "splitId": "BellhouseKeyConversation"
+            "id": "BellhouseKeyConversation"
         },
         {
-            "splitId": "VerdaniaLakeFountainOrbs"
+            "id": "VerdaniaLakeFountainOrbs"
         },
         {
-            "splitId": "VerdaniaOrbsCollected"
+            "id": "VerdaniaOrbsCollected"
         },
         {
-            "splitId": "Forebrothers"
+            "id": "Forebrothers"
         },
         {
-            "splitId": "ForebrothersTrans"
+            "id": "ForebrothersTrans"
         },
         {
-            "splitId": "Groal"
+            "id": "Groal"
         },
         {
-            "splitId": "SavageBeastfly1"
+            "id": "SavageBeastfly1"
         },
         {
-            "splitId": "SavageBeastfly2"
+            "id": "SavageBeastfly2"
         },
         {
-            "splitId": "CaravanTroupeGreymoor"
+            "id": "CaravanTroupeGreymoor"
         },
         {
-            "splitId": "CaravanTroupeBlastedSteps"
+            "id": "CaravanTroupeBlastedSteps"
         },
         {
-            "splitId": "CaravanTroupeFleatopia"
+            "id": "CaravanTroupeFleatopia"
         },
         {
-            "splitId": "SoldRelic"
+            "id": "SoldRelic"
         },
         {
-            "splitId": "PavoTimePassed"
+            "id": "PavoTimePassed"
         },
         {
-            "splitId": "SongclaveBell"
+            "id": "SongclaveBell"
         },
         {
-            "splitId": "SongclaveBellExit"
+            "id": "SongclaveBellExit"
         },
         {
-            "splitId": "SkullTyrant1"
+            "id": "SkullTyrant1"
         },
         {
-            "splitId": "SkullTyrant1Exit"
+            "id": "SkullTyrant1Exit"
         },
         {
-            "splitId": "ShermaReturned"
+            "id": "ShermaReturned"
         },
         {
-            "splitId": "JubilanaRescuedMemorium"
+            "id": "JubilanaRescuedMemorium"
         },
         {
-            "splitId": "JubilanaRescuedChoralChambers"
+            "id": "JubilanaRescuedChoralChambers"
         },
         {
-            "splitId": "SilkAndSoulOffered"
+            "id": "SilkAndSoulOffered"
         },
         {
-            "splitId": "SoulSnareReady"
+            "id": "SoulSnareReady"
         },
         {
-            "splitId": "EnterDestroyedCogworks"
+            "id": "EnterDestroyedCogworks"
         },
         {
-            "splitId": "DestroyedCogworksVoidArena"
+            "id": "DestroyedCogworksVoidArena"
         },
         {
-            "splitId": "EnterSeth"
+            "id": "EnterSeth"
         },
         {
-            "splitId": "Seth"
+            "id": "Seth"
         },
         {
-            "splitId": "BallowMoved"
+            "id": "BallowMoved"
         },
         {
-            "splitId": "Act3Started"
+            "id": "Act3Started"
         },
         {
-            "splitId": "DivingBellAbyssTrans"
+            "id": "DivingBellAbyssTrans"
         },
         {
-            "splitId": "EnterAbyss"
+            "id": "EnterAbyss"
         },
         {
-            "splitId": "AbyssEscape"
+            "id": "AbyssEscape"
         },
         {
-            "splitId": "ReverseAbyssEscapeTrans"
+            "id": "ReverseAbyssEscapeTrans"
         },
         {
-            "splitId": "LastDiveTrans"
+            "id": "LastDiveTrans"
         },
         {
-            "splitId": "LostLaceEncountered"
+            "id": "LostLaceEncountered"
         },
         {
-            "splitId": "AscendantsGrip"
+            "id": "AscendantsGrip"
         },
         {
-            "splitId": "BarbedBracelet"
+            "id": "BarbedBracelet"
         },
         {
-            "splitId": "ClawMirror"
+            "id": "ClawMirror"
         },
         {
-            "splitId": "ClawMirrors"
+            "id": "ClawMirrors"
         },
         {
-            "splitId": "Cogfly"
+            "id": "Cogfly"
         },
         {
-            "splitId": "CogworkWheel"
+            "id": "CogworkWheel"
         },
         {
-            "splitId": "Compass"
+            "id": "Compass"
         },
         {
-            "splitId": "Conchcutter"
+            "id": "Conchcutter"
         },
         {
-            "splitId": "Curveclaw"
+            "id": "Curveclaw"
         },
         {
-            "splitId": "Curvesickle"
+            "id": "Curvesickle"
         },
         {
-            "splitId": "DeadBugsPurse"
+            "id": "DeadBugsPurse"
         },
         {
-            "splitId": "DeepPearl"
+            "id": "DeepPearl"
         },
         {
-            "splitId": "DelversDrill"
+            "id": "DelversDrill"
         },
         {
-            "splitId": "DruidsEye"
+            "id": "DruidsEye"
         },
         {
-            "splitId": "DruidsEyes"
+            "id": "DruidsEyes"
         },
         {
-            "splitId": "EggofFlealia"
+            "id": "EggofFlealia"
         },
         {
-            "splitId": "FleaBrew"
+            "id": "FleaBrew"
         },
         {
-            "splitId": "Flintslate"
+            "id": "Flintslate"
         },
         {
-            "splitId": "FracturedMask"
+            "id": "FracturedMask"
         },
         {
-            "splitId": "InjectorBand"
+            "id": "InjectorBand"
         },
         {
-            "splitId": "LavaLure"
+            "id": "LavaLure"
         },
         {
-            "splitId": "LifebloodLure"
+            "id": "LifebloodLure"
         },
         {
-            "splitId": "Linecaster"
+            "id": "Linecaster"
         },
         {
-            "splitId": "Longclaw"
+            "id": "Longclaw"
         },
         {
-            "splitId": "Longpin"
+            "id": "Longpin"
         },
         {
-            "splitId": "MagmaBell"
+            "id": "MagmaBell"
         },
         {
-            "splitId": "MagnetiteBrooch"
+            "id": "MagnetiteBrooch"
         },
         {
-            "splitId": "MagnetiteDice"
+            "id": "MagnetiteDice"
         },
         {
-            "splitId": "MemoryCrystal"
+            "id": "MemoryCrystal"
         },
         {
-            "splitId": "Multibinder"
+            "id": "Multibinder"
         },
         {
-            "splitId": "NeedlePhial"
+            "id": "NeedlePhial"
         },
         {
-            "splitId": "Pimpillo"
+            "id": "Pimpillo"
         },
         {
-            "splitId": "PinBadge"
+            "id": "PinBadge"
         },
         {
-            "splitId": "PlasmiumPhial"
+            "id": "PlasmiumPhial"
         },
         {
-            "splitId": "PollipPouch"
+            "id": "PollipPouch"
         },
         {
-            "splitId": "QuickSling"
+            "id": "QuickSling"
         },
         {
-            "splitId": "ReserveBind"
+            "id": "ReserveBind"
         },
         {
-            "splitId": "RosaryCannon"
+            "id": "RosaryCannon"
         },
         {
-            "splitId": "Saltpillo"
+            "id": "Saltpillo"
         },
         {
-            "splitId": "SaltSatchel"
+            "id": "SaltSatchel"
         },
         {
-            "splitId": "SawtoothCirclet"
+            "id": "SawtoothCirclet"
         },
         {
-            "splitId": "Scuttlebrace"
+            "id": "Scuttlebrace"
         },
         {
-            "splitId": "ShardPendant"
+            "id": "ShardPendant"
         },
         {
-            "splitId": "ShellSatchel"
+            "id": "ShellSatchel"
         },
         {
-            "splitId": "SilkshotArchitect"
+            "id": "SilkshotArchitect"
         },
         {
-            "splitId": "SilkshotForge"
+            "id": "SilkshotForge"
         },
         {
-            "splitId": "SilkshotWeaver"
+            "id": "SilkshotWeaver"
         },
         {
-            "splitId": "SilkspeedAnklets"
+            "id": "SilkspeedAnklets"
         },
         {
-            "splitId": "SnareSetter"
+            "id": "SnareSetter"
         },
         {
-            "splitId": "SnitchPick"
+            "id": "SnitchPick"
         },
         {
-            "splitId": "SpiderStrings"
+            "id": "SpiderStrings"
         },
         {
-            "splitId": "SpoolExtender"
+            "id": "SpoolExtender"
         },
         {
-            "splitId": "StingShard"
+            "id": "StingShard"
         },
         {
-            "splitId": "StraightPin"
+            "id": "StraightPin"
         },
         {
-            "splitId": "Tacks"
+            "id": "Tacks"
         },
         {
-            "splitId": "ThiefsMark"
+            "id": "ThiefsMark"
         },
         {
-            "splitId": "ThreefoldPin"
+            "id": "ThreefoldPin"
         },
         {
-            "splitId": "ThrowingRing"
+            "id": "ThrowingRing"
         },
         {
-            "splitId": "Trextant"
+            "id": "Trextant"
         },
         {
-            "splitId": "VoltFilament"
+            "id": "VoltFilament"
         },
         {
-            "splitId": "Voltvessels"
+            "id": "Voltvessels"
         },
         {
-            "splitId": "WardingBell"
+            "id": "WardingBell"
         },
         {
-            "splitId": "Weavelight"
+            "id": "Weavelight"
         },
         {
-            "splitId": "WeightedBelt"
+            "id": "WeightedBelt"
         },
         {
-            "splitId": "WispfireLantern"
+            "id": "WispfireLantern"
         },
         {
-            "splitId": "WreathofPurity"
+            "id": "WreathofPurity"
         },
         {
-            "splitId": "StraightPinTrans"
+            "id": "StraightPinTrans"
         },
         {
-            "splitId": "PimpilloTrans"
+            "id": "PimpilloTrans"
         },
         {
-            "splitId": "CogheartPiece1"
+            "id": "CogheartPiece1"
         },
         {
-            "splitId": "CogheartPiece2"
+            "id": "CogheartPiece2"
         },
         {
-            "splitId": "CogheartPiece3"
+            "id": "CogheartPiece3"
         },
         {
-            "splitId": "OnObtainCogheartPiece"
+            "id": "OnObtainCogheartPiece"
         },
         {
-            "splitId": "OnObtainMemoryLocket"
+            "id": "OnObtainMemoryLocket"
         },
         {
-            "splitId": "OnObtainCraftmetal"
+            "id": "OnObtainCraftmetal"
         },
         {
-            "splitId": "Crustnut"
+            "id": "Crustnut"
         },
         {
-            "splitId": "MossberryStew"
+            "id": "MossberryStew"
         },
         {
-            "splitId": "VintageNectar"
+            "id": "VintageNectar"
         },
         {
-            "splitId": "PickledMuckmaggot"
+            "id": "PickledMuckmaggot"
         },
         {
-            "splitId": "PaleOil1"
+            "id": "PaleOil1"
         },
         {
-            "splitId": "PaleOil2"
+            "id": "PaleOil2"
         },
         {
-            "splitId": "PaleOil3"
+            "id": "PaleOil3"
         },
         {
-            "splitId": "RuinedTool"
+            "id": "RuinedTool"
         },
         {
-            "splitId": "TwistedBud"
+            "id": "TwistedBud"
         },
         {
-            "splitId": "TwistedBudTrans"
+            "id": "TwistedBudTrans"
         },
         {
-            "splitId": "SteelSpines"
+            "id": "SteelSpines"
         },
         {
-            "splitId": "MaidensSoul"
+            "id": "MaidensSoul"
         },
         {
-            "splitId": "HermitsSoul"
+            "id": "HermitsSoul"
         },
         {
-            "splitId": "SeekersSoul"
+            "id": "SeekersSoul"
         },
         {
-            "splitId": "Lodestone"
+            "id": "Lodestone"
         },
         {
-            "splitId": "Reelbug12"
+            "id": "Reelbug12"
         },
         {
-            "splitId": "Reelbug22"
+            "id": "Reelbug22"
         },
         {
-            "splitId": "Reelbug36"
+            "id": "Reelbug36"
         },
         {
-            "splitId": "Reelbug60"
+            "id": "Reelbug60"
         },
         {
-            "splitId": "OnObtainReelbug"
+            "id": "OnObtainReelbug"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions"

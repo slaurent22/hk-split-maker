@@ -3,9 +3,9 @@
     "startTriggeringAutosplit": "ColosseumGoldEntry",
     "splits": [
         {
+            "id": "ManualSplit",
             "icon": "ColosseumGold",
-            "name": "Fool (manual split)",
-            "splitId": "ManualSplit"
+            "name": "Fool (manual split)"
         }
     ],
     "endTriggeringAutosplit": true,

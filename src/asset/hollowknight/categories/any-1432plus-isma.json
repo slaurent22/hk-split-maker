@@ -2,55 +2,55 @@
     "categoryName": "Any%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "GruzMother"
+            "id": "GruzMother"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "BasinEntry"
+            "id": "BasinEntry"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "splitId": "WatcherChandelier"
+            "id": "WatcherChandelier"
         },
         {
-            "splitId": "BlackKnightTrans"
+            "id": "BlackKnightTrans"
         },
         {
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation"
         },
         {
-            "splitId": "MenuIsmasTear"
+            "id": "MenuIsmasTear"
         },
         {
-            "splitId": "TeachersArchive"
+            "id": "TeachersArchive"
         },
         {
-            "splitId": "Uumuu"
+            "id": "Uumuu"
         },
         {
-            "splitId": "QueensGardensEntry"
+            "id": "QueensGardensEntry"
         },
         {
-            "splitId": "Hegemol"
+            "id": "Hegemol"
         },
         {
-            "splitId": "UnchainedHollowKnight"
+            "id": "UnchainedHollowKnight"
         }
     ],
     "endTriggeringAutosplit": false,

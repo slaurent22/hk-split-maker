@@ -2,130 +2,130 @@
     "categoryName": "11 Keys",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "SavedFleaHuntersMarch"
+            "id": "SavedFleaHuntersMarch"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "SavedFleaDeepDocksSprint"
+            "id": "SavedFleaDeepDocksSprint"
         },
         {
-            "splitId": "SavedFleaDeepDocksBellway"
+            "id": "SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "SavedFleaFarFieldsTrap"
+            "id": "SavedFleaFarFieldsTrap"
         },
         {
-            "splitId": "FarFieldsStation"
+            "id": "FarFieldsStation"
         },
         {
-            "splitId": "SavedFleaMarrow"
+            "id": "SavedFleaMarrow"
         },
         {
-            "splitId": "CaravanTroupeGreymoor"
+            "id": "CaravanTroupeGreymoor"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "splitId": "BellhartBell"
+            "id": "BellhartBell"
         },
         {
-            "splitId": "BellhartStation"
+            "id": "BellhartStation"
         },
         {
-            "splitId": "DriftersCloakTrans"
+            "id": "DriftersCloakTrans"
         },
         {
-            "splitId": "GreymoorStation"
+            "id": "GreymoorStation"
         },
         {
-            "splitId": "GreymoorBell"
+            "id": "GreymoorBell"
         },
         {
-            "splitId": "ShellwoodBell"
+            "id": "ShellwoodBell"
         },
         {
-            "splitId": "EnterLastJudge"
+            "id": "EnterLastJudge"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "splitId": "SlabStation"
+            "id": "SlabStation"
         },
         {
-            "splitId": "CogworkDancers"
+            "id": "CogworkDancers"
         },
         {
-            "splitId": "EnterWhisperingVaults"
+            "id": "EnterWhisperingVaults"
         },
         {
-            "splitId": "CollectedWhitewardKey"
+            "id": "CollectedWhitewardKey"
         },
         {
-            "splitId": "TrobbioTrans"
+            "id": "TrobbioTrans"
         },
         {
-            "splitId": "PostClawlineArenaTrans"
+            "id": "PostClawlineArenaTrans"
         },
         {
-            "splitId": "FaydownCloak"
+            "id": "FaydownCloak"
         },
         {
-            "splitId": "EnterWhiteward"
+            "id": "EnterWhiteward"
         },
         {
-            "splitId": "CollectedSurgeonsKey"
+            "id": "CollectedSurgeonsKey"
         },
         {
-            "splitId": "JubilanaSimpleKey"
+            "id": "JubilanaSimpleKey"
         },
         {
-            "splitId": "RosaryCannon"
+            "id": "RosaryCannon"
         },
         {
-            "splitId": "SlabKeyApostate"
+            "id": "SlabKeyApostate"
         },
         {
-            "splitId": "BoneBottomSimpleKey"
+            "id": "BoneBottomSimpleKey"
         },
         {
-            "splitId": "DruidsEye"
+            "id": "DruidsEye"
         },
         {
-            "splitId": "Flintslate"
+            "id": "Flintslate"
         },
         {
-            "splitId": "SinnersRoadSimpleKey"
+            "id": "SinnersRoadSimpleKey"
         },
         {
-            "splitId": "BellhouseKeyConversation"
+            "id": "BellhouseKeyConversation"
         },
         {
-            "splitId": "SawtoothCirclet"
+            "id": "SawtoothCirclet"
         },
         {
-            "splitId": "SlabKeyIndolent"
+            "id": "SlabKeyIndolent"
         },
         {
-            "splitId": "SlabKeyHeretic"
+            "id": "SlabKeyHeretic"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions"

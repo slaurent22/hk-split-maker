@@ -2,109 +2,109 @@
     "categoryName": "All Bellways",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "-SilkSpearTrans"
+            "id": "-SilkSpearTrans"
         },
         {
-            "splitId": "BellBeastTrans"
+            "id": "BellBeastTrans"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "-DeepDocksStation"
+            "id": "-DeepDocksStation"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "-DriftersCloakTrans"
+            "id": "-DriftersCloakTrans"
         },
         {
-            "splitId": "-FarFieldsStation"
+            "id": "-FarFieldsStation"
         },
         {
-            "splitId": "EnterGreymoor"
+            "id": "EnterGreymoor"
         },
         {
-            "splitId": "-GreymoorStation"
+            "id": "-GreymoorStation"
         },
         {
-            "splitId": "MoorwingTrans"
+            "id": "MoorwingTrans"
         },
         {
-            "splitId": "-ClingGripTrans"
+            "id": "-ClingGripTrans"
         },
         {
-            "splitId": "Widow"
+            "id": "Widow"
         },
         {
-            "splitId": "BellhartStation"
+            "id": "BellhartStation"
         },
         {
-            "splitId": "-EnterSinnersRoad"
+            "id": "-EnterSinnersRoad"
         },
         {
-            "splitId": "-EnterBilewater"
+            "id": "-EnterBilewater"
         },
         {
-            "splitId": "BilewaterStation"
+            "id": "BilewaterStation"
         },
         {
-            "splitId": "-EnterMist"
+            "id": "-EnterMist"
         },
         {
-            "splitId": "-LeaveMist"
+            "id": "-LeaveMist"
         },
         {
-            "splitId": "Phantom"
+            "id": "Phantom"
         },
         {
-            "name": "%s(bench)+ventrica",
-            "splitId": "-GrandBellwayStation"
+            "id": "-GrandBellwayStation",
+            "name": "%s(bench)+ventrica"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "splitId": "-SongclaveTube"
+            "id": "-SongclaveTube"
         },
         {
-            "name": "%s(sq)",
-            "splitId": "-CollectedWhitewardKey"
+            "id": "-CollectedWhitewardKey",
+            "name": "%s(sq)"
         },
         {
-            "name": "%s(bench WW+sq)",
-            "splitId": "SlabStation"
+            "id": "SlabStation",
+            "name": "%s(bench WW+sq)"
         },
         {
-            "splitId": "-Clawline"
+            "id": "-Clawline"
         },
         {
-            "splitId": "-UnderworksTube"
+            "id": "-UnderworksTube"
         },
         {
-            "name": "%s(VU1,BU1)",
-            "splitId": "FaydownCloak"
+            "id": "FaydownCloak",
+            "name": "%s(VU1,BU1)"
         },
         {
-            "name": "%s(BD1,VU1)",
-            "splitId": "-EnterMemorium"
+            "id": "-EnterMemorium",
+            "name": "%s(BD1,VU1)"
         },
         {
-            "splitId": "PutrifiedDuctsStation"
+            "id": "PutrifiedDuctsStation"
         },
         {
-            "name": "%s(BU5)",
-            "splitId": "-EnterBlastedSteps"
+            "id": "-EnterBlastedSteps",
+            "name": "%s(BU5)"
         },
         {
-            "splitId": "BlastedStepsStation"
+            "id": "BlastedStepsStation"
         }
     ],
     "gameName": "Hollow Knight: Silksong",

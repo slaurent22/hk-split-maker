@@ -2,22 +2,22 @@
     "categoryName": "Low%",
     "splits": [
         {
-            "splitId": "KingsPass"
+            "id": "KingsPass"
         },
         {
-            "splitId": "FogCanyonEntry"
+            "id": "FogCanyonEntry"
         },
         {
-            "splitId": "Dreamer1"
+            "id": "Dreamer1"
         },
         {
-            "splitId": "Dreamer2"
+            "id": "Dreamer2"
         },
         {
-            "splitId": "Dreamer3"
+            "id": "Dreamer3"
         },
         {
-            "splitId": "UnchainedHollowKnight"
+            "id": "UnchainedHollowKnight"
         }
     ],
     "endTriggeringAutosplit": false,

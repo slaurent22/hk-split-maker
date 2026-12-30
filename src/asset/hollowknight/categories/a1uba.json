@@ -2,16 +2,16 @@
     "categoryName": "A1uba%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "Aluba"
+            "id": "Aluba"
         }
     ],
     "endTriggeringAutosplit": true,

@@ -2,127 +2,127 @@
     "categoryName": "Salubra's Blessing% ICO",
     "splits": [
         {
-            "splitId": "GatheringSwarm"
+            "id": "GatheringSwarm"
         },
         {
-            "splitId": "WaywardCompass"
+            "id": "WaywardCompass"
         },
         {
-            "splitId": "Grubsong"
+            "id": "Grubsong"
         },
         {
-            "splitId": "StalwartShell"
+            "id": "StalwartShell"
         },
         {
-            "splitId": "BaldurShell"
+            "id": "BaldurShell"
         },
         {
-            "splitId": "FuryOfTheFallen"
+            "id": "FuryOfTheFallen"
         },
         {
-            "splitId": "QuickFocus"
+            "id": "QuickFocus"
         },
         {
-            "splitId": "LifebloodHeart"
+            "id": "LifebloodHeart"
         },
         {
-            "splitId": "LifebloodCore"
+            "id": "LifebloodCore"
         },
         {
-            "splitId": "DefendersCrest"
+            "id": "DefendersCrest"
         },
         {
-            "splitId": "Flukenest"
+            "id": "Flukenest"
         },
         {
-            "splitId": "ThornsOfAgony"
+            "id": "ThornsOfAgony"
         },
         {
-            "splitId": "MarkOfPride"
+            "id": "MarkOfPride"
         },
         {
-            "splitId": "SteadyBody"
+            "id": "SteadyBody"
         },
         {
-            "splitId": "HeavyBlow"
+            "id": "HeavyBlow"
         },
         {
-            "splitId": "SharpShadow"
+            "id": "SharpShadow"
         },
         {
-            "splitId": "SporeShroom"
+            "id": "SporeShroom"
         },
         {
-            "splitId": "Longnail"
+            "id": "Longnail"
         },
         {
-            "splitId": "ShamanStone"
+            "id": "ShamanStone"
         },
         {
-            "splitId": "SoulCatcher"
+            "id": "SoulCatcher"
         },
         {
-            "splitId": "SoulEater"
+            "id": "SoulEater"
         },
         {
-            "splitId": "GlowingWomb"
+            "id": "GlowingWomb"
         },
         {
-            "splitId": "FragileHeart"
+            "id": "FragileHeart"
         },
         {
-            "splitId": "FragileGreed"
+            "id": "FragileGreed"
         },
         {
-            "splitId": "FragileStrength"
+            "id": "FragileStrength"
         },
         {
-            "splitId": "NailmastersGlory"
+            "id": "NailmastersGlory"
         },
         {
-            "splitId": "JonisBlessing"
+            "id": "JonisBlessing"
         },
         {
-            "splitId": "ShapeOfUnn"
+            "id": "ShapeOfUnn"
         },
         {
-            "splitId": "Hiveblood"
+            "id": "Hiveblood"
         },
         {
-            "splitId": "DreamWielder"
+            "id": "DreamWielder"
         },
         {
-            "splitId": "Dashmaster"
+            "id": "Dashmaster"
         },
         {
-            "splitId": "QuickSlash"
+            "id": "QuickSlash"
         },
         {
-            "splitId": "SpellTwister"
+            "id": "SpellTwister"
         },
         {
-            "splitId": "DeepFocus"
+            "id": "DeepFocus"
         },
         {
-            "splitId": "GrubberflysElegy"
+            "id": "GrubberflysElegy"
         },
         {
-            "splitId": "Kingsoul"
+            "id": "Kingsoul"
         },
         {
-            "splitId": "Sprintmaster"
+            "id": "Sprintmaster"
         },
         {
-            "splitId": "Dreamshield"
+            "id": "Dreamshield"
         },
         {
-            "splitId": "Weaversong"
+            "id": "Weaversong"
         },
         {
-            "splitId": "Grimmchild"
+            "id": "Grimmchild"
         },
         {
-            "splitId": "SalubrasBlessing"
+            "id": "SalubrasBlessing"
         }
     ],
     "endTriggeringAutosplit": true,

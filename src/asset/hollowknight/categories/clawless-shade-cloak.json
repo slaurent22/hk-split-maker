@@ -2,25 +2,25 @@
     "categoryName": "Clawless Shade Cloak",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "KingdomsEdgeEntry"
+            "id": "KingdomsEdgeEntry"
         },
         {
-            "splitId": "EnterHornet2"
+            "id": "EnterHornet2"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak"
         }
     ],
     "endTriggeringAutosplit": true,

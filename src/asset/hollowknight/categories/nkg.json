@@ -2,76 +2,76 @@
     "categoryName": "NKG%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "NotchShrumalOgres"
+            "id": "NotchShrumalOgres"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern"
         },
         {
-            "splitId": "GorgeousHusk"
+            "id": "GorgeousHusk"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "splitId": "Grimmchild"
+            "id": "Grimmchild"
         },
         {
-            "splitId": "CrystalGuardian1"
+            "id": "CrystalGuardian1"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "ElegantKey"
+            "id": "ElegantKey"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "Grimmchild2"
+            "id": "Grimmchild2"
         },
         {
-            "name": "Resting Grounds Flame",
-            "splitId": "Flame3"
+            "id": "Flame3",
+            "name": "Resting Grounds Flame"
         },
         {
-            "splitId": "TroupeMasterGrimm"
+            "id": "TroupeMasterGrimm"
         },
         {
-            "splitId": "BrummFlame"
+            "id": "BrummFlame"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "name": "Hive Flame",
-            "splitId": "Flame2"
+            "id": "Flame2",
+            "name": "Hive Flame"
         },
         {
-            "name": "Enter NKG",
-            "splitId": "EnterNKG"
+            "id": "EnterNKG",
+            "name": "Enter NKG"
         },
         {
-            "splitId": "NightmareKingGrimm"
+            "id": "NightmareKingGrimm"
         }
     ],
     "endTriggeringAutosplit": true,

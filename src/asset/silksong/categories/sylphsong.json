@@ -2,245 +2,245 @@
     "categoryName": "Sylphsong%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "HuntersMarchPostMiddleArenaTransition"
+            "id": "HuntersMarchPostMiddleArenaTransition"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "-DeepDocksStation"
+            "id": "-DeepDocksStation"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "DriftersCloakTrans"
+            "id": "DriftersCloakTrans"
         },
         {
-            "name": "Mort Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Mort Locket"
         },
         {
-            "splitId": "GreymoorBell"
+            "id": "GreymoorBell"
         },
         {
-            "splitId": "-GreymoorStation"
+            "id": "-GreymoorStation"
         },
         {
-            "name": "Rat Maze Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Rat Maze Locket"
         },
         {
-            "splitId": "-Moorwing"
+            "id": "-Moorwing"
         },
         {
-            "splitId": "EnterShellwood"
+            "id": "EnterShellwood"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "splitId": "Widow"
+            "id": "Widow"
         },
         {
-            "splitId": "BellhartBell"
+            "id": "BellhartBell"
         },
         {
-            "splitId": "-SoldRelic"
+            "id": "-SoldRelic"
         },
         {
-            "splitId": "-NeedleUpgrade1"
+            "id": "-NeedleUpgrade1"
         },
         {
-            "name": "Frey Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Frey Locket"
         },
         {
-            "splitId": "ShellwoodBell"
+            "id": "ShellwoodBell"
         },
         {
-            "splitId": "-ShellwoodStation"
+            "id": "-ShellwoodStation"
         },
         {
-            "name": "Blasted Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Blasted Locket"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "name": "Spa Bench",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "Spa Bench"
         },
         {
-            "splitId": "SlabStation"
+            "id": "SlabStation"
         },
         {
-            "splitId": "EnterCogworkDancers"
+            "id": "EnterCogworkDancers"
         },
         {
-            "splitId": "-CogworkDancers"
+            "id": "-CogworkDancers"
         },
         {
-            "splitId": "EnterCogworkCore"
+            "id": "EnterCogworkCore"
         },
         {
-            "splitId": "EnterWhisperingVaults"
+            "id": "EnterWhisperingVaults"
         },
         {
-            "splitId": "TrobbioTrans"
+            "id": "TrobbioTrans"
         },
         {
-            "name": "Twelfth Architect Bench",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "Twelfth Architect Bench"
         },
         {
-            "name": "Underworks Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Underworks Locket"
         },
         {
-            "splitId": "PostClawlineArenaTrans"
+            "id": "PostClawlineArenaTrans"
         },
         {
-            "name": "Grand Bellway Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Grand Bellway Locket"
         },
         {
-            "splitId": "-GrandBellwayStation"
+            "id": "-GrandBellwayStation"
         },
         {
-            "name": "{%s} (1U) %s",
-            "splitId": "EnterMountFay"
+            "id": "EnterMountFay",
+            "name": "{%s} (1U) %s"
         },
         {
-            "splitId": "FaydownCloakTrans"
+            "id": "FaydownCloakTrans"
         },
         {
-            "name": "(1D) Cardinius Bench",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "(1D) Cardinius Bench"
         },
         {
-            "name": "Whispering Vaults Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Whispering Vaults Locket"
         },
         {
-            "splitId": "TwistedBud"
+            "id": "TwistedBud"
         },
         {
-            "name": "Memorium Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Memorium Locket"
         },
         {
-            "splitId": "EnterUpperPharloomBay"
+            "id": "EnterUpperPharloomBay"
         },
         {
-            "name": "Squill Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Squill Locket"
         },
         {
-            "name": "(-25) Enter Twin Isles",
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans",
+            "name": "(-25) Enter Twin Isles"
         },
         {
-            "name": "Enter Pharloom Bay",
-            "splitId": "-BoatbugTrans"
+            "id": "-BoatbugTrans",
+            "name": "Enter Pharloom Bay"
         },
         {
-            "name": "(3D) Enter Sharpshoal Reef",
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans",
+            "name": "(3D) Enter Sharpshoal Reef"
         },
         {
-            "name": "Enter Pharloom Bay",
-            "splitId": "-BoatbugTrans"
+            "id": "-BoatbugTrans",
+            "name": "Enter Pharloom Bay"
         },
         {
-            "name": "(4D) Enter Scourer's Fort",
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans",
+            "name": "(4D) Enter Scourer's Fort"
         },
         {
-            "splitId": "SeafarerCrestTrans"
+            "id": "SeafarerCrestTrans"
         },
         {
-            "name": "Scourer's Fort Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Scourer's Fort Locket"
         },
         {
-            "name": "Enter Pharloom Bay",
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans",
+            "name": "Enter Pharloom Bay"
         },
         {
-            "name": "Bilewater Bellway Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Bilewater Bellway Locket"
         },
         {
-            "splitId": "-BilewaterStation"
+            "id": "-BilewaterStation"
         },
         {
-            "name": "{Bellway to Deep Docks} (3D) Bellway to Deep Docks",
-            "splitId": "BellwayTrans"
+            "id": "BellwayTrans",
+            "name": "{Bellway to Deep Docks} (3D) Bellway to Deep Docks"
         },
         {
-            "name": "Savage Beastfly Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Savage Beastfly Locket"
         },
         {
-            "name": "Savage Beastfly",
-            "splitId": "-SavageBeastfly1"
+            "id": "-SavageBeastfly1",
+            "name": "Savage Beastfly"
         },
         {
-            "splitId": "BeastCrestTrans"
+            "id": "BeastCrestTrans"
         },
         {
-            "name": "(2D) %s",
-            "splitId": "-CurseCrest"
+            "id": "-CurseCrest",
+            "name": "(2D) %s"
         },
         {
-            "name": "Curse Crest Exit",
-            "splitId": "TransitionExcludingDiscontinuities"
+            "id": "TransitionExcludingDiscontinuities",
+            "name": "Curse Crest Exit"
         },
         {
-            "name": "Marrow Arena Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Marrow Arena Locket"
         },
         {
-            "name": "{Bellway to Greymoor} (2D) Bellway to Greymoor",
-            "splitId": "BellwayTrans"
+            "id": "BellwayTrans",
+            "name": "{Bellway to Greymoor} (2D) Bellway to Greymoor"
         },
         {
-            "name": "Halfway Home Locket",
-            "splitId": "-OnObtainMemoryLocket"
+            "id": "-OnObtainMemoryLocket",
+            "name": "Halfway Home Locket"
         },
         {
-            "name": "Yarnaby SQ",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Yarnaby SQ"
         },
         {
-            "splitId": "SteelSpines"
+            "id": "SteelSpines"
         },
         {
-            "splitId": "WitchCrestTrans"
+            "id": "WitchCrestTrans"
         },
         {
-            "splitId": "ReaperCrestTrans"
+            "id": "ReaperCrestTrans"
         },
         {
-            "name": "(3U) %s",
-            "splitId": "WandererCrestTrans"
+            "id": "WandererCrestTrans",
+            "name": "(3U) %s"
         },
         {
-            "splitId": "Sylphsong"
+            "id": "Sylphsong"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

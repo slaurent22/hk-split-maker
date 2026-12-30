@@ -2,70 +2,70 @@
     "categoryName": "All Whispering Roots",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "TreeMantisVillage"
+            "id": "TreeMantisVillage"
         },
         {
-            "splitId": "TreeRestingGrounds"
+            "id": "TreeRestingGrounds"
         },
         {
-            "splitId": "TreeWaterways"
+            "id": "TreeWaterways"
         },
         {
-            "splitId": "TreeCity"
+            "id": "TreeCity"
         },
         {
-            "splitId": "LumaflyLantern"
+            "id": "LumaflyLantern"
         },
         {
-            "splitId": "TreePeak"
+            "id": "TreePeak"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "TreeCliffs"
+            "id": "TreeCliffs"
         },
         {
-            "splitId": "TreeCrossroads"
+            "id": "TreeCrossroads"
         },
         {
-            "splitId": "TreeMound"
+            "id": "TreeMound"
         },
         {
-            "splitId": "TreeLegEater"
+            "id": "TreeLegEater"
         },
         {
-            "splitId": "TreeGlade"
+            "id": "TreeGlade"
         },
         {
-            "splitId": "TreeQueensGardens"
+            "id": "TreeQueensGardens"
         },
         {
-            "splitId": "TreeGreenpath"
+            "id": "TreeGreenpath"
         },
         {
-            "splitId": "TreeDeepnest"
+            "id": "TreeDeepnest"
         },
         {
-            "splitId": "TreeHive"
+            "id": "TreeHive"
         },
         {
-            "splitId": "TreeKingdomsEdge"
+            "id": "TreeKingdomsEdge"
         }
     ],
     "endTriggeringAutosplit": true,

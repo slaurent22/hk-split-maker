@@ -2,191 +2,191 @@
     "categoryName": "ACNKGPZ%",
     "splits": [
         {
-            "splitId": "FuryOfTheFallen"
+            "id": "FuryOfTheFallen"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "Zote1"
+            "id": "Zote1"
         },
         {
-            "splitId": "GreenpathStation"
+            "id": "GreenpathStation"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "NotchShrumalOgres"
+            "id": "NotchShrumalOgres"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "Dashmaster"
+            "id": "Dashmaster"
         },
         {
-            "splitId": "BrettaRescued"
+            "id": "BrettaRescued"
         },
         {
-            "splitId": "CityGateOpen"
+            "id": "CityGateOpen"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "SpellTwister"
+            "id": "SpellTwister"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "OnObtainSimpleKey"
+            "id": "OnObtainSimpleKey"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "splitId": "SlyKey"
+            "id": "SlyKey"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "GruzMother"
+            "id": "GruzMother"
         },
         {
-            "splitId": "SlyRescued"
+            "id": "SlyRescued"
         },
         {
-            "splitId": "NotchSalubra1"
+            "id": "NotchSalubra1"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "BaldurShell"
+            "id": "BaldurShell"
         },
         {
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern"
         },
         {
-            "splitId": "Dreamshield"
+            "id": "Dreamshield"
         },
         {
-            "splitId": "ElegantKey"
+            "id": "ElegantKey"
         },
         {
-            "splitId": "Grimmchild"
+            "id": "Grimmchild"
         },
         {
-            "splitId": "SoulEater"
+            "id": "SoulEater"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "WaterwaysEntry"
+            "id": "WaterwaysEntry"
         },
         {
-            "splitId": "Flukenest"
+            "id": "Flukenest"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "name": "Storerooms Flame",
-            "splitId": "Flame1"
+            "id": "Flame1",
+            "name": "Storerooms Flame"
         },
         {
-            "name": "Greenpath Flame",
-            "splitId": "Flame2"
+            "id": "Flame2",
+            "name": "Greenpath Flame"
         },
         {
-            "splitId": "ThornsOfAgony"
+            "id": "ThornsOfAgony"
         },
         {
-            "name": "Peak Flame",
-            "splitId": "Flame3"
+            "id": "Flame3",
+            "name": "Peak Flame"
         },
         {
-            "splitId": "Grimmchild2"
+            "id": "Grimmchild2"
         },
         {
-            "name": "King's Pass Flame",
-            "splitId": "Flame1"
+            "id": "Flame1",
+            "name": "King's Pass Flame"
         },
         {
-            "name": "Resting Grounds Flame",
-            "splitId": "Flame2"
+            "id": "Flame2",
+            "name": "Resting Grounds Flame"
         },
         {
-            "name": "Kingdom's Edge Flame",
-            "splitId": "Flame3"
+            "id": "Flame3",
+            "name": "Kingdom's Edge Flame"
         },
         {
-            "splitId": "NotchGrimm"
+            "id": "NotchGrimm"
         },
         {
-            "splitId": "WaywardCompass"
+            "id": "WaywardCompass"
         },
         {
-            "splitId": "NotchFogCanyon"
+            "id": "NotchFogCanyon"
         },
         {
-            "name": "Leg Eater",
-            "splitId": "FragileStrength"
+            "id": "FragileStrength",
+            "name": "Leg Eater"
         },
         {
-            "splitId": "SporeShroom"
+            "id": "SporeShroom"
         },
         {
-            "splitId": "Zote2"
+            "id": "Zote2"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "splitId": "Weaversong"
+            "id": "Weaversong"
         },
         {
-            "splitId": "BrummFlame"
+            "id": "BrummFlame"
         },
         {
-            "name": "Basin Flame",
-            "splitId": "Flame2"
+            "id": "Flame2",
+            "name": "Basin Flame"
         },
         {
-            "name": "Hive Flame",
-            "splitId": "Flame3"
+            "id": "Flame3",
+            "name": "Hive Flame"
         },
         {
-            "splitId": "LittleFool"
+            "id": "LittleFool"
         },
         {
-            "splitId": "ColosseumBronze"
+            "id": "ColosseumBronze"
         },
         {
-            "name": "Sly",
-            "splitId": "Sprintmaster"
+            "id": "Sprintmaster",
+            "name": "Sly"
         },
         {
-            "name": "Salubra",
-            "splitId": "QuickFocus"
+            "id": "QuickFocus",
+            "name": "Salubra"
         },
         {
-            "name": "All Charm Notches",
-            "splitId": "-NotchSalubra4"
+            "id": "-NotchSalubra4",
+            "name": "All Charm Notches"
         },
         {
-            "splitId": "-NightmareKingGrimm"
+            "id": "-NightmareKingGrimm"
         },
         {
-            "name": "{ACNKGPZ} %s",
-            "splitId": "GreyPrince"
+            "id": "GreyPrince",
+            "name": "{ACNKGPZ} %s"
         }
     ],
     "endTriggeringAutosplit": true,

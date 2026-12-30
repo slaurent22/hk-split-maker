@@ -2,52 +2,52 @@
     "categoryName": "4 Mask Shards",
     "splits": [
         {
-            "splitId": "KingsPass"
+            "id": "KingsPass"
         },
         {
-            "name": "%s - Vengefly Pogo",
-            "splitId": "Grub1"
+            "id": "Grub1",
+            "name": "%s - Vengefly Pogo"
         },
         {
-            "splitId": "EnterBroodingMawlek"
+            "id": "EnterBroodingMawlek"
         },
         {
-            "name": "Shard 1 - Mawlek",
-            "splitId": "MaskFragment1"
+            "id": "MaskFragment1",
+            "name": "Shard 1 - Mawlek"
         },
         {
-            "name": "%s - Acid",
-            "splitId": "Grub2"
+            "id": "Grub2",
+            "name": "%s - Acid"
         },
         {
-            "name": "Shard 2 - Goams",
-            "splitId": "MaskFragment2"
+            "id": "MaskFragment2",
+            "name": "Shard 2 - Goams"
         },
         {
-            "splitId": "GruzMother"
+            "id": "GruzMother"
         },
         {
-            "splitId": "SlyRescued"
+            "id": "SlyRescued"
         },
         {
-            "name": "%s - Spikes",
-            "splitId": "Grub3"
+            "id": "Grub3",
+            "name": "%s - Spikes"
         },
         {
-            "name": "%s - Wall",
-            "splitId": "Grub4"
+            "id": "Grub4",
+            "name": "%s - Wall"
         },
         {
-            "name": "%s - Guarded",
-            "splitId": "Grub5"
+            "id": "Grub5",
+            "name": "%s - Guarded"
         },
         {
-            "name": "Shard 3 - Grubfather",
-            "splitId": "MaskFragment3"
+            "id": "MaskFragment3",
+            "name": "Shard 3 - Grubfather"
         },
         {
-            "name": "Shard 4 - Sly",
-            "splitId": "Mask1"
+            "id": "Mask1",
+            "name": "Shard 4 - Sly"
         }
     ],
     "endTriggeringAutosplit": true,

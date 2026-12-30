@@ -2,157 +2,157 @@
     "categoryName": "Low% True Ending Dropless",
     "splits": [
         {
-            "splitId": "-CrossroadsStation"
+            "id": "-CrossroadsStation"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "-EnterGreenpath"
+            "id": "-EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "-DeepnestSpa"
+            "id": "-DeepnestSpa"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "splitId": "-HiddenStationStation"
+            "id": "-HiddenStationStation"
         },
         {
-            "splitId": "-KingsStationStation"
+            "id": "-KingsStationStation"
         },
         {
-            "splitId": "-DreamNail"
+            "id": "-DreamNail"
         },
         {
-            "splitId": "SlyRescued"
+            "id": "SlyRescued"
         },
         {
-            "splitId": "-TreeWaterways"
+            "id": "-TreeWaterways"
         },
         {
-            "splitId": "-WatcherChandelier"
+            "id": "-WatcherChandelier"
         },
         {
-            "splitId": "-BlackKnight"
+            "id": "-BlackKnight"
         },
         {
-            "splitId": "Lurien"
+            "id": "Lurien"
         },
         {
-            "splitId": "-Lemm2"
+            "id": "-Lemm2"
         },
         {
-            "splitId": "-EnterSanctum"
+            "id": "-EnterSanctum"
         },
         {
-            "splitId": "-SoulMaster"
+            "id": "-SoulMaster"
         },
         {
-            "splitId": "SoulTyrantEssence"
+            "id": "SoulTyrantEssence"
         },
         {
-            "splitId": "-TreeCity"
+            "id": "-TreeCity"
         },
         {
-            "splitId": "-LumaflyLantern"
+            "id": "-LumaflyLantern"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "-EnterHornet2"
+            "id": "-EnterHornet2"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "splitId": "-TreeKingdomsEdge"
+            "id": "-TreeKingdomsEdge"
         },
         {
-            "splitId": "-BenchRGStag"
+            "id": "-BenchRGStag"
         },
         {
-            "splitId": "-BrokenVessel"
+            "id": "-BrokenVessel"
         },
         {
-            "splitId": "LostKinEssence"
+            "id": "LostKinEssence"
         },
         {
-            "splitId": "-DreamWielder"
+            "id": "-DreamWielder"
         },
         {
-            "splitId": "FailedChampionEssence"
+            "id": "FailedChampionEssence"
         },
         {
-            "splitId": "-DreamGate"
+            "id": "-DreamGate"
         },
         {
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak"
         },
         {
-            "splitId": "MarkothEssence"
+            "id": "MarkothEssence"
         },
         {
-            "splitId": "-OnObtainGhostGravedigger"
+            "id": "-OnObtainGhostGravedigger"
         },
         {
-            "splitId": "-TreeCrossroads"
+            "id": "-TreeCrossroads"
         },
         {
-            "splitId": "-TreeMound"
+            "id": "-TreeMound"
         },
         {
-            "splitId": "-TreeLegEater"
+            "id": "-TreeLegEater"
         },
         {
-            "splitId": "-UumuuEncountered"
+            "id": "-UumuuEncountered"
         },
         {
-            "splitId": "Monomon"
+            "id": "Monomon"
         },
         {
-            "splitId": "-QueensGardensEntry"
+            "id": "-QueensGardensEntry"
         },
         {
-            "splitId": "-TreeQueensGardens"
+            "id": "-TreeQueensGardens"
         },
         {
-            "splitId": "-QueensGardensPostArenaTransition"
+            "id": "-QueensGardensPostArenaTransition"
         },
         {
-            "splitId": "WhiteFragmentLeft"
+            "id": "WhiteFragmentLeft"
         },
         {
-            "splitId": "-TreeDeepnest"
+            "id": "-TreeDeepnest"
         },
         {
-            "splitId": "GalienEssence"
+            "id": "GalienEssence"
         },
         {
-            "splitId": "-BeastsDenTrapBench"
+            "id": "-BeastsDenTrapBench"
         },
         {
-            "splitId": "Hegemol"
+            "id": "Hegemol"
         },
         {
-            "splitId": "-DreamNail2"
+            "id": "-DreamNail2"
         },
         {
-            "splitId": "-Kingsoul"
+            "id": "-Kingsoul"
         },
         {
-            "splitId": "VoidHeart"
+            "id": "VoidHeart"
         },
         {
-            "splitId": "-HollowKnightDreamnail"
+            "id": "-HollowKnightDreamnail"
         }
     ],
     "endTriggeringAutosplit": false,

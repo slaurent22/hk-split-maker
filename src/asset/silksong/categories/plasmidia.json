@@ -2,222 +2,222 @@
     "categoryName": "Plasmidia%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "DeepDocksStation"
+            "id": "DeepDocksStation"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "DriftersCloakTrans"
+            "id": "DriftersCloakTrans"
         },
         {
-            "splitId": "EnterGreymoor"
+            "id": "EnterGreymoor"
         },
         {
-            "splitId": "EnterShellwood"
+            "id": "EnterShellwood"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "splitId": "Widow"
+            "id": "Widow"
         },
         {
-            "splitId": "BellhartStation"
+            "id": "BellhartStation"
         },
         {
-            "name": "Leave Bellhart",
-            "splitId": "EnterGreymoor"
+            "id": "EnterGreymoor",
+            "name": "Leave Bellhart"
         },
         {
-            "splitId": "SinnersRoadSimpleKey"
+            "id": "SinnersRoadSimpleKey"
         },
         {
-            "splitId": "EnterMist"
+            "id": "EnterMist"
         },
         {
-            "splitId": "LeaveMist"
+            "id": "LeaveMist"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "splitId": "CollectedWhitewardKey"
+            "id": "CollectedWhitewardKey"
         },
         {
-            "splitId": "SlabStation"
+            "id": "SlabStation"
         },
         {
-            "splitId": "EnterUnderworks"
+            "id": "EnterUnderworks"
         },
         {
-            "splitId": "PostClawlineArenaTrans"
+            "id": "PostClawlineArenaTrans"
         },
         {
-            "name": "[1U, 1U] EnterMountFay",
-            "splitId": "EnterMountFay"
+            "id": "EnterMountFay",
+            "name": "[1U, 1U] EnterMountFay"
         },
         {
-            "splitId": "FaydownCloakTrans"
+            "id": "FaydownCloakTrans"
         },
         {
-            "name": "[1D] EnterMemorium",
-            "splitId": "EnterMemorium"
+            "id": "EnterMemorium",
+            "name": "[1D] EnterMemorium"
         },
         {
-            "splitId": "PutrifiedDuctsStation"
+            "id": "PutrifiedDuctsStation"
         },
         {
-            "splitId": "EnterUpperPharloomBay"
+            "id": "EnterUpperPharloomBay"
         },
         {
-            "splitId": "EnterPharloomBay"
+            "id": "EnterPharloomBay"
         },
         {
-            "name": "(30) Enter Clambite Cove",
-            "splitId": "-BoatbugTrans"
+            "id": "-BoatbugTrans",
+            "name": "(30) Enter Clambite Cove"
         },
         {
-            "name": "Discover Gamorga SQ",
-            "splitId": "-Menu"
+            "id": "-Menu",
+            "name": "Discover Gamorga SQ"
         },
         {
-            "name": "Clambite Cove Boatbug",
-            "splitId": "-BoatbugTrans"
+            "id": "-BoatbugTrans",
+            "name": "Clambite Cove Boatbug"
         },
         {
-            "name": "(15) Leave Clambite Cove",
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans",
+            "name": "(15) Leave Clambite Cove"
         },
         {
-            "name": "Salty Shell Boatbug",
-            "splitId": "-BoatbugTrans"
+            "id": "-BoatbugTrans",
+            "name": "Salty Shell Boatbug"
         },
         {
-            "name": "(20) Leave Salty Shell",
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans",
+            "name": "(20) Leave Salty Shell"
         },
         {
-            "name": "(70) Leave Reeler's Raft",
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans",
+            "name": "(70) Leave Reeler's Raft"
         },
         {
-            "splitId": "EnterResearchLab"
+            "id": "EnterResearchLab"
         },
         {
-            "splitId": "PlasmalaxTrans"
+            "id": "PlasmalaxTrans"
         },
         {
-            "name": "[2D] Leave Gamorga",
-            "splitId": "-SubmarineTrans"
+            "id": "-SubmarineTrans",
+            "name": "[2D] Leave Gamorga"
         },
         {
-            "name": "[3D] Leave Twin Isles",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[3D] Leave Twin Isles"
         },
         {
-            "name": "[2D] Leave Sharpshoal Reef",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[2D] Leave Sharpshoal Reef"
         },
         {
-            "splitId": "-SeafarerCrest"
+            "id": "-SeafarerCrest"
         },
         {
-            "name": "[1D] Unequip the Crest",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[1D] Unequip the Crest"
         },
         {
-            "splitId": "Linecaster"
+            "id": "Linecaster"
         },
         {
-            "name": "[1D] Pharloom Fishing Start",
-            "splitId": "SeenShakraBilewater"
+            "id": "SeenShakraBilewater",
+            "name": "[1D] Pharloom Fishing Start"
         },
         {
-            "name": "[3U] Bilewater Fishing Done",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "[3U] Bilewater Fishing Done"
         },
         {
-            "name": "[4D] Bellhart Fishing Done",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "[4D] Bellhart Fishing Done"
         },
         {
-            "name": "Ducts Fishing Done",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Ducts Fishing Done"
         },
         {
-            "name": "[2U] Leave Bay After Fishing",
-            "splitId": "-SubmarineTrans"
+            "id": "-SubmarineTrans",
+            "name": "[2U] Leave Bay After Fishing"
         },
         {
-            "name": "Sea of Sorrow Wish SQ",
-            "splitId": "-Menu"
+            "id": "-Menu",
+            "name": "Sea of Sorrow Wish SQ"
         },
         {
-            "name": "[2D] Bay Fishing Start",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[2D] Bay Fishing Start"
         },
         {
-            "name": "[3D] Drowned Depths Fishing Done",
-            "splitId": "-SubmarineTrans"
+            "id": "-SubmarineTrans",
+            "name": "[3D] Drowned Depths Fishing Done"
         },
         {
-            "name": "[2D] Clambite Fishing Done",
-            "splitId": "-SubmarineTrans"
+            "id": "-SubmarineTrans",
+            "name": "[2D] Clambite Fishing Done"
         },
         {
-            "name": "[3D] Sharpshoal Reef Fishing Done",
-            "splitId": "-SubmarineTrans"
+            "id": "-SubmarineTrans",
+            "name": "[3D] Sharpshoal Reef Fishing Done"
         },
         {
-            "name": "(Fish) LavaLure",
-            "splitId": "LavaLure"
+            "id": "LavaLure",
+            "name": "(Fish) LavaLure"
         },
         {
-            "name": "[2D] Equip Lava Lure",
-            "splitId": "-SubmarineTrans"
+            "id": "-SubmarineTrans",
+            "name": "[2D] Equip Lava Lure"
         },
         {
-            "name": "[4U] Lava Fishing Start",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "[4U] Lava Fishing Start"
         },
         {
-            "name": "[3D, 1D] Deep Docks Fishing Done",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "[3D, 1D] Deep Docks Fishing Done"
         },
         {
-            "name": "Underworks SQ",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Underworks SQ"
         },
         {
-            "name": "[2U] Enter Saltbreak Manor",
-            "splitId": "-SubmarineTrans"
+            "id": "-SubmarineTrans",
+            "name": "[2U] Enter Saltbreak Manor"
         },
         {
-            "name": "Lifeblood Lure SQ",
-            "splitId": "-Menu"
+            "id": "-Menu",
+            "name": "Lifeblood Lure SQ"
         },
         {
-            "name": "[1D] Equip Lifeblood Lure",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[1D] Equip Lifeblood Lure"
         },
         {
-            "splitId": "DeepPearl"
+            "id": "DeepPearl"
         }
     ],
     "gameName": "Hollow Knight: Silksong",

@@ -2,33 +2,33 @@
     "categoryName": "Twisted%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "EnterBoneBottom"
+            "id": "EnterBoneBottom"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "ClingGrip"
+            "id": "ClingGrip"
         },
         {
-            "splitId": "EnterBlastedSteps"
+            "id": "EnterBlastedSteps"
         },
         {
-            "name": "Twisted Bud (Menu)",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Twisted Bud (Menu)"
         },
         {
-            "splitId": "CurseCrest"
+            "id": "CurseCrest"
         },
         {
-            "splitId": "ChoralChambersTube"
+            "id": "ChoralChambersTube"
         },
         {
-            "name": "Grand Mother Silk",
-            "splitId": "EndingSplit"
+            "id": "EndingSplit",
+            "name": "Grand Mother Silk"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

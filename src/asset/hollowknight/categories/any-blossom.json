@@ -2,70 +2,70 @@
     "categoryName": "Any%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
+            "id": "NotchShrumalOgres",
             "icon": "MothwingCloak",
-            "name": "Mothwing Cloak",
-            "splitId": "NotchShrumalOgres"
+            "name": "Mothwing Cloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "GruzMother"
+            "id": "GruzMother"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
+            "id": "LumaflyLantern",
             "icon": "WatcherChandelier",
-            "name": "Chandelier",
-            "splitId": "LumaflyLantern"
+            "name": "Chandelier"
         },
         {
+            "id": "SlyKey",
             "icon": "BlackKnightTrans",
-            "name": "Watcher Knight Exit",
-            "splitId": "SlyKey"
+            "name": "Watcher Knight Exit"
         },
         {
+            "id": "Sprintmaster",
             "icon": "EnterRafters",
-            "name": "Enter Rafters",
-            "splitId": "Sprintmaster"
+            "name": "Enter Rafters"
         },
         {
+            "id": "GrubCityGuardHouse",
             "icon": "LumaflyLantern",
-            "name": "Lumafly Lantern",
-            "splitId": "GrubCityGuardHouse"
+            "name": "Lumafly Lantern"
         },
         {
+            "id": "Grubsong",
             "icon": "CrystalHeart",
-            "name": "Crystal Heart",
-            "splitId": "Grubsong"
+            "name": "Crystal Heart"
         },
         {
+            "id": "CrystalHeart",
             "icon": "Uumuu",
-            "name": "Uumuu",
-            "splitId": "CrystalHeart"
+            "name": "Uumuu"
         },
         {
+            "id": "BlackKnightTrans",
             "icon": "QueensGardensEntry",
-            "name": "Enter Queen's Gardens",
-            "splitId": "BlackKnightTrans"
+            "name": "Enter Queen's Gardens"
         },
         {
+            "id": "Uumuu",
             "icon": "BeastsDenTrapBench",
-            "name": "Trap Bench",
-            "splitId": "Uumuu"
+            "name": "Trap Bench"
         },
         {
-            "splitId": "Hegemol"
+            "id": "Hegemol"
         },
         {
-            "splitId": "UnchainedHollowKnight"
+            "id": "UnchainedHollowKnight"
         }
     ],
     "endTriggeringAutosplit": false,

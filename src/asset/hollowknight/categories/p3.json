@@ -2,34 +2,34 @@
     "categoryName": "Pantheon of the Sage",
     "splits": [
         {
-            "splitId": "HiveKnightP"
+            "id": "HiveKnightP"
         },
         {
-            "splitId": "ElderHuP"
+            "id": "ElderHuP"
         },
         {
-            "splitId": "CollectorP"
+            "id": "CollectorP"
         },
         {
-            "splitId": "GodTamerP"
+            "id": "GodTamerP"
         },
         {
-            "splitId": "TroupeMasterGrimmP"
+            "id": "TroupeMasterGrimmP"
         },
         {
-            "splitId": "GalienP"
+            "id": "GalienP"
         },
         {
-            "splitId": "GreyPrinceZoteP"
+            "id": "GreyPrinceZoteP"
         },
         {
-            "splitId": "UumuuP"
+            "id": "UumuuP"
         },
         {
-            "splitId": "Hornet2P"
+            "id": "Hornet2P"
         },
         {
-            "splitId": "SlyP"
+            "id": "SlyP"
         }
     ],
     "endTriggeringAutosplit": true,

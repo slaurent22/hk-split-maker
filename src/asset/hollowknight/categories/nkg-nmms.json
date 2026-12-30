@@ -2,31 +2,31 @@
     "categoryName": "NKG%",
     "splits": [
         {
-            "splitId": "KingsPass"
+            "id": "KingsPass"
         },
         {
-            "splitId": "FungalWastesEntry"
+            "id": "FungalWastesEntry"
         },
         {
-            "splitId": "MenuClaw"
+            "id": "MenuClaw"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "DreamGate"
+            "id": "DreamGate"
         },
         {
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern"
         },
         {
-            "splitId": "NightmareKingGrimm"
+            "id": "NightmareKingGrimm"
         }
     ],
     "endTriggeringAutosplit": true,

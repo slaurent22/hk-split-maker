@@ -3,64 +3,64 @@
     "startTriggeringAutosplit": "WhitePalaceEntry",
     "splits": [
         {
-            "name": "Palace Grounds",
-            "splitId": "WhitePalaceLowerEntry"
+            "id": "WhitePalaceLowerEntry",
+            "name": "Palace Grounds"
         },
         {
-            "name": "Lower Entry",
-            "splitId": "WhitePalaceLowerOrb"
+            "id": "WhitePalaceLowerOrb",
+            "name": "Lower Entry"
         },
         {
-            "name": "Lower Orb Room",
-            "splitId": "WhitePalaceLowerEntry"
+            "id": "WhitePalaceLowerEntry",
+            "name": "Lower Orb Room"
         },
         {
-            "name": "Lower Entry to Hub",
-            "splitId": "WhitePalaceAtrium"
+            "id": "WhitePalaceAtrium",
+            "name": "Lower Entry to Hub"
         },
         {
-            "name": "Hub to Left Atrium",
-            "splitId": "WhitePalaceLeftEntry"
+            "id": "WhitePalaceLeftEntry",
+            "name": "Hub to Left Atrium"
         },
         {
-            "name": "Left Atrium 1",
-            "splitId": "WhitePalaceLeftWingMid"
+            "id": "WhitePalaceLeftWingMid",
+            "name": "Left Atrium 1"
         },
         {
-            "name": "Left Atrium 2",
-            "splitId": "WhitePalaceAtrium"
+            "id": "WhitePalaceAtrium",
+            "name": "Left Atrium 2"
         },
         {
-            "name": "Hub to Right Atrium",
-            "splitId": "WhitePalaceRightEntry"
+            "id": "WhitePalaceRightEntry",
+            "name": "Hub to Right Atrium"
         },
         {
-            "name": "Right Atrium",
-            "splitId": "WhitePalaceAtrium"
+            "id": "WhitePalaceAtrium",
+            "name": "Right Atrium"
         },
         {
-            "name": "Hub to Balcony",
-            "splitId": "WhitePalaceTopEntry"
+            "id": "WhitePalaceTopEntry",
+            "name": "Hub to Balcony"
         },
         {
-            "name": "Balcony 1",
-            "splitId": "WhitePalaceTopClimb"
+            "id": "WhitePalaceTopClimb",
+            "name": "Balcony 1"
         },
         {
-            "name": "Balcony 2",
-            "splitId": "WhitePalaceTopLeverRoom"
+            "id": "WhitePalaceTopLeverRoom",
+            "name": "Balcony 2"
         },
         {
-            "name": "Balcony 3",
-            "splitId": "WhitePalaceTopLastPlats"
+            "id": "WhitePalaceTopLastPlats",
+            "name": "Balcony 3"
         },
         {
-            "name": "Balcony 4",
-            "splitId": "WhitePalaceThroneRoom"
+            "id": "WhitePalaceThroneRoom",
+            "name": "Balcony 4"
         },
         {
-            "name": "Throne Room",
-            "splitId": "Kingsoul"
+            "id": "Kingsoul",
+            "name": "Throne Room"
         }
     ],
     "endTriggeringAutosplit": true,

@@ -2,13 +2,13 @@
     "categoryName": "Eat Me Too",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "PlayerDeath"
+            "id": "PlayerDeath"
         }
     ],
     "endTriggeringAutosplit": true,

@@ -2,13 +2,13 @@
     "categoryName": "Great Hopper%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "GreatHopper"
+            "id": "GreatHopper"
         }
     ],
     "endTriggeringAutosplit": true,

@@ -2,246 +2,246 @@
     "categoryName": "16 Mask Shards",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMother"
+            "id": "MossMother"
         },
         {
-            "splitId": "SilkSpear"
+            "id": "SilkSpear"
         },
         {
-            "splitId": "BellBeast"
+            "id": "BellBeast"
         },
         {
-            "splitId": "EnterHuntersMarch"
+            "id": "EnterHuntersMarch"
         },
         {
-            "splitId": "HuntersMarchPostMiddleArenaTransition"
+            "id": "HuntersMarchPostMiddleArenaTransition"
         },
         {
-            "splitId": "SwiftStep"
+            "id": "SwiftStep"
         },
         {
-            "splitId": "Lace1"
+            "id": "Lace1"
         },
         {
-            "splitId": "EnterFarFields"
+            "id": "EnterFarFields"
         },
         {
-            "splitId": "DriftersCloak"
+            "id": "DriftersCloak"
         },
         {
-            "splitId": "FourthChorus"
+            "id": "FourthChorus"
         },
         {
-            "splitId": "EnterGreymoor"
+            "id": "EnterGreymoor"
         },
         {
-            "splitId": "Moorwing"
+            "id": "Moorwing"
         },
         {
-            "splitId": "EnterShellwood"
+            "id": "EnterShellwood"
         },
         {
-            "splitId": "ClingGrip"
+            "id": "ClingGrip"
         },
         {
-            "splitId": "ShellwoodStation"
+            "id": "ShellwoodStation"
         },
         {
-            "splitId": "-WidowEncountered"
+            "id": "-WidowEncountered"
         },
         {
-            "splitId": "Widow"
+            "id": "Widow"
         },
         {
-            "splitId": "NeedleUpgrade1"
+            "id": "NeedleUpgrade1"
         },
         {
-            "splitId": "-EnterMist"
+            "id": "-EnterMist"
         },
         {
-            "splitId": "-MistCrossing"
+            "id": "-MistCrossing"
         },
         {
-            "name": "{The Mist} %s",
-            "splitId": "LeaveMist"
+            "id": "LeaveMist",
+            "name": "{The Mist} %s"
         },
         {
-            "splitId": "Phantom"
+            "id": "Phantom"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "splitId": "SongclaveBell"
+            "id": "SongclaveBell"
         },
         {
-            "splitId": "-CogworkDancersEncountered"
+            "id": "-CogworkDancersEncountered"
         },
         {
-            "splitId": "CogworkDancers"
+            "id": "CogworkDancers"
         },
         {
-            "name": "Cogwork Core Shard (1)",
-            "splitId": "MaskShard1"
+            "id": "MaskShard1",
+            "name": "Cogwork Core Shard (1)"
         },
         {
-            "name": "That One Bench",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "That One Bench"
         },
         {
-            "splitId": "-EnterTheSlab"
+            "id": "-EnterTheSlab"
         },
         {
-            "splitId": "-SlabStation"
+            "id": "-SlabStation"
         },
         {
-            "splitId": "-JubilanaRescuedChoralChambers"
+            "id": "-JubilanaRescuedChoralChambers"
         },
         {
-            "splitId": "-EnterWhiteward"
+            "id": "-EnterWhiteward"
         },
         {
-            "splitId": "-Clawline"
+            "id": "-Clawline"
         },
         {
-            "name": "{Clawline} Clawline Arena",
-            "splitId": "PostClawlineArenaTrans"
+            "id": "PostClawlineArenaTrans",
+            "name": "{Clawline} Clawline Arena"
         },
         {
-            "name": "Underworks Ventrica",
-            "splitId": "VentricaTrans"
+            "id": "VentricaTrans",
+            "name": "Underworks Ventrica"
         },
         {
-            "splitId": "-EnterMountFay"
+            "id": "-EnterMountFay"
         },
         {
-            "splitId": "-FaydownCloak"
+            "id": "-FaydownCloak"
         },
         {
-            "name": "3rd Mt. Fay Bench",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "3rd Mt. Fay Bench"
         },
         {
-            "name": "Mt Fay Shard (2)",
-            "splitId": "-MaskShard2"
+            "id": "-MaskShard2",
+            "name": "Mt Fay Shard (2)"
         },
         {
-            "name": "{Mount Fay} Shellwood Bellway",
-            "splitId": "BellwayTrans"
+            "id": "BellwayTrans",
+            "name": "{Mount Fay} Shellwood Bellway"
         },
         {
-            "name": "Shellwood Shard (3)",
-            "splitId": "-MaskShard3"
+            "id": "-MaskShard3",
+            "name": "Shellwood Shard (3)"
         },
         {
-            "splitId": "-ShellwoodBell"
+            "id": "-ShellwoodBell"
         },
         {
-            "name": "Blasted Steps Shard (4)",
-            "splitId": "-Mask1"
+            "id": "-Mask1",
+            "name": "Blasted Steps Shard (4)"
         },
         {
-            "name": "Wormways Shard (5)",
-            "splitId": "-MaskShard5"
+            "id": "-MaskShard5",
+            "name": "Wormways Shard (5)"
         },
         {
-            "name": "Pebb Shard (6)",
-            "splitId": "-MaskShard6"
+            "id": "-MaskShard6",
+            "name": "Pebb Shard (6)"
         },
         {
-            "splitId": "-EnterWeavenestAtla"
+            "id": "-EnterWeavenestAtla"
         },
         {
-            "name": "{Left Side Cleanup} Atla Shard (7)",
-            "splitId": "MaskShard7"
+            "id": "MaskShard7",
+            "name": "{Left Side Cleanup} Atla Shard (7)"
         },
         {
-            "name": "Bellway to Bellheart",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "Bellway to Bellheart"
         },
         {
-            "name": "Marrow Arena Shard (8)",
-            "splitId": "-Mask2"
+            "id": "-Mask2",
+            "name": "Marrow Arena Shard (8)"
         },
         {
-            "name": "{Bellvein Cleanup} %s",
-            "splitId": "SavageBeastfly1"
+            "id": "SavageBeastfly1",
+            "name": "{Bellvein Cleanup} %s"
         },
         {
-            "name": "Far Fields Bellway",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "Far Fields Bellway"
         },
         {
-            "splitId": "-SavageBeastfly2"
+            "id": "-SavageBeastfly2"
         },
         {
-            "name": "Float Shard (9)",
-            "splitId": "-MaskShard9"
+            "id": "-MaskShard9",
+            "name": "Float Shard (9)"
         },
         {
-            "name": "{Far Fields Cleanup} Cave Shard (10)",
-            "splitId": "MaskShard10"
+            "id": "MaskShard10",
+            "name": "{Far Fields Cleanup} Cave Shard (10)"
         },
         {
-            "name": "SB2 Wish Shard (11)",
-            "splitId": "-MaskShard11"
+            "id": "-MaskShard11",
+            "name": "SB2 Wish Shard (11)"
         },
         {
-            "splitId": "-EnterWispThicket"
+            "id": "-EnterWispThicket"
         },
         {
-            "name": "Wisp Thicket Shard (12)",
-            "splitId": "-Mask3"
+            "id": "-Mask3",
+            "name": "Wisp Thicket Shard (12)"
         },
         {
-            "name": "{Bellheart Cleanup} Sell Relics",
-            "splitId": "SoldRelic"
+            "id": "SoldRelic",
+            "name": "{Bellheart Cleanup} Sell Relics"
         },
         {
-            "name": "Songclave Ventrica",
-            "splitId": "VentricaTrans"
+            "id": "VentricaTrans",
+            "name": "Songclave Ventrica"
         },
         {
-            "name": "Jube Shard (13)",
-            "splitId": "MaskShard13"
+            "id": "MaskShard13",
+            "name": "Jube Shard (13)"
         },
         {
-            "splitId": "EnterMemorium"
+            "id": "EnterMemorium"
         },
         {
-            "splitId": "-WhisperingVaultsArena"
+            "id": "-WhisperingVaultsArena"
         },
         {
-            "splitId": "-EnterWhisperingVaults"
+            "id": "-EnterWhisperingVaults"
         },
         {
-            "name": "Vaults Shard (14)",
-            "splitId": "-MaskShard14"
+            "id": "-MaskShard14",
+            "name": "Vaults Shard (14)"
         },
         {
-            "splitId": "-EnterBilewater"
+            "id": "-EnterBilewater"
         },
         {
-            "name": "{Vaults/Bilewater} Bilewater Shard (15)",
-            "splitId": "MaskShard15"
+            "id": "MaskShard15",
+            "name": "{Vaults/Bilewater} Bilewater Shard (15)"
         },
         {
-            "splitId": "-EnterPutrifiedDucts"
+            "id": "-EnterPutrifiedDucts"
         },
         {
-            "name": "{Apostate Key} %s",
-            "splitId": "SlabKeyApostate"
+            "id": "SlabKeyApostate",
+            "name": "{Apostate Key} %s"
         },
         {
-            "name": "Bellway To Slab",
-            "splitId": "BellwayTrans"
+            "id": "BellwayTrans",
+            "name": "Bellway To Slab"
         },
         {
-            "name": "Slab Shard (16)",
-            "splitId": "Mask4"
+            "id": "Mask4",
+            "name": "Slab Shard (16)"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions"

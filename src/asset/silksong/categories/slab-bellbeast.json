@@ -2,37 +2,37 @@
     "categoryName": "Slab%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "EnterWormways"
+            "id": "EnterWormways"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "splitId": "WardenflyCaptureTrans"
+            "id": "WardenflyCaptureTrans"
         },
         {
-            "splitId": "SlabKeyIndolent"
+            "id": "SlabKeyIndolent"
         },
         {
-            "splitId": "SlabKeyHeretic"
+            "id": "SlabKeyHeretic"
         },
         {
-            "splitId": "SlabStation"
+            "id": "SlabStation"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

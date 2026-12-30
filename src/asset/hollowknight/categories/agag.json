@@ -2,136 +2,136 @@
     "categoryName": "Elegy%",
     "splits": [
         {
-            "splitId": "GrubCrystalPeaksMimics"
+            "id": "GrubCrystalPeaksMimics"
         },
         {
-            "splitId": "GrubCrystalPeaksCrushers"
+            "id": "GrubCrystalPeaksCrushers"
         },
         {
-            "splitId": "GrubCrystalPeaksCrown"
+            "id": "GrubCrystalPeaksCrown"
         },
         {
-            "splitId": "GrubCrystalPeaksCrystalHeart"
+            "id": "GrubCrystalPeaksCrystalHeart"
         },
         {
-            "splitId": "GrubCrystalPeaksBottomLever"
+            "id": "GrubCrystalPeaksBottomLever"
         },
         {
-            "splitId": "GrubCrystalPeaksSpikes"
+            "id": "GrubCrystalPeaksSpikes"
         },
         {
-            "splitId": "GrubCrystalPeaksMound"
+            "id": "GrubCrystalPeaksMound"
         },
         {
-            "splitId": "GrubRestingGroundsCrypts"
+            "id": "GrubRestingGroundsCrypts"
         },
         {
-            "splitId": "GrubCityGuardHouse"
+            "id": "GrubCityGuardHouse"
         },
         {
-            "splitId": "GrubCityBelowLoveTower"
+            "id": "GrubCityBelowLoveTower"
         },
         {
-            "splitId": "GrubCityCollectorAll"
+            "id": "GrubCityCollectorAll"
         },
         {
-            "splitId": "GrubKingdomsEdgeCenter"
+            "id": "GrubKingdomsEdgeCenter"
         },
         {
-            "splitId": "GrubKingdomsEdgeOro"
+            "id": "GrubKingdomsEdgeOro"
         },
         {
-            "splitId": "GrubHiveExternal"
+            "id": "GrubHiveExternal"
         },
         {
-            "splitId": "GrubHiveInternal"
+            "id": "GrubHiveInternal"
         },
         {
-            "splitId": "GrubWaterwaysHwurmps"
+            "id": "GrubWaterwaysHwurmps"
         },
         {
-            "splitId": "GrubWaterwaysIsma"
+            "id": "GrubWaterwaysIsma"
         },
         {
-            "splitId": "GrubBasinWings"
+            "id": "GrubBasinWings"
         },
         {
-            "splitId": "GrubBasinDive"
+            "id": "GrubBasinDive"
         },
         {
-            "splitId": "GrubCliffsBaldurShell"
+            "id": "GrubCliffsBaldurShell"
         },
         {
-            "splitId": "GrubGreenpathMossKnight"
+            "id": "GrubGreenpathMossKnight"
         },
         {
-            "splitId": "GrubGreenpathCornifer"
+            "id": "GrubGreenpathCornifer"
         },
         {
-            "splitId": "GrubGreenpathHunter"
+            "id": "GrubGreenpathHunter"
         },
         {
-            "splitId": "GrubGreenpathVesselFragment"
+            "id": "GrubGreenpathVesselFragment"
         },
         {
-            "splitId": "GrubQueensGardensUpper"
+            "id": "GrubQueensGardensUpper"
         },
         {
-            "splitId": "GrubQueensGardensWhiteLady"
+            "id": "GrubQueensGardensWhiteLady"
         },
         {
-            "splitId": "GrubQueensGardensBelowStag"
+            "id": "GrubQueensGardensBelowStag"
         },
         {
-            "splitId": "GrubDeepnestDark"
+            "id": "GrubDeepnestDark"
         },
         {
-            "splitId": "GrubDeepnestBeastsDen"
+            "id": "GrubDeepnestBeastsDen"
         },
         {
-            "splitId": "GrubCrossroadsGuarded"
+            "id": "GrubCrossroadsGuarded"
         },
         {
-            "splitId": "GrubCrossroadsWall"
+            "id": "GrubCrossroadsWall"
         },
         {
-            "splitId": "GrubCrossroadsSpikes"
+            "id": "GrubCrossroadsSpikes"
         },
         {
-            "splitId": "GrubCitySanctum"
+            "id": "GrubCitySanctum"
         },
         {
-            "splitId": "GrubCityBelowSanctum"
+            "id": "GrubCityBelowSanctum"
         },
         {
-            "splitId": "GrubWaterwaysCenter"
+            "id": "GrubWaterwaysCenter"
         },
         {
-            "splitId": "GrubCitySpire"
+            "id": "GrubCitySpire"
         },
         {
-            "splitId": "GrubCrossroadsVengefly"
+            "id": "GrubCrossroadsVengefly"
         },
         {
-            "splitId": "GrubCrossroadsAcid"
+            "id": "GrubCrossroadsAcid"
         },
         {
-            "splitId": "GrubFogCanyonArchives"
+            "id": "GrubFogCanyonArchives"
         },
         {
-            "splitId": "GrubFungalBouncy"
+            "id": "GrubFungalBouncy"
         },
         {
-            "splitId": "GrubFungalSporeShroom"
+            "id": "GrubFungalSporeShroom"
         },
         {
-            "splitId": "GrubDeepnestMimics"
+            "id": "GrubDeepnestMimics"
         },
         {
-            "splitId": "GrubDeepnestSpikes"
+            "id": "GrubDeepnestSpikes"
         },
         {
-            "splitId": "GrubDeepnestNosk"
+            "id": "GrubDeepnestNosk"
         }
     ],
     "endTriggeringAutosplit": true,

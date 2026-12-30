@@ -2,43 +2,43 @@
     "categoryName": "Any%",
     "splits": [
         {
-            "splitId": "KingsPass"
+            "id": "KingsPass"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "Dashmaster"
+            "id": "Dashmaster"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "LurienDreamer"
+            "id": "LurienDreamer"
         },
         {
-            "splitId": "TransShadeSoul"
+            "id": "TransShadeSoul"
         },
         {
-            "splitId": "TeachersArchive"
+            "id": "TeachersArchive"
         },
         {
-            "splitId": "Uumuu"
+            "id": "Uumuu"
         },
         {
-            "splitId": "MonomonDreamer"
+            "id": "MonomonDreamer"
         },
         {
-            "splitId": "HegemolDreamer"
+            "id": "HegemolDreamer"
         },
         {
-            "splitId": "UnchainedHollowKnight"
+            "id": "UnchainedHollowKnight"
         }
     ],
     "endTriggeringAutosplit": false,

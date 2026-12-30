@@ -2,23 +2,23 @@
     "categoryName": "Any%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "EnterBoneBottom"
+            "id": "EnterBoneBottom"
         },
         {
-            "splitId": "EnterBlastedSteps"
+            "id": "EnterBlastedSteps"
         },
         {
-            "splitId": "EnterGrandGate"
+            "id": "EnterGrandGate"
         },
         {
-            "splitId": "ChoralChambersTube"
+            "id": "ChoralChambersTube"
         },
         {
-            "name": "Grand Mother Silk",
-            "splitId": "EndingSplit"
+            "id": "EndingSplit",
+            "name": "Grand Mother Silk"
         }
     ],
     "gameName": "Hollow Knight: Silksong",

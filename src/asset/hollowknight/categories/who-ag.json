@@ -2,10 +2,10 @@
     "categoryName": "Who%",
     "splits": [
         {
-            "splitId": "BenchAny"
+            "id": "BenchAny"
         },
         {
-            "splitId": "GrubQueensGardensUpper"
+            "id": "GrubQueensGardensUpper"
         }
     ],
     "endTriggeringAutosplit": true,

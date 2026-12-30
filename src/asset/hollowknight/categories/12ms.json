@@ -2,39 +2,39 @@
     "categoryName": "12 Mask Shards",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "FungalWastesEntry"
+            "id": "FungalWastesEntry"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "splitId": "LumaflyLantern"
+            "id": "LumaflyLantern"
         },
         {
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "name": "Fungal Core Shard",
-            "splitId": "Mask1"
+            "id": "Mask1",
+            "name": "Fungal Core Shard"
         },
         {
-            "name": "12 Mask Shards",
-            "splitId": "Mask3"
+            "id": "Mask3",
+            "name": "12 Mask Shards"
         }
     ],
     "endTriggeringAutosplit": true,

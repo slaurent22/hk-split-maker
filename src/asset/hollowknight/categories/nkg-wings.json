@@ -2,102 +2,102 @@
     "categoryName": "NKG%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "NotchShrumalOgres"
+            "id": "NotchShrumalOgres"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern",
+            "name": "[1U] %s"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "Grimmchild"
+            "id": "Grimmchild",
+            "name": "[2U] %s"
         },
         {
-            "name": "(Seal) Greenpath Flame",
-            "splitId": "Flame1"
+            "id": "Flame1",
+            "name": "(Seal) Greenpath Flame"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "GorgeousHusk"
+            "id": "GorgeousHusk",
+            "name": "[1D] %s"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "name": "[3U, 1U] (Lantern) %s",
-            "splitId": "CrystalGuardian1"
+            "id": "CrystalGuardian1",
+            "name": "[3U, 1U] (Lantern) %s"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "ElegantKey"
+            "id": "ElegantKey"
         },
         {
-            "name": "[3U] %s",
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul",
+            "name": "[3U] %s"
         },
         {
-            "name": "[2D, 1D ] %s",
-            "splitId": "Grimmchild2"
+            "id": "Grimmchild2",
+            "name": "[2D, 1D ] %s"
         },
         {
-            "name": "King's Pass Flame",
-            "splitId": "Flame1"
+            "id": "Flame1",
+            "name": "King's Pass Flame"
         },
         {
-            "name": "Resting Grounds Flame",
-            "splitId": "Flame2"
+            "id": "Flame2",
+            "name": "Resting Grounds Flame"
         },
         {
-            "name": "[1U] Kingdom's Edge Flame",
-            "splitId": "Flame3"
+            "id": "Flame3",
+            "name": "[1U] Kingdom's Edge Flame"
         },
         {
-            "name": "[2D] %s",
-            "splitId": "TroupeMasterGrimm"
+            "id": "TroupeMasterGrimm",
+            "name": "[2D] %s"
         },
         {
-            "name": "Ancient Basin Flame",
-            "splitId": "Flame1"
+            "id": "Flame1",
+            "name": "Ancient Basin Flame"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "name": "[2D] Fungal Core Flame",
-            "splitId": "Flame2"
+            "id": "Flame2",
+            "name": "[2D] Fungal Core Flame"
         },
         {
-            "splitId": "BrummFlame"
+            "id": "BrummFlame"
         },
         {
-            "name": "Enter NKG",
-            "splitId": "EnterNKG"
+            "id": "EnterNKG",
+            "name": "Enter NKG"
         },
         {
-            "splitId": "NightmareKingGrimm"
+            "id": "NightmareKingGrimm"
         }
     ],
     "endTriggeringAutosplit": true,

@@ -3,9 +3,9 @@
     "startTriggeringAutosplit": "ColosseumBronzeEntry",
     "splits": [
         {
+            "id": "ManualSplit",
             "icon": "ColosseumBronze",
-            "name": "Warrior (manual split)",
-            "splitId": "ManualSplit"
+            "name": "Warrior (manual split)"
         }
     ],
     "endTriggeringAutosplit": true,

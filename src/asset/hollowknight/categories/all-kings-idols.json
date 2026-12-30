@@ -2,184 +2,184 @@
     "categoryName": "All King's Idols",
     "splits": [
         {
-            "splitId": "GrubCrossroadsWall"
+            "id": "GrubCrossroadsWall"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "GrubFungalBouncy"
+            "id": "GrubFungalBouncy"
         },
         {
-            "splitId": "GrubCityBelowSanctum"
+            "id": "GrubCityBelowSanctum"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "GrubCitySanctum"
+            "id": "GrubCitySanctum"
         },
         {
-            "splitId": "GrubCrossroadsGuarded"
+            "id": "GrubCrossroadsGuarded"
         },
         {
-            "splitId": "GrubCrystalPeaksSpikes"
+            "id": "GrubCrystalPeaksSpikes"
         },
         {
-            "name": "Idol in Crystal Peaks",
-            "splitId": "OnObtainKingsIdol"
+            "id": "OnObtainKingsIdol",
+            "name": "Idol in Crystal Peaks"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "GrubCrystalPeaksCrystalHeart"
+            "id": "GrubCrystalPeaksCrystalHeart"
         },
         {
-            "splitId": "GrubCrystalPeaksCrushers"
+            "id": "GrubCrystalPeaksCrushers"
         },
         {
-            "splitId": "GrubCrystalPeaksBottomLever"
+            "id": "GrubCrystalPeaksBottomLever"
         },
         {
-            "splitId": "GrubCrystalPeaksMound"
+            "id": "GrubCrystalPeaksMound"
         },
         {
-            "splitId": "DescendingDark"
+            "id": "DescendingDark"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "GrubRestingGroundsCrypts"
+            "id": "GrubRestingGroundsCrypts"
         },
         {
-            "splitId": "ShamanStone"
+            "id": "ShamanStone"
         },
         {
-            "splitId": "GrubCrossroadsSpikes"
+            "id": "GrubCrossroadsSpikes"
         },
         {
-            "splitId": "GrubCityGuardHouse"
+            "id": "GrubCityGuardHouse"
         },
         {
-            "splitId": "GrubCitySpire"
+            "id": "GrubCitySpire"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "splitId": "GrubWaterwaysCenter"
+            "id": "GrubWaterwaysCenter"
         },
         {
-            "name": "Idol after Dung Defender",
-            "splitId": "OnObtainKingsIdol"
+            "id": "OnObtainKingsIdol",
+            "name": "Idol after Dung Defender"
         },
         {
-            "splitId": "GrubWaterwaysIsma"
+            "id": "GrubWaterwaysIsma"
         },
         {
-            "splitId": "GrubGreenpathMossKnight"
+            "id": "GrubGreenpathMossKnight"
         },
         {
-            "splitId": "GrubCliffsBaldurShell"
+            "id": "GrubCliffsBaldurShell"
         },
         {
-            "name": "Idol in Howling Cliffs",
-            "splitId": "OnObtainKingsIdol"
+            "id": "OnObtainKingsIdol",
+            "name": "Idol in Howling Cliffs"
         },
         {
-            "splitId": "GrubGreenpathHunter"
+            "id": "GrubGreenpathHunter"
         },
         {
-            "splitId": "GrubGreenpathCornifer"
+            "id": "GrubGreenpathCornifer"
         },
         {
-            "splitId": "GrubGreenpathVesselFragment"
+            "id": "GrubGreenpathVesselFragment"
         },
         {
-            "splitId": "GrubCrossroadsVengefly"
+            "id": "GrubCrossroadsVengefly"
         },
         {
-            "splitId": "GrubCrossroadsAcid"
+            "id": "GrubCrossroadsAcid"
         },
         {
-            "splitId": "GrubFogCanyonArchives"
+            "id": "GrubFogCanyonArchives"
         },
         {
-            "splitId": "GrubFungalSporeShroom"
+            "id": "GrubFungalSporeShroom"
         },
         {
-            "splitId": "GrubDeepnestMimics"
+            "id": "GrubDeepnestMimics"
         },
         {
-            "splitId": "LoveKey"
+            "id": "LoveKey"
         },
         {
-            "splitId": "TollBenchQG"
+            "id": "TollBenchQG"
         },
         {
-            "splitId": "GrubQueensGardensBelowStag"
+            "id": "GrubQueensGardensBelowStag"
         },
         {
-            "splitId": "GrubQueensGardensWhiteLady"
+            "id": "GrubQueensGardensWhiteLady"
         },
         {
-            "splitId": "GrubDeepnestDark"
+            "id": "GrubDeepnestDark"
         },
         {
-            "splitId": "GalienEssence"
+            "id": "GalienEssence"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "name": "Idol below Zote Arena",
-            "splitId": "OnObtainKingsIdol"
+            "id": "OnObtainKingsIdol",
+            "name": "Idol below Zote Arena"
         },
         {
-            "splitId": "GrubDeepnestSpikes"
+            "id": "GrubDeepnestSpikes"
         },
         {
-            "splitId": "GrubDeepnestNosk"
+            "id": "GrubDeepnestNosk"
         },
         {
-            "splitId": "GrubBasinDive"
+            "id": "GrubBasinDive"
         },
         {
-            "splitId": "GrubHiveExternal"
+            "id": "GrubHiveExternal"
         },
         {
-            "splitId": "GrubKingdomsEdgeCenter"
+            "id": "GrubKingdomsEdgeCenter"
         },
         {
-            "splitId": "GrubCityBelowLoveTower"
+            "id": "GrubCityBelowLoveTower"
         },
         {
-            "name": "%s - Collector",
-            "splitId": "Grub38"
+            "id": "Grub38",
+            "name": "%s - Collector"
         },
         {
-            "name": "Idol at Great Hopper",
-            "splitId": "OnObtainKingsIdol"
+            "id": "OnObtainKingsIdol",
+            "name": "Idol at Great Hopper"
         },
         {
-            "name": "Idol at Pale Lurker",
-            "splitId": "OnObtainKingsIdol"
+            "id": "OnObtainKingsIdol",
+            "name": "Idol at Pale Lurker"
         },
         {
-            "name": "Idol in Spirit's Glade",
-            "splitId": "OnObtainKingsIdol"
+            "id": "OnObtainKingsIdol",
+            "name": "Idol in Spirit's Glade"
         },
         {
-            "name": "Idol from Grubfather",
-            "splitId": "OnObtainKingsIdol"
+            "id": "OnObtainKingsIdol",
+            "name": "Idol from Grubfather"
         }
     ],
     "endTriggeringAutosplit": true,

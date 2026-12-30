@@ -2,34 +2,34 @@
     "categoryName": "Pantheon of the Artist",
     "splits": [
         {
-            "splitId": "XeroP"
+            "id": "XeroP"
         },
         {
-            "splitId": "CrystalGuardianP"
+            "id": "CrystalGuardianP"
         },
         {
-            "splitId": "SoulMasterP"
+            "id": "SoulMasterP"
         },
         {
-            "splitId": "OblobblesP"
+            "id": "OblobblesP"
         },
         {
-            "splitId": "MantisLordsP"
+            "id": "MantisLordsP"
         },
         {
-            "splitId": "MarmuP"
+            "id": "MarmuP"
         },
         {
-            "splitId": "NoskP"
+            "id": "NoskP"
         },
         {
-            "splitId": "FlukemarmP"
+            "id": "FlukemarmP"
         },
         {
-            "splitId": "BrokenVesselP"
+            "id": "BrokenVesselP"
         },
         {
-            "splitId": "SheoPaintmasterP"
+            "id": "SheoPaintmasterP"
         }
     ],
     "endTriggeringAutosplit": true,

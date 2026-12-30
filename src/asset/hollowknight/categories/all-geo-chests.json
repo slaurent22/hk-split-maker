@@ -2,81 +2,81 @@
     "categoryName": "All Geo Chests",
     "splits": [
         {
-            "splitId": "-CrossroadsStation"
+            "id": "-CrossroadsStation"
         },
         {
-            "splitId": "-FalseKnight"
+            "id": "-FalseKnight"
         },
         {
-            "name": "{FK Chest(1)} %s",
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit",
+            "name": "{FK Chest(1)} %s"
         },
         {
-            "splitId": "-SoulCatcher"
+            "id": "-SoulCatcher"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "-NotchShrumalOgres"
+            "id": "-NotchShrumalOgres"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "MantisLords"
+            "id": "MantisLords"
         },
         {
-            "name": "%s (2)",
-            "splitId": "-CityGateOpen"
+            "id": "-CityGateOpen",
+            "name": "%s (2)"
         },
         {
-            "splitId": "-EnterSanctum"
+            "id": "-EnterSanctum"
         },
         {
-            "splitId": "-SpellTwister"
+            "id": "-SpellTwister"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "name": "%s (3)",
-            "splitId": "-StoreroomsStation"
+            "id": "-StoreroomsStation",
+            "name": "%s (3)"
         },
         {
-            "splitId": "-CrystalPeakEntry"
+            "id": "-CrystalPeakEntry"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "name": "%s (4)",
-            "splitId": "DescendingDark"
+            "id": "DescendingDark",
+            "name": "%s (4)"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "name": "Chandelier (5)",
-            "splitId": "-WatcherChandelier"
+            "id": "-WatcherChandelier",
+            "name": "Chandelier (5)"
         },
         {
-            "splitId": "BlackKnight"
+            "id": "BlackKnight"
         },
         {
-            "name": "%s (6)",
-            "splitId": "-TeachersArchive"
+            "id": "-TeachersArchive",
+            "name": "%s (6)"
         },
         {
-            "name": "{MMC Chest(7)} %s",
-            "splitId": "QueensGardensEntry"
+            "id": "QueensGardensEntry",
+            "name": "{MMC Chest(7)} %s"
         },
         {
-            "name": "Weaver's Chest (8)",
-            "splitId": "ManualSplit"
+            "id": "ManualSplit",
+            "name": "Weaver's Chest (8)"
         }
     ],
     "endTriggeringAutosplit": true,

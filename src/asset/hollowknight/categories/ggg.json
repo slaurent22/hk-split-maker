@@ -2,16 +2,16 @@
     "categoryName": "Gaslight, Gatekeep, Girlboss",
     "splits": [
         {
-            "name": "Gaslight",
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern",
+            "name": "Gaslight"
         },
         {
-            "name": "Gatekeep",
-            "splitId": "CityGateOpen"
+            "id": "CityGateOpen",
+            "name": "Gatekeep"
         },
         {
-            "name": "Girlboss",
-            "splitId": "MetEmilitia"
+            "id": "MetEmilitia",
+            "name": "Girlboss"
         }
     ],
     "endTriggeringAutosplit": true,

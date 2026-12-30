@@ -2,43 +2,43 @@
     "categoryName": "8 Mask Shards",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "BrettaRescued"
+            "id": "BrettaRescued"
         },
         {
-            "name": "Stone Sanctuary Shard",
-            "splitId": "MaskFragment1"
+            "id": "MaskFragment1",
+            "name": "Stone Sanctuary Shard"
         },
         {
-            "name": "MMC Exit (500)",
-            "splitId": "MegaMossChargerTrans"
+            "id": "MegaMossChargerTrans",
+            "name": "MMC Exit (500)"
         },
         {
-            "name": "Queen's Station Shard",
-            "splitId": "MaskFragment2"
+            "id": "MaskFragment2",
+            "name": "Queen's Station Shard"
         },
         {
-            "name": "Shard + Sly",
-            "splitId": "SlyRescued"
+            "id": "SlyRescued",
+            "name": "Shard + Sly"
         },
         {
-            "name": "Brooding Mawlek Shard",
-            "splitId": "Mask1"
+            "id": "Mask1",
+            "name": "Brooding Mawlek Shard"
         },
         {
-            "name": "Shard 8 (650)",
-            "splitId": "Mask2"
+            "id": "Mask2",
+            "name": "Shard 8 (650)"
         }
     ],
     "endTriggeringAutosplit": true,

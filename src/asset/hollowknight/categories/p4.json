@@ -2,34 +2,34 @@
     "categoryName": "Pantheon of the Knight",
     "splits": [
         {
-            "splitId": "EnragedGuardianP"
+            "id": "EnragedGuardianP"
         },
         {
-            "splitId": "LostKinP"
+            "id": "LostKinP"
         },
         {
-            "splitId": "NoEyesP"
+            "id": "NoEyesP"
         },
         {
-            "splitId": "TraitorLordP"
+            "id": "TraitorLordP"
         },
         {
-            "splitId": "WhiteDefenderP"
+            "id": "WhiteDefenderP"
         },
         {
-            "splitId": "FailedChampionP"
+            "id": "FailedChampionP"
         },
         {
-            "splitId": "MarkothP"
+            "id": "MarkothP"
         },
         {
-            "splitId": "WatcherKnightsP"
+            "id": "WatcherKnightsP"
         },
         {
-            "splitId": "SoulTyrantP"
+            "id": "SoulTyrantP"
         },
         {
-            "splitId": "PureVesselP"
+            "id": "PureVesselP"
         }
     ],
     "endTriggeringAutosplit": true,

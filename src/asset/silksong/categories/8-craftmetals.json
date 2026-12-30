@@ -2,87 +2,87 @@
     "categoryName": "8 Craftmetals",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "name": "Swift Step + Flea Exit",
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans",
+            "name": "Swift Step + Flea Exit"
         },
         {
-            "splitId": "SavedFleaDeepDocksBellway"
+            "id": "SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "SavedFleaFarFieldsTrap"
+            "id": "SavedFleaFarFieldsTrap"
         },
         {
-            "splitId": "SavedFleaHuntersMarch"
+            "id": "SavedFleaHuntersMarch"
         },
         {
-            "splitId": "SavedFleaMarrow"
+            "id": "SavedFleaMarrow"
         },
         {
-            "splitId": "CaravanTroupeGreymoor"
+            "id": "CaravanTroupeGreymoor"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "splitId": "BellhartBell"
+            "id": "BellhartBell"
         },
         {
-            "splitId": "DriftersCloakTrans"
+            "id": "DriftersCloakTrans"
         },
         {
-            "splitId": "GreymoorBell"
+            "id": "GreymoorBell"
         },
         {
-            "splitId": "ShellwoodBell"
+            "id": "ShellwoodBell"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "splitId": "GrandBellwayTube"
+            "id": "GrandBellwayTube"
         },
         {
-            "splitId": "EnterWhiteward"
+            "id": "EnterWhiteward"
         },
         {
-            "splitId": "SlabStation"
+            "id": "SlabStation"
         },
         {
-            "splitId": "PostClawlineArenaTrans"
+            "id": "PostClawlineArenaTrans"
         },
         {
-            "splitId": "UnderworksTube"
+            "id": "UnderworksTube"
         },
         {
-            "splitId": "EnterMountFay"
+            "id": "EnterMountFay"
         },
         {
-            "splitId": "FaydownCloak"
+            "id": "FaydownCloak"
         },
         {
-            "splitId": "EnterWispThicket"
+            "id": "EnterWispThicket"
         },
         {
-            "splitId": "EnterMemorium"
+            "id": "EnterMemorium"
         },
         {
-            "splitId": "EnterPutrifiedDucts"
+            "id": "EnterPutrifiedDucts"
         },
         {
-            "name": "8 Craftmetals (%s)",
-            "splitId": "ManualSplit"
+            "id": "ManualSplit",
+            "name": "8 Craftmetals (%s)"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions"

@@ -2,997 +2,997 @@
     "categoryName": "100%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "-EnterHuntersMarch"
+            "id": "-EnterHuntersMarch"
         },
         {
-            "splitId": "-SavedFleaHuntersMarch"
+            "id": "-SavedFleaHuntersMarch"
         },
         {
-            "splitId": "-SeenShakraHuntersMarch"
+            "id": "-SeenShakraHuntersMarch"
         },
         {
-            "splitId": "-SavedFleaDeepDocksSprint"
+            "id": "-SavedFleaDeepDocksSprint"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "-SavedFleaDeepDocksBellway"
+            "id": "-SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "-DeepDocksStation"
+            "id": "-DeepDocksStation"
         },
         {
-            "splitId": "-CraftingKit1"
+            "id": "-CraftingKit1"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "-SavedFleaFarFieldsTrap"
+            "id": "-SavedFleaFarFieldsTrap"
         },
         {
-            "splitId": "-FarFieldsStation"
+            "id": "-FarFieldsStation"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "-SavedFleaMarrow"
+            "id": "-SavedFleaMarrow",
+            "name": "[2U] %s"
         },
         {
-            "splitId": "-CaravanTroupeGreymoor"
+            "id": "-CaravanTroupeGreymoor"
         },
         {
-            "splitId": "-FleaBrew"
+            "id": "-FleaBrew"
         },
         {
-            "splitId": "EnterShellwood"
+            "id": "EnterShellwood"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "splitId": "-SavedFleaShellwood"
+            "id": "-SavedFleaShellwood"
         },
         {
-            "name": "Shellwood Mask Shard (1)",
-            "splitId": "-MaskShard1"
+            "id": "-MaskShard1",
+            "name": "Shellwood Mask Shard (1)"
         },
         {
-            "splitId": "-SavedFleaBellhart"
+            "id": "-SavedFleaBellhart"
         },
         {
-            "splitId": "-WidowEncountered"
+            "id": "-WidowEncountered"
         },
         {
-            "splitId": "Widow"
+            "id": "Widow"
         },
         {
-            "splitId": "BellhartBell"
+            "id": "BellhartBell"
         },
         {
-            "splitId": "-Longpin"
+            "id": "-Longpin"
         },
         {
-            "splitId": "-SoldRelic"
+            "id": "-SoldRelic"
         },
         {
-            "splitId": "-NeedleUpgrade1"
+            "id": "-NeedleUpgrade1"
         },
         {
-            "name": "{%s} [1U] %s",
-            "splitId": "EnterFarFields"
+            "id": "EnterFarFields",
+            "name": "{%s} [1U] %s"
         },
         {
-            "name": "Seamstress Bench",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "Seamstress Bench"
         },
         {
-            "splitId": "-SilkspeedAnklets"
+            "id": "-SilkspeedAnklets"
         },
         {
-            "splitId": "DriftersCloakTrans"
+            "id": "DriftersCloakTrans"
         },
         {
-            "splitId": "-FourthChorus"
+            "id": "-FourthChorus"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "-EnterGreymoor"
+            "id": "-EnterGreymoor",
+            "name": "[1D] %s"
         },
         {
-            "name": "Locket+Criege",
-            "splitId": "-EnterSinnersRoad"
+            "id": "-EnterSinnersRoad",
+            "name": "Locket+Criege"
         },
         {
-            "splitId": "EnterMist"
+            "id": "EnterMist"
         },
         {
-            "splitId": "-MistCrossing"
+            "id": "-MistCrossing"
         },
         {
-            "splitId": "LeaveMist"
+            "id": "LeaveMist"
         },
         {
-            "splitId": "-SavedFleaBilewaterOrgan"
+            "id": "-SavedFleaBilewaterOrgan"
         },
         {
-            "splitId": "-CrossStitch"
+            "id": "-CrossStitch"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "splitId": "-CollectedWhitewardKey"
+            "id": "-CollectedWhitewardKey"
         },
         {
-            "splitId": "-SongclaveBell"
+            "id": "-SongclaveBell"
         },
         {
-            "splitId": "EnterCogworkDancers"
+            "id": "EnterCogworkDancers"
         },
         {
-            "name": "%s (SQ)",
-            "splitId": "-CogworkDancers"
+            "id": "-CogworkDancers",
+            "name": "%s (SQ)"
         },
         {
-            "splitId": "EnterCogworkCore"
+            "id": "EnterCogworkCore"
         },
         {
-            "name": "Cog Core Mask Shard (2)",
-            "splitId": "-MaskShard2"
+            "id": "-MaskShard2",
+            "name": "Cog Core Mask Shard (2)"
         },
         {
-            "splitId": "MetMergwin"
+            "id": "MetMergwin"
         },
         {
-            "splitId": "-SavedFleaChoralChambersCage"
+            "id": "-SavedFleaChoralChambersCage"
         },
         {
-            "name": "Slab Spool Fragment (1)",
-            "splitId": "-SpoolFragment1"
+            "id": "-SpoolFragment1",
+            "name": "Slab Spool Fragment (1)"
         },
         {
-            "name": "Slab Bellway (SQ)",
-            "splitId": "SlabStation"
+            "id": "SlabStation",
+            "name": "Slab Bellway (SQ)"
         },
         {
-            "splitId": "EnterWhisperingVaults"
+            "id": "EnterWhisperingVaults"
         },
         {
-            "splitId": "-TrobbioEncountered"
+            "id": "-TrobbioEncountered"
         },
         {
-            "splitId": "TrobbioTrans"
+            "id": "TrobbioTrans"
         },
         {
-            "splitId": "-SavedFleaUnderworksCauldron"
+            "id": "-SavedFleaUnderworksCauldron"
         },
         {
-            "splitId": "-Clawline"
+            "id": "-Clawline"
         },
         {
-            "splitId": "PostClawlineArenaTrans"
+            "id": "PostClawlineArenaTrans"
         },
         {
-            "splitId": "-SawtoothCirclet"
+            "id": "-SawtoothCirclet"
         },
         {
-            "splitId": "-CraftingKit2"
+            "id": "-CraftingKit2"
         },
         {
-            "name": "Underworks Arena Spool Fragment (2)(SQ)",
-            "splitId": "Spool1"
+            "id": "Spool1",
+            "name": "Underworks Arena Spool Fragment (2)(SQ)"
         },
         {
-            "name": "Underworks Elevator Spool Fragment (3)",
-            "splitId": "-SpoolFragment3"
+            "id": "-SpoolFragment3",
+            "name": "Underworks Elevator Spool Fragment (3)"
         },
         {
-            "name": "Whispering Vaults Mask Shard (3)",
-            "splitId": "MaskShard3"
+            "id": "MaskShard3",
+            "name": "Whispering Vaults Mask Shard (3)"
         },
         {
-            "splitId": "-SavedFleaSongclave"
+            "id": "-SavedFleaSongclave"
         },
         {
-            "splitId": "VaultkeepersMelodyTrans"
+            "id": "VaultkeepersMelodyTrans"
         },
         {
-            "splitId": "-SavedFleaWhisperingVaults"
+            "id": "-SavedFleaWhisperingVaults"
         },
         {
-            "name": "Pale Oil Exit",
-            "splitId": "-EnterChoralChambers"
+            "id": "-EnterChoralChambers",
+            "name": "Pale Oil Exit"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "EnterMountFay"
+            "id": "EnterMountFay",
+            "name": "[1U] %s"
         },
         {
-            "splitId": "-UpperMountFayTrans"
+            "id": "-UpperMountFayTrans"
         },
         {
-            "splitId": "FaydownCloakTrans"
+            "id": "FaydownCloakTrans"
         },
         {
-            "splitId": "-SavedFleaMountFay"
+            "id": "-SavedFleaMountFay"
         },
         {
-            "name": "Mount Fay Mask Shard (4)",
-            "splitId": "-Mask1"
+            "id": "-Mask1",
+            "name": "Mount Fay Mask Shard (4)"
         },
         {
-            "name": "%s (SQ)",
-            "splitId": "MemoryCrystal"
+            "id": "MemoryCrystal",
+            "name": "%s (SQ)"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "-NeedleUpgrade2"
+            "id": "-NeedleUpgrade2",
+            "name": "[1U] %s"
         },
         {
-            "splitId": "ShellwoodBell"
+            "id": "ShellwoodBell"
         },
         {
-            "splitId": "-EnterBlastedSteps"
+            "id": "-EnterBlastedSteps"
         },
         {
-            "splitId": "-GreatConchflies"
+            "id": "-GreatConchflies"
         },
         {
-            "splitId": "NeedleStrikeTrans"
+            "id": "NeedleStrikeTrans"
         },
         {
-            "splitId": "-SeenShakraSandsOfKarak"
+            "id": "-SeenShakraSandsOfKarak"
         },
         {
-            "splitId": "-SavedFleaBlastedSteps"
+            "id": "-SavedFleaBlastedSteps"
         },
         {
-            "splitId": "-BlastedStepsStation"
+            "id": "-BlastedStepsStation"
         },
         {
-            "name": "Mosshome Spool Fragment (4)(SQ)",
-            "splitId": "Spool2"
+            "id": "Spool2",
+            "name": "Mosshome Spool Fragment (4)(SQ)"
         },
         {
-            "name": "[1D] %s (SQ)",
-            "splitId": "-MagnetiteDice"
+            "id": "-MagnetiteDice",
+            "name": "[1D] %s (SQ)"
         },
         {
-            "splitId": "-ThiefsMark"
+            "id": "-ThiefsMark"
         },
         {
-            "splitId": "-CraftingKit3"
+            "id": "-CraftingKit3"
         },
         {
-            "splitId": "EnterSandsOfKarak"
+            "id": "EnterSandsOfKarak"
         },
         {
-            "splitId": "-SavedFleaSandsOfKarak"
+            "id": "-SavedFleaSandsOfKarak"
         },
         {
-            "splitId": "-EnterVoltnest"
+            "id": "-EnterVoltnest"
         },
         {
-            "name": "%s (SQ)",
-            "splitId": "VoltFilament"
+            "id": "VoltFilament",
+            "name": "%s (SQ)"
         },
         {
-            "splitId": "-EnterWormways"
+            "id": "-EnterWormways"
         },
         {
-            "splitId": "-DeadBugsPurse"
+            "id": "-DeadBugsPurse"
         },
         {
-            "splitId": "-SavedFleaWormways"
+            "id": "-SavedFleaWormways"
         },
         {
-            "name": "Wormways Mask Shard (5)",
-            "splitId": "-MaskShard5"
+            "id": "-MaskShard5",
+            "name": "Wormways Mask Shard (5)"
         },
         {
-            "splitId": "SharpdartTrans"
+            "id": "SharpdartTrans"
         },
         {
-            "name": "Accept Alchemist's Assistant",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "Accept Alchemist's Assistant"
         },
         {
-            "name": "Alchemist's Assistant Complete (SQ)",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Alchemist's Assistant Complete (SQ)"
         },
         {
-            "splitId": "-PlasmiumPhial"
+            "id": "-PlasmiumPhial"
         },
         {
-            "splitId": "WandererCrestTrans"
+            "id": "WandererCrestTrans"
         },
         {
-            "splitId": "-MagnetiteBrooch"
+            "id": "-MagnetiteBrooch"
         },
         {
-            "splitId": "EnterWeavenestAtla"
+            "id": "EnterWeavenestAtla"
         },
         {
-            "name": "Weavenest Atla Mask Shard (6)",
-            "splitId": "-MaskShard6"
+            "id": "-MaskShard6",
+            "name": "Weavenest Atla Mask Shard (6)"
         },
         {
-            "name": "Weavenest Atla Spool Fragment (5)",
-            "splitId": "-SpoolFragment5"
+            "id": "-SpoolFragment5",
+            "name": "Weavenest Atla Spool Fragment (5)"
         },
         {
-            "splitId": "-SnareSetter"
+            "id": "-SnareSetter"
         },
         {
-            "name": "%s (SQ)",
-            "splitId": "Weavelight"
+            "id": "Weavelight",
+            "name": "%s (SQ)"
         },
         {
-            "splitId": "-DruidsEye"
+            "id": "-DruidsEye"
         },
         {
-            "splitId": "ShardPendant"
+            "id": "ShardPendant"
         },
         {
-            "name": "Skull Tyrant (SQ)",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Skull Tyrant (SQ)"
         },
         {
-            "name": "Pebb Buyout! Mask Shard (7)",
-            "splitId": "-MaskShard7"
+            "id": "-MaskShard7",
+            "name": "Pebb Buyout! Mask Shard (7)"
         },
         {
-            "name": "[3D, 4U] %s",
-            "splitId": "-EnterChoralChambers"
+            "id": "-EnterChoralChambers",
+            "name": "[3D, 4U] %s"
         },
         {
-            "splitId": "EnterMemorium"
+            "id": "EnterMemorium"
         },
         {
-            "splitId": "-Voltvessels"
+            "id": "-Voltvessels"
         },
         {
-            "splitId": "-SavedFleaGiantFlea"
+            "id": "-SavedFleaGiantFlea"
         },
         {
-            "name": "Memorium Spool Fragment (6)(SQ)",
-            "splitId": "Spool3"
+            "id": "Spool3",
+            "name": "Memorium Spool Fragment (6)(SQ)"
         },
         {
-            "splitId": "EnterHuntersMarch"
+            "id": "EnterHuntersMarch"
         },
         {
-            "splitId": "-SavageBeastfly1"
+            "id": "-SavageBeastfly1"
         },
         {
-            "splitId": "BeastCrestTrans"
+            "id": "BeastCrestTrans"
         },
         {
-            "splitId": "-Curveclaw"
+            "id": "-Curveclaw"
         },
         {
-            "name": "%s (SQ)",
-            "splitId": "-FracturedMask"
+            "id": "-FracturedMask",
+            "name": "%s (SQ)"
         },
         {
-            "name": "%s (Statue Skip)",
-            "splitId": "-EnterGreymoor"
+            "id": "-EnterGreymoor",
+            "name": "%s (Statue Skip)"
         },
         {
-            "splitId": "GreymoorBell"
+            "id": "GreymoorBell"
         },
         {
-            "splitId": "-SavedFleaGreymoorLake"
+            "id": "-SavedFleaGreymoorLake"
         },
         {
-            "splitId": "ThreadStormTrans"
+            "id": "ThreadStormTrans"
         },
         {
-            "splitId": "-ThreefoldPin"
+            "id": "-ThreefoldPin"
         },
         {
-            "name": "Greymoor Spool Fragment (7)",
-            "splitId": "-SpoolFragment7"
+            "id": "-SpoolFragment7",
+            "name": "Greymoor Spool Fragment (7)"
         },
         {
-            "splitId": "-CraftingKit4"
+            "id": "-CraftingKit4"
         },
         {
-            "splitId": "EnterHalfwayHomeBasement"
+            "id": "EnterHalfwayHomeBasement"
         },
         {
-            "name": "Vintage Nectar Arena (SQ)",
-            "splitId": "-Menu"
+            "id": "-Menu",
+            "name": "Vintage Nectar Arena (SQ)"
         },
         {
-            "splitId": "-SavedFleaKratt"
+            "id": "-SavedFleaKratt"
         },
         {
-            "splitId": "EnterSinnersRoad"
+            "id": "EnterSinnersRoad"
         },
         {
-            "splitId": "-BarbedBracelet"
+            "id": "-BarbedBracelet"
         },
         {
-            "splitId": "-Lugoli"
+            "id": "-Lugoli"
         },
         {
-            "splitId": "SeenShakraSinnersRoad"
+            "id": "SeenShakraSinnersRoad"
         },
         {
-            "splitId": "-SinnersRoadSimpleKey"
+            "id": "-SinnersRoadSimpleKey"
         },
         {
-            "splitId": "-SavedFleaSinnersRoad"
+            "id": "-SavedFleaSinnersRoad"
         },
         {
-            "splitId": "-EnterBilewater"
+            "id": "-EnterBilewater"
         },
         {
-            "splitId": "-SavedFleaBilewaterThieves"
+            "id": "-SavedFleaBilewaterThieves"
         },
         {
-            "name": "Ruined Tool (SQ)",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Ruined Tool (SQ)"
         },
         {
-            "name": "Nuu Tool Pouch 1",
-            "splitId": "-ToolPouch1"
+            "id": "-ToolPouch1",
+            "name": "Nuu Tool Pouch 1"
         },
         {
-            "splitId": "-SavedFleaGreymoorRoof"
+            "id": "-SavedFleaGreymoorRoof"
         },
         {
-            "splitId": "ReaperCrestTrans"
+            "id": "ReaperCrestTrans"
         },
         {
-            "splitId": "-EnterBellhart"
+            "id": "-EnterBellhart"
         },
         {
-            "name": "Rasher Started",
-            "splitId": "EnterGreymoor"
+            "id": "EnterGreymoor",
+            "name": "Rasher Started"
         },
         {
-            "splitId": "-EnterFatherOfTheFlame"
+            "id": "-EnterFatherOfTheFlame"
         },
         {
-            "splitId": "WispfireLantern"
+            "id": "WispfireLantern"
         },
         {
-            "splitId": "-SavedFleaUnderworksWispThicket"
+            "id": "-SavedFleaUnderworksWispThicket"
         },
         {
-            "name": "12th Architect Shop Buyout",
-            "splitId": "-Scuttlebrace"
+            "id": "-Scuttlebrace",
+            "name": "12th Architect Shop Buyout"
         },
         {
-            "splitId": "ArchitectCrestTrans"
+            "id": "ArchitectCrestTrans"
         },
         {
-            "splitId": "-EnterChoralChambers"
+            "id": "-EnterChoralChambers"
         },
         {
-            "splitId": "-EnterWhiteward"
+            "id": "-EnterWhiteward"
         },
         {
-            "name": "GTOPR (Get the Oil)",
-            "splitId": "GreatTasteReward"
+            "id": "GreatTasteReward",
+            "name": "GTOPR (Get the Oil)"
         },
         {
-            "splitId": "-SecondSentinelAwoken"
+            "id": "-SecondSentinelAwoken"
         },
         {
-            "splitId": "ArchitectsMelodyTrans"
+            "id": "ArchitectsMelodyTrans"
         },
         {
-            "name": "Songclave Bench",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "Songclave Bench"
         },
         {
-            "name": "[2U] Bellway to Blasted Steps",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "[2U] Bellway to Blasted Steps"
         },
         {
-            "splitId": "-LastJudgeEncountered"
+            "id": "-LastJudgeEncountered"
         },
         {
-            "name": "%s Killed",
-            "splitId": "-LastJudge"
+            "id": "-LastJudge",
+            "name": "%s Killed"
         },
         {
-            "name": "Last Judge (SQ)",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Last Judge (SQ)"
         },
         {
-            "splitId": "-EnterBilewater"
+            "id": "-EnterBilewater"
         },
         {
-            "name": "{Shakra Map Buyout}%s",
-            "splitId": "Compass"
+            "id": "Compass",
+            "name": "{Shakra Map Buyout}%s"
         },
         {
-            "splitId": "-SlabKeyApostate"
+            "id": "-SlabKeyApostate"
         },
         {
-            "splitId": "-QuickSling"
+            "id": "-QuickSling"
         },
         {
-            "name": "Bilewater Mask Shard (8)(SQ)",
-            "splitId": "Mask2"
+            "id": "Mask2",
+            "name": "Bilewater Mask Shard (8)(SQ)"
         },
         {
-            "splitId": "-EnterCogworkCore"
+            "id": "-EnterCogworkCore"
         },
         {
-            "name": "Cogwork Core Spool Fragment (8)(SQ)",
-            "splitId": "Spool4"
+            "id": "Spool4",
+            "name": "Cogwork Core Spool Fragment (8)(SQ)"
         },
         {
-            "name": "[4U] Bellway to Far Fields",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "[4U] Bellway to Far Fields"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "-NeedleUpgrade3"
+            "id": "-NeedleUpgrade3",
+            "name": "[1D] %s"
         },
         {
-            "name": "Needle 3 Exit (SQ)",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Needle 3 Exit (SQ)"
         },
         {
-            "splitId": "-SavedFleaFarFieldsPilgrimsRest"
+            "id": "-SavedFleaFarFieldsPilgrimsRest"
         },
         {
-            "splitId": "-SavageBeastfly2"
+            "id": "-SavageBeastfly2"
         },
         {
-            "splitId": "WardingBell"
+            "id": "WardingBell"
         },
         {
-            "name": "Deep Docks Spool Fragment (9)",
-            "splitId": "-SpoolFragment9"
+            "id": "-SpoolFragment9",
+            "name": "Deep Docks Spool Fragment (9)"
         },
         {
-            "splitId": "SavedFleaDeepDocksArena"
+            "id": "SavedFleaDeepDocksArena"
         },
         {
-            "splitId": "-Flintslate"
+            "id": "-Flintslate"
         },
         {
-            "splitId": "-Forebrothers"
+            "id": "-Forebrothers"
         },
         {
-            "name": "Memory Locket (SQ)",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Memory Locket (SQ)"
         },
         {
-            "name": "[3D] %s Bench",
-            "splitId": "-SavedFleaSlabBellway"
+            "id": "-SavedFleaSlabBellway",
+            "name": "[3D] %s Bench"
         },
         {
-            "splitId": "-SavedFleaSlabCage"
+            "id": "-SavedFleaSlabCage"
         },
         {
-            "splitId": "-SlabKeyIndolent"
+            "id": "-SlabKeyIndolent"
         },
         {
-            "splitId": "-SlabKeyHeretic"
+            "id": "-SlabKeyHeretic"
         },
         {
-            "name": "Slab Mask Shard (9)(SQ)",
-            "splitId": "MaskShard9"
+            "id": "MaskShard9",
+            "name": "Slab Mask Shard (9)(SQ)"
         },
         {
-            "name": "Far Fields Mask Shard (10)",
-            "splitId": "-MaskShard10"
+            "id": "-MaskShard10",
+            "name": "Far Fields Mask Shard (10)"
         },
         {
-            "name": "Lava Cave Mask Shard (11)(SQ)",
-            "splitId": "MaskShard11"
+            "id": "MaskShard11",
+            "name": "Lava Cave Mask Shard (11)(SQ)"
         },
         {
-            "name": "[4U] %s",
-            "splitId": "-EnterWhiteward"
+            "id": "-EnterWhiteward",
+            "name": "[4U] %s"
         },
         {
-            "splitId": "-InjectorBand"
+            "id": "-InjectorBand"
         },
         {
-            "name": "Sherma Saved Spool Fragment (10)",
-            "splitId": "-Spool5"
+            "id": "-Spool5",
+            "name": "Sherma Saved Spool Fragment (10)"
         },
         {
-            "name": "Surgeon's Key (SQ)",
-            "splitId": "CollectedSurgeonsKey"
+            "id": "CollectedSurgeonsKey",
+            "name": "Surgeon's Key (SQ)"
         },
         {
-            "splitId": "-SavedFleaChoralChambersWind"
+            "id": "-SavedFleaChoralChambersWind"
         },
         {
-            "splitId": "EnterHighHalls"
+            "id": "EnterHighHalls"
         },
         {
-            "name": "High Halls Spool Fragment (11)",
-            "splitId": "-SpoolFragment11"
+            "id": "-SpoolFragment11",
+            "name": "High Halls Spool Fragment (11)"
         },
         {
-            "splitId": "-Cogfly"
+            "id": "-Cogfly"
         },
         {
-            "splitId": "EnterHighHallsArena"
+            "id": "EnterHighHallsArena"
         },
         {
-            "splitId": "-HighHallsArenaExit"
+            "id": "-HighHallsArenaExit"
         },
         {
-            "splitId": "ConductorsMelodyTrans"
+            "id": "ConductorsMelodyTrans"
         },
         {
-            "splitId": "EnterLace2"
+            "id": "EnterLace2"
         },
         {
-            "splitId": "PostLace2ArenaTrans"
+            "id": "PostLace2ArenaTrans"
         },
         {
-            "name": "Jubilana Mask Shard (12)",
-            "splitId": "-Mask3"
+            "id": "-Mask3",
+            "name": "Jubilana Mask Shard (12)"
         },
         {
-            "splitId": "-EnterHighHalls"
+            "id": "-EnterHighHalls"
         },
         {
-            "splitId": "RosaryCannon"
+            "id": "RosaryCannon"
         },
         {
-            "splitId": "-EnterSecondSentinel"
+            "id": "-EnterSecondSentinel"
         },
         {
-            "name": "Second Sentinel (SQ)",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Second Sentinel (SQ)"
         },
         {
-            "splitId": "-EnterMemorium"
+            "id": "-EnterMemorium"
         },
         {
-            "splitId": "EnterPutrifiedDucts"
+            "id": "EnterPutrifiedDucts"
         },
         {
-            "name": "Huntress Bench",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "Huntress Bench"
         },
         {
-            "splitId": "-SavedFleaBilewaterTrap"
+            "id": "-SavedFleaBilewaterTrap"
         },
         {
-            "name": "Trail's End (SQ)",
-            "splitId": "TrailsEndMenu"
+            "id": "TrailsEndMenu",
+            "name": "Trail's End (SQ)"
         },
         {
-            "splitId": "-SeenFleatopiaEmpty"
+            "id": "-SeenFleatopiaEmpty"
         },
         {
-            "splitId": "-WreathofPurity"
+            "id": "-WreathofPurity"
         },
         {
-            "splitId": "-SavedFleaVog"
+            "id": "-SavedFleaVog"
         },
         {
-            "name": "{Flea Vog}[4U] Bellway to Bellhart",
-            "splitId": "BellwayTrans"
+            "id": "BellwayTrans",
+            "name": "{Flea Vog}[4U] Bellway to Bellhart"
         },
         {
-            "name": "Bellhart Wish I Mask Shard (13)",
-            "splitId": "-MaskShard13"
+            "id": "-MaskShard13",
+            "name": "Bellhart Wish I Mask Shard (13)"
         },
         {
-            "name": "Caravan Spool Fragment (12)",
-            "splitId": "-Spool6"
+            "id": "-Spool6",
+            "name": "Caravan Spool Fragment (12)"
         },
         {
-            "name": "Blasted Steps Craftmetal (SQ)",
-            "splitId": "-Menu"
+            "id": "-Menu",
+            "name": "Blasted Steps Craftmetal (SQ)"
         },
         {
-            "splitId": "-ToolPouch2"
+            "id": "-ToolPouch2"
         },
         {
-            "splitId": "EggofFlealia"
+            "id": "EggofFlealia"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "-EnterChoralChambers"
+            "id": "-EnterChoralChambers",
+            "name": "[1U] %s"
         },
         {
-            "splitId": "SilkAndSoulOffered"
+            "id": "SilkAndSoulOffered"
         },
         {
-            "name": "[3U] Bellway to Bellhart",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "[3U] Bellway to Bellhart"
         },
         {
-            "name": "[4U] Bellway to Bone Bottom",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "[4U] Bellway to Bone Bottom"
         },
         {
-            "name": "Maiden Soul (SQ)",
-            "splitId": "-Menu"
+            "id": "-Menu",
+            "name": "Maiden Soul (SQ)"
         },
         {
-            "splitId": "EnterTheCradle"
+            "id": "EnterTheCradle"
         },
         {
-            "name": "Grand Mother Silk",
-            "splitId": "EndingSplit"
+            "id": "EndingSplit",
+            "name": "Grand Mother Silk"
         },
         {
-            "splitId": "EnterDestroyedCogworks"
+            "id": "EnterDestroyedCogworks"
         },
         {
-            "splitId": "-DestroyedCogworksVoidArena"
+            "id": "-DestroyedCogworksVoidArena"
         },
         {
-            "name": "{Jubilana Shop Buyout}Spool Fragment (13)",
-            "splitId": "SpoolFragment13"
+            "id": "SpoolFragment13",
+            "name": "{Jubilana Shop Buyout}Spool Fragment (13)"
         },
         {
-            "splitId": "EnterBellEater"
+            "id": "EnterBellEater"
         },
         {
-            "splitId": "-BeastlingCall"
+            "id": "-BeastlingCall"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "FleaFestivalBegin"
+            "id": "FleaFestivalBegin",
+            "name": "[1D] %s"
         },
         {
-            "name": "Festival Reward",
-            "splitId": "-FleaFestivalEnd"
+            "id": "-FleaFestivalEnd",
+            "name": "Festival Reward"
         },
         {
-            "name": "[1D] Flea Festival End (BC)",
-            "splitId": "BellwayTrans"
+            "id": "BellwayTrans",
+            "name": "[1D] Flea Festival End (BC)"
         },
         {
-            "name": "[4D] Shamans Talked (BC)",
-            "splitId": "-BellwayTrans"
+            "id": "-BellwayTrans",
+            "name": "[4D] Shamans Talked (BC)"
         },
         {
-            "name": "Tool Pouch 3",
-            "splitId": "-ToolPouch3"
+            "id": "-ToolPouch3",
+            "name": "Tool Pouch 3"
         },
         {
-            "splitId": "StraightPin"
+            "id": "StraightPin"
         },
         {
-            "name": "Deep Docks Arena Mask Shard (14)",
-            "splitId": "-MaskShard14"
+            "id": "-MaskShard14",
+            "name": "Deep Docks Arena Mask Shard (14)"
         },
         {
-            "name": "Forge Daughter Buyout",
-            "splitId": "-MagmaBell"
+            "id": "-MagmaBell",
+            "name": "Forge Daughter Buyout"
         },
         {
-            "splitId": "-BallowMoved"
+            "id": "-BallowMoved"
         },
         {
-            "name": "Deep Docks Spool Fragment (14)",
-            "splitId": "Spool7"
+            "id": "Spool7",
+            "name": "Deep Docks Spool Fragment (14)"
         },
         {
-            "splitId": "EnterAbyss"
+            "id": "EnterAbyss"
         },
         {
-            "splitId": "SilkSoarTrans"
+            "id": "SilkSoarTrans"
         },
         {
-            "splitId": "AbyssEscape"
+            "id": "AbyssEscape"
         },
         {
-            "name": "%s (BC)",
-            "splitId": "-EnterShellwood"
+            "id": "-EnterShellwood",
+            "name": "%s (BC)"
         },
         {
-            "splitId": "GainedCurse"
+            "id": "GainedCurse"
         },
         {
-            "name": "%s (BC)",
-            "splitId": "-EnterBellhart"
+            "id": "-EnterBellhart",
+            "name": "%s (BC)"
         },
         {
-            "splitId": "-NeedleUpgrade4"
+            "id": "-NeedleUpgrade4"
         },
         {
-            "splitId": "EnterGreymoor"
+            "id": "EnterGreymoor"
         },
         {
-            "name": "Wisp Thicket Bench",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "Wisp Thicket Bench"
         },
         {
-            "name": "Wisp Thicket Mask Shard (15)(SQ)",
-            "splitId": "MaskShard15"
+            "id": "MaskShard15",
+            "name": "Wisp Thicket Mask Shard (15)(SQ)"
         },
         {
-            "splitId": "-EnterSinnersRoad"
+            "id": "-EnterSinnersRoad"
         },
         {
-            "name": "%s (SQ)",
-            "splitId": "-Tacks"
+            "id": "-Tacks",
+            "name": "%s (SQ)"
         },
         {
-            "splitId": "WitchCrestTrans"
+            "id": "WitchCrestTrans"
         },
         {
-            "name": "%s (BC)",
-            "splitId": "-Pimpillo"
+            "id": "-Pimpillo",
+            "name": "%s (BC)"
         },
         {
-            "name": "[3D] %s (BC)",
-            "splitId": "PaleNailsTrans"
+            "id": "PaleNailsTrans",
+            "name": "[3D] %s (BC)"
         },
         {
-            "name": "Whiteward Spool Fragment (15)",
-            "splitId": "-SpoolFragment15"
+            "id": "-SpoolFragment15",
+            "name": "Whiteward Spool Fragment (15)"
         },
         {
-            "name": "The Unravelled Exit",
-            "splitId": "TheUnravelledArenaExit"
+            "id": "TheUnravelledArenaExit",
+            "name": "The Unravelled Exit"
         },
         {
-            "name": "%s (BC)",
-            "splitId": "DelversDrill"
+            "id": "DelversDrill",
+            "name": "%s (BC)"
         },
         {
-            "name": "[2D] %s",
-            "splitId": "-ElegyOfTheDeep"
+            "id": "-ElegyOfTheDeep",
+            "name": "[2D] %s"
         },
         {
-            "splitId": "ShamanCrestTrans"
+            "id": "ShamanCrestTrans"
         },
         {
-            "name": "%s (BC)",
-            "splitId": "-Sylphsong"
+            "id": "-Sylphsong",
+            "name": "%s (BC)"
         },
         {
-            "name": "[4U] Sylphsong Complete",
-            "splitId": "BenchAny"
+            "id": "BenchAny",
+            "name": "[4U] Sylphsong Complete"
         },
         {
-            "name": "Blasted Steps Mask Shard (16)(SQ)",
-            "splitId": "Mask4"
+            "id": "Mask4",
+            "name": "Blasted Steps Mask Shard (16)(SQ)"
         },
         {
-            "name": "Bench",
-            "splitId": "-BenchAny"
+            "id": "-BenchAny",
+            "name": "Bench"
         },
         {
-            "name": "Fatal Resolve Collected (SQ)",
-            "splitId": "-Menu"
+            "id": "-Menu",
+            "name": "Fatal Resolve Collected (SQ)"
         },
         {
-            "name": "{Grindle Shop Buyout}Spool Fragment (16)",
-            "splitId": "Spool8"
+            "id": "Spool8",
+            "name": "{Grindle Shop Buyout}Spool Fragment (16)"
         },
         {
-            "splitId": "-RagingConchfly"
+            "id": "-RagingConchfly"
         },
         {
-            "splitId": "-Conchcutter"
+            "id": "-Conchcutter"
         },
         {
-            "splitId": "EnterKhannMemory"
+            "id": "EnterKhannMemory"
         },
         {
-            "splitId": "-KhannEncountered"
+            "id": "-KhannEncountered"
         },
         {
-            "name": "%s (BC)",
-            "splitId": "HeartKhann"
+            "id": "HeartKhann",
+            "name": "%s (BC)"
         },
         {
-            "name": "[1D] Enter Pinstress",
-            "splitId": "UpperMountFayTrans"
+            "id": "UpperMountFayTrans",
+            "name": "[1D] Enter Pinstress"
         },
         {
-            "splitId": "-PinBadge"
+            "id": "-PinBadge"
         },
         {
-            "name": "Brightvein Mask Shard (17)(SQ)",
-            "splitId": "MaskShard17"
+            "id": "MaskShard17",
+            "name": "Brightvein Mask Shard (17)(SQ)"
         },
         {
-            "name": "Grand Gate Spool Fragment (17)",
-            "splitId": "-SpoolFragment17"
+            "id": "-SpoolFragment17",
+            "name": "Grand Gate Spool Fragment (17)"
         },
         {
-            "splitId": "EnterSeth"
+            "id": "EnterSeth"
         },
         {
-            "splitId": "-Seth"
+            "id": "-Seth"
         },
         {
-            "splitId": "EnterNylethMemory"
+            "id": "EnterNylethMemory"
         },
         {
-            "name": "%s (BC)",
-            "splitId": "HeartNyleth"
+            "id": "HeartNyleth",
+            "name": "%s (BC)"
         },
         {
-            "splitId": "-EnterFirstSinner"
+            "id": "-EnterFirstSinner"
         },
         {
-            "name": "{First Sinner}Rune Rage Exit",
-            "splitId": "FirstSinnerArenaExit"
+            "id": "FirstSinnerArenaExit",
+            "name": "{First Sinner}Rune Rage Exit"
         },
         {
-            "name": "[3U] %s",
-            "splitId": "-WeightedBelt"
+            "id": "-WeightedBelt",
+            "name": "[3U] %s"
         },
         {
-            "splitId": "EnterSprintmasterCave"
+            "id": "EnterSprintmasterCave"
         },
         {
-            "name": "Sprintmaster Mask Shard (18)",
-            "splitId": "-MaskShard18"
+            "id": "-MaskShard18",
+            "name": "Sprintmaster Mask Shard (18)"
         },
         {
-            "splitId": "EnterKarmelitaMemory"
+            "id": "EnterKarmelitaMemory"
         },
         {
-            "name": "%s (BC)",
-            "splitId": "HeartKarmelita"
+            "id": "HeartKarmelita",
+            "name": "%s (BC)"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "-Multibinder"
+            "id": "-Multibinder",
+            "name": "[1D] %s"
         },
         {
-            "name": "Frey Spool Fragment (18)(SQ)",
-            "splitId": "-Spool9"
+            "id": "-Spool9",
+            "name": "Frey Spool Fragment (18)(SQ)"
         },
         {
-            "name": "%s (BC)",
-            "splitId": "-GurrTheOutcast"
+            "id": "-GurrTheOutcast",
+            "name": "%s (BC)"
         },
         {
-            "name": "Bellhart Wish II Mask Shard (20)",
-            "splitId": "-Mask5"
+            "id": "-Mask5",
+            "name": "Bellhart Wish II Mask Shard (20)"
         },
         {
-            "name": "{Gurr the Outcast}[4U] Bellway to Bone Bottom",
-            "splitId": "BellwayTrans"
+            "id": "BellwayTrans",
+            "name": "{Gurr the Outcast}[4U] Bellway to Bone Bottom"
         },
         {
-            "splitId": "EnterRedMemory"
+            "id": "EnterRedMemory"
         },
         {
-            "name": "%s (BC)",
-            "splitId": "RedMemory"
+            "id": "RedMemory",
+            "name": "%s (BC)"
         },
         {
-            "name": "[2D] %s",
-            "splitId": "-EnterAbyss"
+            "id": "-EnterAbyss",
+            "name": "[2D] %s"
         },
         {
-            "splitId": "LostLaceEncountered"
+            "id": "LostLaceEncountered"
         },
         {
+            "id": "EndingSplit",
             "icon": "LostLace",
-            "name": "Lost Lace",
-            "splitId": "EndingSplit"
+            "name": "Lost Lace"
         }
     ],
     "gameName": "Hollow Knight: Silksong",

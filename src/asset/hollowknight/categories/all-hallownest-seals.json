@@ -2,189 +2,189 @@
     "categoryName": "All Hallownest Seals",
     "splits": [
         {
-            "splitId": "GrubCrossroadsWall"
+            "id": "GrubCrossroadsWall"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "GrubGreenpathMossKnight"
+            "id": "GrubGreenpathMossKnight"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "GrubFungalBouncy"
+            "id": "GrubFungalBouncy"
         },
         {
-            "splitId": "CityGateOpen"
+            "id": "CityGateOpen"
         },
         {
-            "name": "Rafters Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Rafters Seal"
         },
         {
-            "splitId": "GrubCityBelowSanctum"
+            "id": "GrubCityBelowSanctum"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "name": "Sanctum Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Sanctum Seal"
         },
         {
-            "splitId": "GrubCitySanctum"
+            "id": "GrubCitySanctum"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "splitId": "GrubCrossroadsGuarded"
+            "id": "GrubCrossroadsGuarded"
         },
         {
-            "splitId": "GrubCrystalPeaksSpikes"
+            "id": "GrubCrystalPeaksSpikes"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "GrubCrystalPeaksCrystalHeart"
+            "id": "GrubCrystalPeaksCrystalHeart"
         },
         {
-            "splitId": "GrubCrystalPeaksCrushers"
+            "id": "GrubCrystalPeaksCrushers"
         },
         {
-            "splitId": "GrubCrystalPeaksBottomLever"
+            "id": "GrubCrystalPeaksBottomLever"
         },
         {
-            "splitId": "GrubCrystalPeaksMound"
+            "id": "GrubCrystalPeaksMound"
         },
         {
-            "splitId": "DescendingDark"
+            "id": "DescendingDark"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "RestingGroundsStation"
+            "id": "RestingGroundsStation"
         },
         {
-            "splitId": "GrubRestingGroundsCrypts"
+            "id": "GrubRestingGroundsCrypts"
         },
         {
-            "name": "Crypts Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Crypts Seal"
         },
         {
-            "splitId": "XeroEssence"
+            "id": "XeroEssence"
         },
         {
-            "splitId": "ShamanStone"
+            "id": "ShamanStone"
         },
         {
-            "splitId": "GrubCrossroadsSpikes"
+            "id": "GrubCrossroadsSpikes"
         },
         {
-            "name": "Seer Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Seer Seal"
         },
         {
-            "splitId": "GrubCityGuardHouse"
+            "id": "GrubCityGuardHouse"
         },
         {
-            "name": "Watcher Knights Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Watcher Knights Seal"
         },
         {
-            "splitId": "GrubCityBelowLoveTower"
+            "id": "GrubCityBelowLoveTower"
         },
         {
-            "splitId": "GrubBasinDive"
+            "id": "GrubBasinDive"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "name": "King's Station Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "King's Station Seal"
         },
         {
-            "name": "Well Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Well Seal"
         },
         {
-            "splitId": "GrubCrossroadsVengefly"
+            "id": "GrubCrossroadsVengefly"
         },
         {
-            "splitId": "GrubCrossroadsAcid"
+            "id": "GrubCrossroadsAcid"
         },
         {
-            "name": "Upper Fog Canyon Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Upper Fog Canyon Seal"
         },
         {
-            "splitId": "GrubFogCanyonArchives"
+            "id": "GrubFogCanyonArchives"
         },
         {
-            "name": "Lifeblood Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Lifeblood Seal"
         },
         {
-            "splitId": "GrubGreenpathHunter"
+            "id": "GrubGreenpathHunter"
         },
         {
-            "splitId": "GrubGreenpathCornifer"
+            "id": "GrubGreenpathCornifer"
         },
         {
-            "name": "Acid Bridge Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Acid Bridge Seal"
         },
         {
-            "name": "Willoh Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Willoh Seal"
         },
         {
-            "name": "Sporg Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Sporg Seal"
         },
         {
-            "name": "Mantis Lords Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Mantis Lords Seal"
         },
         {
-            "name": "Deepnest Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Deepnest Seal"
         },
         {
-            "splitId": "TollBenchQG"
+            "id": "TollBenchQG"
         },
         {
-            "splitId": "GrubQueensGardensBelowStag"
+            "id": "GrubQueensGardensBelowStag"
         },
         {
-            "name": "Grub 23 - Frogs Grub",
-            "splitId": "Grub23"
+            "id": "Grub23",
+            "name": "Grub 23 - Frogs Grub"
         },
         {
-            "name": "Frogs Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Frogs Seal"
         },
         {
-            "name": "Grubfather Seal",
-            "splitId": "OnObtainHallownestSeal"
+            "id": "OnObtainHallownestSeal",
+            "name": "Grubfather Seal"
         },
         {
-            "splitId": "AllSeals"
+            "id": "AllSeals"
         }
     ],
     "endTriggeringAutosplit": true,

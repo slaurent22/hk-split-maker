@@ -2,33 +2,33 @@
     "categoryName": "Moss Grotto",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "name": "Tut_01",
-            "splitId": "AnyTransition"
+            "id": "AnyTransition",
+            "name": "Tut_01"
         },
         {
-            "name": "Tut_02",
-            "splitId": "AnyTransition"
+            "id": "AnyTransition",
+            "name": "Tut_02"
         },
         {
-            "name": "Tut_01",
-            "splitId": "AnyTransition"
+            "id": "AnyTransition",
+            "name": "Tut_01"
         },
         {
-            "name": "Tut_01b",
-            "splitId": "AnyTransition"
+            "id": "AnyTransition",
+            "name": "Tut_01b"
         },
         {
-            "name": "Tut_01",
-            "splitId": "AnyTransition"
+            "id": "AnyTransition",
+            "name": "Tut_01"
         },
         {
-            "splitId": "MossMother"
+            "id": "MossMother"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

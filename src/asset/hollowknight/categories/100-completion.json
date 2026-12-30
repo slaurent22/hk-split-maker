@@ -2,376 +2,376 @@
     "categoryName": "100% Completion",
     "splits": [
         {
-            "name": "1%",
-            "splitId": "FuryOfTheFallen"
+            "id": "FuryOfTheFallen",
+            "name": "1%"
         },
         {
-            "name": "2%",
-            "splitId": "FalseKnight"
+            "id": "FalseKnight",
+            "name": "2%"
         },
         {
-            "name": "3%",
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit",
+            "name": "3%"
         },
         {
-            "name": "4%",
-            "splitId": "SoulCatcher"
+            "id": "SoulCatcher",
+            "name": "4%"
         },
         {
-            "name": "5%",
-            "splitId": "Hornet1"
+            "id": "Hornet1",
+            "name": "5%"
         },
         {
-            "name": "7%",
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak",
+            "name": "7%"
         },
         {
-            "name": "9%",
-            "splitId": "MantisClaw"
+            "id": "MantisClaw",
+            "name": "9%"
         },
         {
-            "name": "10%",
-            "splitId": "SpellTwister"
+            "id": "SpellTwister",
+            "name": "10%"
         },
         {
-            "name": "11%",
-            "splitId": "SoulMaster"
+            "id": "SoulMaster",
+            "name": "11%"
         },
         {
-            "name": "12%",
-            "splitId": "DesolateDive"
+            "id": "DesolateDive",
+            "name": "12%"
         },
         {
-            "name": "14%",
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart",
+            "name": "14%"
         },
         {
-            "name": "15%",
-            "splitId": "DescendingDark"
+            "id": "DescendingDark",
+            "name": "15%"
         },
         {
-            "name": "16%",
-            "splitId": "DreamNail"
+            "id": "DreamNail",
+            "name": "16%"
         },
         {
-            "name": "17%",
-            "splitId": "SoulEater"
+            "id": "SoulEater",
+            "name": "17%"
         },
         {
-            "name": "18%",
-            "splitId": "ShamanStone"
+            "id": "ShamanStone",
+            "name": "18%"
         },
         {
-            "name": "19%",
-            "splitId": "GruzMother"
+            "id": "GruzMother",
+            "name": "19%"
         },
         {
-            "name": "20%",
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul",
+            "name": "20%"
         },
         {
-            "name": "21%",
-            "splitId": "Flukenest"
+            "id": "Flukenest",
+            "name": "21%"
         },
         {
-            "name": "22%",
-            "splitId": "DungDefender"
+            "id": "DungDefender",
+            "name": "22%"
         },
         {
-            "name": "23%",
-            "splitId": "DefendersCrest"
+            "id": "DefendersCrest",
+            "name": "23%"
         },
         {
-            "name": "24%",
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel",
+            "name": "24%"
         },
         {
-            "name": "26%",
-            "splitId": "MonarchWings"
+            "id": "MonarchWings",
+            "name": "26%"
         },
         {
-            "name": "27%",
-            "splitId": "GlowingWomb"
+            "id": "GlowingWomb",
+            "name": "27%"
         },
         {
-            "name": "28%",
-            "splitId": "CycloneSlash"
+            "id": "CycloneSlash",
+            "name": "28%"
         },
         {
-            "name": "29%",
-            "splitId": "Gorb"
+            "id": "Gorb",
+            "name": "29%"
         },
         {
-            "name": "30%",
-            "splitId": "JonisBlessing"
+            "id": "JonisBlessing",
+            "name": "30%"
         },
         {
-            "name": "31%",
-            "splitId": "Grimmchild"
+            "id": "Grimmchild",
+            "name": "31%"
         },
         {
-            "name": "32%",
-            "splitId": "Xero"
+            "id": "Xero",
+            "name": "32%"
         },
         {
-            "name": "33%",
-            "splitId": "Dreamshield"
+            "id": "Dreamshield",
+            "name": "33%"
         },
         {
-            "name": "34%",
-            "splitId": "DreamWielder"
+            "id": "DreamWielder",
+            "name": "34%"
         },
         {
-            "name": "35%",
-            "splitId": "Vessel1"
+            "id": "Vessel1",
+            "name": "35%"
         },
         {
-            "name": "36%",
-            "splitId": "DeepFocus"
+            "id": "DeepFocus",
+            "name": "36%"
         },
         {
-            "name": "37%",
-            "splitId": "GreatSlash"
+            "id": "GreatSlash",
+            "name": "37%"
         },
         {
-            "name": "38%",
-            "splitId": "ThornsOfAgony"
+            "id": "ThornsOfAgony",
+            "name": "38%"
         },
         {
-            "name": "39%",
-            "splitId": "HowlingWraiths"
+            "id": "HowlingWraiths",
+            "name": "39%"
         },
         {
-            "name": "40%",
-            "splitId": "NoEyes"
+            "id": "NoEyes",
+            "name": "40%"
         },
         {
-            "name": "42%",
-            "splitId": "IsmasTear"
+            "id": "IsmasTear",
+            "name": "42%"
         },
         {
-            "name": "43%",
-            "splitId": "Hornet2"
+            "id": "Hornet2",
+            "name": "43%"
         },
         {
-            "name": "45%",
-            "splitId": "KingsBrand"
+            "id": "KingsBrand",
+            "name": "45%"
         },
         {
-            "name": "46%",
-            "splitId": "AbyssShriek"
+            "id": "AbyssShriek",
+            "name": "46%"
         },
         {
-            "name": "48%",
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak",
+            "name": "48%"
         },
         {
-            "name": "49%",
-            "splitId": "Dashmaster"
+            "id": "Dashmaster",
+            "name": "49%"
         },
         {
-            "name": "50%",
-            "splitId": "MantisLords"
+            "id": "MantisLords",
+            "name": "50%"
         },
         {
-            "name": "51%",
-            "splitId": "MarkOfPride"
+            "id": "MarkOfPride",
+            "name": "51%"
         },
         {
-            "name": "52%",
-            "splitId": "TroupeMasterGrimm"
+            "id": "TroupeMasterGrimm",
+            "name": "52%"
         },
         {
-            "name": "53%",
-            "splitId": "Mask1"
+            "id": "Mask1",
+            "name": "53%"
         },
         {
-            "name": "54%",
-            "splitId": "Grubsong"
+            "id": "Grubsong",
+            "name": "54%"
         },
         {
-            "name": "55%",
-            "splitId": "BroodingMawlek"
+            "id": "BroodingMawlek",
+            "name": "55%"
         },
         {
-            "name": "56%",
-            "splitId": "FragileHeart"
+            "id": "FragileHeart",
+            "name": "56%"
         },
         {
-            "name": "57%",
-            "splitId": "FragileGreed"
+            "id": "FragileGreed",
+            "name": "57%"
         },
         {
-            "name": "58%",
-            "splitId": "FragileStrength"
+            "id": "FragileStrength",
+            "name": "58%"
         },
         {
-            "name": "59%",
-            "splitId": "ElderHu"
+            "id": "ElderHu",
+            "name": "59%"
         },
         {
-            "name": "60%",
-            "splitId": "Uumuu"
+            "id": "Uumuu",
+            "name": "60%"
         },
         {
-            "name": "61%",
-            "splitId": "Monomon"
+            "id": "Monomon",
+            "name": "61%"
         },
         {
-            "name": "62%",
-            "splitId": "SporeShroom"
+            "id": "SporeShroom",
+            "name": "62%"
         },
         {
-            "name": "63%",
-            "splitId": "Marmu"
+            "id": "Marmu",
+            "name": "63%"
         },
         {
-            "name": "64%",
-            "splitId": "TraitorLord"
+            "id": "TraitorLord",
+            "name": "64%"
         },
         {
-            "name": "65%",
-            "splitId": "Hegemol"
+            "id": "Hegemol",
+            "name": "65%"
         },
         {
-            "name": "66%",
-            "splitId": "Weaversong"
+            "id": "Weaversong",
+            "name": "66%"
         },
         {
-            "name": "67%",
-            "splitId": "Galien"
+            "id": "Galien",
+            "name": "67%"
         },
         {
-            "name": "68%",
-            "splitId": "Nosk"
+            "id": "Nosk",
+            "name": "68%"
         },
         {
-            "name": "69%",
-            "splitId": "SharpShadow"
+            "id": "SharpShadow",
+            "name": "69%"
         },
         {
-            "name": "70%",
-            "splitId": "Mask2"
+            "id": "Mask2",
+            "name": "70%"
         },
         {
-            "name": "71%",
-            "splitId": "HiveKnight"
+            "id": "HiveKnight",
+            "name": "71%"
         },
         {
-            "name": "72%",
-            "splitId": "Hiveblood"
+            "id": "Hiveblood",
+            "name": "72%"
         },
         {
-            "name": "73%",
-            "splitId": "Markoth"
+            "id": "Markoth",
+            "name": "73%"
         },
         {
-            "name": "74%",
-            "splitId": "DashSlash"
+            "id": "DashSlash",
+            "name": "74%"
         },
         {
-            "name": "75%",
-            "splitId": "QuickSlash"
+            "id": "QuickSlash",
+            "name": "75%"
         },
         {
-            "name": "76%",
-            "splitId": "ColosseumBronze"
+            "id": "ColosseumBronze",
+            "name": "76%"
         },
         {
-            "name": "77%",
-            "splitId": "Collector"
+            "id": "Collector",
+            "name": "77%"
         },
         {
-            "name": "78%",
-            "splitId": "BlackKnight"
+            "id": "BlackKnight",
+            "name": "78%"
         },
         {
-            "name": "79%",
-            "splitId": "Lurien"
+            "id": "Lurien",
+            "name": "79%"
         },
         {
-            "name": "80%",
-            "splitId": "NailUpgrade1"
+            "id": "NailUpgrade1",
+            "name": "80%"
         },
         {
-            "name": "81%",
-            "splitId": "NailUpgrade2"
+            "id": "NailUpgrade2",
+            "name": "81%"
         },
         {
-            "name": "82%",
-            "splitId": "NailUpgrade3"
+            "id": "NailUpgrade3",
+            "name": "82%"
         },
         {
-            "name": "83%",
-            "splitId": "GodTuner"
+            "id": "GodTuner",
+            "name": "83%"
         },
         {
-            "name": "84%",
-            "splitId": "BaldurShell"
+            "id": "BaldurShell",
+            "name": "84%"
         },
         {
-            "name": "85%",
-            "splitId": "NightmareLanternDestroyed"
+            "id": "NightmareLanternDestroyed",
+            "name": "85%"
         },
         {
-            "name": "86%",
-            "splitId": "ShapeOfUnn"
+            "id": "ShapeOfUnn",
+            "name": "86%"
         },
         {
-            "name": "87%",
-            "splitId": "DreamNail2"
+            "id": "DreamNail2",
+            "name": "87%"
         },
         {
-            "name": "88%",
-            "splitId": "LifebloodHeart"
+            "id": "LifebloodHeart",
+            "name": "88%"
         },
         {
-            "name": "89%",
-            "splitId": "Longnail"
+            "id": "Longnail",
+            "name": "89%"
         },
         {
-            "name": "90%",
-            "splitId": "SteadyBody"
+            "id": "SteadyBody",
+            "name": "90%"
         },
         {
-            "name": "91%",
-            "splitId": "QuickFocus"
+            "id": "QuickFocus",
+            "name": "91%"
         },
         {
-            "name": "92%",
-            "splitId": "LifebloodCore"
+            "id": "LifebloodCore",
+            "name": "92%"
         },
         {
-            "name": "93%",
-            "splitId": "NailmastersGlory"
+            "id": "NailmastersGlory",
+            "name": "93%"
         },
         {
-            "name": "94%",
-            "splitId": "GatheringSwarm"
+            "id": "GatheringSwarm",
+            "name": "94%"
         },
         {
-            "name": "95%",
-            "splitId": "StalwartShell"
+            "id": "StalwartShell",
+            "name": "95%"
         },
         {
-            "name": "96%",
-            "splitId": "HeavyBlow"
+            "id": "HeavyBlow",
+            "name": "96%"
         },
         {
-            "name": "97%",
-            "splitId": "Sprintmaster"
+            "id": "Sprintmaster",
+            "name": "97%"
         },
         {
-            "name": "98%",
-            "splitId": "Vessel2"
+            "id": "Vessel2",
+            "name": "98%"
         },
         {
-            "name": "99%",
-            "splitId": "WaywardCompass"
+            "id": "WaywardCompass",
+            "name": "99%"
         },
         {
-            "name": "100%",
-            "splitId": "Mask3"
+            "id": "Mask3",
+            "name": "100%"
         }
     ],
     "endTriggeringAutosplit": false,

@@ -2,55 +2,55 @@
     "categoryName": "All Stag Stations",
     "splits": [
         {
-            "splitId": "CrossroadsStation"
+            "id": "CrossroadsStation"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "GreenpathStation"
+            "id": "GreenpathStation"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "QueensStationStation"
+            "id": "QueensStationStation"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "RestingGroundsStation"
+            "id": "RestingGroundsStation"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "splitId": "TollBenchBasin"
+            "id": "TollBenchBasin"
         },
         {
-            "splitId": "DeepnestSpa"
+            "id": "DeepnestSpa"
         },
         {
-            "splitId": "DeepnestStation"
+            "id": "DeepnestStation"
         },
         {
-            "splitId": "QueensGardensEntry"
+            "id": "QueensGardensEntry"
         },
         {
-            "splitId": "QueensGardensStation"
+            "id": "QueensGardensStation"
         },
         {
-            "splitId": "StagnestStation"
+            "id": "StagnestStation"
         }
     ],
     "endTriggeringAutosplit": true,

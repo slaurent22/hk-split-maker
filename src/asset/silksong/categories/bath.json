@@ -2,52 +2,52 @@
     "categoryName": "Bath%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "SwiftStep"
+            "id": "SwiftStep"
         },
         {
-            "splitId": "SavedFleaDeepDocksSprint"
+            "id": "SavedFleaDeepDocksSprint"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "SavedFleaFarFieldsTrap"
+            "id": "SavedFleaFarFieldsTrap"
         },
         {
-            "splitId": "DeepDocksStation"
+            "id": "DeepDocksStation"
         },
         {
-            "splitId": "SavedFleaDeepDocksBellway"
+            "id": "SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "SavedFleaHuntersMarch"
+            "id": "SavedFleaHuntersMarch"
         },
         {
-            "splitId": "SavedFleaMarrow"
+            "id": "SavedFleaMarrow"
         },
         {
-            "splitId": "CaravanTroupeGreymoor"
+            "id": "CaravanTroupeGreymoor"
         },
         {
-            "splitId": "ClingGrip"
+            "id": "ClingGrip"
         },
         {
-            "splitId": "SavedFleaKratt"
+            "id": "SavedFleaKratt"
         },
         {
-            "splitId": "MaggotsRemoved"
+            "id": "MaggotsRemoved"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

@@ -2,14 +2,14 @@
     "categoryName": "Who%",
     "splits": [
         {
-            "splitId": "KingsPass"
+            "id": "KingsPass"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "name": "Grub Queen's Gardens Upper",
-            "splitId": "Grub1"
+            "id": "Grub1",
+            "name": "Grub Queen's Gardens Upper"
         }
     ],
     "endTriggeringAutosplit": true,

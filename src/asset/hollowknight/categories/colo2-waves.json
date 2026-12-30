@@ -3,55 +3,55 @@
     "startTriggeringAutosplit": "ColosseumSilverEntry",
     "splits": [
         {
-            "splitId": "Silver1"
+            "id": "Silver1"
         },
         {
-            "splitId": "Silver2"
+            "id": "Silver2"
         },
         {
-            "splitId": "Silver3"
+            "id": "Silver3"
         },
         {
-            "splitId": "Silver4"
+            "id": "Silver4"
         },
         {
-            "splitId": "Silver5"
+            "id": "Silver5"
         },
         {
-            "splitId": "Silver6"
+            "id": "Silver6"
         },
         {
-            "splitId": "Silver7"
+            "id": "Silver7"
         },
         {
-            "splitId": "Silver8"
+            "id": "Silver8"
         },
         {
-            "splitId": "Silver9"
+            "id": "Silver9"
         },
         {
-            "splitId": "Silver10"
+            "id": "Silver10"
         },
         {
-            "splitId": "Silver11"
+            "id": "Silver11"
         },
         {
-            "splitId": "Silver12"
+            "id": "Silver12"
         },
         {
-            "splitId": "Silver13"
+            "id": "Silver13"
         },
         {
-            "splitId": "Silver14"
+            "id": "Silver14"
         },
         {
-            "splitId": "Silver15"
+            "id": "Silver15"
         },
         {
-            "splitId": "Silver16"
+            "id": "Silver16"
         },
         {
-            "splitId": "SilverEnd"
+            "id": "SilverEnd"
         }
     ],
     "endTriggeringAutosplit": true,

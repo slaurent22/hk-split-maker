@@ -2,141 +2,141 @@
     "categoryName": "All Dream Bosses",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "BrettaRescued"
+            "id": "BrettaRescued"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart",
+            "name": "[2U] %s"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "name": "[1D] Nightmare Lantern",
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern",
+            "name": "[1D] Nightmare Lantern"
         },
         {
-            "name": "[2U,1D] Storerooms Grimmkin",
-            "splitId": "Flame2"
+            "id": "Flame2",
+            "name": "[2U,1D] Storerooms Grimmkin"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "SoulTyrantEssence"
+            "id": "SoulTyrantEssence"
         },
         {
-            "splitId": "Flukenest"
+            "id": "Flukenest"
         },
         {
-            "splitId": "DungDefender"
+            "id": "DungDefender"
         },
         {
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel"
         },
         {
-            "splitId": "LostKinEssence"
+            "id": "LostKinEssence"
         },
         {
-            "name": "[2D] FC Essence",
-            "splitId": "FailedChampionEssence"
+            "id": "FailedChampionEssence",
+            "name": "[2D] FC Essence"
         },
         {
-            "name": "[3U,2D] %s",
-            "splitId": "Grimmchild2"
+            "id": "Grimmchild2",
+            "name": "[3U,2D] %s"
         },
         {
-            "name": "Edge Grimmkin",
-            "splitId": "TransFlame3"
+            "id": "TransFlame3",
+            "name": "Edge Grimmkin"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak",
+            "name": "[1D] %s"
         },
         {
-            "name": "[2D] Grimm",
-            "splitId": "TroupeMasterGrimm"
+            "id": "TroupeMasterGrimm",
+            "name": "[2D] Grimm"
         },
         {
-            "name": "Monomon",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "Monomon"
         },
         {
-            "splitId": "WhiteFragmentLeft"
+            "id": "WhiteFragmentLeft"
         },
         {
-            "name": "Herrah",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "Herrah"
         },
         {
-            "splitId": "GalienEssence"
+            "id": "GalienEssence"
         },
         {
-            "splitId": "Zote2"
+            "id": "Zote2"
         },
         {
-            "name": "Hive Grimmkin",
-            "splitId": "TransFlame3"
+            "id": "TransFlame3",
+            "name": "Hive Grimmkin"
         },
         {
-            "name": "Lurien",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "Lurien"
         },
         {
-            "splitId": "WhiteDefenderEssence"
+            "id": "WhiteDefenderEssence"
         },
         {
-            "name": "Colo 1 Unlocked",
-            "splitId": "ColosseumBronzeUnlocked"
+            "id": "ColosseumBronzeUnlocked",
+            "name": "Colo 1 Unlocked"
         },
         {
-            "name": "Zote - Colosseum",
-            "splitId": "ZoteKilled"
+            "id": "ZoteKilled",
+            "name": "Zote - Colosseum"
         },
         {
-            "name": "[1D,2D] GPZ Essence",
-            "splitId": "GreyPrinceEssence"
+            "id": "GreyPrinceEssence",
+            "name": "[1D,2D] GPZ Essence"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "WhitePalaceEntry"
+            "id": "WhitePalaceEntry",
+            "name": "[1D] %s"
         },
         {
-            "splitId": "Kingsoul"
+            "id": "Kingsoul"
         },
         {
-            "splitId": "VoidHeart"
+            "id": "VoidHeart"
         },
         {
-            "name": "[1D] NKG",
-            "splitId": "NightmareKingGrimm"
+            "id": "NightmareKingGrimm",
+            "name": "[1D] NKG"
         },
         {
-            "splitId": "HollowKnightDreamnail"
+            "id": "HollowKnightDreamnail"
         }
     ],
     "endTriggeringAutosplit": false,

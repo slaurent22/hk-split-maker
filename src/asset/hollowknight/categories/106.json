@@ -2,262 +2,262 @@
     "categoryName": "106% TE",
     "splits": [
         {
-            "splitId": "FuryOfTheFallen"
+            "id": "FuryOfTheFallen"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "TransClaw"
+            "id": "TransClaw"
         },
         {
-            "splitId": "BrettaRescued"
+            "id": "BrettaRescued"
         },
         {
-            "splitId": "CityGateOpen"
+            "id": "CityGateOpen"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "EnterSoulMaster"
+            "id": "EnterSoulMaster"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart",
+            "name": "[1U] %s"
         },
         {
-            "splitId": "DescendingDark"
+            "id": "DescendingDark"
         },
         {
-            "splitId": "RestingGroundsStation"
+            "id": "RestingGroundsStation"
         },
         {
-            "splitId": "ElegantKey"
+            "id": "ElegantKey"
         },
         {
-            "name": "Tyrant Dream Entry",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "Tyrant Dream Entry"
         },
         {
-            "splitId": "SoulTyrantEssence"
+            "id": "SoulTyrantEssence"
         },
         {
-            "splitId": "Flukenest"
+            "id": "Flukenest"
         },
         {
-            "splitId": "DungDefender"
+            "id": "DungDefender"
         },
         {
-            "splitId": "TollBenchBasin"
+            "id": "TollBenchBasin"
         },
         {
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "name": "FC Dream Entry",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "FC Dream Entry"
         },
         {
-            "splitId": "FailedChampionEssence"
+            "id": "FailedChampionEssence"
         },
         {
-            "splitId": "CycloneSlash"
+            "id": "CycloneSlash"
         },
         {
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern"
         },
         {
-            "splitId": "ShapeOfUnn"
+            "id": "ShapeOfUnn"
         },
         {
-            "splitId": "VesselFragCrossroadsLift"
+            "id": "VesselFragCrossroadsLift"
         },
         {
-            "splitId": "MaskShardEnragedGuardian"
+            "id": "MaskShardEnragedGuardian"
         },
         {
-            "name": "Crown Pale Ore",
-            "splitId": "Ore2"
+            "id": "Ore2",
+            "name": "Crown Pale Ore"
         },
         {
-            "splitId": "DeepFocus"
+            "id": "DeepFocus"
         },
         {
-            "name": "Grub 20",
-            "splitId": "GrubGreenpathCornifer"
+            "id": "GrubGreenpathCornifer",
+            "name": "Grub 20"
         },
         {
-            "splitId": "GreatSlash"
+            "id": "GreatSlash"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "VesselFragKingsStation"
+            "id": "VesselFragKingsStation",
+            "name": "[2U] %s"
         },
         {
-            "name": "Charm + %s",
-            "splitId": "KingsBrand"
+            "id": "KingsBrand",
+            "name": "Charm + %s"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak",
+            "name": "[1U] %s"
         },
         {
-            "name": "Bretta + BMawlek",
-            "splitId": "MaskShardMawlek"
+            "id": "MaskShardMawlek",
+            "name": "Bretta + BMawlek"
         },
         {
-            "name": "Sly Fragment",
-            "splitId": "VesselFragment5"
+            "id": "VesselFragment5",
+            "name": "Sly Fragment"
         },
         {
-            "splitId": "NotchGrimm"
+            "id": "NotchGrimm"
         },
         {
-            "splitId": "ElderHuEssence"
+            "id": "ElderHuEssence"
         },
         {
-            "splitId": "MantisLords"
+            "id": "MantisLords"
         },
         {
-            "splitId": "MaskShardFungalCore"
+            "id": "MaskShardFungalCore"
         },
         {
-            "splitId": "Uumuu"
+            "id": "Uumuu"
         },
         {
-            "splitId": "MaskShardStoneSanctuary"
+            "id": "MaskShardStoneSanctuary"
         },
         {
-            "splitId": "HowlingWraiths"
+            "id": "HowlingWraiths"
         },
         {
-            "splitId": "LoveKey"
+            "id": "LoveKey"
         },
         {
-            "splitId": "GrubDeepnestMimics"
+            "id": "GrubDeepnestMimics"
         },
         {
-            "name": "QG Arena Grub",
-            "splitId": "GrubQueensGardensBelowStag"
+            "id": "GrubQueensGardensBelowStag",
+            "name": "QG Arena Grub"
         },
         {
-            "splitId": "MarmuEssence"
+            "id": "MarmuEssence"
         },
         {
-            "name": "Herrah Dream Entry",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "Herrah Dream Entry"
         },
         {
-            "splitId": "Weaversong"
+            "id": "Weaversong"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "name": "Nosk",
-            "splitId": "Ore3"
+            "id": "Ore3",
+            "name": "Nosk"
         },
         {
-            "splitId": "VesselFragGarpedes"
+            "id": "VesselFragGarpedes"
         },
         {
-            "splitId": "HiveEntry"
+            "id": "HiveEntry"
         },
         {
-            "splitId": "Hiveblood"
+            "id": "Hiveblood"
         },
         {
-            "splitId": "MarkothEssence"
+            "id": "MarkothEssence"
         },
         {
-            "splitId": "QuickSlash"
+            "id": "QuickSlash"
         },
         {
-            "splitId": "Collector"
+            "id": "Collector"
         },
         {
-            "splitId": "GrubCitySpire"
+            "id": "GrubCitySpire"
         },
         {
-            "splitId": "BlackKnightTrans"
+            "id": "BlackKnightTrans"
         },
         {
-            "splitId": "NailUpgrade3"
+            "id": "NailUpgrade3"
         },
         {
-            "splitId": "WhiteDefenderEssence"
+            "id": "WhiteDefenderEssence"
         },
         {
-            "name": "Begin Colo",
-            "splitId": "ColosseumBronzeUnlocked"
+            "id": "ColosseumBronzeUnlocked",
+            "name": "Begin Colo"
         },
         {
-            "name": "Colo1",
-            "splitId": "ColosseumSilverUnlocked"
+            "id": "ColosseumSilverUnlocked",
+            "name": "Colo1"
         },
         {
-            "name": "Colo2",
-            "splitId": "ColosseumGoldUnlocked"
+            "id": "ColosseumGoldUnlocked",
+            "name": "Colo2"
         },
         {
-            "name": "Colo3",
-            "splitId": "ColosseumGoldExit"
+            "id": "ColosseumGoldExit",
+            "name": "Colo3"
         },
         {
-            "name": "Grey Mourner",
-            "splitId": "GreyMournerSeerAscended"
+            "id": "GreyMournerSeerAscended",
+            "name": "Grey Mourner"
         },
         {
-            "splitId": "FlowerQuest"
+            "id": "FlowerQuest"
         },
         {
-            "splitId": "WhiteFragmentLeft"
+            "id": "WhiteFragmentLeft"
         },
         {
-            "name": "Iselda + GFE",
-            "splitId": "GrubberflysElegy"
+            "id": "GrubberflysElegy",
+            "name": "Iselda + GFE"
         },
         {
-            "splitId": "NailUpgrade4"
+            "id": "NailUpgrade4"
         },
         {
-            "splitId": "LifebloodCore"
+            "id": "LifebloodCore"
         },
         {
-            "splitId": "WhitePalaceEntry"
+            "id": "WhitePalaceEntry"
         },
         {
-            "splitId": "Kingsoul"
+            "id": "Kingsoul"
         },
         {
-            "splitId": "VoidHeart"
+            "id": "VoidHeart"
         },
         {
-            "name": "Enter NKG",
-            "splitId": "EnterNKG"
+            "id": "EnterNKG",
+            "name": "Enter NKG"
         },
         {
-            "splitId": "NightmareKingGrimm"
+            "id": "NightmareKingGrimm"
         },
         {
-            "name": "THK",
-            "splitId": "HollowKnightDreamnail"
+            "id": "HollowKnightDreamnail",
+            "name": "THK"
         }
     ],
     "endTriggeringAutosplit": false,

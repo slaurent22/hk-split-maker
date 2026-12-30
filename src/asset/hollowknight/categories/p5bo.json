@@ -2,121 +2,121 @@
     "categoryName": "Pantheon 5 Boss Order",
     "splits": [
         {
-            "splitId": "Zote1"
+            "id": "Zote1"
         },
         {
-            "splitId": "GruzMother"
+            "id": "GruzMother"
         },
         {
-            "splitId": "FalseKnight"
+            "id": "FalseKnight"
         },
         {
-            "splitId": "MegaMossCharger"
+            "id": "MegaMossCharger"
         },
         {
-            "name": "Hornet (Protector)",
-            "splitId": "Hornet1"
+            "id": "Hornet1",
+            "name": "Hornet (Protector)"
         },
         {
-            "splitId": "Gorb"
+            "id": "Gorb"
         },
         {
-            "splitId": "DungDefender"
+            "id": "DungDefender"
         },
         {
-            "name": "Soul Warrior",
-            "splitId": "killedSanctumWarrior"
+            "id": "killedSanctumWarrior",
+            "name": "Soul Warrior"
         },
         {
-            "splitId": "BroodingMawlek"
+            "id": "BroodingMawlek"
         },
         {
-            "splitId": "Xero"
+            "id": "Xero"
         },
         {
-            "splitId": "CrystalGuardian1"
+            "id": "CrystalGuardian1"
         },
         {
-            "splitId": "SoulMaster"
+            "id": "SoulMaster"
         },
         {
-            "splitId": "KilledOblobbles"
+            "id": "KilledOblobbles"
         },
         {
-            "splitId": "MantisLords"
+            "id": "MantisLords"
         },
         {
-            "splitId": "Marmu"
+            "id": "Marmu"
         },
         {
-            "splitId": "Flukemarm"
+            "id": "Flukemarm"
         },
         {
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel"
         },
         {
-            "splitId": "Galien"
+            "id": "Galien"
         },
         {
-            "splitId": "HiveKnight"
+            "id": "HiveKnight"
         },
         {
-            "splitId": "ElderHu"
+            "id": "ElderHu"
         },
         {
-            "splitId": "Collector"
+            "id": "Collector"
         },
         {
-            "splitId": "GodTamer"
+            "id": "GodTamer"
         },
         {
-            "splitId": "TroupeMasterGrimm"
+            "id": "TroupeMasterGrimm"
         },
         {
-            "splitId": "BlackKnight"
+            "id": "BlackKnight"
         },
         {
-            "splitId": "Uumuu"
+            "id": "Uumuu"
         },
         {
-            "splitId": "Nosk"
+            "id": "Nosk"
         },
         {
-            "name": "Hornet (Sentinel)",
-            "splitId": "Hornet2"
+            "id": "Hornet2",
+            "name": "Hornet (Sentinel)"
         },
         {
-            "splitId": "CrystalGuardian2"
+            "id": "CrystalGuardian2"
         },
         {
-            "splitId": "LostKin"
+            "id": "LostKin"
         },
         {
-            "splitId": "NoEyes"
+            "id": "NoEyes"
         },
         {
-            "splitId": "TraitorLord"
+            "id": "TraitorLord"
         },
         {
-            "splitId": "WhiteDefender"
+            "id": "WhiteDefender"
         },
         {
-            "splitId": "SoulTyrant"
+            "id": "SoulTyrant"
         },
         {
-            "splitId": "Markoth"
+            "id": "Markoth"
         },
         {
-            "splitId": "GreyPrince"
+            "id": "GreyPrince"
         },
         {
-            "splitId": "FailedKnight"
+            "id": "FailedKnight"
         },
         {
-            "splitId": "NightmareKingGrimm"
+            "id": "NightmareKingGrimm"
         },
         {
-            "splitId": "HollowKnightDreamnail"
+            "id": "HollowKnightDreamnail"
         }
     ],
     "endTriggeringAutosplit": false,

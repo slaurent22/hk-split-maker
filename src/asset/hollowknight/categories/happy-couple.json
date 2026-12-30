@@ -2,189 +2,189 @@
     "categoryName": "Happy Couple",
     "splits": [
         {
-            "splitId": "GrubCrossroadsWall"
+            "id": "GrubCrossroadsWall"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "GreenpathStation"
+            "id": "GreenpathStation"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "GrubFungalBouncy"
+            "id": "GrubFungalBouncy"
         },
         {
-            "splitId": "CityGateOpen"
+            "id": "CityGateOpen"
         },
         {
-            "splitId": "GrubCityBelowSanctum"
+            "id": "GrubCityBelowSanctum"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "GrubCitySanctum"
+            "id": "GrubCitySanctum"
         },
         {
-            "splitId": "GrubCrossroadsGuarded"
+            "id": "GrubCrossroadsGuarded"
         },
         {
-            "splitId": "GrubCrystalPeaksSpikes"
+            "id": "GrubCrystalPeaksSpikes"
         },
         {
-            "splitId": "SlyKey"
+            "id": "SlyKey"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "GrubCrystalPeaksCrystalHeart"
+            "id": "GrubCrystalPeaksCrystalHeart"
         },
         {
-            "splitId": "GrubCrystalPeaksCrushers"
+            "id": "GrubCrystalPeaksCrushers"
         },
         {
-            "splitId": "GrubCrystalPeaksBottomLever"
+            "id": "GrubCrystalPeaksBottomLever"
         },
         {
-            "splitId": "GrubCrystalPeaksMound"
+            "id": "GrubCrystalPeaksMound"
         },
         {
-            "splitId": "DescendingDark"
+            "id": "DescendingDark"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "RestingGroundsStation"
+            "id": "RestingGroundsStation"
         },
         {
-            "splitId": "GrubRestingGroundsCrypts"
+            "id": "GrubRestingGroundsCrypts"
         },
         {
-            "splitId": "ShamanStone"
+            "id": "ShamanStone"
         },
         {
-            "splitId": "GrubCrossroadsSpikes"
+            "id": "GrubCrossroadsSpikes"
         },
         {
-            "splitId": "ElegantKey"
+            "id": "ElegantKey"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "GrubCrossroadsVengefly"
+            "id": "GrubCrossroadsVengefly"
         },
         {
-            "splitId": "GrubCrossroadsAcid"
+            "id": "GrubCrossroadsAcid"
         },
         {
-            "splitId": "GrubFogCanyonArchives"
+            "id": "GrubFogCanyonArchives"
         },
         {
-            "splitId": "GrubFungalSporeShroom"
+            "id": "GrubFungalSporeShroom"
         },
         {
-            "splitId": "GrubDeepnestMimics"
+            "id": "GrubDeepnestMimics"
         },
         {
-            "splitId": "GrubDeepnestNosk"
+            "id": "GrubDeepnestNosk"
         },
         {
-            "splitId": "Nosk"
+            "id": "Nosk"
         },
         {
-            "splitId": "GrubDeepnestSpikes"
+            "id": "GrubDeepnestSpikes"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "splitId": "LostKin"
+            "id": "LostKin"
         },
         {
-            "splitId": "GrubBasinWings"
+            "id": "GrubBasinWings"
         },
         {
-            "splitId": "GrubBasinDive"
+            "id": "GrubBasinDive"
         },
         {
-            "name": "Basin Pale Ore",
-            "splitId": "Ore2"
+            "id": "Ore2",
+            "name": "Basin Pale Ore"
         },
         {
-            "splitId": "GrubWaterwaysHwurmps"
+            "id": "GrubWaterwaysHwurmps"
         },
         {
-            "splitId": "GrubHiveExternal"
+            "id": "GrubHiveExternal"
         },
         {
-            "splitId": "GrubKingdomsEdgeCenter"
+            "id": "GrubKingdomsEdgeCenter"
         },
         {
-            "splitId": "LittleFool"
+            "id": "LittleFool"
         },
         {
-            "splitId": "ColosseumBronze"
+            "id": "ColosseumBronze"
         },
         {
-            "splitId": "ColosseumSilver"
+            "id": "ColosseumSilver"
         },
         {
-            "splitId": "GrubCityGuardHouse"
+            "id": "GrubCityGuardHouse"
         },
         {
-            "splitId": "GrubCityBelowLoveTower"
+            "id": "GrubCityBelowLoveTower"
         },
         {
-            "name": "Seer Pale Ore",
-            "splitId": "Ore4"
+            "id": "Ore4",
+            "name": "Seer Pale Ore"
         },
         {
-            "splitId": "GrubGreenpathMossKnight"
+            "id": "GrubGreenpathMossKnight"
         },
         {
-            "splitId": "GrubGreenpathHunter"
+            "id": "GrubGreenpathHunter"
         },
         {
-            "splitId": "GrubGreenpathCornifer"
+            "id": "GrubGreenpathCornifer"
         },
         {
-            "splitId": "GrubCrystalPeaksMimics"
+            "id": "GrubCrystalPeaksMimics"
         },
         {
-            "name": "Grub 31 - Crown Grub",
-            "splitId": "Grub31"
+            "id": "Grub31",
+            "name": "Grub 31 - Crown Grub"
         },
         {
-            "name": "Crown Pale Ore",
-            "splitId": "Ore5"
+            "id": "Ore5",
+            "name": "Crown Pale Ore"
         },
         {
-            "name": "Grubfather Pale Ore",
-            "splitId": "Ore6"
+            "id": "Ore6",
+            "name": "Grubfather Pale Ore"
         },
         {
-            "splitId": "NailUpgrade4"
+            "id": "NailUpgrade4"
         },
         {
-            "splitId": "HappyCouplePlayerDataEvent"
+            "id": "HappyCouplePlayerDataEvent"
         }
     ],
     "endTriggeringAutosplit": true,

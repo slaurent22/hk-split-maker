@@ -2,34 +2,34 @@
     "categoryName": "Al2ba%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "name": "A1uba",
-            "splitId": "Aluba"
+            "id": "Aluba",
+            "name": "A1uba"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "SporeShroom"
+            "id": "SporeShroom"
         },
         {
-            "splitId": "DeepnestSpa"
+            "id": "DeepnestSpa"
         },
         {
-            "splitId": "QueensGardensEntry"
+            "id": "QueensGardensEntry"
         },
         {
+            "id": "ManualSplit",
             "icon": "Aluba",
-            "name": "Al2ba (Manual Split)",
-            "splitId": "ManualSplit"
+            "name": "Al2ba (Manual Split)"
         }
     ],
     "endTriggeringAutosplit": true,

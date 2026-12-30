@@ -2,31 +2,31 @@
     "categoryName": "5 Tools",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "Compass"
+            "id": "Compass"
         },
         {
-            "splitId": "SilkSpear"
+            "id": "SilkSpear"
         },
         {
-            "splitId": "DruidsEye"
+            "id": "DruidsEye"
         },
         {
-            "splitId": "BellBeast"
+            "id": "BellBeast"
         },
         {
-            "splitId": "ShardPendant"
+            "id": "ShardPendant"
         },
         {
-            "splitId": "StraightPin"
+            "id": "StraightPin"
         },
         {
-            "splitId": "MagnetiteBrooch"
+            "id": "MagnetiteBrooch"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

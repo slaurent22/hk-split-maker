@@ -2,31 +2,31 @@
     "categoryName": "Act 1",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "EnterBoneBottom"
+            "id": "EnterBoneBottom"
         },
         {
-            "splitId": "DeepDocksBell"
+            "id": "DeepDocksBell"
         },
         {
-            "splitId": "GreymoorBell"
+            "id": "GreymoorBell"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "BellhartBell"
+            "id": "BellhartBell"
         },
         {
-            "splitId": "ShellwoodBell"
+            "id": "ShellwoodBell"
         },
         {
-            "splitId": "LastJudge"
+            "id": "LastJudge"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         }
     ],
     "gameName": "Hollow Knight: Silksong",

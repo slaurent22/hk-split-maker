@@ -2,275 +2,275 @@
     "categoryName": "Max% 0 Geo",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "MaskShardGoam"
+            "id": "MaskShardGoam"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "CycloneSlash"
+            "id": "CycloneSlash"
         },
         {
-            "splitId": "GorbEssence"
+            "id": "GorbEssence"
         },
         {
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern"
         },
         {
-            "splitId": "JonisBlessing"
+            "id": "JonisBlessing"
         },
         {
-            "splitId": "Grimmchild"
+            "id": "Grimmchild"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "SpellTwister"
+            "id": "SpellTwister"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "name": "Storerooms Flame",
-            "splitId": "Flame1"
+            "id": "Flame1",
+            "name": "Storerooms Flame"
         },
         {
-            "splitId": "ElderHuEssence"
+            "id": "ElderHuEssence"
         },
         {
-            "splitId": "MaskShardQueensStation"
+            "id": "MaskShardQueensStation"
         },
         {
-            "splitId": "HowlingWraiths"
+            "id": "HowlingWraiths"
         },
         {
-            "name": "Greenpath Flame",
-            "splitId": "Flame2"
+            "id": "Flame2",
+            "name": "Greenpath Flame"
         },
         {
-            "splitId": "ThornsOfAgony"
+            "id": "ThornsOfAgony"
         },
         {
-            "splitId": "SoulTyrantEssence"
+            "id": "SoulTyrantEssence"
         },
         {
-            "splitId": "CrystalGuardian1"
+            "id": "CrystalGuardian1"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "TransDescendingDark"
+            "id": "TransDescendingDark"
         },
         {
-            "splitId": "XeroEssence"
+            "id": "XeroEssence"
         },
         {
-            "splitId": "DeepFocus"
+            "id": "DeepFocus"
         },
         {
-            "name": "Peak Flame",
-            "splitId": "Flame3"
+            "id": "Flame3",
+            "name": "Peak Flame"
         },
         {
-            "splitId": "Grimmchild2"
+            "id": "Grimmchild2"
         },
         {
-            "name": "King's Pass Flame",
-            "splitId": "Flame1"
+            "id": "Flame1",
+            "name": "King's Pass Flame"
         },
         {
-            "splitId": "MaskShardGrubfather"
+            "id": "MaskShardGrubfather"
         },
         {
-            "splitId": "FailedChampionEssence"
+            "id": "FailedChampionEssence"
         },
         {
-            "splitId": "GlowingWomb"
+            "id": "GlowingWomb"
         },
         {
-            "splitId": "Dreamshield"
+            "id": "Dreamshield"
         },
         {
-            "name": "Resting Grounds Flame",
-            "splitId": "Flame2"
+            "id": "Flame2",
+            "name": "Resting Grounds Flame"
         },
         {
-            "splitId": "IsmasTear"
+            "id": "IsmasTear"
         },
         {
-            "name": "Kingdom's Edge Flame",
-            "splitId": "Flame3"
+            "id": "Flame3",
+            "name": "Kingdom's Edge Flame"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel"
         },
         {
-            "splitId": "LostKinEssence"
+            "id": "LostKinEssence"
         },
         {
-            "splitId": "AbyssShriek"
+            "id": "AbyssShriek"
         },
         {
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak"
         },
         {
-            "splitId": "MaskShardWaterways"
+            "id": "MaskShardWaterways"
         },
         {
-            "splitId": "Dashmaster"
+            "id": "Dashmaster"
         },
         {
-            "splitId": "BrettaRescued"
+            "id": "BrettaRescued"
         },
         {
-            "splitId": "MarkOfPride"
+            "id": "MarkOfPride"
         },
         {
-            "splitId": "MaskShardFungalCore"
+            "id": "MaskShardFungalCore"
         },
         {
-            "splitId": "DefendersCrest"
+            "id": "DefendersCrest"
         },
         {
-            "splitId": "TroupeMasterGrimm"
+            "id": "TroupeMasterGrimm"
         },
         {
-            "splitId": "MaskShardEnragedGuardian"
+            "id": "MaskShardEnragedGuardian"
         },
         {
-            "splitId": "MaskShardBretta"
+            "id": "MaskShardBretta"
         },
         {
-            "splitId": "MaskShardMawlek"
+            "id": "MaskShardMawlek"
         },
         {
-            "splitId": "Monomon"
+            "id": "Monomon"
         },
         {
-            "splitId": "VesselFragGreenpath"
+            "id": "VesselFragGreenpath"
         },
         {
-            "splitId": "GreatSlash"
+            "id": "GreatSlash"
         },
         {
-            "splitId": "MaskShardStoneSanctuary"
+            "id": "MaskShardStoneSanctuary"
         },
         {
-            "splitId": "LoveKey"
+            "id": "LoveKey"
         },
         {
-            "splitId": "SporeShroom"
+            "id": "SporeShroom"
         },
         {
-            "splitId": "MarmuEssence"
+            "id": "MarmuEssence"
         },
         {
-            "splitId": "Hegemol"
+            "id": "Hegemol"
         },
         {
-            "splitId": "BrummFlame"
+            "id": "BrummFlame"
         },
         {
-            "splitId": "Weaversong"
+            "id": "Weaversong"
         },
         {
-            "splitId": "GalienEssence"
+            "id": "GalienEssence"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "splitId": "Nosk"
+            "id": "Nosk"
         },
         {
-            "splitId": "SharpShadow"
+            "id": "SharpShadow"
         },
         {
-            "splitId": "VesselFragGarpedes"
+            "id": "VesselFragGarpedes"
         },
         {
-            "splitId": "MaskShardHive"
+            "id": "MaskShardHive"
         },
         {
-            "splitId": "Hiveblood"
+            "id": "Hiveblood"
         },
         {
-            "splitId": "MarkothEssence"
+            "id": "MarkothEssence"
         },
         {
-            "splitId": "QuickSlash"
+            "id": "QuickSlash"
         },
         {
-            "splitId": "Collector"
+            "id": "Collector"
         },
         {
-            "splitId": "Lurien"
+            "id": "Lurien"
         },
         {
-            "splitId": "WhiteDefenderEssence"
+            "id": "WhiteDefenderEssence"
         },
         {
-            "splitId": "SoulEater"
+            "id": "SoulEater"
         },
         {
-            "splitId": "FlowerQuest"
+            "id": "FlowerQuest"
         },
         {
-            "splitId": "WhiteFragmentLeft"
+            "id": "WhiteFragmentLeft"
         },
         {
-            "splitId": "SeerDeparts"
+            "id": "SeerDeparts"
         },
         {
-            "splitId": "NightmareLanternDestroyed"
+            "id": "NightmareLanternDestroyed"
         },
         {
-            "splitId": "BaldurShell"
+            "id": "BaldurShell"
         },
         {
-            "splitId": "ShapeOfUnn"
+            "id": "ShapeOfUnn"
         },
         {
-            "splitId": "LifebloodCore"
+            "id": "LifebloodCore"
         },
         {
-            "splitId": "Kingsoul"
+            "id": "Kingsoul"
         },
         {
-            "splitId": "Flukenest"
+            "id": "Flukenest"
         },
         {
-            "name": "Enter Pantheon 1",
-            "splitId": "Pantheon1to4Entry"
+            "id": "Pantheon1to4Entry",
+            "name": "Enter Pantheon 1"
         },
         {
-            "splitId": "OroMatoNailBrosP"
+            "id": "OroMatoNailBrosP"
         },
         {
-            "splitId": "SlyP"
+            "id": "SlyP"
         },
         {
-            "splitId": "GrubberflysElegy"
+            "id": "GrubberflysElegy"
         }
     ],
     "endTriggeringAutosplit": false,

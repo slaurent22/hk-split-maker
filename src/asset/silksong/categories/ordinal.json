@@ -2,140 +2,140 @@
     "categoryName": "Ordinal%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpear"
+            "id": "SilkSpear"
         },
         {
-            "splitId": "BellBeast"
+            "id": "BellBeast"
         },
         {
-            "splitId": "SavedFleaDeepDocksSprint"
+            "id": "SavedFleaDeepDocksSprint"
         },
         {
-            "splitId": "SavedFleaDeepDocksBellway"
+            "id": "SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "DriftersCloakTrans"
+            "id": "DriftersCloakTrans"
         },
         {
-            "splitId": "SavedFleaFarFieldsTrap"
+            "id": "SavedFleaFarFieldsTrap"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "SavedFleaMarrow"
+            "id": "SavedFleaMarrow",
+            "name": "[1U] %s"
         },
         {
-            "splitId": "SavedFleaHuntersMarch"
+            "id": "SavedFleaHuntersMarch"
         },
         {
-            "splitId": "CaravanTroupeGreymoor"
+            "id": "CaravanTroupeGreymoor"
         },
         {
-            "splitId": "ClingGrip"
+            "id": "ClingGrip"
         },
         {
-            "splitId": "Widow"
+            "id": "Widow"
         },
         {
-            "splitId": "NeedleUpgrade1"
+            "id": "NeedleUpgrade1"
         },
         {
-            "splitId": "GreymoorBell"
+            "id": "GreymoorBell"
         },
         {
-            "splitId": "EnterMist"
+            "id": "EnterMist"
         },
         {
-            "splitId": "CrossStitch"
+            "id": "CrossStitch"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "name": "First Shrine",
-            "splitId": "SongclaveBell"
+            "id": "SongclaveBell",
+            "name": "First Shrine"
         },
         {
-            "splitId": "CogworkDancers"
+            "id": "CogworkDancers"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "NeedleUpgrade2"
+            "id": "NeedleUpgrade2",
+            "name": "[2U] %s"
         },
         {
-            "splitId": "TrobbioTrans"
+            "id": "TrobbioTrans"
         },
         {
-            "splitId": "Clawline"
+            "id": "Clawline"
         },
         {
-            "splitId": "SongclaveTube"
+            "id": "SongclaveTube"
         },
         {
-            "splitId": "SlabStation"
+            "id": "SlabStation"
         },
         {
-            "splitId": "FaydownCloak"
+            "id": "FaydownCloak"
         },
         {
-            "name": "[1D, 1U] %s",
-            "splitId": "EnterMemorium"
+            "id": "EnterMemorium",
+            "name": "[1D, 1U] %s"
         },
         {
-            "splitId": "SlabKeyApostate"
+            "id": "SlabKeyApostate"
         },
         {
-            "name": "[1D, 1U] %s",
-            "splitId": "SlabKeyHeretic"
+            "id": "SlabKeyHeretic",
+            "name": "[1D, 1U] %s"
         },
         {
-            "splitId": "FirstSinner"
+            "id": "FirstSinner"
         },
         {
-            "name": "[1U] Weavelight SQ",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "[1U] Weavelight SQ"
         },
         {
-            "name": "[2D, 1U] %s",
-            "splitId": "ArchitectsMelody"
+            "id": "ArchitectsMelody",
+            "name": "[2D, 1U] %s"
         },
         {
-            "splitId": "EnterHighHalls"
+            "id": "EnterHighHalls"
         },
         {
-            "splitId": "ConductorsMelody"
+            "id": "ConductorsMelody"
         },
         {
-            "name": "[1D, 1D, 1U] %s",
-            "splitId": "SecondSentinel"
+            "id": "SecondSentinel",
+            "name": "[1D, 1D, 1U] %s"
         },
         {
-            "name": "[2D, 3D] %s",
-            "splitId": "FourthChorus"
+            "id": "FourthChorus",
+            "name": "[2D, 3D] %s"
         },
         {
-            "name": "[2D] %s",
-            "splitId": "BlastedStepsStation"
+            "id": "BlastedStepsStation",
+            "name": "[2D] %s"
         },
         {
-            "name": "[3D, 1D] %s",
-            "splitId": "ArchitectCrestTrans"
+            "id": "ArchitectCrestTrans",
+            "name": "[3D, 1D] %s"
         },
         {
-            "name": "[1U, 1D] Pristine Core SQ",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "[1U, 1D] Pristine Core SQ"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "LastJudge"
+            "id": "LastJudge",
+            "name": "[2U] %s"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

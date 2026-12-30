@@ -2,7 +2,7 @@
     "categoryName": "Category Name",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         }
     ],
     "gameName": "Hollow Knight: Silksong"

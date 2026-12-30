@@ -2,135 +2,135 @@
     "categoryName": "All Geo Rocks",
     "splits": [
         {
-            "name": "[7] %s",
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit",
+            "name": "[7] %s"
         },
         {
-            "name": "[11] %s",
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath",
+            "name": "[11] %s"
         },
         {
-            "name": "[24] %s",
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak",
+            "name": "[24] %s"
         },
         {
-            "name": "[29] %s",
-            "splitId": "Dashmaster"
+            "id": "Dashmaster",
+            "name": "[29] %s"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "name": "[38] %s",
-            "splitId": "CityGateOpen"
+            "id": "CityGateOpen",
+            "name": "[38] %s"
         },
         {
-            "name": "[42] %s",
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum",
+            "name": "[42] %s"
         },
         {
-            "splitId": "EnterSoulMaster"
+            "id": "EnterSoulMaster"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "name": "[45] %s",
-            "splitId": "GruzMother"
+            "id": "GruzMother",
+            "name": "[45] %s"
         },
         {
-            "name": "(1D) [53] %s",
-            "splitId": "CrystalPeakEntry"
+            "id": "CrystalPeakEntry",
+            "name": "(1D) [53] %s"
         },
         {
-            "name": "[57] %s",
-            "splitId": "EnterCrown"
+            "id": "EnterCrown",
+            "name": "[57] %s"
         },
         {
-            "name": "[68] %s",
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart",
+            "name": "[68] %s"
         },
         {
-            "name": "[70] %s",
-            "splitId": "TransDescendingDark"
+            "id": "TransDescendingDark",
+            "name": "[70] %s"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "name": "[74] %s",
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation",
+            "name": "[74] %s"
         },
         {
-            "name": "[82] %s",
-            "splitId": "TollBenchBasin"
+            "id": "TollBenchBasin",
+            "name": "[82] %s"
         },
         {
-            "name": "[84] %s",
-            "splitId": "MonarchWings"
+            "id": "MonarchWings",
+            "name": "[84] %s"
         },
         {
-            "name": "(1D) [88] %s",
-            "splitId": "CycloneSlash"
+            "id": "CycloneSlash",
+            "name": "(1D) [88] %s"
         },
         {
-            "name": "[106] %s",
-            "splitId": "BenchAny"
+            "id": "BenchAny",
+            "name": "[106] %s"
         },
         {
-            "name": "[122] %s",
-            "splitId": "FogCanyonEntry"
+            "id": "FogCanyonEntry",
+            "name": "[122] %s"
         },
         {
-            "name": "(2D) [126] %s",
-            "splitId": "WaterwaysEntry"
+            "id": "WaterwaysEntry",
+            "name": "(2D) [126] %s"
         },
         {
-            "name": "[133] %s",
-            "splitId": "FungalWastesEntry"
+            "id": "FungalWastesEntry",
+            "name": "[133] %s"
         },
         {
-            "name": "[142] %s",
-            "splitId": "EnterDeepnest"
+            "id": "EnterDeepnest",
+            "name": "[142] %s"
         },
         {
-            "name": "[150] %s",
-            "splitId": "DeepnestSpa"
+            "id": "DeepnestSpa",
+            "name": "[150] %s"
         },
         {
-            "name": "[158] %s",
-            "splitId": "TramPass"
+            "id": "TramPass",
+            "name": "[158] %s"
         },
         {
-            "name": "[161] %s",
-            "splitId": "BeastsDenTrapBench"
+            "id": "BeastsDenTrapBench",
+            "name": "[161] %s"
         },
         {
-            "name": "[173] %s",
-            "splitId": "TollBenchQG"
+            "id": "TollBenchQG",
+            "name": "[173] %s"
         },
         {
-            "name": "[180] %s",
-            "splitId": "QueensGardensPostArenaTransition"
+            "id": "QueensGardensPostArenaTransition",
+            "name": "[180] %s"
         },
         {
-            "name": "[181] %s",
-            "splitId": "QueensGardensStation"
+            "id": "QueensGardensStation",
+            "name": "[181] %s"
         },
         {
-            "name": "(2D) [194] %s",
-            "splitId": "KingdomsEdgeEntry"
+            "id": "KingdomsEdgeEntry",
+            "name": "(2D) [194] %s"
         },
         {
-            "name": "[198] %s",
-            "splitId": "EnterHornet2"
+            "id": "EnterHornet2",
+            "name": "[198] %s"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "name": "(1D) [207] %s",
-            "splitId": "HuntersMark"
+            "id": "HuntersMark",
+            "name": "(1D) [207] %s"
         }
     ],
     "endTriggeringAutosplit": true,

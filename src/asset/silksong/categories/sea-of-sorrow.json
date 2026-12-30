@@ -2,167 +2,167 @@
     "categoryName": "Sea of Sorrow",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "DriftersCloakTrans"
+            "id": "DriftersCloakTrans"
         },
         {
-            "splitId": "EnterGreymoor"
+            "id": "EnterGreymoor"
         },
         {
-            "splitId": "EnterShellwood"
+            "id": "EnterShellwood"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "splitId": "Widow"
+            "id": "Widow"
         },
         {
-            "name": "Leave Bellhart",
-            "splitId": "EnterGreymoor"
+            "id": "EnterGreymoor",
+            "name": "Leave Bellhart"
         },
         {
-            "splitId": "EnterMist"
+            "id": "EnterMist"
         },
         {
-            "splitId": "LeaveMist"
+            "id": "LeaveMist"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "splitId": "CollectedWhitewardKey"
+            "id": "CollectedWhitewardKey"
         },
         {
-            "splitId": "SlabStation"
+            "id": "SlabStation"
         },
         {
-            "splitId": "EnterUnderworks"
+            "id": "EnterUnderworks"
         },
         {
-            "splitId": "PostClawlineArenaTrans"
+            "id": "PostClawlineArenaTrans"
         },
         {
-            "splitId": "EnterMountFay"
+            "id": "EnterMountFay"
         },
         {
-            "splitId": "FaydownCloakTrans"
+            "id": "FaydownCloakTrans"
         },
         {
-            "splitId": "EnterMemorium"
+            "id": "EnterMemorium"
         },
         {
-            "splitId": "EnterUpperPharloomBay"
+            "id": "EnterUpperPharloomBay"
         },
         {
-            "splitId": "EnterPharloomBay"
+            "id": "EnterPharloomBay"
         },
         {
-            "name": "(30) Enter Clambite Cove",
-            "splitId": "-BoatbugTrans"
+            "id": "-BoatbugTrans",
+            "name": "(30) Enter Clambite Cove"
         },
         {
-            "name": "Discover Gamorga SQ",
-            "splitId": "-Menu"
+            "id": "-Menu",
+            "name": "Discover Gamorga SQ"
         },
         {
-            "name": "Clambite Cove Boatbug",
-            "splitId": "-BoatbugTrans"
+            "id": "-BoatbugTrans",
+            "name": "Clambite Cove Boatbug"
         },
         {
-            "name": "(15) Leave Clambite Cove",
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans",
+            "name": "(15) Leave Clambite Cove"
         },
         {
-            "name": "Salty Shell Boatbug",
-            "splitId": "-BoatbugTrans"
+            "id": "-BoatbugTrans",
+            "name": "Salty Shell Boatbug"
         },
         {
-            "name": "(20) Leave Salty Shell",
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans",
+            "name": "(20) Leave Salty Shell"
         },
         {
-            "name": "(70) Leave Reeler's Raft",
-            "splitId": "BoatbugTrans"
+            "id": "BoatbugTrans",
+            "name": "(70) Leave Reeler's Raft"
         },
         {
-            "splitId": "EnterResearchLab"
+            "id": "EnterResearchLab"
         },
         {
-            "splitId": "PlasmalaxTrans"
+            "id": "PlasmalaxTrans"
         },
         {
-            "name": "[2D] Leave Gamorga",
-            "splitId": "-SubmarineTrans"
+            "id": "-SubmarineTrans",
+            "name": "[2D] Leave Gamorga"
         },
         {
-            "name": "[3D] Leave Twin Isles",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[3D] Leave Twin Isles"
         },
         {
-            "name": "[2D] Leave Sharpshoal Reef",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[2D] Leave Sharpshoal Reef"
         },
         {
-            "splitId": "-SeafarerCrest"
+            "id": "-SeafarerCrest"
         },
         {
-            "name": "[1D] Unequip the Crest",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[1D] Unequip the Crest"
         },
         {
-            "name": "[1U] Leave Bay After Ambush",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[1U] Leave Bay After Ambush"
         },
         {
-            "name": "Sea of Sorrow Wish SQ",
-            "splitId": "-Menu"
+            "id": "-Menu",
+            "name": "Sea of Sorrow Wish SQ"
         },
         {
-            "name": "[1D] Enter Drowned Depths",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[1D] Enter Drowned Depths"
         },
         {
-            "name": "Lodestone SQ",
-            "splitId": "-Menu"
+            "id": "-Menu",
+            "name": "Lodestone SQ"
         },
         {
-            "name": "[1U] Leave Drowned Depths",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[1U] Leave Drowned Depths"
         },
         {
-            "name": "[2D] Enter Bay Armada",
-            "splitId": "SubmarineTrans"
+            "id": "SubmarineTrans",
+            "name": "[2D] Enter Bay Armada"
         },
         {
-            "splitId": "EnterDauntilus"
+            "id": "EnterDauntilus"
         },
         {
-            "splitId": "DestroyedDauntilusEngine"
+            "id": "DestroyedDauntilusEngine"
         },
         {
-            "splitId": "CaptainBluebloodEncountered"
+            "id": "CaptainBluebloodEncountered"
         },
         {
-            "name": "Sea of Sorrow",
-            "splitId": "SeafarerCrestEvo"
+            "id": "SeafarerCrestEvo",
+            "name": "Sea of Sorrow"
         }
     ],
     "gameName": "Hollow Knight: Silksong",

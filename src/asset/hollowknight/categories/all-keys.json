@@ -2,49 +2,49 @@
     "categoryName": "All Keys",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "GorgeousHusk"
+            "id": "GorgeousHusk"
         },
         {
-            "splitId": "LumaflyLantern"
+            "id": "LumaflyLantern"
         },
         {
-            "splitId": "SlyKey"
+            "id": "SlyKey"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "name": "Basin Key",
-            "splitId": "OnObtainSimpleKey"
+            "id": "OnObtainSimpleKey",
+            "name": "Basin Key"
         },
         {
-            "name": "Pale Lurker Key",
-            "splitId": "OnObtainSimpleKey"
+            "id": "OnObtainSimpleKey",
+            "name": "Pale Lurker Key"
         },
         {
-            "name": "Storerooms Key",
-            "splitId": "OnObtainSimpleKey"
+            "id": "OnObtainSimpleKey",
+            "name": "Storerooms Key"
         },
         {
-            "splitId": "ElegantKey"
+            "id": "ElegantKey"
         },
         {
-            "splitId": "LoveKey"
+            "id": "LoveKey"
         }
     ],
     "endTriggeringAutosplit": true,

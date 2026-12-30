@@ -2,459 +2,459 @@
     "categoryName": "SPINACH%",
     "splits": [
         {
-            "splitId": "-CrossroadsStation"
+            "id": "-CrossroadsStation"
         },
         {
-            "splitId": "-CityKey"
+            "id": "-CityKey"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "name": "%s (1)",
-            "splitId": "-SoulCatcher"
+            "id": "-SoulCatcher",
+            "name": "%s (1)"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "-GreenpathStation"
+            "id": "-GreenpathStation"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "name": "%s [4]",
-            "splitId": "-NotchShrumalOgres"
+            "id": "-NotchShrumalOgres",
+            "name": "%s [4]"
         },
         {
-            "name": "%s (2)",
-            "splitId": "-Dashmaster"
+            "id": "-Dashmaster",
+            "name": "%s (2)"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "name": "%s (1)",
-            "splitId": "-GrubFungalBouncy"
+            "id": "-GrubFungalBouncy",
+            "name": "%s (1)"
         },
         {
-            "splitId": "-Lemm2"
+            "id": "-Lemm2"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "name": "%s (3)",
-            "splitId": "-SpellTwister"
+            "id": "-SpellTwister",
+            "name": "%s (3)"
         },
         {
-            "splitId": "-EnterSoulMaster"
+            "id": "-EnterSoulMaster"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "name": "%s (2)",
-            "splitId": "-GrubCitySanctum"
+            "id": "-GrubCitySanctum",
+            "name": "%s (2)"
         },
         {
-            "name": "Storerooms Key",
-            "splitId": "-OnObtainSimpleKey"
+            "id": "-OnObtainSimpleKey",
+            "name": "Storerooms Key"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "name": "[2U] %s (3)",
-            "splitId": "-GrubCrossroadsWall"
+            "id": "-GrubCrossroadsWall",
+            "name": "[2U] %s (3)"
         },
         {
-            "name": "%s (4)",
-            "splitId": "-GrubCrossroadsGuarded"
+            "id": "-GrubCrossroadsGuarded",
+            "name": "%s (4)"
         },
         {
-            "name": "%s (5)",
-            "splitId": "-GrubCrystalPeaksSpikes"
+            "id": "-GrubCrystalPeaksSpikes",
+            "name": "%s (5)"
         },
         {
-            "name": "CPeak Idol (1)",
-            "splitId": "-OnObtainKingsIdol"
+            "id": "-OnObtainKingsIdol",
+            "name": "CPeak Idol (1)"
         },
         {
-            "splitId": "-SlyKey"
+            "id": "-SlyKey"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "name": "%s (6)",
-            "splitId": "-GrubCrystalPeaksCrystalHeart"
+            "id": "-GrubCrystalPeaksCrystalHeart",
+            "name": "%s (6)"
         },
         {
-            "name": "%s (7)",
-            "splitId": "-GrubCrystalPeaksBottomLever"
+            "id": "-GrubCrystalPeaksBottomLever",
+            "name": "%s (7)"
         },
         {
-            "name": "%s (8)",
-            "splitId": "-GrubCrystalPeaksMound"
+            "id": "-GrubCrystalPeaksMound",
+            "name": "%s (8)"
         },
         {
-            "splitId": "-TransDescendingDark"
+            "id": "-TransDescendingDark"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "-RestingGroundsStation"
+            "id": "-RestingGroundsStation"
         },
         {
-            "name": "%s (9)",
-            "splitId": "-GrubRestingGroundsCrypts"
+            "id": "-GrubRestingGroundsCrypts",
+            "name": "%s (9)"
         },
         {
-            "name": "%s (4)",
-            "splitId": "-SoulEater"
+            "id": "-SoulEater",
+            "name": "%s (4)"
         },
         {
-            "name": "%s (5)",
-            "splitId": "-ShamanStone"
+            "id": "-ShamanStone",
+            "name": "%s (5)"
         },
         {
-            "name": "%s [5]",
-            "splitId": "NotchSalubra1"
+            "id": "NotchSalubra1",
+            "name": "%s [5]"
         },
         {
-            "name": "%s (10)",
-            "splitId": "-GrubCrossroadsSpikes"
+            "id": "-GrubCrossroadsSpikes",
+            "name": "%s (10)"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "-BenchGreenpathStag"
+            "id": "-BenchGreenpathStag",
+            "name": "[1D] %s"
         },
         {
-            "name": "%s (11)",
-            "splitId": "-GrubGreenpathMossKnight"
+            "id": "-GrubGreenpathMossKnight",
+            "name": "%s (11)"
         },
         {
-            "name": "%s (6)",
-            "splitId": "-BaldurShell"
+            "id": "-BaldurShell",
+            "name": "%s (6)"
         },
         {
-            "name": "%s (12)",
-            "splitId": "-GrubCliffsBaldurShell"
+            "id": "-GrubCliffsBaldurShell",
+            "name": "%s (12)"
         },
         {
-            "name": "Cliffs Idol (2)",
-            "splitId": "-OnObtainKingsIdol"
+            "id": "-OnObtainKingsIdol",
+            "name": "Cliffs Idol (2)"
         },
         {
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "-ElegantKey"
+            "id": "-ElegantKey",
+            "name": "[2U] %s"
         },
         {
-            "name": "%s (7)",
-            "splitId": "-Grimmchild"
+            "id": "-Grimmchild",
+            "name": "%s (7)"
         },
         {
-            "name": "%s (8)",
-            "splitId": "-ThornsOfAgony"
+            "id": "-ThornsOfAgony",
+            "name": "%s (8)"
         },
         {
-            "name": "Greenpath Flame",
-            "splitId": "-Flame1"
+            "id": "-Flame1",
+            "name": "Greenpath Flame"
         },
         {
-            "name": "%s (13)",
-            "splitId": "-GrubGreenpathHunter"
+            "id": "-GrubGreenpathHunter",
+            "name": "%s (13)"
         },
         {
-            "name": "%s (14)",
-            "splitId": "-GrubGreenpathCornifer"
+            "id": "-GrubGreenpathCornifer",
+            "name": "%s (14)"
         },
         {
-            "name": "MMC Grub (15) S+Q",
-            "splitId": "GrubGreenpathVesselFragment"
+            "id": "GrubGreenpathVesselFragment",
+            "name": "MMC Grub (15) S+Q"
         },
         {
-            "name": "[1D] Storerooms Flame",
-            "splitId": "-Flame2"
+            "id": "-Flame2",
+            "name": "[1D] Storerooms Flame"
         },
         {
-            "splitId": "-ShadeSoul"
+            "id": "-ShadeSoul"
         },
         {
-            "name": "%s (16)",
-            "splitId": "-GrubCityBelowSanctum"
+            "id": "-GrubCityBelowSanctum",
+            "name": "%s (16)"
         },
         {
-            "splitId": "WaterwaysEntry"
+            "id": "WaterwaysEntry"
         },
         {
-            "name": "%s (17)",
-            "splitId": "-GrubWaterwaysCenter"
+            "id": "-GrubWaterwaysCenter",
+            "name": "%s (17)"
         },
         {
-            "name": "%s (9)",
-            "splitId": "-Flukenest"
+            "id": "-Flukenest",
+            "name": "%s (9)"
         },
         {
-            "name": "%s (10)",
-            "splitId": "DefendersCrest"
+            "id": "DefendersCrest",
+            "name": "%s (10)"
         },
         {
-            "name": "Dung Defender Idol (3)",
-            "splitId": "-OnObtainKingsIdol"
+            "id": "-OnObtainKingsIdol",
+            "name": "Dung Defender Idol (3)"
         },
         {
-            "splitId": "-BasinEntry"
+            "id": "-BasinEntry"
         },
         {
-            "splitId": "-BrokenVessel"
+            "id": "-BrokenVessel"
         },
         {
-            "splitId": "-LostKinEssence"
+            "id": "-LostKinEssence"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "name": "%s (18)",
-            "splitId": "-GrubBasinWings"
+            "id": "-GrubBasinWings",
+            "name": "%s (18)"
         },
         {
-            "splitId": "-HiddenStationStation"
+            "id": "-HiddenStationStation"
         },
         {
-            "name": "[1D] %s (19)",
-            "splitId": "-GrubCrystalPeaksMimics"
+            "id": "-GrubCrystalPeaksMimics",
+            "name": "[1D] %s (19)"
         },
         {
-            "name": "Crystal Peaks Flame",
-            "splitId": "-Flame3"
+            "id": "-Flame3",
+            "name": "Crystal Peaks Flame"
         },
         {
-            "name": "%s (20)",
-            "splitId": "-GrubCrystalPeaksCrown"
+            "id": "-GrubCrystalPeaksCrown",
+            "name": "%s (20)"
         },
         {
-            "name": "Crown Ore (1)",
-            "splitId": "-OnObtainPaleOre"
+            "id": "-OnObtainPaleOre",
+            "name": "Crown Ore (1)"
         },
         {
-            "name": "%s (21)",
-            "splitId": "-GrubCrystalPeaksCrushers"
+            "id": "-GrubCrystalPeaksCrushers",
+            "name": "%s (21)"
         },
         {
-            "name": "%s (11)",
-            "splitId": "DeepFocus"
+            "id": "DeepFocus",
+            "name": "%s (11)"
         },
         {
-            "splitId": "-Grimmchild2"
+            "id": "-Grimmchild2"
         },
         {
-            "name": "%s (12)",
-            "splitId": "-FuryOfTheFallen"
+            "id": "-FuryOfTheFallen",
+            "name": "%s (12)"
         },
         {
-            "name": "King's Pass Flame",
-            "splitId": "Flame1"
+            "id": "Flame1",
+            "name": "King's Pass Flame"
         },
         {
-            "name": "%s (22)",
-            "splitId": "-GrubCrossroadsVengefly"
+            "id": "-GrubCrossroadsVengefly",
+            "name": "%s (22)"
         },
         {
-            "name": "%s (23)",
-            "splitId": "-GrubCrossroadsAcid"
+            "id": "-GrubCrossroadsAcid",
+            "name": "%s (23)"
         },
         {
-            "name": "%s [6]",
-            "splitId": "-NotchFogCanyon"
+            "id": "-NotchFogCanyon",
+            "name": "%s [6]"
         },
         {
-            "name": "%s (24)",
-            "splitId": "-GrubFogCanyonArchives"
+            "id": "-GrubFogCanyonArchives",
+            "name": "%s (24)"
         },
         {
-            "splitId": "HowlingWraiths"
+            "id": "HowlingWraiths"
         },
         {
-            "name": "%s (25)",
-            "splitId": "-GrubFungalSporeShroom"
+            "id": "-GrubFungalSporeShroom",
+            "name": "%s (25)"
         },
         {
-            "name": "%s (13)",
-            "splitId": "-SporeShroom"
+            "id": "-SporeShroom",
+            "name": "%s (13)"
         },
         {
-            "name": "%s (26)",
-            "splitId": "-GrubDeepnestMimics"
+            "id": "-GrubDeepnestMimics",
+            "name": "%s (26)"
         },
         {
-            "name": "%s (27)",
-            "splitId": "-GrubDeepnestNosk"
+            "id": "-GrubDeepnestNosk",
+            "name": "%s (27)"
         },
         {
-            "name": "Nosk Ore (2)",
-            "splitId": "OnObtainPaleOre"
+            "id": "OnObtainPaleOre",
+            "name": "Nosk Ore (2)"
         },
         {
-            "name": "%s (28)",
-            "splitId": "-GrubDeepnestSpikes"
+            "id": "-GrubDeepnestSpikes",
+            "name": "%s (28)"
         },
         {
-            "name": "Zote Idol (4)",
-            "splitId": "-OnObtainKingsIdol"
+            "id": "-OnObtainKingsIdol",
+            "name": "Zote Idol (4)"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "name": "%s (29)",
-            "splitId": "-GrubDeepnestDark"
+            "id": "-GrubDeepnestDark",
+            "name": "%s (29)"
         },
         {
-            "name": "%s (14)",
-            "splitId": "-Weaversong"
+            "id": "-Weaversong",
+            "name": "%s (14)"
         },
         {
-            "splitId": "TramDeepnest"
+            "id": "TramDeepnest"
         },
         {
-            "name": "%s (30)",
-            "splitId": "-GrubBasinDive"
+            "id": "-GrubBasinDive",
+            "name": "%s (30)"
         },
         {
-            "name": "Basin Ore (3)",
-            "splitId": "-OnObtainPaleOre"
+            "id": "-OnObtainPaleOre",
+            "name": "Basin Ore (3)"
         },
         {
-            "splitId": "-HiveEntry"
+            "id": "-HiveEntry"
         },
         {
-            "name": "%s (31)",
-            "splitId": "-GrubHiveInternal"
+            "id": "-GrubHiveInternal",
+            "name": "%s (31)"
         },
         {
-            "name": "%s (32)",
-            "splitId": "-GrubHiveExternal"
+            "id": "-GrubHiveExternal",
+            "name": "%s (32)"
         },
         {
-            "name": "%s (33)",
-            "splitId": "-GrubWaterwaysHwurmps"
+            "id": "-GrubWaterwaysHwurmps",
+            "name": "%s (33)"
         },
         {
-            "name": "%s (34)",
-            "splitId": "-GrubWaterwaysIsma"
+            "id": "-GrubWaterwaysIsma",
+            "name": "%s (34)"
         },
         {
-            "splitId": "KingdomsEdgeEntry"
+            "id": "KingdomsEdgeEntry"
         },
         {
-            "name": "Kingdom's Edge Flame",
-            "splitId": "-Flame2"
+            "id": "-Flame2",
+            "name": "Kingdom's Edge Flame"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "name": "%s (35)",
-            "splitId": "-GrubKingdomsEdgeCenter"
+            "id": "-GrubKingdomsEdgeCenter",
+            "name": "%s (35)"
         },
         {
-            "name": "Hopper Idol (5)",
-            "splitId": "-OnObtainKingsIdol"
+            "id": "-OnObtainKingsIdol",
+            "name": "Hopper Idol (5)"
         },
         {
-            "splitId": "-LittleFool"
+            "id": "-LittleFool"
         },
         {
-            "splitId": "-ColosseumBronzeExit"
+            "id": "-ColosseumBronzeExit"
         },
         {
-            "splitId": "ColosseumSilverExit"
+            "id": "ColosseumSilverExit"
         },
         {
-            "name": "Lurker Idol (6)",
-            "splitId": "-OnObtainKingsIdol"
+            "id": "-OnObtainKingsIdol",
+            "name": "Lurker Idol (6)"
         },
         {
-            "splitId": "-KingsStationStation"
+            "id": "-KingsStationStation"
         },
         {
-            "name": "%s (36)",
-            "splitId": "-GrubCityBelowLoveTower"
+            "id": "-GrubCityBelowLoveTower",
+            "name": "%s (36)"
         },
         {
-            "name": "%s (37)",
-            "splitId": "-GrubCityGuardHouse"
+            "id": "-GrubCityGuardHouse",
+            "name": "%s (37)"
         },
         {
-            "name": "%s (38)",
-            "splitId": "-GrubCitySpire"
+            "id": "-GrubCitySpire",
+            "name": "%s (38)"
         },
         {
-            "name": "[2D] %s",
-            "splitId": "-BenchHiddenStation"
+            "id": "-BenchHiddenStation",
+            "name": "[2D] %s"
         },
         {
-            "splitId": "AbyssShriek"
+            "id": "AbyssShriek"
         },
         {
-            "name": "[1D] %s (15)",
-            "splitId": "-Grubsong"
+            "id": "-Grubsong",
+            "name": "[1D] %s (15)"
         },
         {
-            "name": "Grubfather Ore (5)",
-            "splitId": "-OnObtainPaleOre"
+            "id": "-OnObtainPaleOre",
+            "name": "Grubfather Ore (5)"
         },
         {
-            "name": "Grubfather Idol (7)",
-            "splitId": "-OnObtainKingsIdol"
+            "id": "-OnObtainKingsIdol",
+            "name": "Grubfather Idol (7)"
         },
         {
-            "name": "%s (19)",
-            "splitId": "-Sprintmaster"
+            "id": "-Sprintmaster",
+            "name": "%s (19)"
         },
         {
-            "name": "%s (20)",
-            "splitId": "WaywardCompass"
+            "id": "WaywardCompass",
+            "name": "%s (20)"
         },
         {
-            "name": "[2U] %s (21)",
-            "splitId": "-Dreamshield"
+            "id": "-Dreamshield",
+            "name": "[2U] %s (21)"
         },
         {
-            "name": "Seereal",
-            "splitId": "-OnObtainHallownestSeal"
+            "id": "-OnObtainHallownestSeal",
+            "name": "Seereal"
         },
         {
-            "name": "Seer Ore (6)",
-            "splitId": "-OnObtainPaleOre"
+            "id": "-OnObtainPaleOre",
+            "name": "Seer Ore (6)"
         },
         {
-            "name": "Glade Idol (8)",
-            "splitId": "-OnObtainKingsIdol"
+            "id": "-OnObtainKingsIdol",
+            "name": "Glade Idol (8)"
         },
         {
-            "name": "Resting Grounds Flame",
-            "splitId": "-Flame3"
+            "id": "-Flame3",
+            "name": "Resting Grounds Flame"
         },
         {
-            "name": "%s [10]",
-            "splitId": "NotchSalubra4"
+            "id": "NotchSalubra4",
+            "name": "%s [10]"
         },
         {
-            "name": "%s [11]",
-            "splitId": "NotchGrimm"
+            "id": "NotchGrimm",
+            "name": "%s [11]"
         },
         {
-            "name": "[3D] %s",
-            "splitId": "NailUpgrade4"
+            "id": "NailUpgrade4",
+            "name": "[3D] %s"
         }
     ],
     "endTriggeringAutosplit": true,

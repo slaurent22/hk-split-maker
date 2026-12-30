@@ -2,129 +2,129 @@
     "categoryName": "All Charm Notches",
     "splits": [
         {
-            "name": "%s (1)",
-            "splitId": "FuryOfTheFallen"
+            "id": "FuryOfTheFallen",
+            "name": "%s (1)"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "name": "%s [4]",
-            "splitId": "NotchShrumalOgres"
+            "id": "NotchShrumalOgres",
+            "name": "%s [4]"
         },
         {
-            "name": "%s (3)",
-            "splitId": "Dashmaster"
+            "id": "Dashmaster",
+            "name": "%s (3)"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "name": "%s (4)",
-            "splitId": "SpellTwister"
+            "id": "SpellTwister",
+            "name": "%s (4)"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "splitId": "SlyKey"
+            "id": "SlyKey"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "name": "%s (5)",
-            "splitId": "DeepFocus"
+            "id": "DeepFocus",
+            "name": "%s (5)"
         },
         {
-            "name": "%s [5]",
-            "splitId": "NotchSalubra1"
+            "id": "NotchSalubra1",
+            "name": "%s [5]"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "name": "%s (8)",
-            "splitId": "BaldurShell"
+            "id": "BaldurShell",
+            "name": "%s (8)"
         },
         {
-            "splitId": "NightmareLantern"
+            "id": "NightmareLantern"
         },
         {
-            "name": "%s (9)",
-            "splitId": "Grimmchild"
+            "id": "Grimmchild",
+            "name": "%s (9)"
         },
         {
-            "name": "%s [6]",
-            "splitId": "NotchFogCanyon"
+            "id": "NotchFogCanyon",
+            "name": "%s [6]"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "name": "Crystal Peaks Flame",
-            "splitId": "Flame2"
+            "id": "Flame2",
+            "name": "Crystal Peaks Flame"
         },
         {
-            "name": "%s (10)",
-            "splitId": "ThornsOfAgony"
+            "id": "ThornsOfAgony",
+            "name": "%s (10)"
         },
         {
-            "name": "King's Pass Flame",
-            "splitId": "Flame1"
+            "id": "Flame1",
+            "name": "King's Pass Flame"
         },
         {
-            "name": "%s (11)",
-            "splitId": "SoulEater"
+            "id": "SoulEater",
+            "name": "%s (11)"
         },
         {
-            "splitId": "KingdomsEdgeEntry"
+            "id": "KingdomsEdgeEntry"
         },
         {
-            "splitId": "LittleFool"
+            "id": "LittleFool"
         },
         {
-            "name": "%s [7]",
-            "splitId": "ColosseumBronze"
+            "id": "ColosseumBronze",
+            "name": "%s [7]"
         },
         {
-            "splitId": "AllCharmNotchesLemm2CP"
+            "id": "AllCharmNotchesLemm2CP"
         },
         {
-            "name": "%s [8]",
-            "splitId": "NotchGrimm"
+            "id": "NotchGrimm",
+            "name": "%s [8]"
         },
         {
-            "name": "%s (17)",
-            "splitId": "GlowingWomb"
+            "id": "GlowingWomb",
+            "name": "%s (17)"
         },
         {
-            "name": "Leg Eater (20)",
-            "splitId": "FragileStrength"
+            "id": "FragileStrength",
+            "name": "Leg Eater (20)"
         },
         {
-            "name": "%s (21)",
-            "splitId": "SporeShroom"
+            "id": "SporeShroom",
+            "name": "%s (21)"
         },
         {
-            "name": "Salubra Charms (25)",
-            "splitId": "QuickFocus"
+            "id": "QuickFocus",
+            "name": "Salubra Charms (25)"
         },
         {
-            "name": "%s [11]",
-            "splitId": "NotchSalubra4"
+            "id": "NotchSalubra4",
+            "name": "%s [11]"
         }
     ],
     "endTriggeringAutosplit": true,

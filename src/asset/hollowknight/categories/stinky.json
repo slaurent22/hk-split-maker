@@ -2,100 +2,100 @@
     "categoryName": "Stinky",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "CityGateOpen"
+            "id": "CityGateOpen"
         },
         {
-            "splitId": "NailUpgrade1"
+            "id": "NailUpgrade1"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "SimpleKey"
+            "id": "SimpleKey"
         },
         {
-            "splitId": "StoreroomsStation"
+            "id": "StoreroomsStation"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "ShamanStone"
+            "id": "ShamanStone"
         },
         {
-            "splitId": "ElegantKey"
+            "id": "ElegantKey"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "WaterwaysEntry"
+            "id": "WaterwaysEntry"
         },
         {
-            "splitId": "Flukenest"
+            "id": "Flukenest"
         },
         {
-            "splitId": "DungDefender"
+            "id": "DungDefender"
         },
         {
-            "splitId": "Lurien"
+            "id": "Lurien"
         },
         {
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation"
         },
         {
-            "splitId": "Monomon"
+            "id": "Monomon"
         },
         {
-            "splitId": "QueensGardensEntry"
+            "id": "QueensGardensEntry"
         },
         {
-            "splitId": "BeastsDenTrapBench"
+            "id": "BeastsDenTrapBench"
         },
         {
-            "splitId": "Hegemol"
+            "id": "Hegemol"
         },
         {
-            "name": "Enter White Defender",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "Enter White Defender"
         },
         {
-            "name": "%s 1",
-            "splitId": "WhiteDefender"
+            "id": "WhiteDefender",
+            "name": "%s 1"
         },
         {
-            "name": "White Defender 2",
-            "splitId": "OnDefeatWhiteDefender"
+            "id": "OnDefeatWhiteDefender",
+            "name": "White Defender 2"
         },
         {
-            "name": "White Defender 3",
-            "splitId": "OnDefeatWhiteDefender"
+            "id": "OnDefeatWhiteDefender",
+            "name": "White Defender 3"
         },
         {
-            "name": "White Defender 4",
-            "splitId": "OnDefeatWhiteDefender"
+            "id": "OnDefeatWhiteDefender",
+            "name": "White Defender 4"
         },
         {
-            "name": "%s Statue",
-            "splitId": "WhiteDefenderStatueUnlocked"
+            "id": "WhiteDefenderStatueUnlocked",
+            "name": "%s Statue"
         }
     ],
     "endTriggeringAutosplit": true,

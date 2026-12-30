@@ -2,117 +2,117 @@
     "categoryName": "True Ending",
     "splits": [
         {
-            "splitId": "FuryOfTheFallen"
+            "id": "FuryOfTheFallen"
         },
         {
-            "name": "Baldur %s",
-            "splitId": "PlayerDeath"
+            "id": "PlayerDeath",
+            "name": "Baldur %s"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "name": "Mantis Claw",
-            "splitId": "MenuClaw"
+            "id": "MenuClaw",
+            "name": "Mantis Claw"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "name": "[1D] Cliffs Idol",
-            "splitId": "OnObtainKingsIdol"
+            "id": "OnObtainKingsIdol",
+            "name": "[1D] Cliffs Idol"
         },
         {
-            "name": "[1U] Gorgeous Husk",
-            "splitId": "TransGorgeousHusk"
+            "id": "TransGorgeousHusk",
+            "name": "[1U] Gorgeous Husk"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "LumaflyLantern"
+            "id": "LumaflyLantern",
+            "name": "[2U] %s"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart",
+            "name": "[1D] %s"
         },
         {
-            "name": "[2D] Shade Soul",
-            "splitId": "MenuShadeSoul"
+            "id": "MenuShadeSoul",
+            "name": "[2D] Shade Soul"
         },
         {
-            "name": "Lurien",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "Lurien"
         },
         {
-            "splitId": "TollBenchBasin"
+            "id": "TollBenchBasin"
         },
         {
-            "splitId": "LostKinEssence"
+            "id": "LostKinEssence"
         },
         {
-            "name": "[1U 2U] Enter Failed Champ",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "[1U 2U] Enter Failed Champ"
         },
         {
-            "splitId": "FailedChampionEssence"
+            "id": "FailedChampionEssence"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "KingsBrand"
+            "id": "KingsBrand",
+            "name": "[1U] %s"
         },
         {
-            "name": "[2D] %s",
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak",
+            "name": "[2D] %s"
         },
         {
-            "splitId": "MarkothEssence"
+            "id": "MarkothEssence"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "ElderHuEssence"
+            "id": "ElderHuEssence",
+            "name": "[2U] %s"
         },
         {
-            "name": "Monomon",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "Monomon"
         },
         {
-            "splitId": "NoEyesEssence"
+            "id": "NoEyesEssence"
         },
         {
-            "splitId": "TollBenchQG"
+            "id": "TollBenchQG"
         },
         {
-            "splitId": "MarmuEssence"
+            "id": "MarmuEssence"
         },
         {
-            "splitId": "WhiteFragmentLeft"
+            "id": "WhiteFragmentLeft"
         },
         {
-            "splitId": "GalienEssence"
+            "id": "GalienEssence"
         },
         {
-            "name": "Herrah",
-            "splitId": "EnterAnyDream"
+            "id": "EnterAnyDream",
+            "name": "Herrah"
         },
         {
-            "name": "[1U 2D] Enter White Palace",
-            "splitId": "WhitePalaceLowerEntry"
+            "id": "WhitePalaceLowerEntry",
+            "name": "[1U 2D] Enter White Palace"
         },
         {
-            "name": "Kingsoul",
-            "splitId": "WhiteFragmentRight"
+            "id": "WhiteFragmentRight",
+            "name": "Kingsoul"
         },
         {
-            "splitId": "VoidHeart"
+            "id": "VoidHeart"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "HollowKnightDreamnail"
+            "id": "HollowKnightDreamnail",
+            "name": "[1D] %s"
         }
     ],
     "endTriggeringAutosplit": false,

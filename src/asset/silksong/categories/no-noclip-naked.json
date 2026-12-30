@@ -2,36 +2,36 @@
     "categoryName": "No Noclip Naked%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "EnterBoneBottom"
+            "id": "EnterBoneBottom"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "name": "Swift Step",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Swift Step"
         },
         {
-            "name": "Get Slabbed",
-            "splitId": "WardenflyCaptureTrans"
+            "id": "WardenflyCaptureTrans",
+            "name": "Get Slabbed"
         },
         {
-            "name": "Bench Storage",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Bench Storage"
         },
         {
-            "name": "Grand Bellway",
-            "splitId": "Menu"
+            "id": "Menu",
+            "name": "Grand Bellway"
         },
         {
-            "splitId": "EnterTheCradle"
+            "id": "EnterTheCradle"
         },
         {
-            "name": "No Noclip Naked%",
-            "splitId": "EndingSplit"
+            "id": "EndingSplit",
+            "name": "No Noclip Naked%"
         }
     ],
     "gameName": "Hollow Knight: Silksong",

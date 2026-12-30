@@ -3,8 +3,8 @@
     "startTriggeringAutosplit": "TransitionAfterSaveState",
     "splits": [
         {
-            "name": "Exit Room",
-            "splitId": "TransitionAfterSaveState"
+            "id": "TransitionAfterSaveState",
+            "name": "Exit Room"
         }
     ],
     "endTriggeringAutosplit": true,

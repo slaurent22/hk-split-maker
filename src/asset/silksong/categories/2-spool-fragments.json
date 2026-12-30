@@ -2,22 +2,22 @@
     "categoryName": "2 Spool Fragments",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "SpoolFragment1"
+            "id": "SpoolFragment1"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "Spool1"
+            "id": "Spool1"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

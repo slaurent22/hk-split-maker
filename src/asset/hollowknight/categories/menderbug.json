@@ -2,10 +2,10 @@
     "categoryName": "Menderbug%",
     "splits": [
         {
-            "splitId": "KingsPass"
+            "id": "KingsPass"
         },
         {
-            "splitId": "MenderBug"
+            "id": "MenderBug"
         }
     ],
     "endTriggeringAutosplit": true,

@@ -2,156 +2,156 @@
     "categoryName": "Pantheon 5 Boss Order",
     "splits": [
         {
-            "splitId": "Zote1"
+            "id": "Zote1"
         },
         {
-            "splitId": "GruzMother"
+            "id": "GruzMother"
         },
         {
-            "splitId": "FalseKnight"
+            "id": "FalseKnight"
         },
         {
-            "splitId": "MegaMossCharger"
+            "id": "MegaMossCharger"
         },
         {
-            "name": "Hornet (Protector)",
-            "splitId": "Hornet1"
+            "id": "Hornet1",
+            "name": "Hornet (Protector)"
         },
         {
-            "splitId": "Gorb"
+            "id": "Gorb"
         },
         {
-            "splitId": "DungDefender"
+            "id": "DungDefender"
         },
         {
-            "name": "Soul Warrior",
-            "splitId": "killedSanctumWarrior"
+            "id": "killedSanctumWarrior",
+            "name": "Soul Warrior"
         },
         {
-            "splitId": "BroodingMawlek"
+            "id": "BroodingMawlek"
         },
         {
+            "id": "ManualSplit",
             "icon": "BenchAny",
-            "name": "Rest Break (Manual Split)",
-            "splitId": "ManualSplit"
+            "name": "Rest Break (Manual Split)"
         },
         {
-            "splitId": "Xero"
+            "id": "Xero"
         },
         {
-            "splitId": "CrystalGuardian1"
+            "id": "CrystalGuardian1"
         },
         {
-            "splitId": "SoulMaster"
+            "id": "SoulMaster"
         },
         {
-            "splitId": "KilledOblobbles"
+            "id": "KilledOblobbles"
         },
         {
-            "splitId": "MantisLords"
+            "id": "MantisLords"
         },
         {
+            "id": "ManualSplit",
             "icon": "BenchAny",
-            "name": "Rest Break (Manual Split)",
-            "splitId": "ManualSplit"
+            "name": "Rest Break (Manual Split)"
         },
         {
-            "splitId": "Marmu"
+            "id": "Marmu"
         },
         {
-            "splitId": "Flukemarm"
+            "id": "Flukemarm"
         },
         {
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel"
         },
         {
-            "splitId": "Galien"
+            "id": "Galien"
         },
         {
+            "id": "ManualSplit",
             "icon": "BenchAny",
-            "name": "Rest Break (Manual Split)",
-            "splitId": "ManualSplit"
+            "name": "Rest Break (Manual Split)"
         },
         {
-            "splitId": "HiveKnight"
+            "id": "HiveKnight"
         },
         {
-            "splitId": "ElderHu"
+            "id": "ElderHu"
         },
         {
-            "splitId": "Collector"
+            "id": "Collector"
         },
         {
-            "splitId": "GodTamer"
+            "id": "GodTamer"
         },
         {
-            "splitId": "TroupeMasterGrimm"
+            "id": "TroupeMasterGrimm"
         },
         {
+            "id": "ManualSplit",
             "icon": "BenchAny",
-            "name": "Rest Break (Manual Split)",
-            "splitId": "ManualSplit"
+            "name": "Rest Break (Manual Split)"
         },
         {
-            "splitId": "BlackKnight"
+            "id": "BlackKnight"
         },
         {
-            "splitId": "Uumuu"
+            "id": "Uumuu"
         },
         {
-            "splitId": "Nosk"
+            "id": "Nosk"
         },
         {
-            "name": "Hornet (Sentinel)",
-            "splitId": "Hornet2"
+            "id": "Hornet2",
+            "name": "Hornet (Sentinel)"
         },
         {
+            "id": "ManualSplit",
             "icon": "BenchAny",
-            "name": "Rest Break (Manual Split)",
-            "splitId": "ManualSplit"
+            "name": "Rest Break (Manual Split)"
         },
         {
-            "splitId": "CrystalGuardian2"
+            "id": "CrystalGuardian2"
         },
         {
-            "splitId": "LostKin"
+            "id": "LostKin"
         },
         {
-            "splitId": "NoEyes"
+            "id": "NoEyes"
         },
         {
-            "splitId": "TraitorLord"
+            "id": "TraitorLord"
         },
         {
-            "splitId": "WhiteDefender"
+            "id": "WhiteDefender"
         },
         {
+            "id": "ManualSplit",
             "icon": "BenchAny",
-            "name": "Rest Break (Manual Split)",
-            "splitId": "ManualSplit"
+            "name": "Rest Break (Manual Split)"
         },
         {
-            "splitId": "SoulTyrant"
+            "id": "SoulTyrant"
         },
         {
-            "splitId": "Markoth"
+            "id": "Markoth"
         },
         {
-            "splitId": "GreyPrince"
+            "id": "GreyPrince"
         },
         {
-            "splitId": "FailedKnight"
+            "id": "FailedKnight"
         },
         {
-            "splitId": "NightmareKingGrimm"
+            "id": "NightmareKingGrimm"
         },
         {
+            "id": "ManualSplit",
             "icon": "BenchAny",
-            "name": "Rest Break (Manual Split)",
-            "splitId": "ManualSplit"
+            "name": "Rest Break (Manual Split)"
         },
         {
-            "splitId": "HollowKnightDreamnail"
+            "id": "HollowKnightDreamnail"
         }
     ],
     "endTriggeringAutosplit": false,

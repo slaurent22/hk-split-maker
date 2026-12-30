@@ -2,7 +2,7 @@
     "categoryName": "King's Pass",
     "splits": [
         {
-            "splitId": "KingsPass"
+            "id": "KingsPass"
         }
     ],
     "endTriggeringAutosplit": true,

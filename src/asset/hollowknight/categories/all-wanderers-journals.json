@@ -2,84 +2,84 @@
     "categoryName": "All Wanderer's Journals",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "name": "Journal outside Greenpath Stag",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal outside Greenpath Stag"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "name": "Journal above Mantis Village",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal above Mantis Village"
         },
         {
-            "name": "Journal below Shrumal Ogres",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal below Shrumal Ogres"
         },
         {
-            "name": "Journal below Stone Sanctuary",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal below Stone Sanctuary"
         },
         {
-            "splitId": "BlueLake"
+            "id": "BlueLake"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "name": "Journal above King's Station",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal above King's Station"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "name": "Journal at City Storerooms",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal at City Storerooms"
         },
         {
-            "name": "Journal in Crystal Peaks",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal in Crystal Peaks"
         },
         {
-            "name": "Journal in Howling Cliffs",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal in Howling Cliffs"
         },
         {
-            "name": "Journal below Soul Eater",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal below Soul Eater"
         },
         {
-            "name": "Journal in Pleasure House",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal in Pleasure House"
         },
         {
-            "name": "Journal below Broken Bridge",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal below Broken Bridge"
         },
         {
-            "name": "Journal at Kingdom's Edge Entrance",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal at Kingdom's Edge Entrance"
         },
         {
-            "name": "Journal at Camp Bench",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal at Camp Bench"
         },
         {
-            "name": "Journal near Markoth",
-            "splitId": "OnObtainWanderersJournal"
+            "id": "OnObtainWanderersJournal",
+            "name": "Journal near Markoth"
         }
     ],
     "endTriggeringAutosplit": true,

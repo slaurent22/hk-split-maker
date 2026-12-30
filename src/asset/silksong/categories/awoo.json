@@ -2,157 +2,157 @@
     "categoryName": "Awoo%",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "-MossMotherTrans"
+            "id": "-MossMotherTrans"
         },
         {
-            "splitId": "-SilkSpearTrans"
+            "id": "-SilkSpearTrans"
         },
         {
-            "splitId": "-MarrowBell"
+            "id": "-MarrowBell"
         },
         {
-            "splitId": "SavedFleaDeepDocksSprint"
+            "id": "SavedFleaDeepDocksSprint"
         },
         {
-            "splitId": "SavedFleaDeepDocksBellway"
+            "id": "SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "SavedFleaFarFieldsTrap"
+            "id": "SavedFleaFarFieldsTrap"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "SavedFleaHuntersMarch"
+            "id": "SavedFleaHuntersMarch",
+            "name": "[1U] %s"
         },
         {
-            "splitId": "SavedFleaMarrow"
+            "id": "SavedFleaMarrow"
         },
         {
-            "splitId": "SavedFleaShellwood"
+            "id": "SavedFleaShellwood"
         },
         {
-            "splitId": "-ClingGripTrans"
+            "id": "-ClingGripTrans"
         },
         {
-            "splitId": "SavedFleaBellhart"
+            "id": "SavedFleaBellhart"
         },
         {
-            "splitId": "-Widow"
+            "id": "-Widow"
         },
         {
-            "splitId": "-NeedleUpgrade1"
+            "id": "-NeedleUpgrade1"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "-DriftersCloakTrans"
+            "id": "-DriftersCloakTrans",
+            "name": "[1U] %s"
         },
         {
-            "splitId": "SavedFleaGreymoorLake"
+            "id": "SavedFleaGreymoorLake"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "-ShellwoodBell"
+            "id": "-ShellwoodBell",
+            "name": "[1D] %s"
         },
         {
-            "splitId": "SavedFleaWormways"
+            "id": "SavedFleaWormways"
         },
         {
-            "splitId": "-LastJudge"
+            "id": "-LastJudge"
         },
         {
-            "splitId": "-SlabStation"
+            "id": "-SlabStation"
         },
         {
-            "splitId": "SavedFleaChoralChambersCage"
+            "id": "SavedFleaChoralChambersCage"
         },
         {
-            "splitId": "SavedFleaChoralChambersWind"
+            "id": "SavedFleaChoralChambersWind"
         },
         {
-            "splitId": "-CogworkDancers"
+            "id": "-CogworkDancers"
         },
         {
-            "splitId": "-TrobbioTrans"
+            "id": "-TrobbioTrans"
         },
         {
-            "splitId": "SavedFleaUnderworksCauldron"
+            "id": "SavedFleaUnderworksCauldron"
         },
         {
-            "splitId": "-Clawline"
+            "id": "-Clawline"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "-FaydownCloak"
+            "id": "-FaydownCloak",
+            "name": "[1U] %s"
         },
         {
-            "splitId": "SavedFleaMountFay"
+            "id": "SavedFleaMountFay"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "SavedFleaWhisperingVaults"
+            "id": "SavedFleaWhisperingVaults",
+            "name": "[1D] %s"
         },
         {
-            "splitId": "SavedFleaSongclave"
+            "id": "SavedFleaSongclave"
         },
         {
-            "splitId": "SavedFleaGiantFlea"
+            "id": "SavedFleaGiantFlea"
         },
         {
-            "splitId": "-SeenFleatopiaEmpty"
+            "id": "-SeenFleatopiaEmpty"
         },
         {
-            "splitId": "SavedFleaVog"
+            "id": "SavedFleaVog"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "SavedFleaSlabBellway"
+            "id": "SavedFleaSlabBellway",
+            "name": "[2U] %s"
         },
         {
-            "splitId": "SavedFleaSlabCage"
+            "id": "SavedFleaSlabCage"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "SavedFleaUnderworksWispThicket"
+            "id": "SavedFleaUnderworksWispThicket",
+            "name": "[1U] %s"
         },
         {
-            "splitId": "SavedFleaGreymoorRoof"
+            "id": "SavedFleaGreymoorRoof"
         },
         {
-            "splitId": "SavedFleaKratt"
+            "id": "SavedFleaKratt"
         },
         {
-            "splitId": "SavedFleaSinnersRoad"
+            "id": "SavedFleaSinnersRoad"
         },
         {
-            "splitId": "SavedFleaBilewaterThieves"
+            "id": "SavedFleaBilewaterThieves"
         },
         {
-            "splitId": "SavedFleaBilewaterOrgan"
+            "id": "SavedFleaBilewaterOrgan"
         },
         {
-            "splitId": "SavedFleaBilewaterTrap"
+            "id": "SavedFleaBilewaterTrap"
         },
         {
-            "name": "[4D] %s",
-            "splitId": "SavedFleaDeepDocksArena"
+            "id": "SavedFleaDeepDocksArena",
+            "name": "[4D] %s"
         },
         {
-            "splitId": "SavedFleaFarFieldsPilgrimsRest"
+            "id": "SavedFleaFarFieldsPilgrimsRest"
         },
         {
-            "name": "[1D] %s",
-            "splitId": "-GreatConchflies"
+            "id": "-GreatConchflies",
+            "name": "[1D] %s"
         },
         {
-            "splitId": "SavedFleaBlastedSteps"
+            "id": "SavedFleaBlastedSteps"
         },
         {
-            "splitId": "SavedFleaSandsOfKarak"
+            "id": "SavedFleaSandsOfKarak"
         },
         {
-            "splitId": "EggofFlealia"
+            "id": "EggofFlealia"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

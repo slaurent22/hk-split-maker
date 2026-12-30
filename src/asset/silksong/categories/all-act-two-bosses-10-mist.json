@@ -7,178 +7,178 @@
     },
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "SwiftStepTrans"
+            "id": "SwiftStepTrans"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "DriftersCloakTrans"
+            "id": "DriftersCloakTrans"
         },
         {
-            "splitId": "FourthChorus"
+            "id": "FourthChorus"
         },
         {
-            "splitId": "GreymoorBell"
+            "id": "GreymoorBell"
         },
         {
-            "splitId": "MoorwingTrans"
+            "id": "MoorwingTrans"
         },
         {
-            "splitId": "ClingGripTrans"
+            "id": "ClingGripTrans"
         },
         {
-            "splitId": "SisterSplinterTrans"
+            "id": "SisterSplinterTrans"
         },
         {
-            "splitId": "Widow"
+            "id": "Widow"
         },
         {
-            "name": "[2D] Enter Atla",
-            "splitId": "EnterWeavenestAtla"
+            "id": "EnterWeavenestAtla",
+            "name": "[2D] Enter Atla"
         },
         {
+            "id": "Menu",
             "icon": "MossMotherTrans",
-            "name": "Moss Mother Duo",
-            "splitId": "Menu"
+            "name": "Moss Mother Duo"
         },
         {
-            "name": "[2U] Enter the Mist",
-            "splitId": "EnterMist"
+            "id": "EnterMist",
+            "name": "[2U] Enter the Mist"
         },
         {
-            "splitId": "LeaveMist"
+            "id": "LeaveMist"
         },
         {
-            "splitId": "PhantomTrans"
+            "id": "PhantomTrans"
         },
         {
-            "splitId": "Act2Started"
+            "id": "Act2Started"
         },
         {
-            "splitId": "CogworkDancers"
+            "id": "CogworkDancers"
         },
         {
-            "splitId": "EnterSongclave"
+            "id": "EnterSongclave"
         },
         {
-            "name": "[2U] Needle 2",
-            "splitId": "NeedleUpgrade2"
+            "id": "NeedleUpgrade2",
+            "name": "[2U] Needle 2"
         },
         {
-            "splitId": "TrobbioTrans"
+            "id": "TrobbioTrans"
         },
         {
-            "splitId": "PostClawlineArenaTrans"
+            "id": "PostClawlineArenaTrans"
         },
         {
-            "name": "The Stage Exit",
-            "splitId": "EnterChoralChambers"
+            "id": "EnterChoralChambers",
+            "name": "The Stage Exit"
         },
         {
-            "splitId": "EnterMountFay"
+            "id": "EnterMountFay"
         },
         {
-            "splitId": "FaydownCloakTrans"
+            "id": "FaydownCloakTrans"
         },
         {
-            "name": "[1D | 2U] Enter Blasted Steps",
-            "splitId": "EnterBlastedSteps"
+            "id": "EnterBlastedSteps",
+            "name": "[1D | 2U] Enter Blasted Steps"
         },
         {
-            "splitId": "LastJudge"
+            "id": "LastJudge"
         },
         {
-            "splitId": "NeedleStrikeTrans"
+            "id": "NeedleStrikeTrans"
         },
         {
-            "splitId": "VoltFilament"
+            "id": "VoltFilament"
         },
         {
-            "name": "[1U] Second Sentinel Awoken",
-            "splitId": "SecondSentinelAwoken"
+            "id": "SecondSentinelAwoken",
+            "name": "[1U] Second Sentinel Awoken"
         },
         {
-            "splitId": "EnterHighHallsArena"
+            "id": "EnterHighHallsArena"
         },
         {
-            "splitId": "ConductorsMelodyMenu"
+            "id": "ConductorsMelodyMenu"
         },
         {
-            "splitId": "VaultkeepersMelodyMenu"
+            "id": "VaultkeepersMelodyMenu"
         },
         {
-            "splitId": "EnterBilewater"
+            "id": "EnterBilewater"
         },
         {
-            "splitId": "SeenShakraBilewater"
+            "id": "SeenShakraBilewater"
         },
         {
-            "name": "[4D] Savage Beastfly 1",
-            "splitId": "SavageBeastfly1"
+            "id": "SavageBeastfly1",
+            "name": "[4D] Savage Beastfly 1"
         },
         {
-            "name": "[4D] Lugoli",
-            "splitId": "Lugoli"
+            "id": "Lugoli",
+            "name": "[4D] Lugoli"
         },
         {
-            "splitId": "SkullTyrant1"
+            "id": "SkullTyrant1"
         },
         {
-            "name": "[4D] Trail's End",
-            "splitId": "TrailsEndTrans"
+            "id": "TrailsEndTrans",
+            "name": "[4D] Trail's End"
         },
         {
-            "name": "Apostate Key",
-            "splitId": "SlabKeyApostate"
+            "id": "SlabKeyApostate",
+            "name": "Apostate Key"
         },
         {
-            "splitId": "FatherOfTheFlame"
+            "id": "FatherOfTheFlame"
         },
         {
-            "name": "[1U] Forebrothers",
-            "splitId": "Forebrothers"
+            "id": "Forebrothers",
+            "name": "[1U] Forebrothers"
         },
         {
-            "name": "[2D] Heretic Key",
-            "splitId": "SlabKeyHeretic"
+            "id": "SlabKeyHeretic",
+            "name": "[2D] Heretic Key"
         },
         {
-            "splitId": "FirstSinner"
+            "id": "FirstSinner"
         },
         {
-            "name": "[1D] The Unravelled",
-            "splitId": "TheUnravelled"
+            "id": "TheUnravelled",
+            "name": "[1D] The Unravelled"
         },
         {
-            "name": "[2U | 1U] Second Sentinel",
-            "splitId": "SecondSentinel"
+            "id": "SecondSentinel",
+            "name": "[2U | 1U] Second Sentinel"
         },
         {
-            "name": "[1D | 1U] Broodmother",
-            "splitId": "Broodmother"
+            "id": "Broodmother",
+            "name": "[1D | 1U] Broodmother"
         },
         {
-            "splitId": "EnterLace2"
+            "id": "EnterLace2"
         },
         {
-            "splitId": "PostLace2ArenaTrans"
+            "id": "PostLace2ArenaTrans"
         },
         {
-            "name": "Grand Mother Silk",
-            "splitId": "EndingA"
+            "id": "EndingA",
+            "name": "Grand Mother Silk"
         }
     ],
     "gameName": "Hollow Knight: Silksong"

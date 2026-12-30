@@ -2,25 +2,25 @@
     "categoryName": "3 Vessel Fragments",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "VesselFragment1"
+            "id": "VesselFragment1"
         },
         {
-            "splitId": "VesselFragment2"
+            "id": "VesselFragment2"
         },
         {
-            "splitId": "Vessel1"
+            "id": "Vessel1"
         }
     ],
     "endTriggeringAutosplit": true,

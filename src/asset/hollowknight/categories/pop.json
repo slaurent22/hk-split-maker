@@ -3,20 +3,20 @@
     "startTriggeringAutosplit": "PathOfPainEntry",
     "splits": [
         {
-            "name": "Room 1",
-            "splitId": "PathOfPainTransition1"
+            "id": "PathOfPainTransition1",
+            "name": "Room 1"
         },
         {
-            "name": "Room 2",
-            "splitId": "PathOfPainTransition2"
+            "id": "PathOfPainTransition2",
+            "name": "Room 2"
         },
         {
-            "name": "Room 3",
-            "splitId": "PathOfPainTransition3"
+            "id": "PathOfPainTransition3",
+            "name": "Room 3"
         },
         {
-            "name": "Room 4",
-            "splitId": "PathOfPain"
+            "id": "PathOfPain",
+            "name": "Room 4"
         }
     ],
     "endTriggeringAutosplit": true,

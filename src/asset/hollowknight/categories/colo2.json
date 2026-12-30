@@ -3,9 +3,9 @@
     "startTriggeringAutosplit": "ColosseumSilverEntry",
     "splits": [
         {
+            "id": "ManualSplit",
             "icon": "ColosseumSilver",
-            "name": "Conqueror (manual split)",
-            "splitId": "ManualSplit"
+            "name": "Conqueror (manual split)"
         }
     ],
     "endTriggeringAutosplit": true,

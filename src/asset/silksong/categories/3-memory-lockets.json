@@ -2,49 +2,49 @@
     "categoryName": "3 Memory Lockets",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "SilkSpearTrans"
+            "id": "SilkSpearTrans"
         },
         {
-            "splitId": "MarrowBell"
+            "id": "MarrowBell"
         },
         {
-            "splitId": "SavedFleaHuntersMarch"
+            "id": "SavedFleaHuntersMarch"
         },
         {
-            "name": "Hunter's March Locket",
-            "splitId": "OnObtainMemoryLocket"
+            "id": "OnObtainMemoryLocket",
+            "name": "Hunter's March Locket"
         },
         {
-            "splitId": "SavedFleaDeepDocksSprint"
+            "id": "SavedFleaDeepDocksSprint"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "SavedFleaFarFieldsTrap"
+            "id": "SavedFleaFarFieldsTrap"
         },
         {
-            "name": "Pilgrim's Rest Locket",
-            "splitId": "OnObtainMemoryLocket"
+            "id": "OnObtainMemoryLocket",
+            "name": "Pilgrim's Rest Locket"
         },
         {
-            "splitId": "SavedFleaDeepDocksBellway"
+            "id": "SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "SavedFleaMarrow"
+            "id": "SavedFleaMarrow"
         },
         {
-            "splitId": "CaravanTroupeGreymoor"
+            "id": "CaravanTroupeGreymoor"
         },
         {
-            "name": "Greymoor Locket",
-            "splitId": "OnObtainMemoryLocket"
+            "id": "OnObtainMemoryLocket",
+            "name": "Greymoor Locket"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

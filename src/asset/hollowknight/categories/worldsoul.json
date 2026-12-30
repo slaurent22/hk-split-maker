@@ -2,90 +2,90 @@
     "categoryName": "Worldsoul",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "name": "VF 1: Storeooms",
-            "splitId": "VesselFragment1"
+            "id": "VesselFragment1",
+            "name": "VF 1: Storeooms"
         },
         {
-            "splitId": "ShamanStone"
+            "id": "ShamanStone"
         },
         {
-            "splitId": "SlyKey"
+            "id": "SlyKey"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "name": "VF 2: King's Station",
-            "splitId": "VesselFragment2"
+            "id": "VesselFragment2",
+            "name": "VF 2: King's Station"
         },
         {
-            "splitId": "Lemm2"
+            "id": "Lemm2"
         },
         {
-            "splitId": "MegaMossCharger"
+            "id": "MegaMossCharger"
         },
         {
-            "name": "VF 3: Greenpath",
-            "splitId": "Vessel1"
+            "id": "Vessel1",
+            "name": "VF 3: Greenpath"
         },
         {
-            "splitId": "DeepnestSpa"
+            "id": "DeepnestSpa"
         },
         {
-            "name": "VF 4: Deepnest",
-            "splitId": "VesselFragment4"
+            "id": "VesselFragment4",
+            "name": "VF 4: Deepnest"
         },
         {
-            "splitId": "TramPass"
+            "id": "TramPass"
         },
         {
-            "splitId": "GalienEssence"
+            "id": "GalienEssence"
         },
         {
-            "name": "VF 5: Basin Fountain",
-            "splitId": "VesselFragment5"
+            "id": "VesselFragment5",
+            "name": "VF 5: Basin Fountain"
         },
         {
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel"
         },
         {
-            "splitId": "LostKinEssence"
+            "id": "LostKinEssence"
         },
         {
-            "name": "VF 6 & 7: Sly",
-            "splitId": "VesselFragment7"
+            "id": "VesselFragment7",
+            "name": "VF 6 & 7: Sly"
         },
         {
-            "splitId": "GorbEssence"
+            "id": "GorbEssence"
         },
         {
-            "name": "VF 8: Stagnest",
-            "splitId": "VesselFragment8"
+            "id": "VesselFragment8",
+            "name": "VF 8: Stagnest"
         },
         {
-            "name": "VF 9: Seer",
-            "splitId": "Vessel3"
+            "id": "Vessel3",
+            "name": "VF 9: Seer"
         }
     ],
     "endTriggeringAutosplit": true,

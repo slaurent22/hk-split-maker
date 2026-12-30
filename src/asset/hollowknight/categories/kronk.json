@@ -2,132 +2,132 @@
     "categoryName": "Kronk%",
     "splits": [
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "name": "%s (1)",
-            "splitId": "EnterGreenpath"
+            "id": "EnterGreenpath",
+            "name": "%s (1)"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "name": "%s(3)",
-            "splitId": "MantisClaw"
+            "id": "MantisClaw",
+            "name": "%s(3)"
         },
         {
-            "name": "%s (8)",
-            "splitId": "CityGateOpen"
+            "id": "CityGateOpen",
+            "name": "%s (8)"
         },
         {
-            "name": "%s (12)",
-            "splitId": "EnterSanctum"
+            "id": "EnterSanctum",
+            "name": "%s (12)"
         },
         {
-            "name": "%s (15)",
-            "splitId": "EnterSoulMaster"
+            "id": "EnterSoulMaster",
+            "name": "%s (15)"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "name": "%s (20)",
-            "splitId": "CrystalPeakEntry"
+            "id": "CrystalPeakEntry",
+            "name": "%s (20)"
         },
         {
-            "name": "%s (24)",
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart",
+            "name": "%s (24)"
         },
         {
-            "name": "%s (28)",
-            "splitId": "DreamNail"
+            "id": "DreamNail",
+            "name": "%s (28)"
         },
         {
-            "name": "%s (30)",
-            "splitId": "XeroEssence"
+            "id": "XeroEssence",
+            "name": "%s (30)"
         },
         {
-            "name": "[1D] %s (31)",
-            "splitId": "KingsStationStation"
+            "id": "KingsStationStation",
+            "name": "[1D] %s (31)"
         },
         {
-            "name": "%s (36)",
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul",
+            "name": "%s (36)"
         },
         {
-            "splitId": "SoulTyrantEssence"
+            "id": "SoulTyrantEssence"
         },
         {
-            "name": "%s (38)",
-            "splitId": "FungalWastesEntry"
+            "id": "FungalWastesEntry",
+            "name": "%s (38)"
         },
         {
-            "name": "%s (41)",
-            "splitId": "MantisLords"
+            "id": "MantisLords",
+            "name": "%s (41)"
         },
         {
-            "splitId": "DungDefender"
+            "id": "DungDefender"
         },
         {
-            "name": "%s (46)",
-            "splitId": "TollBenchBasin"
+            "id": "TollBenchBasin",
+            "name": "%s (46)"
         },
         {
-            "splitId": "BrokenVessel"
+            "id": "BrokenVessel"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "name": "[1U,2D] %s (47)",
-            "splitId": "GorbEssence"
+            "id": "GorbEssence",
+            "name": "[1U,2D] %s (47)"
         },
         {
-            "name": "[1U] %s",
-            "splitId": "EnterHornet2"
+            "id": "EnterHornet2",
+            "name": "[1U] %s"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "name": "[2D] %s (48)",
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak",
+            "name": "[2D] %s (48)"
         },
         {
-            "name": "%s (49)",
-            "splitId": "MarkothEssence"
+            "id": "MarkothEssence",
+            "name": "%s (49)"
         },
         {
-            "name": "[2U] %s",
-            "splitId": "FailedChampionEssence"
+            "id": "FailedChampionEssence",
+            "name": "[2U] %s"
         },
         {
-            "name": "[3D,2U] %s (51)",
-            "splitId": "QueensGardensEntry"
+            "id": "QueensGardensEntry",
+            "name": "[3D,2U] %s (51)"
         },
         {
-            "name": "%s (52)",
-            "splitId": "QueensGardensPostArenaTransition"
+            "id": "QueensGardensPostArenaTransition",
+            "name": "%s (52)"
         },
         {
-            "name": "%s (53)",
-            "splitId": "MarmuEssence"
+            "id": "MarmuEssence",
+            "name": "%s (53)"
         },
         {
-            "name": "%s (54)",
-            "splitId": "GalienEssence"
+            "id": "GalienEssence",
+            "name": "%s (54)"
         },
         {
-            "name": "[1D] %s (56)",
-            "splitId": "WhitePalaceEntry"
+            "id": "WhitePalaceEntry",
+            "name": "[1D] %s (56)"
         },
         {
-            "name": "%s (62)",
-            "splitId": "PathOfPainEntry"
+            "id": "PathOfPainEntry",
+            "name": "%s (62)"
         },
         {
-            "name": "KRONK (63)",
-            "splitId": "HuntersMark"
+            "id": "HuntersMark",
+            "name": "KRONK (63)"
         }
     ],
     "endTriggeringAutosplit": true,

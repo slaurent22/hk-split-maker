@@ -2,259 +2,259 @@
     "categoryName": "Florist%",
     "splits": [
         {
-            "splitId": "-KingsPass"
+            "id": "-KingsPass"
         },
         {
-            "splitId": "-FalseKnight"
+            "id": "-FalseKnight"
         },
         {
-            "splitId": "VengefulSpirit"
+            "id": "VengefulSpirit"
         },
         {
-            "splitId": "-EnterGreenpath"
+            "id": "-EnterGreenpath"
         },
         {
-            "splitId": "MothwingCloak"
+            "id": "MothwingCloak"
         },
         {
-            "splitId": "-MegaMossCharger"
+            "id": "-MegaMossCharger"
         },
         {
-            "splitId": "-FogCanyonEntry"
+            "id": "-FogCanyonEntry"
         },
         {
-            "splitId": "-QueensStationStation"
+            "id": "-QueensStationStation"
         },
         {
-            "splitId": "-NotchShrumalOgres"
+            "id": "-NotchShrumalOgres"
         },
         {
-            "splitId": "MantisClaw"
+            "id": "MantisClaw"
         },
         {
-            "splitId": "MantisLords"
+            "id": "MantisLords"
         },
         {
-            "splitId": "-FragileHeart"
+            "id": "-FragileHeart"
         },
         {
-            "splitId": "-CityGateOpen"
+            "id": "-CityGateOpen"
         },
         {
-            "splitId": "-killedSoulTwister"
+            "id": "-killedSoulTwister"
         },
         {
-            "splitId": "-SpellTwister"
+            "id": "-SpellTwister"
         },
         {
-            "splitId": "DesolateDive"
+            "id": "DesolateDive"
         },
         {
-            "splitId": "-TollBenchCity"
+            "id": "-TollBenchCity"
         },
         {
-            "splitId": "-OnObtainSimpleKey"
+            "id": "-OnObtainSimpleKey"
         },
         {
-            "splitId": "GruzMother"
+            "id": "GruzMother"
         },
         {
-            "splitId": "-ShamanStone"
+            "id": "-ShamanStone"
         },
         {
-            "splitId": "-CrystalPeakEntry"
+            "id": "-CrystalPeakEntry"
         },
         {
-            "splitId": "-CrystalGuardian1"
+            "id": "-CrystalGuardian1"
         },
         {
-            "splitId": "-SlyKey"
+            "id": "-SlyKey"
         },
         {
-            "splitId": "CrystalHeart"
+            "id": "CrystalHeart"
         },
         {
-            "splitId": "DescendingDark"
+            "id": "DescendingDark"
         },
         {
-            "splitId": "DreamNail"
+            "id": "DreamNail"
         },
         {
-            "splitId": "-RestingGroundsStation"
+            "id": "-RestingGroundsStation"
         },
         {
-            "splitId": "-ElegantKey"
+            "id": "-ElegantKey"
         },
         {
-            "splitId": "BroodingMawlek"
+            "id": "BroodingMawlek"
         },
         {
-            "splitId": "-FogCanyonEntry"
+            "id": "-FogCanyonEntry"
         },
         {
-            "splitId": "-NotchFogCanyon"
+            "id": "-NotchFogCanyon"
         },
         {
-            "splitId": "ShadeSoul"
+            "id": "ShadeSoul"
         },
         {
-            "splitId": "-Lemm2"
+            "id": "-Lemm2"
         },
         {
-            "splitId": "-DungDefender"
+            "id": "-DungDefender"
         },
         {
-            "splitId": "-IsmasTear"
+            "id": "-IsmasTear"
         },
         {
-            "splitId": "KingsBrand"
+            "id": "KingsBrand"
         },
         {
-            "splitId": "-KingsStationStation"
+            "id": "-KingsStationStation"
         },
         {
-            "splitId": "-Ore1"
+            "id": "-Ore1"
         },
         {
-            "splitId": "-TollBenchBasin"
+            "id": "-TollBenchBasin"
         },
         {
-            "splitId": "-OnObtainSimpleKey"
+            "id": "-OnObtainSimpleKey"
         },
         {
-            "splitId": "MonarchWings"
+            "id": "MonarchWings"
         },
         {
-            "splitId": "ShadeCloak"
+            "id": "ShadeCloak"
         },
         {
-            "splitId": "-HiddenStationStation"
+            "id": "-HiddenStationStation"
         },
         {
-            "splitId": "QueensGardensEntry"
+            "id": "QueensGardensEntry"
         },
         {
-            "splitId": "-EnterDeepnest"
+            "id": "-EnterDeepnest"
         },
         {
-            "splitId": "Nosk"
+            "id": "Nosk"
         },
         {
-            "splitId": "-QueensGardensFrogsTrans"
+            "id": "-QueensGardensFrogsTrans"
         },
         {
-            "splitId": "-Marmu"
+            "id": "-Marmu"
         },
         {
-            "splitId": "TraitorLord"
+            "id": "TraitorLord"
         },
         {
-            "splitId": "-NailUpgrade2"
+            "id": "-NailUpgrade2"
         },
         {
-            "splitId": "-ColosseumBronze"
+            "id": "-ColosseumBronze"
         },
         {
-            "splitId": "ColosseumSilver"
+            "id": "ColosseumSilver"
         },
         {
-            "splitId": "Xero"
+            "id": "Xero"
         },
         {
-            "splitId": "Gorb"
+            "id": "Gorb"
         },
         {
-            "splitId": "-Ore3"
+            "id": "-Ore3"
         },
         {
-            "splitId": "-Flukemarm"
+            "id": "-Flukemarm"
         },
         {
-            "splitId": "NailUpgrade3"
+            "id": "NailUpgrade3"
         },
         {
-            "splitId": "-VengeflyKingP"
+            "id": "-VengeflyKingP"
         },
         {
-            "splitId": "-GruzMotherP"
+            "id": "-GruzMotherP"
         },
         {
-            "splitId": "-FalseKnightP"
+            "id": "-FalseKnightP"
         },
         {
-            "splitId": "-MassiveMossChargerP"
+            "id": "-MassiveMossChargerP"
         },
         {
-            "splitId": "-Hornet1P"
+            "id": "-Hornet1P"
         },
         {
-            "splitId": "-GorbP"
+            "id": "-GorbP"
         },
         {
-            "splitId": "-DungDefenderP"
+            "id": "-DungDefenderP"
         },
         {
-            "splitId": "-SoulWarriorP"
+            "id": "-SoulWarriorP"
         },
         {
-            "splitId": "-BroodingMawlekP"
+            "id": "-BroodingMawlekP"
         },
         {
-            "splitId": "-OroMatoNailBrosP"
+            "id": "-OroMatoNailBrosP"
         },
         {
-            "splitId": "Pantheon1"
+            "id": "Pantheon1"
         },
         {
-            "splitId": "-XeroP"
+            "id": "-XeroP"
         },
         {
-            "splitId": "-CrystalGuardianP"
+            "id": "-CrystalGuardianP"
         },
         {
-            "splitId": "-SoulMasterP"
+            "id": "-SoulMasterP"
         },
         {
-            "splitId": "-OblobblesP"
+            "id": "-OblobblesP"
         },
         {
-            "splitId": "-MantisLordsP"
+            "id": "-MantisLordsP"
         },
         {
-            "splitId": "-MarmuP"
+            "id": "-MarmuP"
         },
         {
-            "splitId": "-NoskP"
+            "id": "-NoskP"
         },
         {
-            "splitId": "-FlukemarmP"
+            "id": "-FlukemarmP"
         },
         {
-            "splitId": "-BrokenVesselP"
+            "id": "-BrokenVesselP"
         },
         {
-            "splitId": "-SheoPaintmasterP"
+            "id": "-SheoPaintmasterP"
         },
         {
-            "splitId": "Pantheon2"
+            "id": "Pantheon2"
         },
         {
-            "splitId": "-ElderbugFlower"
+            "id": "-ElderbugFlower"
         },
         {
-            "splitId": "-givenOroFlower"
+            "id": "-givenOroFlower"
         },
         {
-            "splitId": "-FlowerQuest"
+            "id": "-FlowerQuest"
         },
         {
-            "splitId": "-givenWhiteLadyFlower"
+            "id": "-givenWhiteLadyFlower"
         },
         {
-            "splitId": "-givenEmilitiaFlower"
+            "id": "-givenEmilitiaFlower"
         },
         {
-            "splitId": "givenGodseekerFlower"
+            "id": "givenGodseekerFlower"
         }
     ],
     "endTriggeringAutosplit": true,

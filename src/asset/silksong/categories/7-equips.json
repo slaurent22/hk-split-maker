@@ -2,66 +2,66 @@
     "categoryName": "7 Equips",
     "splits": [
         {
-            "splitId": "StartNewGame"
+            "id": "StartNewGame"
         },
         {
-            "splitId": "MossMotherTrans"
+            "id": "MossMotherTrans"
         },
         {
-            "splitId": "Compass"
+            "id": "Compass"
         },
         {
-            "splitId": "SilkSpear"
+            "id": "SilkSpear"
         },
         {
-            "splitId": "DruidsEye"
+            "id": "DruidsEye"
         },
         {
-            "splitId": "BellBeast"
+            "id": "BellBeast"
         },
         {
-            "splitId": "StraightPin"
+            "id": "StraightPin"
         },
         {
-            "splitId": "SavedFleaHuntersMarch"
+            "id": "SavedFleaHuntersMarch"
         },
         {
-            "splitId": "OnObtainMemoryLocket"
+            "id": "OnObtainMemoryLocket"
         },
         {
-            "splitId": "SavedFleaDeepDocksSprint"
+            "id": "SavedFleaDeepDocksSprint"
         },
         {
-            "splitId": "Lace1Trans"
+            "id": "Lace1Trans"
         },
         {
-            "splitId": "SavedFleaFarFieldsTrap"
+            "id": "SavedFleaFarFieldsTrap"
         },
         {
-            "splitId": "OnObtainMemoryLocket"
+            "id": "OnObtainMemoryLocket"
         },
         {
-            "splitId": "WardingBell"
+            "id": "WardingBell"
         },
         {
-            "splitId": "SavedFleaDeepDocksBellway"
+            "id": "SavedFleaDeepDocksBellway"
         },
         {
-            "splitId": "SavedFleaMarrow"
+            "id": "SavedFleaMarrow"
         },
         {
-            "splitId": "ShardPendant"
+            "id": "ShardPendant"
         },
         {
-            "splitId": "CaravanTroupeGreymoor"
+            "id": "CaravanTroupeGreymoor"
         },
         {
-            "splitId": "OnObtainMemoryLocket"
+            "id": "OnObtainMemoryLocket"
         },
         {
+            "id": "ManualSplit",
             "icon": "HunterCrest",
-            "name": "7 Equips (%s)",
-            "splitId": "ManualSplit"
+            "name": "7 Equips (%s)"
         }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",

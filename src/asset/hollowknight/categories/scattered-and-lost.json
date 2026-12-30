@@ -3,24 +3,24 @@
     "startTriggeringAutosplit": "TransitionAfterSaveState",
     "splits": [
         {
-            "name": "Zippers",
-            "splitId": "TransitionAfterSaveState"
+            "id": "TransitionAfterSaveState",
+            "name": "Zippers"
         },
         {
-            "name": "Switches",
-            "splitId": "TransitionAfterSaveState"
+            "id": "TransitionAfterSaveState",
+            "name": "Switches"
         },
         {
-            "name": "Bumpers",
-            "splitId": "TransitionAfterSaveState"
+            "id": "TransitionAfterSaveState",
+            "name": "Bumpers"
         },
         {
-            "name": "Bubbles",
-            "splitId": "OnGhostCoinsIncremented"
+            "id": "OnGhostCoinsIncremented",
+            "name": "Bubbles"
         },
         {
-            "name": "Brettor Lords",
-            "splitId": "OnGhostCoinsIncremented"
+            "id": "OnGhostCoinsIncremented",
+            "name": "Brettor Lords"
         }
     ],
     "endTriggeringAutosplit": true,

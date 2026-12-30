@@ -3,7 +3,7 @@
     "offset": "00:00:21.76",
     "splits": [
         {
-            "splitId": "Act1Start"
+            "id": "Act1Start"
         }
     ],
     "gameName": "Hollow Knight: Silksong"
