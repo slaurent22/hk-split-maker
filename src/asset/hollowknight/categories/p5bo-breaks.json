@@ -1,62 +1,160 @@
 {
     "categoryName": "Pantheon 5 Boss Order",
-    "splitIds": [
-        "Zote1",
-        "GruzMother",
-        "FalseKnight",
-        "MegaMossCharger",
-        "Hornet1",
-        "Gorb",
-        "DungDefender",
-        "killedSanctumWarrior",
-        "BroodingMawlek",
-        "ManualSplit",
-        "Xero",
-        "CrystalGuardian1",
-        "SoulMaster",
-        "KilledOblobbles",
-        "MantisLords",
-        "ManualSplit",
-        "Marmu",
-        "Flukemarm",
-        "BrokenVessel",
-        "Galien",
-        "ManualSplit",
-        "HiveKnight",
-        "ElderHu",
-        "Collector",
-        "GodTamer",
-        "TroupeMasterGrimm",
-        "ManualSplit",
-        "BlackKnight",
-        "Uumuu",
-        "Nosk",
-        "Hornet2",
-        "ManualSplit",
-        "CrystalGuardian2",
-        "LostKin",
-        "NoEyes",
-        "TraitorLord",
-        "WhiteDefender",
-        "ManualSplit",
-        "SoulTyrant",
-        "Markoth",
-        "GreyPrince",
-        "FailedKnight",
-        "NightmareKingGrimm",
-        "ManualSplit",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "Zote1"
+        },
+        {
+            "id": "GruzMother"
+        },
+        {
+            "id": "FalseKnight"
+        },
+        {
+            "id": "MegaMossCharger"
+        },
+        {
+            "id": "Hornet1",
+            "name": "Hornet (Protector)"
+        },
+        {
+            "id": "Gorb"
+        },
+        {
+            "id": "DungDefender"
+        },
+        {
+            "id": "killedSanctumWarrior",
+            "name": "Soul Warrior"
+        },
+        {
+            "id": "BroodingMawlek"
+        },
+        {
+            "id": "ManualSplit",
+            "icon": "BenchAny",
+            "name": "Rest Break (Manual Split)"
+        },
+        {
+            "id": "Xero"
+        },
+        {
+            "id": "CrystalGuardian1"
+        },
+        {
+            "id": "SoulMaster"
+        },
+        {
+            "id": "KilledOblobbles"
+        },
+        {
+            "id": "MantisLords"
+        },
+        {
+            "id": "ManualSplit",
+            "icon": "BenchAny",
+            "name": "Rest Break (Manual Split)"
+        },
+        {
+            "id": "Marmu"
+        },
+        {
+            "id": "Flukemarm"
+        },
+        {
+            "id": "BrokenVessel"
+        },
+        {
+            "id": "Galien"
+        },
+        {
+            "id": "ManualSplit",
+            "icon": "BenchAny",
+            "name": "Rest Break (Manual Split)"
+        },
+        {
+            "id": "HiveKnight"
+        },
+        {
+            "id": "ElderHu"
+        },
+        {
+            "id": "Collector"
+        },
+        {
+            "id": "GodTamer"
+        },
+        {
+            "id": "TroupeMasterGrimm"
+        },
+        {
+            "id": "ManualSplit",
+            "icon": "BenchAny",
+            "name": "Rest Break (Manual Split)"
+        },
+        {
+            "id": "BlackKnight"
+        },
+        {
+            "id": "Uumuu"
+        },
+        {
+            "id": "Nosk"
+        },
+        {
+            "id": "Hornet2",
+            "name": "Hornet (Sentinel)"
+        },
+        {
+            "id": "ManualSplit",
+            "icon": "BenchAny",
+            "name": "Rest Break (Manual Split)"
+        },
+        {
+            "id": "CrystalGuardian2"
+        },
+        {
+            "id": "LostKin"
+        },
+        {
+            "id": "NoEyes"
+        },
+        {
+            "id": "TraitorLord"
+        },
+        {
+            "id": "WhiteDefender"
+        },
+        {
+            "id": "ManualSplit",
+            "icon": "BenchAny",
+            "name": "Rest Break (Manual Split)"
+        },
+        {
+            "id": "SoulTyrant"
+        },
+        {
+            "id": "Markoth"
+        },
+        {
+            "id": "GreyPrince"
+        },
+        {
+            "id": "FailedKnight"
+        },
+        {
+            "id": "NightmareKingGrimm"
+        },
+        {
+            "id": "ManualSplit",
+            "icon": "BenchAny",
+            "name": "Rest Break (Manual Split)"
+        },
+        {
+            "id": "HollowKnightDreamnail"
+        }
     ],
     "endTriggeringAutosplit": false,
-    "names": {
-        "Hornet1": "Hornet (Protector)",
-        "Hornet2": "Hornet (Sentinel)",
-        "killedSanctumWarrior": "Soul Warrior",
-        "ManualSplit": "Rest Break (Manual Split)"
-    },
-    "icons": {
-        "ManualSplit": "BenchAny"
-    },
     "endingSplit": {
         "name": "Radiance",
         "icon": "RadianceBoss"

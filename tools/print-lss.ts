@@ -22,10 +22,8 @@ registerHooks({
 });
 
 // imported dynamically so that the hook above is registered first
-const { importSplitsXml, isAutosplitIdSubsplit } = await import(
-  "../src/lib/lss.ts"
-);
-const { splitsFunctions } = await import("../src/lib/splits.ts");
+const { importSplitsXml } = await import("../src/lib/lss.ts");
+// const { splitsFunctions } = await import("../src/lib/splits.ts");
 
 const [path, gameArg] = process.argv.slice(2);
 if (!(path && gameArg)) {
@@ -40,29 +38,12 @@ if (!["hollowknight", "silksong"].includes(gameArg)) {
 // strip a leading byte order mark, if any
 const xml = readFileSync(path, "utf8").replace(/^\uFEFF/u, "");
 const game = (gameArg as Game | undefined) ?? "hollowknight";
-const { names, splitIds, ...rest } = importSplitsXml(xml, game);
-const definitions = splitsFunctions(game).parseSplitsDefinitions();
+const { splits, ...rest } = importSplitsXml(xml, game);
 
-const seen = new Map<string, number>();
-const rows = splitIds.map((splitId) => {
-  const { autosplitId } = isAutosplitIdSubsplit(splitId);
-  const occurrence = seen.get(autosplitId) ?? 0;
-  seen.set(autosplitId, occurrence + 1);
-
-  const override = names?.[autosplitId];
-  const template =
-    typeof override === "string" ? override : override?.[occurrence];
-  const defaultName = definitions.get(autosplitId)?.name ?? autosplitId;
-  const name = template?.replaceAll("%s", defaultName);
-
-  // only show names that differ from the default
-  return { name: name === defaultName ? undefined : name, splitId };
-});
-
-const width = 2 + Math.max(0, ...rows.map(({ splitId }) => splitId.length));
+const width = 2 + Math.max(0, ...splits.map(({ id }) => id.length));
 
 console.log(JSON.stringify(rest, null, 2));
 console.log("\nsplits:");
-for (const { splitId, name } of rows) {
-  console.log(name ? `  ${splitId.padEnd(width, ".")}${name}` : `  ${splitId}`);
+for (const { id, name } of splits) {
+  console.log(name ? `  ${id.padEnd(width, ".")}${name}` : `  ${id}`);
 }

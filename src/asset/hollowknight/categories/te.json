@@ -1,60 +1,120 @@
 {
     "categoryName": "True Ending",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "BlueLake",
-        "DreamNail",
-        "ElderHuEssence",
-        "MenuClaw",
-        "SpiritGladeOpen",
-        "TransGorgeousHusk",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "MenuShadeSoul",
-        "EnterAnyDream",
-        "TollBenchBasin",
-        "LostKinEssence",
-        "EnterAnyDream",
-        "FailedChampionEssence",
-        "KingsBrand",
-        "ShadeCloak",
-        "MarkothEssence",
-        "GorbEssence",
-        "EnterAnyDream",
-        "NoEyesEssence",
-        "TollBenchQG",
-        "MarmuEssence",
-        "WhiteFragmentLeft",
-        "GalienEssence",
-        "EnterAnyDream",
-        "WhitePalaceLowerEntry",
-        "WhiteFragmentRight",
-        "VoidHeart",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "ElderHuEssence",
+            "name": "[1U] %s"
+        },
+        {
+            "id": "MenuClaw"
+        },
+        {
+            "id": "SpiritGladeOpen"
+        },
+        {
+            "id": "TransGorgeousHusk",
+            "name": "[1U] %s"
+        },
+        {
+            "id": "LumaflyLantern",
+            "name": "[2U] %s"
+        },
+        {
+            "id": "CrystalHeart",
+            "name": "[1D] %s"
+        },
+        {
+            "id": "MenuShadeSoul",
+            "name": "[2D] Shade Soul"
+        },
+        {
+            "id": "EnterAnyDream",
+            "icon": "Lurien",
+            "name": "Lurien"
+        },
+        {
+            "id": "TollBenchBasin"
+        },
+        {
+            "id": "LostKinEssence"
+        },
+        {
+            "id": "EnterAnyDream",
+            "name": "[1U 2U] Enter Failed Champ"
+        },
+        {
+            "id": "FailedChampionEssence"
+        },
+        {
+            "id": "KingsBrand",
+            "name": "[1U] %s"
+        },
+        {
+            "id": "ShadeCloak",
+            "name": "[2D] %s"
+        },
+        {
+            "id": "MarkothEssence"
+        },
+        {
+            "id": "GorbEssence",
+            "name": "[2U] %s"
+        },
+        {
+            "id": "EnterAnyDream",
+            "icon": "Monomon",
+            "name": "Monomon"
+        },
+        {
+            "id": "NoEyesEssence"
+        },
+        {
+            "id": "TollBenchQG"
+        },
+        {
+            "id": "MarmuEssence"
+        },
+        {
+            "id": "WhiteFragmentLeft"
+        },
+        {
+            "id": "GalienEssence"
+        },
+        {
+            "id": "EnterAnyDream",
+            "icon": "Hegemol",
+            "name": "Herrah"
+        },
+        {
+            "id": "WhitePalaceLowerEntry",
+            "name": "[1U 2D] %s"
+        },
+        {
+            "id": "WhiteFragmentRight"
+        },
+        {
+            "id": "VoidHeart"
+        },
+        {
+            "id": "HollowKnightDreamnail",
+            "name": "[1D] %s"
+        }
     ],
-    "names": {
-        "EnterAnyDream": [
-            "Lurien",
-            "[1U 2U] Enter Failed Champ",
-            "Monomon",
-            "Herrah"
-        ],
-        "ElderHuEssence": "[1U] %s",
-        "TransGorgeousHusk": "[1U] %s",
-        "LumaflyLantern": "[2U] %s",
-        "CrystalHeart": "[1D] %s",
-        "MenuShadeSoul": "[2D] Shade Soul",
-        "KingsBrand": "[1U] %s",
-        "ShadeCloak": "[2D] %s",
-        "GorbEssence": "[2U] %s",
-        "WhitePalaceLowerEntry": "[1U 2D] %s",
-        "HollowKnightDreamnail": "[1D] %s"
-    },
-    "icons": {
-        "EnterAnyDream": ["Lurien", "EnterAnyDream", "Monomon", "Hegemol"]
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Radiance",

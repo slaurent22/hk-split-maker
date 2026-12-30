@@ -1,11 +1,21 @@
 {
     "categoryName": "Bath%",
-    "splitIds": [
-        "StartNewGame",
-        "EnterBoneBottom",
-        "SwiftStepTrans",
-        "EnterBlastedSteps",
-        "MaggotsRemoved"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "EnterBoneBottom"
+        },
+        {
+            "id": "SwiftStepTrans"
+        },
+        {
+            "id": "EnterBlastedSteps"
+        },
+        {
+            "id": "MaggotsRemoved"
+        }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {

@@ -1,13 +1,27 @@
 {
     "categoryName": "Any%",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "FungalWastesEntry",
-        "Dashmaster",
-        "BenchQueensStation",
-        "MothwingCloak",
-        "DreamNail",
-        "Dreamer3"
+    "splits": [
+        {
+            "id": "FuryOfTheFallen"
+        },
+        {
+            "id": "FungalWastesEntry"
+        },
+        {
+            "id": "Dashmaster"
+        },
+        {
+            "id": "BenchQueensStation"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "Dreamer3"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

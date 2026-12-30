@@ -1,6 +1,10 @@
 {
     "categoryName": "King's Pass",
-    "splitIds": ["KingsPass"],
+    "splits": [
+        {
+            "id": "KingsPass"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

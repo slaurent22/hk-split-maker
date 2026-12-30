@@ -1,49 +1,135 @@
 {
     "categoryName": "All Charm Notches",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "VengefulSpirit",
-        "SoulCatcher",
-        "GreenpathStation",
-        "MothwingCloak",
-        "NotchShrumalOgres",
-        "MantisClaw",
-        "Lemm2",
-        "SpellTwister",
-        "DesolateDive",
-        "StoreroomsStation",
-        "SlyKey",
-        "CrystalHeart",
-        "DeepFocus",
-        "NotchSalubra1",
-        "DreamNail",
-        "Dreamshield",
-        "BaldurShell",
-        "NightmareLantern",
-        "ElegantKey",
-        "Grimmchild",
-        "ShadeSoul",
-        "Flukenest",
-        "Dashmaster",
-        "DefendersCrest",
-        "KingsStationStation",
-        "Flame1",
-        "ThornsOfAgony",
-        "Flame2",
-        "Flame3",
-        "NotchFogCanyon",
-        "Grimmchild2",
-        "Flame1",
-        "SoulEater",
-        "Flame2",
-        "Flame3",
-        "LittleFool",
-        "ColosseumBronze",
-        "WaywardCompass",
-        "Sprintmaster",
-        "TroupeMasterGrimm",
-        "FragileStrength",
-        "NotchSalubra4"
+    "splits": [
+        {
+            "id": "FuryOfTheFallen"
+        },
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "SoulCatcher"
+        },
+        {
+            "id": "GreenpathStation"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "NotchShrumalOgres"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "Lemm2"
+        },
+        {
+            "id": "SpellTwister"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "SlyKey"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "DeepFocus"
+        },
+        {
+            "id": "NotchSalubra1"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "Dreamshield"
+        },
+        {
+            "id": "BaldurShell"
+        },
+        {
+            "id": "NightmareLantern"
+        },
+        {
+            "id": "ElegantKey"
+        },
+        {
+            "id": "Grimmchild"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "Flukenest"
+        },
+        {
+            "id": "Dashmaster"
+        },
+        {
+            "id": "DefendersCrest"
+        },
+        {
+            "id": "KingsStationStation"
+        },
+        {
+            "id": "Flame1"
+        },
+        {
+            "id": "ThornsOfAgony"
+        },
+        {
+            "id": "Flame2"
+        },
+        {
+            "id": "Flame3"
+        },
+        {
+            "id": "NotchFogCanyon"
+        },
+        {
+            "id": "Grimmchild2"
+        },
+        {
+            "id": "Flame1"
+        },
+        {
+            "id": "SoulEater"
+        },
+        {
+            "id": "Flame2"
+        },
+        {
+            "id": "Flame3"
+        },
+        {
+            "id": "LittleFool"
+        },
+        {
+            "id": "ColosseumBronze"
+        },
+        {
+            "id": "WaywardCompass"
+        },
+        {
+            "id": "Sprintmaster"
+        },
+        {
+            "id": "TroupeMasterGrimm"
+        },
+        {
+            "id": "FragileStrength"
+        },
+        {
+            "id": "NotchSalubra4"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

@@ -1,111 +1,265 @@
 {
     "categoryName": "106% TE",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "TransClaw",
-        "BrettaRescued",
-        "CityGateOpen",
-        "EnterSanctum",
-        "EnterSoulMaster",
-        "DesolateDive",
-        "StoreroomsStation",
-        "CrystalHeart",
-        "DescendingDark",
-        "RestingGroundsStation",
-        "ElegantKey",
-        "EnterAnyDream",
-        "SoulTyrantEssence",
-        "Flukenest",
-        "DungDefender",
-        "TollBenchBasin",
-        "BrokenVessel",
-        "MonarchWings",
-        "EnterAnyDream",
-        "FailedChampionEssence",
-        "CycloneSlash",
-        "NightmareLantern",
-        "ShapeOfUnn",
-        "VesselFragCrossroadsLift",
-        "MaskShardEnragedGuardian",
-        "Ore2",
-        "DeepFocus",
-        "GrubGreenpathCornifer",
-        "GreatSlash",
-        "VesselFragKingsStation",
-        "KingsBrand",
-        "ShadeCloak",
-        "MaskShardMawlek",
-        "VesselFragment5",
-        "NotchGrimm",
-        "ElderHuEssence",
-        "MantisLords",
-        "MaskShardFungalCore",
-        "Uumuu",
-        "MaskShardStoneSanctuary",
-        "HowlingWraiths",
-        "LoveKey",
-        "GrubDeepnestMimics",
-        "GrubQueensGardensBelowStag",
-        "MarmuEssence",
-        "EnterAnyDream",
-        "Weaversong",
-        "TramPass",
-        "Ore3",
-        "VesselFragGarpedes",
-        "HiveEntry",
-        "Hiveblood",
-        "MarkothEssence",
-        "QuickSlash",
-        "Collector",
-        "GrubCitySpire",
-        "BlackKnightTrans",
-        "NailUpgrade3",
-        "WhiteDefenderEssence",
-        "ColosseumBronzeUnlocked",
-        "ColosseumSilverUnlocked",
-        "ColosseumGoldUnlocked",
-        "ColosseumGoldExit",
-        "GreyMournerSeerAscended",
-        "FlowerQuest",
-        "WhiteFragmentLeft",
-        "GrubberflysElegy",
-        "NailUpgrade4",
-        "LifebloodCore",
-        "WhitePalaceEntry",
-        "Kingsoul",
-        "VoidHeart",
-        "EnterNKG",
-        "NightmareKingGrimm",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "FuryOfTheFallen"
+        },
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "TransClaw"
+        },
+        {
+            "id": "BrettaRescued"
+        },
+        {
+            "id": "CityGateOpen"
+        },
+        {
+            "id": "EnterSanctum"
+        },
+        {
+            "id": "EnterSoulMaster"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "CrystalHeart",
+            "name": "[1U] %s"
+        },
+        {
+            "id": "DescendingDark"
+        },
+        {
+            "id": "RestingGroundsStation"
+        },
+        {
+            "id": "ElegantKey"
+        },
+        {
+            "id": "EnterAnyDream",
+            "name": "Tyrant Dream Entry"
+        },
+        {
+            "id": "SoulTyrantEssence"
+        },
+        {
+            "id": "Flukenest"
+        },
+        {
+            "id": "DungDefender"
+        },
+        {
+            "id": "TollBenchBasin"
+        },
+        {
+            "id": "BrokenVessel"
+        },
+        {
+            "id": "MonarchWings"
+        },
+        {
+            "id": "EnterAnyDream",
+            "name": "FC Dream Entry"
+        },
+        {
+            "id": "FailedChampionEssence"
+        },
+        {
+            "id": "CycloneSlash"
+        },
+        {
+            "id": "NightmareLantern"
+        },
+        {
+            "id": "ShapeOfUnn"
+        },
+        {
+            "id": "VesselFragCrossroadsLift"
+        },
+        {
+            "id": "MaskShardEnragedGuardian"
+        },
+        {
+            "id": "Ore2",
+            "name": "Crown Pale Ore"
+        },
+        {
+            "id": "DeepFocus"
+        },
+        {
+            "id": "GrubGreenpathCornifer",
+            "name": "Grub 20"
+        },
+        {
+            "id": "GreatSlash"
+        },
+        {
+            "id": "VesselFragKingsStation",
+            "name": "[2U] %s"
+        },
+        {
+            "id": "KingsBrand",
+            "name": "Charm + %s"
+        },
+        {
+            "id": "ShadeCloak",
+            "name": "[1U] %s"
+        },
+        {
+            "id": "MaskShardMawlek",
+            "name": "Bretta + BMawlek"
+        },
+        {
+            "id": "VesselFragment5",
+            "name": "Sly Fragment"
+        },
+        {
+            "id": "NotchGrimm"
+        },
+        {
+            "id": "ElderHuEssence"
+        },
+        {
+            "id": "MantisLords"
+        },
+        {
+            "id": "MaskShardFungalCore"
+        },
+        {
+            "id": "Uumuu"
+        },
+        {
+            "id": "MaskShardStoneSanctuary"
+        },
+        {
+            "id": "HowlingWraiths"
+        },
+        {
+            "id": "LoveKey"
+        },
+        {
+            "id": "GrubDeepnestMimics"
+        },
+        {
+            "id": "GrubQueensGardensBelowStag",
+            "name": "QG Arena Grub"
+        },
+        {
+            "id": "MarmuEssence"
+        },
+        {
+            "id": "EnterAnyDream",
+            "name": "Herrah Dream Entry"
+        },
+        {
+            "id": "Weaversong"
+        },
+        {
+            "id": "TramPass"
+        },
+        {
+            "id": "Ore3",
+            "name": "Nosk"
+        },
+        {
+            "id": "VesselFragGarpedes"
+        },
+        {
+            "id": "HiveEntry"
+        },
+        {
+            "id": "Hiveblood"
+        },
+        {
+            "id": "MarkothEssence"
+        },
+        {
+            "id": "QuickSlash"
+        },
+        {
+            "id": "Collector"
+        },
+        {
+            "id": "GrubCitySpire"
+        },
+        {
+            "id": "BlackKnightTrans"
+        },
+        {
+            "id": "NailUpgrade3"
+        },
+        {
+            "id": "WhiteDefenderEssence"
+        },
+        {
+            "id": "ColosseumBronzeUnlocked",
+            "name": "Begin Colo"
+        },
+        {
+            "id": "ColosseumSilverUnlocked",
+            "name": "Colo1"
+        },
+        {
+            "id": "ColosseumGoldUnlocked",
+            "name": "Colo2"
+        },
+        {
+            "id": "ColosseumGoldExit",
+            "name": "Colo3"
+        },
+        {
+            "id": "GreyMournerSeerAscended",
+            "name": "Grey Mourner"
+        },
+        {
+            "id": "FlowerQuest"
+        },
+        {
+            "id": "WhiteFragmentLeft"
+        },
+        {
+            "id": "GrubberflysElegy",
+            "name": "Iselda + GFE"
+        },
+        {
+            "id": "NailUpgrade4"
+        },
+        {
+            "id": "LifebloodCore"
+        },
+        {
+            "id": "WhitePalaceEntry"
+        },
+        {
+            "id": "Kingsoul"
+        },
+        {
+            "id": "VoidHeart"
+        },
+        {
+            "id": "EnterNKG",
+            "name": "Enter NKG"
+        },
+        {
+            "id": "NightmareKingGrimm"
+        },
+        {
+            "id": "HollowKnightDreamnail",
+            "name": "THK"
+        }
     ],
-    "names": {
-        "CrystalHeart": "[1U] %s",
-        "EnterAnyDream": [
-            "Tyrant Dream Entry",
-            "FC Dream Entry",
-            "Herrah Dream Entry"
-        ],
-        "Ore2": "Crown Pale Ore",
-        "GrubGreenpathCornifer": "Grub 20",
-        "VesselFragKingsStation": "[2U] %s",
-        "KingsBrand": "Charm + %s",
-        "ShadeCloak": "[1U] %s",
-        "MaskShardMawlek": "Bretta + BMawlek",
-        "VesselFragment5": "Sly Fragment",
-        "GrubQueensGardensBelowStag": "QG Arena Grub",
-        "Ore3": "Nosk",
-        "ColosseumBronzeUnlocked": "Begin Colo",
-        "ColosseumSilverUnlocked": "Colo1",
-        "ColosseumGoldUnlocked": "Colo2",
-        "ColosseumGoldExit": "Colo3",
-        "GreyMournerSeerAscended": "Grey Mourner",
-        "GrubberflysElegy": "Iselda + GFE",
-        "EnterNKG": "Enter NKG",
-        "HollowKnightDreamnail": "THK"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Radiance",

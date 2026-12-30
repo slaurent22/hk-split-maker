@@ -1,33 +1,69 @@
 {
     "categoryName": "7 Equips",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "Compass",
-        "SilkSpear",
-        "DruidsEye",
-        "BellBeast",
-        "StraightPin",
-        "SavedFleaHuntersMarch",
-        "OnObtainMemoryLocket",
-        "SavedFleaDeepDocksSprint",
-        "Lace1Trans",
-        "SavedFleaFarFieldsTrap",
-        "OnObtainMemoryLocket",
-        "WardingBell",
-        "SavedFleaDeepDocksBellway",
-        "SavedFleaMarrow",
-        "ShardPendant",
-        "CaravanTroupeGreymoor",
-        "OnObtainMemoryLocket",
-        "ManualSplit"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "MossMotherTrans"
+        },
+        {
+            "id": "Compass"
+        },
+        {
+            "id": "SilkSpear"
+        },
+        {
+            "id": "DruidsEye"
+        },
+        {
+            "id": "BellBeast"
+        },
+        {
+            "id": "StraightPin"
+        },
+        {
+            "id": "SavedFleaHuntersMarch"
+        },
+        {
+            "id": "OnObtainMemoryLocket"
+        },
+        {
+            "id": "SavedFleaDeepDocksSprint"
+        },
+        {
+            "id": "Lace1Trans"
+        },
+        {
+            "id": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "id": "OnObtainMemoryLocket"
+        },
+        {
+            "id": "WardingBell"
+        },
+        {
+            "id": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "id": "SavedFleaMarrow"
+        },
+        {
+            "id": "ShardPendant"
+        },
+        {
+            "id": "CaravanTroupeGreymoor"
+        },
+        {
+            "id": "OnObtainMemoryLocket"
+        },
+        {
+            "id": "ManualSplit",
+            "icon": "HunterCrest",
+            "name": "7 Equips (%s)"
+        }
     ],
-    "names": {
-        "ManualSplit": ["7 Equips (%s)"]
-    },
-    "icons": {
-        "ManualSplit": ["HunterCrest"]
-    },
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {
         "7 Equips Subcategory": "No Major Glitches"

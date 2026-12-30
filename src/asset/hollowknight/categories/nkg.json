@@ -1,35 +1,79 @@
 {
     "categoryName": "NKG%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "NotchShrumalOgres",
-        "MantisClaw",
-        "BlueLake",
-        "DreamNail",
-        "NightmareLantern",
-        "GorgeousHusk",
-        "Lemm2",
-        "Grimmchild",
-        "CrystalGuardian1",
-        "CrystalHeart",
-        "ElegantKey",
-        "ShadeSoul",
-        "Grimmchild2",
-        "Flame3",
-        "TroupeMasterGrimm",
-        "BrummFlame",
-        "TramPass",
-        "Flame2",
-        "EnterNKG",
-        "NightmareKingGrimm"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "NotchShrumalOgres"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "NightmareLantern"
+        },
+        {
+            "id": "GorgeousHusk"
+        },
+        {
+            "id": "Lemm2"
+        },
+        {
+            "id": "Grimmchild"
+        },
+        {
+            "id": "CrystalGuardian1"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "ElegantKey"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "Grimmchild2"
+        },
+        {
+            "id": "Flame3",
+            "name": "Resting Grounds Flame"
+        },
+        {
+            "id": "TroupeMasterGrimm"
+        },
+        {
+            "id": "BrummFlame"
+        },
+        {
+            "id": "TramPass"
+        },
+        {
+            "id": "Flame2",
+            "name": "Hive Flame"
+        },
+        {
+            "id": "EnterNKG",
+            "name": "Enter NKG"
+        },
+        {
+            "id": "NightmareKingGrimm"
+        }
     ],
-    "names": {
-        "EnterNKG": "Enter NKG",
-        "Flame3": "Resting Grounds Flame",
-        "Flame2": "Hive Flame"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

@@ -1,16 +1,36 @@
 {
     "categoryName": "Low% Spelless",
-    "splitIds": [
-        "GruzMother",
-        "Mask1",
-        "DreamNail",
-        "MantisClaw",
-        "Hegemol",
-        "BlackKnight",
-        "Lurien",
-        "CrystalHeart",
-        "Uumuu",
-        "Monomon"
+    "splits": [
+        {
+            "id": "GruzMother"
+        },
+        {
+            "id": "Mask1"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "BlackKnight"
+        },
+        {
+            "id": "Lurien"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "Uumuu"
+        },
+        {
+            "id": "Monomon"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

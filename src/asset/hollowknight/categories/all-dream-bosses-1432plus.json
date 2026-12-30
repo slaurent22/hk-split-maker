@@ -1,63 +1,144 @@
 {
     "categoryName": "All Dream Bosses",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "BrettaRescued",
-        "EnterSanctum",
-        "DesolateDive",
-        "StoreroomsStation",
-        "CrystalHeart",
-        "BlueLake",
-        "DreamNail",
-        "NightmareLantern",
-        "Flame2",
-        "ShadeSoul",
-        "SoulTyrantEssence",
-        "Flukenest",
-        "DungDefender",
-        "BrokenVessel",
-        "LostKinEssence",
-        "FailedChampionEssence",
-        "Grimmchild2",
-        "TransFlame3",
-        "KingsBrand",
-        "ShadeCloak",
-        "TroupeMasterGrimm",
-        "EnterAnyDream",
-        "WhiteFragmentLeft",
-        "EnterAnyDream",
-        "GalienEssence",
-        "Zote2",
-        "TransFlame3",
-        "EnterAnyDream",
-        "WhiteDefenderEssence",
-        "ColosseumBronzeUnlocked",
-        "ZoteKilled",
-        "GreyPrinceEssence",
-        "WhitePalaceEntry",
-        "Kingsoul",
-        "VoidHeart",
-        "NightmareKingGrimm",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "BrettaRescued"
+        },
+        {
+            "id": "EnterSanctum"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "CrystalHeart",
+            "name": "[2U] %s"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "NightmareLantern",
+            "name": "[1D] Nightmare Lantern"
+        },
+        {
+            "id": "Flame2",
+            "name": "[2U,1D] Storerooms Grimmkin"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "SoulTyrantEssence"
+        },
+        {
+            "id": "Flukenest"
+        },
+        {
+            "id": "DungDefender"
+        },
+        {
+            "id": "BrokenVessel"
+        },
+        {
+            "id": "LostKinEssence"
+        },
+        {
+            "id": "FailedChampionEssence",
+            "name": "[2D] FC Essence"
+        },
+        {
+            "id": "Grimmchild2",
+            "name": "[3U,2D] %s"
+        },
+        {
+            "id": "TransFlame3",
+            "name": "Edge Grimmkin"
+        },
+        {
+            "id": "KingsBrand"
+        },
+        {
+            "id": "ShadeCloak",
+            "name": "[1D] %s"
+        },
+        {
+            "id": "TroupeMasterGrimm",
+            "name": "[2D] Grimm"
+        },
+        {
+            "id": "EnterAnyDream",
+            "name": "Monomon"
+        },
+        {
+            "id": "WhiteFragmentLeft"
+        },
+        {
+            "id": "EnterAnyDream",
+            "name": "Herrah"
+        },
+        {
+            "id": "GalienEssence"
+        },
+        {
+            "id": "Zote2"
+        },
+        {
+            "id": "TransFlame3",
+            "name": "Hive Grimmkin"
+        },
+        {
+            "id": "EnterAnyDream",
+            "name": "Lurien"
+        },
+        {
+            "id": "WhiteDefenderEssence"
+        },
+        {
+            "id": "ColosseumBronzeUnlocked",
+            "name": "Colo 1 Unlocked"
+        },
+        {
+            "id": "ZoteKilled",
+            "name": "Zote - Colosseum"
+        },
+        {
+            "id": "GreyPrinceEssence",
+            "name": "[1D,2D] GPZ Essence"
+        },
+        {
+            "id": "WhitePalaceEntry",
+            "name": "[1D] %s"
+        },
+        {
+            "id": "Kingsoul"
+        },
+        {
+            "id": "VoidHeart"
+        },
+        {
+            "id": "NightmareKingGrimm",
+            "name": "[1D] NKG"
+        },
+        {
+            "id": "HollowKnightDreamnail"
+        }
     ],
-    "names": {
-        "CrystalHeart": "[2U] %s",
-        "NightmareLantern": "[1D] Nightmare Lantern",
-        "Flame2": "[2U,1D] Storerooms Grimmkin",
-        "FailedChampionEssence": "[2D] FC Essence",
-        "Grimmchild2": "[3U,2D] %s",
-        "TransFlame3": ["Edge Grimmkin", "Hive Grimmkin"],
-        "ShadeCloak": "[1D] %s",
-        "TroupeMasterGrimm": "[2D] Grimm",
-        "EnterAnyDream": ["Monomon", "Herrah", "Lurien"],
-        "ColosseumBronzeUnlocked": "Colo 1 Unlocked",
-        "ZoteKilled": "Zote - Colosseum",
-        "GreyPrinceEssence": "[1D,2D] GPZ Essence",
-        "WhitePalaceEntry": "[1D] %s",
-        "NightmareKingGrimm": "[1D] NKG"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Radiance",

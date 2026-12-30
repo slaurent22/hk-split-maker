@@ -1,22 +1,54 @@
 {
     "categoryName": "Bath%",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStep",
-        "SavedFleaDeepDocksSprint",
-        "Lace1Trans",
-        "SavedFleaFarFieldsTrap",
-        "DeepDocksStation",
-        "SavedFleaDeepDocksBellway",
-        "SavedFleaHuntersMarch",
-        "SavedFleaMarrow",
-        "CaravanTroupeGreymoor",
-        "ClingGrip",
-        "SavedFleaKratt",
-        "MaggotsRemoved"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "MossMotherTrans"
+        },
+        {
+            "id": "SilkSpearTrans"
+        },
+        {
+            "id": "MarrowBell"
+        },
+        {
+            "id": "SwiftStep"
+        },
+        {
+            "id": "SavedFleaDeepDocksSprint"
+        },
+        {
+            "id": "Lace1Trans"
+        },
+        {
+            "id": "SavedFleaFarFieldsTrap"
+        },
+        {
+            "id": "DeepDocksStation"
+        },
+        {
+            "id": "SavedFleaDeepDocksBellway"
+        },
+        {
+            "id": "SavedFleaHuntersMarch"
+        },
+        {
+            "id": "SavedFleaMarrow"
+        },
+        {
+            "id": "CaravanTroupeGreymoor"
+        },
+        {
+            "id": "ClingGrip"
+        },
+        {
+            "id": "SavedFleaKratt"
+        },
+        {
+            "id": "MaggotsRemoved"
+        }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {

@@ -1,26 +1,66 @@
 {
     "categoryName": "All Unbreakable Charms Steel Soul",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MegaMossCharger",
-        "MantisClaw",
-        "MantisLords",
-        "FragileStrength",
-        "DesolateDive",
-        "ShamanStone",
-        "CrystalGuardian1",
-        "CrystalHeart",
-        "DreamNail",
-        "XeroEssence",
-        "GorbEssence",
-        "KingdomsEdgeEntry",
-        "KingsStationStation",
-        "GorgeousHusk",
-        "BlackKnight",
-        "Lemm2",
-        "AllUnbreakables"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MegaMossCharger"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "MantisLords"
+        },
+        {
+            "id": "FragileStrength"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "ShamanStone"
+        },
+        {
+            "id": "CrystalGuardian1"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "XeroEssence"
+        },
+        {
+            "id": "GorbEssence"
+        },
+        {
+            "id": "KingdomsEdgeEntry"
+        },
+        {
+            "id": "KingsStationStation"
+        },
+        {
+            "id": "GorgeousHusk"
+        },
+        {
+            "id": "BlackKnight"
+        },
+        {
+            "id": "Lemm2"
+        },
+        {
+            "id": "AllUnbreakables"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

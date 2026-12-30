@@ -1,17 +1,39 @@
 {
     "categoryName": "Who%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BlueLake",
-        "TransGorgeousHusk",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "QueensGardensEntry",
-        "QueensGardensPostArenaTransition",
-        "GrubQueensGardensUpper"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "TransGorgeousHusk"
+        },
+        {
+            "id": "LumaflyLantern"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "QueensGardensEntry"
+        },
+        {
+            "id": "QueensGardensPostArenaTransition"
+        },
+        {
+            "id": "GrubQueensGardensUpper"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

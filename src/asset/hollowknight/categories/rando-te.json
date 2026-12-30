@@ -1,7 +1,11 @@
 {
     "categoryName": "Randomizer TE",
     "startTriggeringAutosplit": "RandoWake",
-    "splitIds": ["HollowKnightDreamnail"],
+    "splits": [
+        {
+            "id": "HollowKnightDreamnail"
+        }
+    ],
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Radiance",

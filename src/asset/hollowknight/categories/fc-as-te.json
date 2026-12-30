@@ -1,33 +1,87 @@
 {
     "categoryName": "Forgotten Corners AS TE",
-    "splitIds": [
-        "CrystalHeart",
-        "VengefulSpirit",
-        "MothwingCloak",
-        "IsmasTear",
-        "MantisClaw",
-        "DreamNail",
-        "MonarchWings",
-        "GalienEssence",
-        "Hegemol",
-        "ShamanStone",
-        "DesolateDive",
-        "DreamGate",
-        "DescendingDark",
-        "DashSlash",
-        "Lurien",
-        "ShadeCloak",
-        "LoveKey",
-        "Monomon",
-        "KingsBrand",
-        "CycloneSlash",
-        "ShadeSoul",
-        "GreatSlash",
-        "DreamNail2",
-        "HowlingWraiths",
-        "AbyssShriek",
-        "VoidHeart",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "IsmasTear"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "MonarchWings"
+        },
+        {
+            "id": "GalienEssence"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "ShamanStone"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "DreamGate"
+        },
+        {
+            "id": "DescendingDark"
+        },
+        {
+            "id": "DashSlash"
+        },
+        {
+            "id": "Lurien"
+        },
+        {
+            "id": "ShadeCloak"
+        },
+        {
+            "id": "LoveKey"
+        },
+        {
+            "id": "Monomon"
+        },
+        {
+            "id": "KingsBrand"
+        },
+        {
+            "id": "CycloneSlash"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "GreatSlash"
+        },
+        {
+            "id": "DreamNail2"
+        },
+        {
+            "id": "HowlingWraiths"
+        },
+        {
+            "id": "AbyssShriek"
+        },
+        {
+            "id": "VoidHeart"
+        },
+        {
+            "id": "HollowKnightDreamnail"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

@@ -1,14 +1,30 @@
 {
     "categoryName": "Any% Steel Soul",
-    "splitIds": [
-        "KingsPass",
-        "FungalWastesEntry",
-        "MenuClaw",
-        "MothwingCloak",
-        "BlueLake",
-        "DreamNail",
-        "DreamGate",
-        "Dreamer3"
+    "splits": [
+        {
+            "id": "KingsPass"
+        },
+        {
+            "id": "FungalWastesEntry"
+        },
+        {
+            "id": "MenuClaw"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "DreamGate"
+        },
+        {
+            "id": "Dreamer3"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

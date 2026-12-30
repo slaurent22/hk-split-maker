@@ -1,23 +1,39 @@
 {
     "categoryName": "Myla Flower",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "RestingGroundsStation",
-        "EnterSanctum",
-        "DesolateDive",
-        "CrystalPeakEntry",
-        "CrystalHeart",
-        "ManualSplit"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "RestingGroundsStation"
+        },
+        {
+            "id": "EnterSanctum"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "CrystalPeakEntry"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "ManualSplit",
+            "icon": "HasDelicateFlower",
+            "name": "Myla Flower (Manual Split)"
+        }
     ],
-    "names": {
-        "ManualSplit": "Myla Flower (Manual Split)"
-    },
-    "icons": {
-        "ManualSplit": "HasDelicateFlower"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Mods",
     "pauseOnMainMenu": true

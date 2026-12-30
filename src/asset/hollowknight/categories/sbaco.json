@@ -1,47 +1,129 @@
 {
     "categoryName": "Salubra's Blessing% ACO",
-    "splitIds": [
-        "BaldurShell",
-        "Weaversong",
-        "HeavyBlow",
-        "Dashmaster",
-        "GlowingWomb",
-        "DefendersCrest",
-        "SpellTwister",
-        "Sprintmaster",
-        "Hiveblood",
-        "SharpShadow",
-        "GatheringSwarm",
-        "Grimmchild",
-        "NailmastersGlory",
-        "StalwartShell",
-        "MarkOfPride",
-        "QuickFocus",
-        "QuickSlash",
-        "ThornsOfAgony",
-        "SoulCatcher",
-        "Dreamshield",
-        "SporeShroom",
-        "JonisBlessing",
-        "WaywardCompass",
-        "ShamanStone",
-        "DeepFocus",
-        "LifebloodCore",
-        "LifebloodHeart",
-        "SoulEater",
-        "GrubberflysElegy",
-        "FuryOfTheFallen",
-        "SteadyBody",
-        "ShapeOfUnn",
-        "DreamWielder",
-        "Flukenest",
-        "Longnail",
-        "VoidHeart",
-        "FragileStrength",
-        "FragileGreed",
-        "FragileHeart",
-        "Grubsong",
-        "SalubrasBlessing"
+    "splits": [
+        {
+            "id": "BaldurShell"
+        },
+        {
+            "id": "Weaversong"
+        },
+        {
+            "id": "HeavyBlow"
+        },
+        {
+            "id": "Dashmaster"
+        },
+        {
+            "id": "GlowingWomb"
+        },
+        {
+            "id": "DefendersCrest"
+        },
+        {
+            "id": "SpellTwister"
+        },
+        {
+            "id": "Sprintmaster"
+        },
+        {
+            "id": "Hiveblood"
+        },
+        {
+            "id": "SharpShadow"
+        },
+        {
+            "id": "GatheringSwarm"
+        },
+        {
+            "id": "Grimmchild"
+        },
+        {
+            "id": "NailmastersGlory"
+        },
+        {
+            "id": "StalwartShell"
+        },
+        {
+            "id": "MarkOfPride"
+        },
+        {
+            "id": "QuickFocus"
+        },
+        {
+            "id": "QuickSlash"
+        },
+        {
+            "id": "ThornsOfAgony"
+        },
+        {
+            "id": "SoulCatcher"
+        },
+        {
+            "id": "Dreamshield"
+        },
+        {
+            "id": "SporeShroom"
+        },
+        {
+            "id": "JonisBlessing"
+        },
+        {
+            "id": "WaywardCompass"
+        },
+        {
+            "id": "ShamanStone"
+        },
+        {
+            "id": "DeepFocus"
+        },
+        {
+            "id": "LifebloodCore"
+        },
+        {
+            "id": "LifebloodHeart"
+        },
+        {
+            "id": "SoulEater"
+        },
+        {
+            "id": "GrubberflysElegy"
+        },
+        {
+            "id": "FuryOfTheFallen"
+        },
+        {
+            "id": "SteadyBody"
+        },
+        {
+            "id": "ShapeOfUnn"
+        },
+        {
+            "id": "DreamWielder"
+        },
+        {
+            "id": "Flukenest"
+        },
+        {
+            "id": "Longnail"
+        },
+        {
+            "id": "VoidHeart"
+        },
+        {
+            "id": "FragileStrength"
+        },
+        {
+            "id": "FragileGreed"
+        },
+        {
+            "id": "FragileHeart"
+        },
+        {
+            "id": "Grubsong"
+        },
+        {
+            "id": "SalubrasBlessing"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

@@ -1,14 +1,20 @@
 {
     "categoryName": "True Ending",
-    "splitIds": [
-        "KingsPass",
-        "CrossroadsStation",
-        "Dreamer3",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "KingsPass",
+            "icon": "VoidHeart"
+        },
+        {
+            "id": "CrossroadsStation"
+        },
+        {
+            "id": "Dreamer3"
+        },
+        {
+            "id": "HollowKnightDreamnail"
+        }
     ],
-    "icons": {
-        "KingsPass": "VoidHeart"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Radiance",

@@ -1,11 +1,19 @@
 {
     "categoryName": "Gaslight, Gatekeep, Girlboss",
-    "splitIds": ["NightmareLantern", "CityGateOpen", "MetEmilitia"],
-    "names": {
-        "NightmareLantern": "Gaslight",
-        "CityGateOpen": "Gatekeep",
-        "MetEmilitia": "Girlboss"
-    },
+    "splits": [
+        {
+            "id": "NightmareLantern",
+            "name": "Gaslight"
+        },
+        {
+            "id": "CityGateOpen",
+            "name": "Gatekeep"
+        },
+        {
+            "id": "MetEmilitia",
+            "name": "Girlboss"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

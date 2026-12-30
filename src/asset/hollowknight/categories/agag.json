@@ -1,50 +1,138 @@
 {
     "categoryName": "Elegy%",
-    "splitIds": [
-        "GrubCrystalPeaksMimics",
-        "GrubCrystalPeaksCrushers",
-        "GrubCrystalPeaksCrown",
-        "GrubCrystalPeaksCrystalHeart",
-        "GrubCrystalPeaksBottomLever",
-        "GrubCrystalPeaksSpikes",
-        "GrubCrystalPeaksMound",
-        "GrubRestingGroundsCrypts",
-        "GrubCityGuardHouse",
-        "GrubCityBelowLoveTower",
-        "GrubCityCollectorAll",
-        "GrubKingdomsEdgeCenter",
-        "GrubKingdomsEdgeOro",
-        "GrubHiveExternal",
-        "GrubHiveInternal",
-        "GrubWaterwaysHwurmps",
-        "GrubWaterwaysIsma",
-        "GrubBasinWings",
-        "GrubBasinDive",
-        "GrubCliffsBaldurShell",
-        "GrubGreenpathMossKnight",
-        "GrubGreenpathCornifer",
-        "GrubGreenpathHunter",
-        "GrubGreenpathVesselFragment",
-        "GrubQueensGardensUpper",
-        "GrubQueensGardensWhiteLady",
-        "GrubQueensGardensBelowStag",
-        "GrubDeepnestDark",
-        "GrubDeepnestBeastsDen",
-        "GrubCrossroadsGuarded",
-        "GrubCrossroadsWall",
-        "GrubCrossroadsSpikes",
-        "GrubCitySanctum",
-        "GrubCityBelowSanctum",
-        "GrubWaterwaysCenter",
-        "GrubCitySpire",
-        "GrubCrossroadsVengefly",
-        "GrubCrossroadsAcid",
-        "GrubFogCanyonArchives",
-        "GrubFungalBouncy",
-        "GrubFungalSporeShroom",
-        "GrubDeepnestMimics",
-        "GrubDeepnestSpikes",
-        "GrubDeepnestNosk"
+    "splits": [
+        {
+            "id": "GrubCrystalPeaksMimics"
+        },
+        {
+            "id": "GrubCrystalPeaksCrushers"
+        },
+        {
+            "id": "GrubCrystalPeaksCrown"
+        },
+        {
+            "id": "GrubCrystalPeaksCrystalHeart"
+        },
+        {
+            "id": "GrubCrystalPeaksBottomLever"
+        },
+        {
+            "id": "GrubCrystalPeaksSpikes"
+        },
+        {
+            "id": "GrubCrystalPeaksMound"
+        },
+        {
+            "id": "GrubRestingGroundsCrypts"
+        },
+        {
+            "id": "GrubCityGuardHouse"
+        },
+        {
+            "id": "GrubCityBelowLoveTower"
+        },
+        {
+            "id": "GrubCityCollectorAll"
+        },
+        {
+            "id": "GrubKingdomsEdgeCenter"
+        },
+        {
+            "id": "GrubKingdomsEdgeOro"
+        },
+        {
+            "id": "GrubHiveExternal"
+        },
+        {
+            "id": "GrubHiveInternal"
+        },
+        {
+            "id": "GrubWaterwaysHwurmps"
+        },
+        {
+            "id": "GrubWaterwaysIsma"
+        },
+        {
+            "id": "GrubBasinWings"
+        },
+        {
+            "id": "GrubBasinDive"
+        },
+        {
+            "id": "GrubCliffsBaldurShell"
+        },
+        {
+            "id": "GrubGreenpathMossKnight"
+        },
+        {
+            "id": "GrubGreenpathCornifer"
+        },
+        {
+            "id": "GrubGreenpathHunter"
+        },
+        {
+            "id": "GrubGreenpathVesselFragment"
+        },
+        {
+            "id": "GrubQueensGardensUpper"
+        },
+        {
+            "id": "GrubQueensGardensWhiteLady"
+        },
+        {
+            "id": "GrubQueensGardensBelowStag"
+        },
+        {
+            "id": "GrubDeepnestDark"
+        },
+        {
+            "id": "GrubDeepnestBeastsDen"
+        },
+        {
+            "id": "GrubCrossroadsGuarded"
+        },
+        {
+            "id": "GrubCrossroadsWall"
+        },
+        {
+            "id": "GrubCrossroadsSpikes"
+        },
+        {
+            "id": "GrubCitySanctum"
+        },
+        {
+            "id": "GrubCityBelowSanctum"
+        },
+        {
+            "id": "GrubWaterwaysCenter"
+        },
+        {
+            "id": "GrubCitySpire"
+        },
+        {
+            "id": "GrubCrossroadsVengefly"
+        },
+        {
+            "id": "GrubCrossroadsAcid"
+        },
+        {
+            "id": "GrubFogCanyonArchives"
+        },
+        {
+            "id": "GrubFungalBouncy"
+        },
+        {
+            "id": "GrubFungalSporeShroom"
+        },
+        {
+            "id": "GrubDeepnestMimics"
+        },
+        {
+            "id": "GrubDeepnestSpikes"
+        },
+        {
+            "id": "GrubDeepnestNosk"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

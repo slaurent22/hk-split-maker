@@ -1,13 +1,27 @@
 {
     "categoryName": "Clawless Shade Cloak",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "KingdomsEdgeEntry",
-        "EnterHornet2",
-        "KingsBrand",
-        "ShadeCloak"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "KingdomsEdgeEntry"
+        },
+        {
+            "id": "EnterHornet2"
+        },
+        {
+            "id": "KingsBrand"
+        },
+        {
+            "id": "ShadeCloak"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

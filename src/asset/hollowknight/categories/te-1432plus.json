@@ -1,38 +1,102 @@
 {
     "categoryName": "True Ending",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "BlueLake",
-        "DreamNail",
-        "ElderHuEssence",
-        "MantisClaw",
-        "SpiritGladeOpen",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "HowlingWraiths",
-        "NoEyesEssence",
-        "GorbEssence",
-        "BrokenVessel",
-        "LostKinEssence",
-        "DreamGate",
-        "KingsBrand",
-        "AbyssShriek",
-        "ShadeCloak",
-        "MarkothEssence",
-        "Lurien",
-        "FailedChampionEssence",
-        "Monomon",
-        "TollBenchQG",
-        "MarmuEssence",
-        "WhiteFragmentLeft",
-        "GalienEssence",
-        "Hegemol",
-        "WhitePalaceEntry",
-        "Kingsoul",
-        "VoidHeart",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "ElderHuEssence"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "SpiritGladeOpen"
+        },
+        {
+            "id": "LumaflyLantern"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "HowlingWraiths"
+        },
+        {
+            "id": "NoEyesEssence"
+        },
+        {
+            "id": "GorbEssence"
+        },
+        {
+            "id": "BrokenVessel"
+        },
+        {
+            "id": "LostKinEssence"
+        },
+        {
+            "id": "DreamGate"
+        },
+        {
+            "id": "KingsBrand"
+        },
+        {
+            "id": "AbyssShriek"
+        },
+        {
+            "id": "ShadeCloak"
+        },
+        {
+            "id": "MarkothEssence"
+        },
+        {
+            "id": "Lurien"
+        },
+        {
+            "id": "FailedChampionEssence"
+        },
+        {
+            "id": "Monomon"
+        },
+        {
+            "id": "TollBenchQG"
+        },
+        {
+            "id": "MarmuEssence"
+        },
+        {
+            "id": "WhiteFragmentLeft"
+        },
+        {
+            "id": "GalienEssence"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "WhitePalaceEntry"
+        },
+        {
+            "id": "Kingsoul"
+        },
+        {
+            "id": "VoidHeart"
+        },
+        {
+            "id": "HollowKnightDreamnail"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

@@ -1,29 +1,75 @@
 {
     "categoryName": "Glutton%",
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "GreymoorBell",
-        "MoorwingTrans",
-        "ClingGripTrans",
-        "Widow",
-        "ShellwoodBell",
-        "Act2Started",
-        "MetMergwin",
-        "CollectedWhitewardKey",
-        "Clawline",
-        "Crustnut",
-        "BeastCrest",
-        "MossberryStew",
-        "VintageNectar",
-        "PickledMuckmaggot",
-        "DeliveredCouriersRasher",
-        "GreatTasteReward"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "MossMotherTrans"
+        },
+        {
+            "id": "SilkSpearTrans"
+        },
+        {
+            "id": "MarrowBell"
+        },
+        {
+            "id": "SwiftStepTrans"
+        },
+        {
+            "id": "Lace1Trans"
+        },
+        {
+            "id": "DriftersCloakTrans"
+        },
+        {
+            "id": "GreymoorBell"
+        },
+        {
+            "id": "MoorwingTrans"
+        },
+        {
+            "id": "ClingGripTrans"
+        },
+        {
+            "id": "Widow"
+        },
+        {
+            "id": "ShellwoodBell"
+        },
+        {
+            "id": "Act2Started"
+        },
+        {
+            "id": "MetMergwin"
+        },
+        {
+            "id": "CollectedWhitewardKey"
+        },
+        {
+            "id": "Clawline"
+        },
+        {
+            "id": "Crustnut"
+        },
+        {
+            "id": "BeastCrest"
+        },
+        {
+            "id": "MossberryStew"
+        },
+        {
+            "id": "VintageNectar"
+        },
+        {
+            "id": "PickledMuckmaggot"
+        },
+        {
+            "id": "DeliveredCouriersRasher"
+        },
+        {
+            "id": "GreatTasteReward"
+        }
     ],
     "gameName": "Hollow Knight: Silksong Category Extensions",
     "variables": {

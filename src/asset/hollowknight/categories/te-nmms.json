@@ -1,18 +1,42 @@
 {
     "categoryName": "True Ending",
-    "splitIds": [
-        "AncestralMound",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "Dashmaster",
-        "BlueLake",
-        "DreamNail",
-        "DreamGate",
-        "ShadeSoul",
-        "VoidHeart",
-        "Dreamer3",
-        "HollowKnightDreamnail"
+    "splits": [
+        {
+            "id": "AncestralMound"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "Dashmaster"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "DreamGate"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "VoidHeart"
+        },
+        {
+            "id": "Dreamer3"
+        },
+        {
+            "id": "HollowKnightDreamnail"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

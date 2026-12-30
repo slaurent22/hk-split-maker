@@ -1,13 +1,13 @@
 {
     "categoryName": "Trial of the Fool",
     "startTriggeringAutosplit": "ColosseumGoldEntry",
-    "splitIds": ["ManualSplit"],
-    "names": {
-        "ManualSplit": "Fool (manual split)"
-    },
-    "icons": {
-        "ManualSplit": "ColosseumGold"
-    },
+    "splits": [
+        {
+            "id": "ManualSplit",
+            "icon": "ColosseumGold",
+            "name": "Fool (manual split)"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight",
     "pauseOnMainMenu": true

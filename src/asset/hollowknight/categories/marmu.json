@@ -1,15 +1,33 @@
 {
     "categoryName": "Marmu%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "DeepnestSpa",
-        "QueensGardensEntry",
-        "QueensGardensStation",
-        "DreamNail",
-        "Marmu"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "DeepnestSpa"
+        },
+        {
+            "id": "QueensGardensEntry"
+        },
+        {
+            "id": "QueensGardensStation"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "Marmu"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

@@ -5,130 +5,298 @@
         "All Bosses Version": "1.0",
         "All Bosses Acts": "Act 2"
     },
-    "splitIds": [
-        "StartNewGame",
-        "MossMotherTrans",
-        "SilkSpearTrans",
-        "-BellBeast",
-        "MarrowBell",
-        "SwiftStepTrans",
-        "Lace1Trans",
-        "DriftersCloakTrans",
-        "-FourthChorus",
-        "-FarFieldsStation",
-        "GreymoorBell",
-        "-Moorwing",
-        "EnterShellwood",
-        "ClingGripTrans",
-        "SisterSplinterTrans",
-        "Widow",
-        "BellhartBell",
-        "-NeedleUpgrade1",
-        "ShellwoodBell",
-        "-BlastedStepsStation",
-        "Act2Started",
-        "EnterCogworkDancers",
-        "-CogworkDancers",
-        "EnterCogworkCore",
-        "EnterWhisperingVaults",
-        "TrobbioTrans",
-        "PostClawlineArenaTrans",
-        "EnterSongclave",
-        "-CollectedWhitewardKey",
-        "-SongclaveBell",
-        "-Menu",
-        "VaultkeepersMelodyTrans",
-        "-GrandBellwayStation",
-        "-GrandBellwayTube",
-        "Menu",
-        "-SlabStation",
-        "EnterMountFay",
-        "FaydownCloakTrans",
-        "-GreatConchflies",
-        "NeedleStrikeTrans",
-        "RagingConchflyTrans",
-        "-Voltvyrm",
-        "Menu",
-        "Menu",
-        "-SecondSentinelAwoken",
-        "-HighHallsTube",
-        "EnterHighHallsArena",
-        "ConductorsMelodyMenu",
-        "-BilewaterStation",
-        "EnterMist",
-        "LeaveMist",
-        "PhantomTrans",
-        "-SeenShakraSinnersRoad",
-        "Lugoli",
-        "-EnterWeavenestAtla",
-        "Menu",
-        "-SeenShakraBilewater",
-        "EnterHuntersMarch",
-        "-ShakraMapBuyout",
-        "Menu",
-        "TrailsEndTrans",
-        "-Groal",
-        "-SlabKeyApostate",
-        "EnterGreymoor",
-        "EnterWispThicket",
-        "Menu",
-        "SkullTyrant1",
-        "-SlabKeyIndolent",
-        "Menu",
-        "-FirstSinner",
-        "TransitionExcludingDiscontinuities",
-        "-SavageBeastfly2",
-        "TransitionExcludingDiscontinuities",
-        "-Forebrothers",
-        "Menu",
-        "CollectedSurgeonsKey",
-        "-TheUnravelled",
-        "TransitionExcludingDiscontinuities",
-        "-BenchAny",
-        "EnterSecondSentinel",
-        "-SecondSentinel",
-        "BellwayTrans",
-        "Broodmother",
-        "ArchitectsMelodyTrans",
-        "EnterLace2",
-        "PostLace2ArenaTrans",
-        "EndingSplit"
+    "splits": [
+        {
+            "id": "StartNewGame"
+        },
+        {
+            "id": "MossMotherTrans"
+        },
+        {
+            "id": "SilkSpearTrans"
+        },
+        {
+            "id": "-BellBeast"
+        },
+        {
+            "id": "MarrowBell"
+        },
+        {
+            "id": "SwiftStepTrans"
+        },
+        {
+            "id": "Lace1Trans"
+        },
+        {
+            "id": "DriftersCloakTrans"
+        },
+        {
+            "id": "-FourthChorus"
+        },
+        {
+            "id": "-FarFieldsStation"
+        },
+        {
+            "id": "GreymoorBell"
+        },
+        {
+            "id": "-Moorwing"
+        },
+        {
+            "id": "EnterShellwood"
+        },
+        {
+            "id": "ClingGripTrans"
+        },
+        {
+            "id": "SisterSplinterTrans"
+        },
+        {
+            "id": "Widow"
+        },
+        {
+            "id": "BellhartBell"
+        },
+        {
+            "id": "-NeedleUpgrade1"
+        },
+        {
+            "id": "ShellwoodBell"
+        },
+        {
+            "id": "-BlastedStepsStation"
+        },
+        {
+            "id": "Act2Started"
+        },
+        {
+            "id": "EnterCogworkDancers"
+        },
+        {
+            "id": "-CogworkDancers"
+        },
+        {
+            "id": "EnterCogworkCore"
+        },
+        {
+            "id": "EnterWhisperingVaults"
+        },
+        {
+            "id": "TrobbioTrans"
+        },
+        {
+            "id": "PostClawlineArenaTrans"
+        },
+        {
+            "id": "EnterSongclave",
+            "name": "(Cogheart) %s"
+        },
+        {
+            "id": "-CollectedWhitewardKey"
+        },
+        {
+            "id": "-SongclaveBell"
+        },
+        {
+            "id": "-Menu",
+            "name": "Songclave Ventrica SQ"
+        },
+        {
+            "id": "VaultkeepersMelodyTrans",
+            "name": "(Jubi, Pins) %s"
+        },
+        {
+            "id": "-GrandBellwayStation"
+        },
+        {
+            "id": "-GrandBellwayTube",
+            "name": "(Bench) %s"
+        },
+        {
+            "id": "Menu",
+            "name": "(2U) Needle 2 SQ"
+        },
+        {
+            "id": "-SlabStation"
+        },
+        {
+            "id": "EnterMountFay"
+        },
+        {
+            "id": "FaydownCloakTrans"
+        },
+        {
+            "id": "-GreatConchflies",
+            "name": "(1D, 2U) %s"
+        },
+        {
+            "id": "NeedleStrikeTrans"
+        },
+        {
+            "id": "RagingConchflyTrans"
+        },
+        {
+            "id": "-Voltvyrm"
+        },
+        {
+            "id": "Menu",
+            "name": "Volt Filament SQ"
+        },
+        {
+            "id": "Menu",
+            "name": "(1U) Cogheart SQ"
+        },
+        {
+            "id": "-SecondSentinelAwoken"
+        },
+        {
+            "id": "-HighHallsTube"
+        },
+        {
+            "id": "EnterHighHallsArena"
+        },
+        {
+            "id": "ConductorsMelodyMenu",
+            "name": "%s SQ"
+        },
+        {
+            "id": "-BilewaterStation",
+            "name": "(Dono) %s"
+        },
+        {
+            "id": "EnterMist"
+        },
+        {
+            "id": "LeaveMist"
+        },
+        {
+            "id": "PhantomTrans"
+        },
+        {
+            "id": "-SeenShakraSinnersRoad",
+            "name": "(Spear, Bell Beast) %s"
+        },
+        {
+            "id": "Lugoli"
+        },
+        {
+            "id": "-EnterWeavenestAtla",
+            "name": "(1D) %s"
+        },
+        {
+            "id": "Menu",
+            "name": "Moss Mothers SQ"
+        },
+        {
+            "id": "-SeenShakraBilewater",
+            "name": "(Bell Beast) %s"
+        },
+        {
+            "id": "EnterHuntersMarch",
+            "name": "(4D, Bench) %s"
+        },
+        {
+            "id": "-ShakraMapBuyout"
+        },
+        {
+            "id": "Menu",
+            "name": "Savage Beastfly 1 SQ"
+        },
+        {
+            "id": "TrailsEndTrans",
+            "name": "(4U) %s"
+        },
+        {
+            "id": "-Groal"
+        },
+        {
+            "id": "-SlabKeyApostate"
+        },
+        {
+            "id": "EnterGreymoor",
+            "name": "Enter Shakra"
+        },
+        {
+            "id": "EnterWispThicket"
+        },
+        {
+            "id": "Menu",
+            "name": "Father of the Flame SQ"
+        },
+        {
+            "id": "SkullTyrant1"
+        },
+        {
+            "id": "-SlabKeyIndolent",
+            "name": "(2D) %s"
+        },
+        {
+            "id": "Menu",
+            "name": "Key of Heretic SQ"
+        },
+        {
+            "id": "-FirstSinner"
+        },
+        {
+            "id": "TransitionExcludingDiscontinuities",
+            "name": "First Sinner Exit"
+        },
+        {
+            "id": "-SavageBeastfly2",
+            "name": "(1D, Spear, 4D) %s"
+        },
+        {
+            "id": "TransitionExcludingDiscontinuities",
+            "name": "Savage Beastfly 2 Exit"
+        },
+        {
+            "id": "-Forebrothers"
+        },
+        {
+            "id": "Menu",
+            "name": "Forebrothers SQ"
+        },
+        {
+            "id": "CollectedSurgeonsKey"
+        },
+        {
+            "id": "-TheUnravelled"
+        },
+        {
+            "id": "TransitionExcludingDiscontinuities",
+            "name": "The Unravelled Exit"
+        },
+        {
+            "id": "-BenchAny",
+            "name": "(2U) Songclave Bench"
+        },
+        {
+            "id": "EnterSecondSentinel",
+            "name": "(Wish, 1U) %s"
+        },
+        {
+            "id": "-SecondSentinel"
+        },
+        {
+            "id": "BellwayTrans",
+            "name": "(Dono, TPE, Wish, 1D, 1U) Enter the Slab"
+        },
+        {
+            "id": "Broodmother"
+        },
+        {
+            "id": "ArchitectsMelodyTrans"
+        },
+        {
+            "id": "EnterLace2"
+        },
+        {
+            "id": "PostLace2ArenaTrans"
+        },
+        {
+            "id": "EndingSplit",
+            "name": "Grand Mother Silk"
+        }
     ],
-    "names": {
-        "EnterSongclave": "(Cogheart) %s",
-        "Menu": [
-            "Songclave Ventrica SQ",
-            "(2U) Needle 2 SQ",
-            "Volt Filament SQ",
-            "(1U) Cogheart SQ",
-            "Moss Mothers SQ",
-            "Savage Beastfly 1 SQ",
-            "Father of the Flame SQ",
-            "Key of Heretic SQ",
-            "Forebrothers SQ"
-        ],
-        "VaultkeepersMelodyTrans": "(Jubi, Pins) %s",
-        "GrandBellwayTube": "(Bench) %s",
-        "GreatConchflies": "(1D, 2U) %s",
-        "ConductorsMelodyMenu": "%s SQ",
-        "BilewaterStation": "(Dono) %s",
-        "SeenShakraSinnersRoad": "(Spear, Bell Beast) %s",
-        "EnterWeavenestAtla": "(1D) %s",
-        "SeenShakraBilewater": "(Bell Beast) %s",
-        "EnterHuntersMarch": "(4D, Bench) %s",
-        "TrailsEndTrans": "(4U) %s",
-        "EnterGreymoor": "Enter Shakra",
-        "SlabKeyIndolent": "(2D) %s",
-        "TransitionExcludingDiscontinuities": [
-            "First Sinner Exit",
-            "Savage Beastfly 2 Exit",
-            "The Unravelled Exit"
-        ],
-        "SavageBeastfly2": "(1D, Spear, 4D) %s",
-        "BenchAny": "(2U) Songclave Bench",
-        "EnterSecondSentinel": "(Wish, 1U) %s",
-        "BellwayTrans": "(Dono, TPE, Wish, 1D, 1U) Enter the Slab",
-        "EndingSplit": "Grand Mother Silk"
-    },
     "gameName": "Hollow Knight: Silksong"
 }

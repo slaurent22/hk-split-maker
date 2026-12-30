@@ -1,22 +1,54 @@
 {
     "categoryName": "Any% Steel Soul",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "TramPass",
-        "KingsStationStation",
-        "GruzMother",
-        "DreamNail",
-        "BeastsDenTrapBench",
-        "Hegemol",
-        "WatcherChandelier",
-        "BlackKnight",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "Uumuu",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "TramPass"
+        },
+        {
+            "id": "KingsStationStation"
+        },
+        {
+            "id": "GruzMother"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "BeastsDenTrapBench"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "WatcherChandelier"
+        },
+        {
+            "id": "BlackKnight"
+        },
+        {
+            "id": "LumaflyLantern"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "Uumuu"
+        },
+        {
+            "id": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

@@ -1,15 +1,33 @@
 {
     "categoryName": "Enraged Guardian%",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "BlueLake",
-        "GorgeousHusk",
-        "LumaflyLantern",
-        "CrystalGuardian1",
-        "CrystalGuardian2"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "GorgeousHusk"
+        },
+        {
+            "id": "LumaflyLantern"
+        },
+        {
+            "id": "CrystalGuardian1"
+        },
+        {
+            "id": "CrystalGuardian2"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

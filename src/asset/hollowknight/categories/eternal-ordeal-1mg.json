@@ -1,19 +1,45 @@
 {
     "categoryName": "Eternal Ordeal% 1mg",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "MantisClaw",
-        "EnterSanctum",
-        "DesolateDive",
-        "CrystalHeart",
-        "DreamNail",
-        "ShadeSoul",
-        "MonarchWings",
-        "Flukenest",
-        "EternalOrdealUnlocked",
-        "EternalOrdealAchieved"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "EnterSanctum"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "MonarchWings"
+        },
+        {
+            "id": "Flukenest"
+        },
+        {
+            "id": "EternalOrdealUnlocked"
+        },
+        {
+            "id": "EternalOrdealAchieved"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions"

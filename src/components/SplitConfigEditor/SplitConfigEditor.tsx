@@ -8,6 +8,7 @@ import { cn } from "../../lib/cn";
 import type { Config } from "../../lib/lss";
 import EditorLoading from "../EditorLoading";
 import { LABELS } from "../labels";
+import { stringifyConfig } from "../SplitMaker/utils/stringifyConfig";
 import tryParseConfig from "../SplitMaker/utils/tryParseConfig";
 import OffsetPill from "./OffsetPill";
 import SplitConfigUIEditor from "./SplitConfigUIEditor";
@@ -64,8 +65,8 @@ export default function SplitConfigEditor(props: Props): ReactNode {
     }
     try {
       const currentConfig = JSON5.parse<Config>(currentValue);
-      currentConfig.splitIds.push(split.value);
-      editorRef.current.setValue(`${JSON.stringify(currentConfig, null, 4)}\n`);
+      currentConfig.splits.push({ id: split.value });
+      editorRef.current.setValue(`${stringifyConfig(currentConfig)}\n`);
     } catch (e) {
       console.error("Failed to parse config from editor:", e);
     }
@@ -104,7 +105,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
           {parsedConfigResult.success === true && (
             <>
               <span className="text-primary-light text-base font-bold">
-                total of {parsedConfigResult.parsedConfig.splitIds?.length ?? 0}{" "}
+                total of {parsedConfigResult.parsedConfig.splits?.length ?? 0}{" "}
                 splits
               </span>
               <OffsetPill

@@ -1,28 +1,72 @@
 {
     "categoryName": "All Whispering Roots",
-    "splitIds": [
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "DreamNail",
-        "MantisClaw",
-        "TreeMantisVillage",
-        "TreeRestingGrounds",
-        "TreeWaterways",
-        "TreeCity",
-        "LumaflyLantern",
-        "TreePeak",
-        "CrystalHeart",
-        "TreeCliffs",
-        "TreeCrossroads",
-        "TreeMound",
-        "TreeLegEater",
-        "TreeGlade",
-        "TreeQueensGardens",
-        "TreeGreenpath",
-        "TreeDeepnest",
-        "TreeHive",
-        "TreeKingdomsEdge"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "TreeMantisVillage"
+        },
+        {
+            "id": "TreeRestingGrounds"
+        },
+        {
+            "id": "TreeWaterways"
+        },
+        {
+            "id": "TreeCity"
+        },
+        {
+            "id": "LumaflyLantern"
+        },
+        {
+            "id": "TreePeak"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "TreeCliffs"
+        },
+        {
+            "id": "TreeCrossroads"
+        },
+        {
+            "id": "TreeMound"
+        },
+        {
+            "id": "TreeLegEater"
+        },
+        {
+            "id": "TreeGlade"
+        },
+        {
+            "id": "TreeQueensGardens"
+        },
+        {
+            "id": "TreeGreenpath"
+        },
+        {
+            "id": "TreeDeepnest"
+        },
+        {
+            "id": "TreeHive"
+        },
+        {
+            "id": "TreeKingdomsEdge"
+        }
     ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",

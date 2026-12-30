@@ -1,65 +1,132 @@
 {
     "categoryName": "All Charm Notches",
-    "splitIds": [
-        "FuryOfTheFallen",
-        "VengefulSpirit",
-        "EnterGreenpath",
-        "MothwingCloak",
-        "NotchShrumalOgres",
-        "Dashmaster",
-        "MantisClaw",
-        "Lemm2",
-        "SpellTwister",
-        "DesolateDive",
-        "StoreroomsStation",
-        "SlyKey",
-        "CrystalHeart",
-        "DeepFocus",
-        "NotchSalubra1",
-        "DreamNail",
-        "BaldurShell",
-        "NightmareLantern",
-        "Grimmchild",
-        "NotchFogCanyon",
-        "ShadeSoul",
-        "Flame2",
-        "ThornsOfAgony",
-        "Flame1",
-        "SoulEater",
-        "KingdomsEdgeEntry",
-        "LittleFool",
-        "ColosseumBronze",
-        "AllCharmNotchesLemm2CP",
-        "NotchGrimm",
-        "GlowingWomb",
-        "FragileStrength",
-        "SporeShroom",
-        "QuickFocus",
-        "NotchSalubra4"
+    "splits": [
+        {
+            "id": "FuryOfTheFallen",
+            "name": "%s (1)"
+        },
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "MothwingCloak"
+        },
+        {
+            "id": "NotchShrumalOgres",
+            "name": "%s [4]"
+        },
+        {
+            "id": "Dashmaster",
+            "name": "%s (3)"
+        },
+        {
+            "id": "MantisClaw"
+        },
+        {
+            "id": "Lemm2"
+        },
+        {
+            "id": "SpellTwister",
+            "name": "%s (4)"
+        },
+        {
+            "id": "DesolateDive"
+        },
+        {
+            "id": "StoreroomsStation"
+        },
+        {
+            "id": "SlyKey"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "DeepFocus",
+            "name": "%s (5)"
+        },
+        {
+            "id": "NotchSalubra1",
+            "name": "%s [5]"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "BaldurShell",
+            "name": "%s (8)"
+        },
+        {
+            "id": "NightmareLantern"
+        },
+        {
+            "id": "Grimmchild",
+            "name": "%s (9)"
+        },
+        {
+            "id": "NotchFogCanyon",
+            "name": "%s [6]"
+        },
+        {
+            "id": "ShadeSoul"
+        },
+        {
+            "id": "Flame2",
+            "name": "Crystal Peaks Flame"
+        },
+        {
+            "id": "ThornsOfAgony",
+            "name": "%s (10)"
+        },
+        {
+            "id": "Flame1",
+            "name": "King's Pass Flame"
+        },
+        {
+            "id": "SoulEater",
+            "name": "%s (11)"
+        },
+        {
+            "id": "KingdomsEdgeEntry"
+        },
+        {
+            "id": "LittleFool"
+        },
+        {
+            "id": "ColosseumBronze",
+            "name": "%s [7]"
+        },
+        {
+            "id": "AllCharmNotchesLemm2CP"
+        },
+        {
+            "id": "NotchGrimm",
+            "name": "%s [8]"
+        },
+        {
+            "id": "GlowingWomb",
+            "name": "%s (17)"
+        },
+        {
+            "id": "FragileStrength",
+            "name": "Leg Eater (20)"
+        },
+        {
+            "id": "SporeShroom",
+            "name": "%s (21)"
+        },
+        {
+            "id": "QuickFocus",
+            "name": "Salubra Charms (25)"
+        },
+        {
+            "id": "NotchSalubra4",
+            "name": "%s [11]"
+        }
     ],
-    "names": {
-        "FuryOfTheFallen": "%s (1)",
-        "Dashmaster": "%s (3)",
-        "SpellTwister": "%s (4)",
-        "DeepFocus": "%s (5)",
-        "BaldurShell": "%s (8)",
-        "Grimmchild": "%s (9)",
-        "ThornsOfAgony": "%s (10)",
-        "SoulEater": "%s (11)",
-        "WaywardCompass": "Dirtmouth Shopping (16)",
-        "GlowingWomb": "%s (17)",
-        "FragileStrength": "Leg Eater (20)",
-        "SporeShroom": "%s (21)",
-        "QuickFocus": "Salubra Charms (25)",
-        "NotchShrumalOgres": "%s [4]",
-        "NotchSalubra1": "%s [5]",
-        "NotchFogCanyon": "%s [6]",
-        "ColosseumBronze": "%s [7]",
-        "NotchGrimm": "%s [8]",
-        "NotchSalubra4": "%s [11]",
-        "Flame2": "Crystal Peaks Flame",
-        "Flame1": "King's Pass Flame"
-    },
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

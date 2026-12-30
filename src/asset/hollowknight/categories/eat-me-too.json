@@ -1,6 +1,16 @@
 {
     "categoryName": "Eat Me Too",
-    "splitIds": ["VengefulSpirit", "EnterGreenpath", "PlayerDeath"],
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "EnterGreenpath"
+        },
+        {
+            "id": "PlayerDeath"
+        }
+    ],
     "endTriggeringAutosplit": true,
     "gameName": "Hollow Knight Category Extensions",
     "pauseOnMainMenu": true

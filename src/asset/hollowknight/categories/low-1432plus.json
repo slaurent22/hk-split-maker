@@ -1,22 +1,54 @@
 {
     "categoryName": "Low%",
-    "splitIds": [
-        "VengefulSpirit",
-        "FungalWastesEntry",
-        "TransClaw",
-        "DeepnestSpa",
-        "Menu",
-        "DeepnestStation",
-        "DreamNail",
-        "WatcherChandelier",
-        "Lurien",
-        "LemmShopExit",
-        "LumaflyLantern",
-        "CrystalHeart",
-        "Hegemol",
-        "UumuuEncountered",
-        "Monomon",
-        "UnchainedHollowKnight"
+    "splits": [
+        {
+            "id": "VengefulSpirit"
+        },
+        {
+            "id": "FungalWastesEntry"
+        },
+        {
+            "id": "TransClaw"
+        },
+        {
+            "id": "DeepnestSpa"
+        },
+        {
+            "id": "Menu"
+        },
+        {
+            "id": "DeepnestStation"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "WatcherChandelier"
+        },
+        {
+            "id": "Lurien"
+        },
+        {
+            "id": "LemmShopExit"
+        },
+        {
+            "id": "LumaflyLantern"
+        },
+        {
+            "id": "CrystalHeart"
+        },
+        {
+            "id": "Hegemol"
+        },
+        {
+            "id": "UumuuEncountered"
+        },
+        {
+            "id": "Monomon"
+        },
+        {
+            "id": "UnchainedHollowKnight"
+        }
     ],
     "endTriggeringAutosplit": false,
     "endingSplit": {

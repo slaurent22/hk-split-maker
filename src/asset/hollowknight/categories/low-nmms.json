@@ -1,22 +1,36 @@
 {
     "categoryName": "Low%",
-    "splitIds": [
-        "CrossroadsStation",
-        "QueensStationStation",
-        "GreenpathStation",
-        "BlueLake",
-        "DreamNail",
-        "KingsStationStation",
-        "MaskFragment1",
-        "EnterAnyDream",
-        "Dreamer3"
+    "splits": [
+        {
+            "id": "CrossroadsStation"
+        },
+        {
+            "id": "QueensStationStation"
+        },
+        {
+            "id": "GreenpathStation"
+        },
+        {
+            "id": "BlueLake"
+        },
+        {
+            "id": "DreamNail"
+        },
+        {
+            "id": "KingsStationStation"
+        },
+        {
+            "id": "MaskFragment1"
+        },
+        {
+            "id": "EnterAnyDream",
+            "name": "Enter Lurien"
+        },
+        {
+            "id": "Dreamer3",
+            "icon": "Lurien"
+        }
     ],
-    "names": {
-        "EnterAnyDream": "Enter Lurien"
-    },
-    "icons": {
-        "Dreamer3": "Lurien"
-    },
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Hollow Knight",

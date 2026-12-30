@@ -1,9 +1,17 @@
 {
     "categoryName": "Any%",
-    "splitIds": ["KingsPass", "CrossroadsStation", "Dreamer3"],
-    "icons": {
-        "KingsPass": "VoidHeart"
-    },
+    "splits": [
+        {
+            "id": "KingsPass",
+            "icon": "VoidHeart"
+        },
+        {
+            "id": "CrossroadsStation"
+        },
+        {
+            "id": "Dreamer3"
+        }
+    ],
     "endTriggeringAutosplit": false,
     "endingSplit": {
         "name": "Hollow Knight",

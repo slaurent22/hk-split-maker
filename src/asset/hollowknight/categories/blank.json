@@ -1,6 +1,6 @@
 {
     "categoryName": "Category Name",
-    "splitIds": [],
+    "splits": [],
     "endTriggeringAutosplit": false,
     "gameName": "Hollow Knight"
 }
