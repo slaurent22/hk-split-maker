@@ -3,8 +3,8 @@
   Since the name "splits" is taken, we'll call the complete configuration "category".
   Not entirely true in terms of LiveSplit naming, but close enough.
 */
-import HKCategoryDirectory from "../asset/hollowknight/categories/category-directory.json";
-import SSCategoryDirectory from "../asset/silksong/categories/category-directory.json";
+import HKCategoryDirectory from "../asset/hollowknight/category-directory.json";
+import SSCategoryDirectory from "../asset/silksong/category-directory.json";
 import type { Game } from "../lib/game-param";
 
 export interface CategoryDefinition {
@@ -35,10 +35,7 @@ export function getCategoryDirectory(game: Game): CategoryDirectory {
 }
 
 const categoryModules = import.meta.glob<CatContent>(
-  [
-    "../asset/*/categories/*.json",
-    "!../asset/*/categories/category-directory.json",
-  ],
+  ["../asset/*/categories/*.json"],
   { import: "default" },
 );
 

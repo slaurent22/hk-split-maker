@@ -13,8 +13,8 @@ interface CategoryDefinition {
 type CategoryDirectory = Record<string, Array<CategoryDefinition>>;
 
 const DIRECTORIES = {
-  HOLLOWKNIGHT: "./src/asset/hollowknight/categories/category-directory.json",
-  SILKSONG: "./src/asset/silksong/categories/category-directory.json",
+  HOLLOWKNIGHT: "./src/asset/hollowknight/category-directory.json",
+  SILKSONG: "./src/asset/silksong/category-directory.json",
 };
 
 // Builds the text a category is sorted by:
