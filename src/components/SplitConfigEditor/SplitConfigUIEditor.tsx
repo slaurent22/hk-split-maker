@@ -8,6 +8,7 @@ import AddAutosplit from "./AddAutosplit";
 import AddFirstAutosplit from "./AddFirstAutosplit";
 import EndTriggeringAutosplit from "./EndTriggeringAutosplit";
 import SingleAutosplitSelect from "./SingleAutosplitSelect";
+import StartTriggeringAutosplit from "./StartTriggeringAutosplit";
 
 type SplitIdItemInterface = ItemInterface & { split: Split };
 
@@ -75,11 +76,18 @@ export default function SplitConfigUIEditor({
       {isLoading ? null : (
         <>
           {game === "hollowknight" && (
-            <EndTriggeringAutosplit
-              disabled={disabled}
-              onChange={onChange}
-              parsedConfig={config}
-            />
+            <>
+              <StartTriggeringAutosplit
+                disabled={disabled}
+                onChange={onChange}
+                parsedConfig={config}
+              />
+              <EndTriggeringAutosplit
+                disabled={disabled}
+                onChange={onChange}
+                parsedConfig={config}
+              />
+            </>
           )}
           {hasSplits(config) ? (
             <>

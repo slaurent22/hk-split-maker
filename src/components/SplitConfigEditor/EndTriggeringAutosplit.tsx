@@ -15,7 +15,7 @@ interface Option {
 }
 
 const OPTIONS: Array<Option> = [
-  { label: "Game ending / credits", value: false },
+  { label: "Default / game end", value: false },
   { label: "Last autosplit", value: true },
 ];
 

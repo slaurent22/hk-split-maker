@@ -26,7 +26,13 @@ type SplitOptionWithSubsplit = SplitOption & {
   subsplit: boolean;
 };
 
-function useSplitOption(splitId: string): SplitOptionWithSubsplit | undefined {
+export function useSplitOption(
+  splitId: string | undefined,
+): SplitOptionWithSubsplit | undefined {
+  const game = useCurrentGame();
+  if (!splitId) {
+    return undefined;
+  }
   let autosplitId = splitId;
   let subsplit = false;
   const subSplitMatch = SUB_SPLIT_RE.exec(autosplitId);
@@ -37,7 +43,6 @@ function useSplitOption(splitId: string): SplitOptionWithSubsplit | undefined {
     autosplitId = subSplitMatch.groups.name;
     subsplit = true;
   }
-  const game = useCurrentGame();
   const splitDefinitions =
     game === "hollowknight" ? hkSplitDefinitions : ssSplitDefinitions;
   const split = splitDefinitions.get(autosplitId);
@@ -99,6 +104,7 @@ export default function SingleAutosplitSelect({
   const startEditing = (): void => setIsEditing(true);
   const stopEditing = (): void => setIsEditing(false);
   const onSelectChange = (val: SplitOption | null): void => {
+    console.log("onSelectChange (SingleAutosplitSelect): ", val);
     splitSelectOnChange(val);
     stopEditing();
   };
