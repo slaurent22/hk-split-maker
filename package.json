@@ -11,6 +11,8 @@
         "biome-check": "biome check",
         "build": "vite build",
         "check-all": "npm run biome-check && npm run knip && npm run typecheck && npm run build && npm run test && npm run playwright",
+        "configs:check": "node tools/stringify-configs.ts --check \"src/asset/*/categories/*.json\"",
+        "configs:format": "node tools/stringify-configs.ts \"src/asset/*/categories/*.json\"",
         "format": "biome check --write --linter-enabled=false",
         "format-check": "biome check --linter-enabled=false",
         "gen-files": "tsx tools/gen-files.ts",
