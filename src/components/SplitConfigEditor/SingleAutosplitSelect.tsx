@@ -82,12 +82,15 @@ export default function SingleAutosplitSelect({
         ...parsedConfig,
         splits: [
           ...parsedConfig.splits.slice(0, index),
-          { id: `${value?.subsplit ? "-" : ""}${val.value}` },
+          {
+            ...split,
+            id: `${value?.subsplit ? "-" : ""}${val.value}`,
+          },
           ...parsedConfig.splits.slice(index + 1),
         ],
       });
     },
-    [index, onChange, parsedConfig, value],
+    [index, onChange, parsedConfig, split, value],
   );
   const name = value?.name ?? splitId;
   const startEditing = (): void => setIsEditing(true);
