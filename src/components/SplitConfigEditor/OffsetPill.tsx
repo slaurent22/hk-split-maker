@@ -30,8 +30,9 @@ export default function OffsetPill({
   const save = (event: FocusEvent<HTMLInputElement>): void => {
     if (draft !== null && draft !== offset && event.target.validity.valid) {
       onChange({
-        ...parsedConfig,
+        // keep offset first so it shows up at the top of the JSON
         offset: draft === DEFAULT_OFFSET ? undefined : draft,
+        ...parsedConfig,
       });
     }
     setDraft(null);
