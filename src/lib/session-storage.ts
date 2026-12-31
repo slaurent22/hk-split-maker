@@ -1,6 +1,5 @@
 export const SessionStorageKey = {
   AlertBannerDismissed: "AlertBannerDismissed",
-  RedesignNoticeDismissed: "RedesignNoticeDismissed",
 } as const;
 
 export type SessionStorageKey =
