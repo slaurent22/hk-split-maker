@@ -71,7 +71,7 @@ export default function StartTriggeringAutosplit({
                   type="radio"
                   value={String(value)}
                 />
-                <span className="block rounded-md px-3 py-1 transition-colors duration-200 peer-checked:bg-white/25 peer-focus-visible:outline-2 peer-focus-visible:outline-white hover:bg-white/10">
+                <span className="block rounded-md border border-gray-300 px-3 py-1 transition-colors duration-200 peer-checked:bg-white/25 peer-focus-visible:outline-2 peer-focus-visible:outline-white hover:bg-white/10">
                   {label}
                 </span>
               </label>
