@@ -82,28 +82,29 @@ export default function InputPanel({
         isGeneratingSplits={isDownloadLoading}
         isLoading={configInputIsLoading}
         onChange={onUserEdit}
+        toolbar={
+          game === "silksong" && (
+            <div className="flex items-center gap-2">
+              <Button
+                className="mr-1"
+                disabled={isDownloadLoading}
+                id="toggle-act1-start"
+                onClick={onToggleAct1Start}
+                size="small"
+                type="secondary"
+              >
+                <LuListStart aria-hidden="true" />
+                Toggle Autosave Start
+              </Button>
+              <button onClick={onToggleAct1StartInfoClick} type="button">
+                <span className="sr-only">Learn more</span>
+                <LuInfo size="1.5em" />
+              </button>
+            </div>
+          )
+        }
         value={configInput}
-      >
-        {game === "silksong" && (
-          <div className="flex items-center gap-2">
-            <Button
-              className="mr-1"
-              disabled={isDownloadLoading}
-              id="toggle-act1-start"
-              onClick={onToggleAct1Start}
-              size="small"
-              type="secondary"
-            >
-              <LuListStart aria-hidden="true" />
-              Toggle Autosave Start
-            </Button>
-            <button onClick={onToggleAct1StartInfoClick} type="button">
-              <span className="sr-only">Learn more</span>
-              <LuInfo size="1.5em" />
-            </button>
-          </div>
-        )}
-      </SplitConfigEditor>
+      />
     </Suspense>
   );
 }

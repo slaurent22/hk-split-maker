@@ -1,6 +1,6 @@
 import JSON5 from "json5";
 import type { editor } from "monaco-editor";
-import type { PropsWithChildren, ReactNode } from "react";
+import type { ReactNode } from "react";
 import { lazy, Suspense, useRef } from "react";
 import { Tab, TabList, TabPanel, Tabs } from "react-tabs";
 import { useCurrentGame } from "../../hooks";
@@ -17,10 +17,11 @@ import type { SplitOption } from "./SplitSelectOption";
 
 const SplitConfigJsonEditor = lazy(() => import("../SplitConfigJsonEditor"));
 
-interface Props extends PropsWithChildren {
+interface Props {
   isGeneratingSplits: boolean;
   isLoading: boolean;
   onChange: (value: string | undefined) => void;
+  toolbar?: ReactNode;
   value: string;
 }
 
@@ -93,31 +94,31 @@ export default function SplitConfigEditor(props: Props): ReactNode {
         ))}
       </TabList>
       <div className="bg-frosted desktop:p-8 flex flex-1 flex-col gap-4 rounded-sm rounded-tl-none px-2 py-6">
-        <div
-          className={cn(
-            "mb-3 flex flex-col items-baseline gap-3",
-            "desktop:flex-row desktop:mb-12",
-          )}
-        >
-          <h2>
-            <span className="text-2xl font-normal">List of splits</span>
-          </h2>
-          {parsedConfigResult.success === true && (
-            <>
-              <span className="text-primary-light text-base font-bold">
-                total of {parsedConfigResult.parsedConfig.splits?.length ?? 0}{" "}
-                splits
-              </span>
-              <OffsetPill
-                disabled={disabled}
-                onChange={onChangeParsedConfig}
-                parsedConfig={parsedConfigResult.parsedConfig}
-              />
-            </>
-          )}
-        </div>
-        {props.children}
-        <TabPanel selectedClassName="flex flex-1 flex-col">
+        <TabPanel selectedClassName="flex flex-1 flex-col gap-4">
+          <div
+            className={cn(
+              "mb-3 flex flex-col items-baseline gap-3",
+              "desktop:flex-row desktop:mb-12",
+            )}
+          >
+            <h2>
+              <span className="text-2xl font-normal">List of splits</span>
+            </h2>
+            {parsedConfigResult.success === true && (
+              <>
+                <span className="text-primary-light text-base font-bold">
+                  total of {parsedConfigResult.parsedConfig.splits?.length ?? 0}{" "}
+                  splits
+                </span>
+                <OffsetPill
+                  disabled={disabled}
+                  onChange={onChangeParsedConfig}
+                  parsedConfig={parsedConfigResult.parsedConfig}
+                />
+              </>
+            )}
+          </div>
+          {props.toolbar}
           {parsedConfigResult.success ? (
             <SplitConfigUIEditor
               config={parsedConfigResult.parsedConfig}
@@ -136,35 +137,38 @@ export default function SplitConfigEditor(props: Props): ReactNode {
             </div>
           )}
         </TabPanel>
-        <TabPanel selectedClassName="flex flex-1 flex-col">
-          <SplitSelect
-            disabled={disabled}
-            id={`split-select-${game}`}
-            onChange={onChangeSplitSelect}
-          />
-          <div
-            className={cn(
-              "relative h-100 min-w-full grow border border-white",
-              "[&_.monaco-editor]:bg-frosted!",
-              "[&_.monaco-editor_.margin]:bg-frosted!",
-              "[&_.monaco-editor-background]:bg-frosted!",
-            )}
-          >
-            {props.isLoading ? (
-              <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
-            ) : null}
-            {props.isGeneratingSplits ? (
-              <EditorLoading label={LABELS.GENERATING_SPLITS} />
-            ) : null}
-            <Suspense
-              fallback={<EditorLoading label={LABELS.LOADING_EDITOR} />}
+        <TabPanel selectedClassName="flex flex-1 flex-col gap-4">
+          {props.toolbar}
+          <div className="flex flex-1 flex-col">
+            <SplitSelect
+              disabled={disabled}
+              id={`split-select-${game}`}
+              onChange={onChangeSplitSelect}
+            />
+            <div
+              className={cn(
+                "relative h-100 min-w-full grow border border-white",
+                "[&_.monaco-editor]:bg-frosted!",
+                "[&_.monaco-editor_.margin]:bg-frosted!",
+                "[&_.monaco-editor-background]:bg-frosted!",
+              )}
             >
-              <SplitConfigJsonEditor
-                onChange={onChange}
-                onMount={handleEditorDidMount}
-                value={props.value}
-              />
-            </Suspense>
+              {props.isLoading ? (
+                <EditorLoading label={LABELS.LOADING_CONFIGURATION} />
+              ) : null}
+              {props.isGeneratingSplits ? (
+                <EditorLoading label={LABELS.GENERATING_SPLITS} />
+              ) : null}
+              <Suspense
+                fallback={<EditorLoading label={LABELS.LOADING_EDITOR} />}
+              >
+                <SplitConfigJsonEditor
+                  onChange={onChange}
+                  onMount={handleEditorDidMount}
+                  value={props.value}
+                />
+              </Suspense>
+            </div>
           </div>
         </TabPanel>
       </div>
