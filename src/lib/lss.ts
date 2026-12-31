@@ -67,7 +67,7 @@ interface ParsedSplitId {
   subsplit: boolean;
 }
 
-const DEFAULT_OFFSET = "00:00:00";
+export const DEFAULT_OFFSET = "00:00:00";
 
 export const SUB_SPLIT_RE = /-(?<name>.+)/u;
 
@@ -79,7 +79,6 @@ export function buildSplitsFileName(splitsConfig: Config | null): string {
     .toLowerCase() // Make file name compatible:
     .replace(/['"]/gu, "") // remove ' and "
     .replace(/[^a-z0-9]/giu, "_") // replace non-alphanum with _
-    .replace(/^_+|_+$/gu, "") // remove outer _
     .replace(/^_+|_+$/gu, "") // remove outer _
     .replace(/_{2,}/gu, "_"); // join multiple _
   let suffix = "";

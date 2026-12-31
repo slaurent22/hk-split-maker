@@ -18,7 +18,7 @@ The autosplits are ordered and correct.
 
 Use the [HK Split Maker web UI](https://hksplitmaker.com/)!
 You can load a builtin category or customize your own.
-Once the configuration is loaded or written, click Generate then Download.
+Once the configuration is loaded or written, click Download.
 Open the resulting lss file with LiveSplit.
 
 ## Development

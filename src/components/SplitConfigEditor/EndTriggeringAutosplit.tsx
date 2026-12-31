@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
-import { useCallback } from "react";
+import { LuFlag } from "react-icons/lu";
 import type { Config } from "../../lib/lss";
+import { useSplitOption } from "./SingleAutosplitSelect";
 
 interface Props {
   disabled: boolean;
@@ -8,37 +9,66 @@ interface Props {
   parsedConfig: Partial<Config>;
 }
 
+interface Option {
+  label: string;
+  value: boolean;
+}
+
+const OPTIONS: Array<Option> = [
+  { label: "Default / game end", value: false },
+  { label: "Last autosplit", value: true },
+];
+
 export default function EndTriggeringAutosplit({
   disabled,
   onChange,
   parsedConfig,
 }: Props): ReactNode {
-  const message = parsedConfig.endTriggeringAutosplit
-    ? "Time will end on last autosplit"
-    : "Time will end on game-ending/credits";
-  const inputOnChange = useCallback((): void => {
-    onChange({
-      ...parsedConfig,
-      endTriggeringAutosplit: !parsedConfig.endTriggeringAutosplit,
-    });
-  }, [parsedConfig, onChange]);
+  const selected = parsedConfig.endTriggeringAutosplit ?? false;
+
+  const lastAutosplit = parsedConfig.splits?.at(-1);
+  const lastAutosplitSelectOption = useSplitOption(lastAutosplit?.id);
+
   return (
-    <>
-      <div style={{ fontSize: "1.5em", margin: "5px" }}>
-        <input
-          checked={parsedConfig.endTriggeringAutosplit ?? false}
-          disabled={disabled}
-          id="end-triggering-autosplit"
-          onChange={inputOnChange}
-          type="checkbox"
-        />
-        <label htmlFor="end-triggering-autosplit">
-          End-triggering autosplit
-        </label>
+    <fieldset className="my-1 p-2 disabled:opacity-50" disabled={disabled}>
+      <legend className="sr-only">End timer on</legend>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <span
+          aria-hidden={true}
+          className="text-primary-light flex items-center gap-2"
+        >
+          <LuFlag />
+          End timer on
+        </span>
+        <div className="flex flex-wrap gap-1 rounded-lg border border-white/20 p-1">
+          {OPTIONS.map(({ label, value }: Option): ReactNode => {
+            let displayLabel = label;
+            if (value && lastAutosplitSelectOption) {
+              displayLabel = `${label} (${lastAutosplitSelectOption.name})`;
+            }
+            return (
+              <label className="cursor-pointer" key={label}>
+                <input
+                  checked={selected === value}
+                  className="peer sr-only"
+                  name="end-triggering-autosplit"
+                  onChange={(): void =>
+                    onChange({
+                      ...parsedConfig,
+                      endTriggeringAutosplit: value,
+                    })
+                  }
+                  type="radio"
+                  value={String(value)}
+                />
+                <span className="block rounded-md px-3 py-1 transition-colors duration-200 peer-checked:bg-white/25 peer-focus-visible:outline-2 peer-focus-visible:outline-white hover:bg-white/10">
+                  {displayLabel}
+                </span>
+              </label>
+            );
+          })}
+        </div>
       </div>
-      <div>
-        <span style={{ fontStyle: "italic" }}>{message}</span>
-      </div>
-    </>
+    </fieldset>
   );
 }

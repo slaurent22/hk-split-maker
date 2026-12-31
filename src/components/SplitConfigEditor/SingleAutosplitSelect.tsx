@@ -1,18 +1,22 @@
 import type { ReactNode } from "react";
-import { useCallback } from "react";
+import { useCallback, useState } from "react";
+import { LuPencil, LuPlay } from "react-icons/lu";
 import { useCurrentGame } from "../../hooks";
-import type { Config } from "../../lib/lss";
+import { cn } from "../../lib/cn";
+import type { Config, Split } from "../../lib/lss";
 import { SUB_SPLIT_RE } from "../../lib/lss";
 import {
   hkParseSplitsDefinitions,
   ssParseSplitsDefinitions,
 } from "../../lib/splits";
+import Tooltip from "../Tooltip";
 import AddAutosplit from "./AddAutosplit";
 import DeleteAutosplit from "./DeleteAutosplit";
 import MoveAnchor from "./MoveAnchor";
+import RenameSplit from "./RenameSplit";
+import SplitLabel from "./Splitlabel.tsx";
 import SplitSelect from "./SplitSelect";
 import type { SplitOption } from "./SplitSelectOption";
-import SubsplitIndicator from "./SubsplitIndicator";
 import ToggleSubsplit from "./ToggleSubsplit";
 
 const hkSplitDefinitions = hkParseSplitsDefinitions();
@@ -22,7 +26,13 @@ type SplitOptionWithSubsplit = SplitOption & {
   subsplit: boolean;
 };
 
-function useSplitOption(splitId: string): SplitOptionWithSubsplit | undefined {
+export function useSplitOption(
+  splitId: string | undefined,
+): SplitOptionWithSubsplit | undefined {
+  const game = useCurrentGame();
+  if (!splitId) {
+    return undefined;
+  }
   let autosplitId = splitId;
   let subsplit = false;
   const subSplitMatch = SUB_SPLIT_RE.exec(autosplitId);
@@ -33,7 +43,6 @@ function useSplitOption(splitId: string): SplitOptionWithSubsplit | undefined {
     autosplitId = subSplitMatch.groups.name;
     subsplit = true;
   }
-  const game = useCurrentGame();
   const splitDefinitions =
     game === "hollowknight" ? hkSplitDefinitions : ssSplitDefinitions;
   const split = splitDefinitions.get(autosplitId);
@@ -41,7 +50,9 @@ function useSplitOption(splitId: string): SplitOptionWithSubsplit | undefined {
     return undefined;
   }
   return {
+    group: split.group,
     label: split.description,
+    name: split.name,
     subsplit,
     tooltip: split.tooltip,
     value: split.id,
@@ -54,7 +65,7 @@ interface Props {
   index: number;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
-  splitId: string;
+  split: Split;
 }
 
 export default function SingleAutosplitSelect({
@@ -63,9 +74,13 @@ export default function SingleAutosplitSelect({
   index,
   onChange,
   parsedConfig,
-  splitId,
+  split,
 }: Props): ReactNode {
+  const game = useCurrentGame();
+  const isStartTrigger = game === "silksong" && index === 0;
+  const splitId = split.id;
   const value = useSplitOption(splitId);
+  const [isEditing, setIsEditing] = useState(false);
   const splitSelectOnChange = useCallback(
     (val: SplitOption | null): void => {
       if (!(parsedConfig.splits && val)) {
@@ -75,44 +90,136 @@ export default function SingleAutosplitSelect({
         ...parsedConfig,
         splits: [
           ...parsedConfig.splits.slice(0, index),
-          { id: `${value?.subsplit ? "-" : ""}${val.value}` },
+          {
+            ...split,
+            id: `${value?.subsplit ? "-" : ""}${val.value}`,
+          },
           ...parsedConfig.splits.slice(index + 1),
         ],
       });
     },
-    [index, onChange, parsedConfig, value],
+    [index, onChange, parsedConfig, split, value],
   );
+  const name = value?.name ?? splitId;
+  const startEditing = (): void => setIsEditing(true);
+  const stopEditing = (): void => setIsEditing(false);
+  const onSelectChange = (val: SplitOption | null): void => {
+    console.log("onSelectChange (SingleAutosplitSelect): ", val);
+    splitSelectOnChange(val);
+    stopEditing();
+  };
+
+  if (isStartTrigger) {
+    return (
+      <div>
+        <div className="relative my-2 flex min-h-16 cursor-grab items-center gap-1 py-2 lg:gap-2">
+          <MoveAnchor />
+          <span className="shrink-0 p-2">
+            <LuPlay aria-hidden={true} className="text-primary-light" />
+          </span>
+          <div className="flex min-w-0 flex-1 flex-col">
+            <span className="text-primary-light text-sm">Start timer on</span>
+            {isEditing ? (
+              <SplitSelect
+                autoFocus={true}
+                defaultMenuIsOpen={true}
+                disabled={disabled}
+                id={id}
+                onBlur={stopEditing}
+                onChange={onSelectChange}
+                value={value}
+              />
+            ) : (
+              <div className="flex min-w-0 items-center gap-4">
+                <SplitLabel group={value?.group} name={name} />
+                <Tooltip content="Change start trigger">
+                  <button
+                    aria-label={`Change start trigger, currently ${name}`}
+                    className="shrink-0 rounded-full p-2 transition-all duration-200 hover:bg-white/30 max-lg:absolute max-lg:top-0 max-lg:right-0"
+                    disabled={disabled}
+                    onClick={startEditing}
+                    type="button"
+                  >
+                    <LuPencil />
+                  </button>
+                </Tooltip>
+              </div>
+            )}
+          </div>
+        </div>
+        <AddAutosplit
+          index={index}
+          label={`Add split after ${name}`}
+          onChange={onChange}
+          parsedConfig={parsedConfig}
+        />
+      </div>
+    );
+  }
+
   return (
     <div>
       <div
-        style={{
-          alignItems: "center",
-          display: "flex",
-        }}
+        className={cn(
+          "relative flex min-h-16 cursor-grab items-center justify-between gap-1 lg:min-h-14 lg:gap-4",
+          isEditing && "my-2.5 min-h-11 lg:my-1.5 lg:min-h-11",
+        )}
       >
-        <MoveAnchor />
-        {value?.subsplit ? <SubsplitIndicator /> : null}
-        <SplitSelect
-          controlStyleOverrides={{ margin: "8px 8px 8px 8px" }}
-          disabled={disabled}
-          id={id}
-          onChange={splitSelectOnChange}
-          value={value}
-        />
-        <DeleteAutosplit
-          index={index}
-          onChange={onChange}
-          parsedConfig={parsedConfig}
-        />
-        <ToggleSubsplit
-          index={index}
-          onChange={onChange}
-          parsedConfig={parsedConfig}
-          subsplit={value?.subsplit}
-        />
+        <div className="flex w-full min-w-0 items-center gap-1 max-lg:*:static! lg:gap-2">
+          <MoveAnchor />
+          <ToggleSubsplit
+            index={index}
+            name={name}
+            onChange={onChange}
+            parsedConfig={parsedConfig}
+            subsplit={value?.subsplit}
+          />
+          {isEditing ? (
+            <SplitSelect
+              autoFocus={true}
+              defaultMenuIsOpen={true}
+              disabled={disabled}
+              id={id}
+              onBlur={stopEditing}
+              onChange={onSelectChange}
+              value={value}
+            />
+          ) : (
+            <div className="flex min-w-0 flex-col lg:flex-row lg:items-center lg:gap-4">
+              <SplitLabel group={value?.group} name={name} />
+              <Tooltip content={`Edit ${name}`}>
+                <button
+                  aria-label={`Edit ${name}`}
+                  className="shrink-0 rounded-full p-2 transition-all duration-200 hover:bg-white/30 max-lg:absolute max-lg:top-0 max-lg:right-0"
+                  disabled={disabled}
+                  onClick={startEditing}
+                  type="button"
+                >
+                  <LuPencil />
+                </button>
+              </Tooltip>
+              <RenameSplit
+                disabled={disabled}
+                index={index}
+                label={name}
+                onChange={onChange}
+                parsedConfig={parsedConfig}
+              />
+            </div>
+          )}
+        </div>
+        <div className={cn(!isEditing && "max-lg:self-end")}>
+          <DeleteAutosplit
+            index={index}
+            name={name}
+            onChange={onChange}
+            parsedConfig={parsedConfig}
+          />
+        </div>
       </div>
       <AddAutosplit
         index={index}
+        label={`Add split after ${name}`}
         onChange={onChange}
         parsedConfig={parsedConfig}
       />

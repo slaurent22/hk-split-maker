@@ -7,15 +7,18 @@ test.describe("entry", () => {
     await expect(page).toHaveTitle("HK Split Maker");
   });
 
-  test("has tabs and correct initial state", async ({ page }) => {
+  test("has game selection and correct initial state", async ({ page }) => {
     await page.goto("/");
 
-    const hollowKnightTab = page.getByRole("tab", { name: "Hollow Knight" });
-    await expect(hollowKnightTab).toBeVisible();
-    await expect(hollowKnightTab).toHaveAttribute("aria-selected", "true");
+    const gameGroup = page.getByRole("group", { name: "Select game" });
+    await expect(gameGroup).toBeVisible();
 
-    const silksongTab = page.getByRole("tab", { name: "Silksong" });
-    await expect(silksongTab).toBeVisible();
-    await expect(silksongTab).toHaveAttribute("aria-selected", "false");
+    const hollowKnight = gameGroup.getByRole("radio", {
+      name: "Hollow Knight",
+    });
+    const silksong = gameGroup.getByRole("radio", { name: "Silksong" });
+
+    await expect(hollowKnight).toBeChecked();
+    await expect(silksong).not.toBeChecked();
   });
 });

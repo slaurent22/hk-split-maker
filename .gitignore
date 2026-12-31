@@ -3,6 +3,7 @@ dist/
 coverage/
 .vscode/
 .DS_Store
+.idea/
 
 # Playwright
 /test-results/

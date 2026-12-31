@@ -22,6 +22,11 @@
             "!src/external-lib/**"
         ]
     },
+    "css": {
+        "parser": {
+            "tailwindDirectives": true
+        }
+    },
     "files": { "includes": ["**", "!!**/dist"] },
     "formatter": {
         "attributePosition": "auto",
@@ -191,8 +196,11 @@
                 "noSharedBranchCode": "error",
                 "noSinglePromiseInPromiseMethods": "error",
                 "noSubtractionComparison": "error",
+                "noTailwindConflictingClasses": "error",
+                "noTailwindLegacyImportant": "error",
+                "noTailwindLegacyUtilities": "error",
                 "noThisOutsideOfClass": "error",
-                "noUndeclaredClasses": "error",
+                "noUndeclaredClasses": "off",
                 "noUndeclaredCustomProperties": "error",
                 "noUninvokedArrayCallback": "error",
                 "noUnmodifiedLoopCondition": "error",
@@ -255,6 +263,11 @@
                 "useSimplifiedBooleanReturn": "error",
                 "useSingleTopLevelHeading": "error",
                 "useStringStartsEndsWith": "error",
+                "useTailwindShorthandClasses": "error",
+                "useTailwindSortedClasses": {
+                    "fix": "safe",
+                    "level": "warn"
+                },
                 "useTopLevelDescribe": "error",
                 "useUnaryMinus": "error",
                 "useValidCharacterComparison": "error",
@@ -263,7 +276,6 @@
             },
             "performance": {
                 "noAwaitInLoops": "error",
-                "noJsxPropsBind": "error",
                 "noNamespaceImport": "error",
                 "noReExportAll": "error",
                 "noSyncScripts": "error",

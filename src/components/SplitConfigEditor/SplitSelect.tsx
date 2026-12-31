@@ -13,9 +13,12 @@ import type { SplitOption } from "./SplitSelectOption";
 import SplitSelectOption from "./SplitSelectOption";
 
 interface Props {
+  autoFocus?: boolean;
   controlStyleOverrides?: CSSObjectWithLabel;
+  defaultMenuIsOpen?: boolean;
   disabled?: boolean;
   id: string;
+  onBlur?: () => void;
   onChange: (newValue: SplitOption | null) => void;
   value?: PropsValue<SplitOption>;
 }
@@ -27,9 +30,12 @@ const SPLIT_SELECT_COMPONENTS: SelectComponentsConfig<
 > = { Option: SplitSelectOption };
 
 export default function SplitSelect({
+  autoFocus,
   controlStyleOverrides,
+  defaultMenuIsOpen,
   disabled,
   id,
+  onBlur,
   onChange,
   value,
 }: Props): ReactNode {
@@ -44,10 +50,13 @@ export default function SplitSelect({
   );
   return (
     <BaseSelect<SplitOption>
+      autoFocus={autoFocus}
       components={SPLIT_SELECT_COMPONENTS}
       controlStyleOverrides={controlStyleOverrides}
+      defaultMenuIsOpen={defaultMenuIsOpen}
       id={id}
       isDisabled={disabled}
+      onBlur={onBlur}
       onChange={baseSelectOnChange}
       options={options}
       placeholder="Add autosplit: Select or type to search..."
