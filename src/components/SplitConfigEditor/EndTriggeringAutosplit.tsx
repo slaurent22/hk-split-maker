@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { LuFlag } from "react-icons/lu";
 import type { Config } from "../../lib/lss";
 import Tooltip from "../Tooltip";
+import { useSplitOption } from "./SingleAutosplitSelect";
 
 interface Props {
   disabled: boolean;
@@ -27,6 +28,7 @@ export default function EndTriggeringAutosplit({
   const selected = parsedConfig.endTriggeringAutosplit ?? false;
 
   const lastAutosplit = parsedConfig.splits?.at(-1);
+  const lastAutosplitSelectOption = useSplitOption(lastAutosplit?.id);
 
   return (
     <fieldset
@@ -45,8 +47,8 @@ export default function EndTriggeringAutosplit({
         <div className="flex flex-wrap gap-1 rounded-lg border border-white/20 p-1">
           {OPTIONS.map(({ label, value }: Option): ReactNode => {
             let displayLabel = label;
-            if (value && lastAutosplit) {
-              displayLabel = `${label} (${lastAutosplit.id})`;
+            if (value && lastAutosplitSelectOption) {
+              displayLabel = `${label} (${lastAutosplitSelectOption.name})`;
             }
             return (
               <Tooltip
