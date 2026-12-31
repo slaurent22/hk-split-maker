@@ -112,7 +112,7 @@ export default function SingleAutosplitSelect({
   if (isStartTrigger) {
     return (
       <div>
-        <div className="border-primary-light relative my-2 flex min-h-16 cursor-grab items-center gap-1 rounded-lg border-l-4 bg-white/5 py-2 lg:gap-2">
+        <div className="relative my-2 flex min-h-16 cursor-grab items-center gap-1 py-2 lg:gap-2">
           <MoveAnchor />
           <span className="shrink-0 p-2">
             <LuPlay aria-hidden={true} className="text-primary-light" />

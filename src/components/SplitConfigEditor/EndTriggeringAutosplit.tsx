@@ -31,10 +31,7 @@ export default function EndTriggeringAutosplit({
   const lastAutosplitSelectOption = useSplitOption(lastAutosplit?.id);
 
   return (
-    <fieldset
-      className="border-primary-light my-2 rounded-lg border-l-4 bg-white/5 p-3 disabled:opacity-50"
-      disabled={disabled}
-    >
+    <fieldset className="my-1 p-2 disabled:opacity-50" disabled={disabled}>
       <legend className="sr-only">End timer on</legend>
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
         <span
