@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { useCallback, useState } from "react";
-import { LuPencil } from "react-icons/lu";
+import { LuPencil, LuPlay } from "react-icons/lu";
 import { useCurrentGame } from "../../hooks";
 import { cn } from "../../lib/cn";
 import type { Config, Split } from "../../lib/lss";
@@ -71,6 +71,8 @@ export default function SingleAutosplitSelect({
   parsedConfig,
   split,
 }: Props): ReactNode {
+  const game = useCurrentGame();
+  const isStartTrigger = game === "silksong" && index === 0;
   const splitId = split.id;
   const value = useSplitOption(splitId);
   const [isEditing, setIsEditing] = useState(false);
@@ -100,6 +102,54 @@ export default function SingleAutosplitSelect({
     splitSelectOnChange(val);
     stopEditing();
   };
+
+  if (isStartTrigger) {
+    return (
+      <div>
+        <div className="border-primary-light relative my-2 flex min-h-16 cursor-grab items-center gap-1 rounded-lg border-l-4 bg-white/5 py-2 lg:gap-2">
+          <MoveAnchor />
+          <span className="shrink-0 p-2">
+            <LuPlay aria-hidden={true} className="text-primary-light" />
+          </span>
+          <div className="flex min-w-0 flex-1 flex-col">
+            <span className="text-primary-light text-sm">Start timer on</span>
+            {isEditing ? (
+              <SplitSelect
+                autoFocus={true}
+                defaultMenuIsOpen={true}
+                disabled={disabled}
+                id={id}
+                onBlur={stopEditing}
+                onChange={onSelectChange}
+                value={value}
+              />
+            ) : (
+              <div className="flex min-w-0 items-center gap-4">
+                <SplitLabel group={value?.group} name={name} />
+                <Tooltip content="Change start trigger">
+                  <button
+                    aria-label={`Change start trigger, currently ${name}`}
+                    className="shrink-0 rounded-full p-2 transition-all duration-200 hover:bg-white/30 max-lg:absolute max-lg:top-0 max-lg:right-0"
+                    disabled={disabled}
+                    onClick={startEditing}
+                    type="button"
+                  >
+                    <LuPencil />
+                  </button>
+                </Tooltip>
+              </div>
+            )}
+          </div>
+        </div>
+        <AddAutosplit
+          index={index}
+          label={`Add split after ${name}`}
+          onChange={onChange}
+          parsedConfig={parsedConfig}
+        />
+      </div>
+    );
+  }
 
   return (
     <div>
