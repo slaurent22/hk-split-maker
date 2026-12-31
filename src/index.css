@@ -17,9 +17,27 @@
 
   --color-secondary: #f29530;
 
-  --breakpoint-desktop: 48rem; /* matches tailwind --breakpoint-md */
-
   --font-serif: "Playfair Display", serif;
+}
+
+/*
+ * `desktop:` variant: controls the switch between mobile and desktop layouts.
+ *
+ * Applies when the viewport is at least 48rem wide (same as Tailwind's `md`)
+ * AND either:
+ *   - it is at least 31.25rem tall, or
+ *   - the primary input is precise (mouse, trackpad).
+ *
+ * Why not a width-only breakpoint? Phones in landscape can be wider than
+ * 48rem, but should still get the mobile layout. The height check excludes
+ * them, and the pointer check keeps short desktop windows on the desktop layout.
+ *
+ * The 31.25rem (500px at default font size) cutoff is a judgment call.
+ */
+@custom-variant desktop {
+  @media (width >= 48rem) and ((height >= 31.25rem) or (pointer: fine)) {
+    @slot;
+  }
 }
 
 @layer utilities {
