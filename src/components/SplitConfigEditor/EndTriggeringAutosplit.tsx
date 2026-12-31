@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import { LuFlag } from "react-icons/lu";
 import type { Config } from "../../lib/lss";
-import Tooltip from "../Tooltip";
 import { useSplitOption } from "./SingleAutosplitSelect";
 
 interface Props {
@@ -48,29 +47,24 @@ export default function EndTriggeringAutosplit({
               displayLabel = `${label} (${lastAutosplitSelectOption.name})`;
             }
             return (
-              <Tooltip
-                content={`sets endTriggeringAutosplit to ${value}`}
-                key={label}
-              >
-                <label className="cursor-pointer">
-                  <input
-                    checked={selected === value}
-                    className="peer sr-only"
-                    name="end-triggering-autosplit"
-                    onChange={(): void =>
-                      onChange({
-                        ...parsedConfig,
-                        endTriggeringAutosplit: value,
-                      })
-                    }
-                    type="radio"
-                    value={String(value)}
-                  />
-                  <span className="block rounded-md px-3 py-1 transition-colors duration-200 peer-checked:bg-white/25 peer-focus-visible:outline-2 peer-focus-visible:outline-white hover:bg-white/10">
-                    {displayLabel}
-                  </span>
-                </label>
-              </Tooltip>
+              <label className="cursor-pointer" key={label}>
+                <input
+                  checked={selected === value}
+                  className="peer sr-only"
+                  name="end-triggering-autosplit"
+                  onChange={(): void =>
+                    onChange({
+                      ...parsedConfig,
+                      endTriggeringAutosplit: value,
+                    })
+                  }
+                  type="radio"
+                  value={String(value)}
+                />
+                <span className="block rounded-md px-3 py-1 transition-colors duration-200 peer-checked:bg-white/25 peer-focus-visible:outline-2 peer-focus-visible:outline-white hover:bg-white/10">
+                  {displayLabel}
+                </span>
+              </label>
             );
           })}
         </div>
