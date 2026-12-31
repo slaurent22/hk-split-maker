@@ -1,227 +1,71 @@
 {
-    "categoryName": "Plasmidia%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "DeepDocksStation"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "EnterGreymoor"
-        },
-        {
-            "id": "EnterShellwood"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "BellhartStation"
-        },
-        {
-            "id": "EnterGreymoor",
-            "name": "Leave Bellhart"
-        },
-        {
-            "id": "SinnersRoadSimpleKey"
-        },
-        {
-            "id": "EnterMist"
-        },
-        {
-            "id": "LeaveMist"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "CollectedWhitewardKey"
-        },
-        {
-            "id": "SlabStation"
-        },
-        {
-            "id": "EnterUnderworks"
-        },
-        {
-            "id": "PostClawlineArenaTrans"
-        },
-        {
-            "id": "EnterMountFay",
-            "name": "[1U, 1U] EnterMountFay"
-        },
-        {
-            "id": "FaydownCloakTrans"
-        },
-        {
-            "id": "EnterMemorium",
-            "name": "[1D] EnterMemorium"
-        },
-        {
-            "id": "PutrifiedDuctsStation"
-        },
-        {
-            "id": "EnterUpperPharloomBay"
-        },
-        {
-            "id": "EnterPharloomBay"
-        },
-        {
-            "id": "-BoatbugTrans",
-            "name": "(30) Enter Clambite Cove"
-        },
-        {
-            "id": "-Menu",
-            "name": "Discover Gamorga SQ"
-        },
-        {
-            "id": "-BoatbugTrans",
-            "name": "Clambite Cove Boatbug"
-        },
-        {
-            "id": "BoatbugTrans",
-            "name": "(15) Leave Clambite Cove"
-        },
-        {
-            "id": "-BoatbugTrans",
-            "name": "Salty Shell Boatbug"
-        },
-        {
-            "id": "BoatbugTrans",
-            "name": "(20) Leave Salty Shell"
-        },
-        {
-            "id": "BoatbugTrans",
-            "name": "(70) Leave Reeler's Raft"
-        },
-        {
-            "id": "EnterResearchLab"
-        },
-        {
-            "id": "PlasmalaxTrans"
-        },
-        {
-            "id": "-SubmarineTrans",
-            "name": "[2D] Leave Gamorga"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[3D] Leave Twin Isles"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[2D] Leave Sharpshoal Reef"
-        },
-        {
-            "id": "-SeafarerCrest"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[1D] Unequip the Crest"
-        },
-        {
-            "id": "Linecaster"
-        },
-        {
-            "id": "SeenShakraBilewater",
-            "name": "[1D] Pharloom Fishing Start"
-        },
-        {
-            "id": "-BellwayTrans",
-            "name": "[3U] Bilewater Fishing Done"
-        },
-        {
-            "id": "-BellwayTrans",
-            "name": "[4D] Bellhart Fishing Done"
-        },
-        {
-            "id": "Menu",
-            "name": "Ducts Fishing Done"
-        },
-        {
-            "id": "-SubmarineTrans",
-            "name": "[2U] Leave Bay After Fishing"
-        },
-        {
-            "id": "-Menu",
-            "name": "Sea of Sorrow Wish SQ"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[2D] Bay Fishing Start"
-        },
-        {
-            "id": "-SubmarineTrans",
-            "name": "[3D] Drowned Depths Fishing Done"
-        },
-        {
-            "id": "-SubmarineTrans",
-            "name": "[2D] Clambite Fishing Done"
-        },
-        {
-            "id": "-SubmarineTrans",
-            "name": "[3D] Sharpshoal Reef Fishing Done"
-        },
-        {
-            "id": "LavaLure",
-            "name": "(Fish) LavaLure"
-        },
-        {
-            "id": "-SubmarineTrans",
-            "name": "[2D] Equip Lava Lure"
-        },
-        {
-            "id": "-BellwayTrans",
-            "name": "[4U] Lava Fishing Start"
-        },
-        {
-            "id": "-BellwayTrans",
-            "name": "[3D, 1D] Deep Docks Fishing Done"
-        },
-        {
-            "id": "Menu",
-            "name": "Underworks SQ"
-        },
-        {
-            "id": "-SubmarineTrans",
-            "name": "[2U] Enter Saltbreak Manor"
-        },
-        {
-            "id": "-Menu",
-            "name": "Lifeblood Lure SQ"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[1D] Equip Lifeblood Lure"
-        },
-        {
-            "id": "DeepPearl"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "Plasmidia% Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Plasmidia%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStepTrans"},
+    {"id": "DeepDocksStation"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "EnterGreymoor"},
+    {"id": "EnterShellwood"},
+    {"id": "ClingGripTrans"},
+    {"id": "Widow"},
+    {"id": "BellhartStation"},
+    {"id": "EnterGreymoor", "name": "Leave Bellhart"},
+    {"id": "SinnersRoadSimpleKey"},
+    {"id": "EnterMist"},
+    {"id": "LeaveMist"},
+    {"id": "Act2Started"},
+    {"id": "CollectedWhitewardKey"},
+    {"id": "SlabStation"},
+    {"id": "EnterUnderworks"},
+    {"id": "PostClawlineArenaTrans"},
+    {"id": "EnterMountFay", "name": "[1U, 1U] EnterMountFay"},
+    {"id": "FaydownCloakTrans"},
+    {"id": "EnterMemorium", "name": "[1D] EnterMemorium"},
+    {"id": "PutrifiedDuctsStation"},
+    {"id": "EnterUpperPharloomBay"},
+    {"id": "EnterPharloomBay"},
+    {"id": "-BoatbugTrans", "name": "(30) Enter Clambite Cove"},
+    {"id": "-Menu", "name": "Discover Gamorga SQ"},
+    {"id": "-BoatbugTrans", "name": "Clambite Cove Boatbug"},
+    {"id": "BoatbugTrans", "name": "(15) Leave Clambite Cove"},
+    {"id": "-BoatbugTrans", "name": "Salty Shell Boatbug"},
+    {"id": "BoatbugTrans", "name": "(20) Leave Salty Shell"},
+    {"id": "BoatbugTrans", "name": "(70) Leave Reeler's Raft"},
+    {"id": "EnterResearchLab"},
+    {"id": "PlasmalaxTrans"},
+    {"id": "-SubmarineTrans", "name": "[2D] Leave Gamorga"},
+    {"id": "SubmarineTrans", "name": "[3D] Leave Twin Isles"},
+    {"id": "SubmarineTrans", "name": "[2D] Leave Sharpshoal Reef"},
+    {"id": "-SeafarerCrest"},
+    {"id": "SubmarineTrans", "name": "[1D] Unequip the Crest"},
+    {"id": "Linecaster"},
+    {"id": "SeenShakraBilewater", "name": "[1D] Pharloom Fishing Start"},
+    {"id": "-BellwayTrans", "name": "[3U] Bilewater Fishing Done"},
+    {"id": "-BellwayTrans", "name": "[4D] Bellhart Fishing Done"},
+    {"id": "Menu", "name": "Ducts Fishing Done"},
+    {"id": "-SubmarineTrans", "name": "[2U] Leave Bay After Fishing"},
+    {"id": "-Menu", "name": "Sea of Sorrow Wish SQ"},
+    {"id": "SubmarineTrans", "name": "[2D] Bay Fishing Start"},
+    {"id": "-SubmarineTrans", "name": "[3D] Drowned Depths Fishing Done"},
+    {"id": "-SubmarineTrans", "name": "[2D] Clambite Fishing Done"},
+    {"id": "-SubmarineTrans", "name": "[3D] Sharpshoal Reef Fishing Done"},
+    {"id": "LavaLure", "name": "(Fish) LavaLure"},
+    {"id": "-SubmarineTrans", "name": "[2D] Equip Lava Lure"},
+    {"id": "-BellwayTrans", "name": "[4U] Lava Fishing Start"},
+    {"id": "-BellwayTrans", "name": "[3D, 1D] Deep Docks Fishing Done"},
+    {"id": "Menu", "name": "Underworks SQ"},
+    {"id": "-SubmarineTrans", "name": "[2U] Enter Saltbreak Manor"},
+    {"id": "-Menu", "name": "Lifeblood Lure SQ"},
+    {"id": "SubmarineTrans", "name": "[1D] Equip Lifeblood Lure"},
+    {"id": "DeepPearl"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "Plasmidia% Subcategory": "No Major Glitches"
+  }
 }

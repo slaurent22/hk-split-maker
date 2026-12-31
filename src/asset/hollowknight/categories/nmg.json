@@ -1,35 +1,17 @@
 {
-    "categoryName": "NMG%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "GorgeousHusk"
-        },
-        {
-            "id": "DashSlash"
-        },
-        {
-            "id": "GreatSlash"
-        },
-        {
-            "id": "CycloneSlash"
-        },
-        {
-            "id": "NailmastersGlory"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "NMG%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "GorgeousHusk"},
+    {"id": "DashSlash"},
+    {"id": "GreatSlash"},
+    {"id": "CycloneSlash"},
+    {"id": "NailmastersGlory"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

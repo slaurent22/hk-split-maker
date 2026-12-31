@@ -1,88 +1,30 @@
 {
-    "categoryName": "All Wanderer's Journals",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal outside Greenpath Stag"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal above Mantis Village"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal below Shrumal Ogres"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal below Stone Sanctuary"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal above King's Station"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal at City Storerooms"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal in Crystal Peaks"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal in Howling Cliffs"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal below Soul Eater"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal in Pleasure House"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal below Broken Bridge"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal at Kingdom's Edge Entrance"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal at Camp Bench"
-        },
-        {
-            "id": "OnObtainWanderersJournal",
-            "name": "Journal near Markoth"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "All Wanderer's Journals",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal outside Greenpath Stag"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal above Mantis Village"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal below Shrumal Ogres"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal below Stone Sanctuary"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal above King's Station"},
+    {"id": "EnterSanctum"},
+    {"id": "DesolateDive"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal at City Storerooms"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal in Crystal Peaks"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal in Howling Cliffs"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal below Soul Eater"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal in Pleasure House"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal below Broken Bridge"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal at Kingdom's Edge Entrance"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal at Camp Bench"},
+    {"id": "OnObtainWanderersJournal", "name": "Journal near Markoth"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

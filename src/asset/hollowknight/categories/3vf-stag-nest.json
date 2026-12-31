@@ -1,29 +1,15 @@
 {
-    "categoryName": "3 Vessel Fragments",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "VesselFragment1"
-        },
-        {
-            "id": "VesselFragment2"
-        },
-        {
-            "id": "Vessel1"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "3 Vessel Fragments",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "VesselFragment1"},
+    {"id": "VesselFragment2"},
+    {"id": "Vessel1"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

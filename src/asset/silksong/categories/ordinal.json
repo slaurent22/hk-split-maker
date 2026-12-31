@@ -1,145 +1,50 @@
 {
-    "categoryName": "Ordinal%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpear"
-        },
-        {
-            "id": "BellBeast"
-        },
-        {
-            "id": "SavedFleaDeepDocksSprint"
-        },
-        {
-            "id": "SavedFleaDeepDocksBellway"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "SavedFleaFarFieldsTrap"
-        },
-        {
-            "id": "SavedFleaMarrow",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "SavedFleaHuntersMarch"
-        },
-        {
-            "id": "CaravanTroupeGreymoor"
-        },
-        {
-            "id": "ClingGrip"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "NeedleUpgrade1"
-        },
-        {
-            "id": "GreymoorBell"
-        },
-        {
-            "id": "EnterMist"
-        },
-        {
-            "id": "CrossStitch"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "SongclaveBell",
-            "name": "First Shrine"
-        },
-        {
-            "id": "CogworkDancers"
-        },
-        {
-            "id": "NeedleUpgrade2",
-            "name": "[2U] %s"
-        },
-        {
-            "id": "TrobbioTrans"
-        },
-        {
-            "id": "Clawline"
-        },
-        {
-            "id": "SongclaveTube"
-        },
-        {
-            "id": "SlabStation"
-        },
-        {
-            "id": "FaydownCloak"
-        },
-        {
-            "id": "EnterMemorium",
-            "name": "[1D, 1U] %s"
-        },
-        {
-            "id": "SlabKeyApostate"
-        },
-        {
-            "id": "SlabKeyHeretic",
-            "name": "[1D, 1U] %s"
-        },
-        {
-            "id": "FirstSinner"
-        },
-        {
-            "id": "Menu",
-            "name": "[1U] Weavelight SQ"
-        },
-        {
-            "id": "ArchitectsMelody",
-            "name": "[2D, 1U] %s"
-        },
-        {
-            "id": "EnterHighHalls"
-        },
-        {
-            "id": "ConductorsMelody"
-        },
-        {
-            "id": "SecondSentinel",
-            "name": "[1D, 1D, 1U] %s"
-        },
-        {
-            "id": "FourthChorus",
-            "name": "[2D, 3D] %s"
-        },
-        {
-            "id": "BlastedStepsStation",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "ArchitectCrestTrans",
-            "name": "[3D, 1D] %s"
-        },
-        {
-            "id": "Menu",
-            "name": "[1U, 1D] Pristine Core SQ"
-        },
-        {
-            "id": "LastJudge",
-            "name": "[2U] %s"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Ordinal% Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Ordinal%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpear"},
+    {"id": "BellBeast"},
+    {"id": "SavedFleaDeepDocksSprint"},
+    {"id": "SavedFleaDeepDocksBellway"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "SavedFleaFarFieldsTrap"},
+    {"id": "SavedFleaMarrow", "name": "[1U] %s"},
+    {"id": "SavedFleaHuntersMarch"},
+    {"id": "CaravanTroupeGreymoor"},
+    {"id": "ClingGrip"},
+    {"id": "Widow"},
+    {"id": "NeedleUpgrade1"},
+    {"id": "GreymoorBell"},
+    {"id": "EnterMist"},
+    {"id": "CrossStitch"},
+    {"id": "Act2Started"},
+    {"id": "SongclaveBell", "name": "First Shrine"},
+    {"id": "CogworkDancers"},
+    {"id": "NeedleUpgrade2", "name": "[2U] %s"},
+    {"id": "TrobbioTrans"},
+    {"id": "Clawline"},
+    {"id": "SongclaveTube"},
+    {"id": "SlabStation"},
+    {"id": "FaydownCloak"},
+    {"id": "EnterMemorium", "name": "[1D, 1U] %s"},
+    {"id": "SlabKeyApostate"},
+    {"id": "SlabKeyHeretic", "name": "[1D, 1U] %s"},
+    {"id": "FirstSinner"},
+    {"id": "Menu", "name": "[1U] Weavelight SQ"},
+    {"id": "ArchitectsMelody", "name": "[2D, 1U] %s"},
+    {"id": "EnterHighHalls"},
+    {"id": "ConductorsMelody"},
+    {"id": "SecondSentinel", "name": "[1D, 1D, 1U] %s"},
+    {"id": "FourthChorus", "name": "[2D, 3D] %s"},
+    {"id": "BlastedStepsStation", "name": "[2D] %s"},
+    {"id": "ArchitectCrestTrans", "name": "[3D, 1D] %s"},
+    {"id": "Menu", "name": "[1U, 1D] Pristine Core SQ"},
+    {"id": "LastJudge", "name": "[2U] %s"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Ordinal% Subcategory": "No Major Glitches"
+  }
 }

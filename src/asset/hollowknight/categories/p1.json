@@ -1,38 +1,18 @@
 {
-    "categoryName": "Pantheon of the Master",
-    "splits": [
-        {
-            "id": "VengeflyKingP"
-        },
-        {
-            "id": "GruzMotherP"
-        },
-        {
-            "id": "FalseKnightP"
-        },
-        {
-            "id": "MassiveMossChargerP"
-        },
-        {
-            "id": "Hornet1P"
-        },
-        {
-            "id": "GorbP"
-        },
-        {
-            "id": "DungDefenderP"
-        },
-        {
-            "id": "SoulWarriorP"
-        },
-        {
-            "id": "BroodingMawlekP"
-        },
-        {
-            "id": "OroMatoNailBrosP"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "Pantheon of the Master",
+  "splits": [
+    {"id": "VengeflyKingP"},
+    {"id": "GruzMotherP"},
+    {"id": "FalseKnightP"},
+    {"id": "MassiveMossChargerP"},
+    {"id": "Hornet1P"},
+    {"id": "GorbP"},
+    {"id": "DungDefenderP"},
+    {"id": "SoulWarriorP"},
+    {"id": "BroodingMawlekP"},
+    {"id": "OroMatoNailBrosP"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

@@ -1,42 +1,20 @@
 {
-    "categoryName": "4 Mask Shards",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MaskShard1"
-        },
-        {
-            "id": "BellBeastTrans"
-        },
-        {
-            "id": "MaskShard2"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "MaskShard3"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "Mask1"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "4 Mask Shards Subcategory": "No Major Glitches"
-    }
+  "categoryName": "4 Mask Shards",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MaskShard1"},
+    {"id": "BellBeastTrans"},
+    {"id": "MaskShard2"},
+    {"id": "SwiftStepTrans"},
+    {"id": "MaskShard3"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "Mask1"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "4 Mask Shards Subcategory": "No Major Glitches"
+  }
 }

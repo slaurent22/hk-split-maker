@@ -1,193 +1,64 @@
 {
-    "categoryName": "All Hallownest Seals",
-    "splits": [
-        {
-            "id": "GrubCrossroadsWall"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "GrubGreenpathMossKnight"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "GrubFungalBouncy"
-        },
-        {
-            "id": "CityGateOpen"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Rafters Seal"
-        },
-        {
-            "id": "GrubCityBelowSanctum"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Sanctum Seal"
-        },
-        {
-            "id": "GrubCitySanctum"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "GrubCrossroadsGuarded"
-        },
-        {
-            "id": "GrubCrystalPeaksSpikes"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "GrubCrystalPeaksCrystalHeart"
-        },
-        {
-            "id": "GrubCrystalPeaksCrushers"
-        },
-        {
-            "id": "GrubCrystalPeaksBottomLever"
-        },
-        {
-            "id": "GrubCrystalPeaksMound"
-        },
-        {
-            "id": "DescendingDark"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "RestingGroundsStation"
-        },
-        {
-            "id": "GrubRestingGroundsCrypts"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Crypts Seal"
-        },
-        {
-            "id": "XeroEssence"
-        },
-        {
-            "id": "ShamanStone"
-        },
-        {
-            "id": "GrubCrossroadsSpikes"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Seer Seal"
-        },
-        {
-            "id": "GrubCityGuardHouse"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Watcher Knights Seal"
-        },
-        {
-            "id": "GrubCityBelowLoveTower"
-        },
-        {
-            "id": "GrubBasinDive"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "King's Station Seal"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Well Seal"
-        },
-        {
-            "id": "GrubCrossroadsVengefly"
-        },
-        {
-            "id": "GrubCrossroadsAcid"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Upper Fog Canyon Seal"
-        },
-        {
-            "id": "GrubFogCanyonArchives"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Lifeblood Seal"
-        },
-        {
-            "id": "GrubGreenpathHunter"
-        },
-        {
-            "id": "GrubGreenpathCornifer"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Acid Bridge Seal"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Willoh Seal"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Sporg Seal"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Mantis Lords Seal"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Deepnest Seal"
-        },
-        {
-            "id": "TollBenchQG"
-        },
-        {
-            "id": "GrubQueensGardensBelowStag"
-        },
-        {
-            "id": "Grub23",
-            "name": "Grub 23 - Frogs Grub"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Frogs Seal"
-        },
-        {
-            "id": "OnObtainHallownestSeal",
-            "name": "Grubfather Seal"
-        },
-        {
-            "id": "AllSeals"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "All Hallownest Seals",
+  "splits": [
+    {"id": "GrubCrossroadsWall"},
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "GrubGreenpathMossKnight"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "GrubFungalBouncy"},
+    {"id": "CityGateOpen"},
+    {"id": "OnObtainHallownestSeal", "name": "Rafters Seal"},
+    {"id": "GrubCityBelowSanctum"},
+    {"id": "EnterSanctum"},
+    {"id": "DesolateDive"},
+    {"id": "OnObtainHallownestSeal", "name": "Sanctum Seal"},
+    {"id": "GrubCitySanctum"},
+    {"id": "StoreroomsStation"},
+    {"id": "GrubCrossroadsGuarded"},
+    {"id": "GrubCrystalPeaksSpikes"},
+    {"id": "CrystalHeart"},
+    {"id": "GrubCrystalPeaksCrystalHeart"},
+    {"id": "GrubCrystalPeaksCrushers"},
+    {"id": "GrubCrystalPeaksBottomLever"},
+    {"id": "GrubCrystalPeaksMound"},
+    {"id": "DescendingDark"},
+    {"id": "DreamNail"},
+    {"id": "RestingGroundsStation"},
+    {"id": "GrubRestingGroundsCrypts"},
+    {"id": "OnObtainHallownestSeal", "name": "Crypts Seal"},
+    {"id": "XeroEssence"},
+    {"id": "ShamanStone"},
+    {"id": "GrubCrossroadsSpikes"},
+    {"id": "OnObtainHallownestSeal", "name": "Seer Seal"},
+    {"id": "GrubCityGuardHouse"},
+    {"id": "OnObtainHallownestSeal", "name": "Watcher Knights Seal"},
+    {"id": "GrubCityBelowLoveTower"},
+    {"id": "GrubBasinDive"},
+    {"id": "MonarchWings"},
+    {"id": "OnObtainHallownestSeal", "name": "King's Station Seal"},
+    {"id": "OnObtainHallownestSeal", "name": "Well Seal"},
+    {"id": "GrubCrossroadsVengefly"},
+    {"id": "GrubCrossroadsAcid"},
+    {"id": "OnObtainHallownestSeal", "name": "Upper Fog Canyon Seal"},
+    {"id": "GrubFogCanyonArchives"},
+    {"id": "OnObtainHallownestSeal", "name": "Lifeblood Seal"},
+    {"id": "GrubGreenpathHunter"},
+    {"id": "GrubGreenpathCornifer"},
+    {"id": "OnObtainHallownestSeal", "name": "Acid Bridge Seal"},
+    {"id": "OnObtainHallownestSeal", "name": "Willoh Seal"},
+    {"id": "OnObtainHallownestSeal", "name": "Sporg Seal"},
+    {"id": "OnObtainHallownestSeal", "name": "Mantis Lords Seal"},
+    {"id": "OnObtainHallownestSeal", "name": "Deepnest Seal"},
+    {"id": "TollBenchQG"},
+    {"id": "GrubQueensGardensBelowStag"},
+    {"id": "Grub23", "name": "Grub 23 - Frogs Grub"},
+    {"id": "OnObtainHallownestSeal", "name": "Frogs Seal"},
+    {"id": "OnObtainHallownestSeal", "name": "Grubfather Seal"},
+    {"id": "AllSeals"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

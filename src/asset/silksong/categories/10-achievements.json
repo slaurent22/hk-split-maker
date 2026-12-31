@@ -1,69 +1,29 @@
 {
-    "categoryName": "10 Achievements",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpear"
-        },
-        {
-            "id": "MaskShard1"
-        },
-        {
-            "id": "SpoolFragment1"
-        },
-        {
-            "id": "BellBeastTrans"
-        },
-        {
-            "id": "MaskShard2"
-        },
-        {
-            "id": "SwiftStep"
-        },
-        {
-            "id": "Spool1"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "WardingBell"
-        },
-        {
-            "id": "DriftersCloak"
-        },
-        {
-            "id": "MaskShard3"
-        },
-        {
-            "id": "FourthChorus"
-        },
-        {
-            "id": "EnterGreymoor"
-        },
-        {
-            "id": "ReaperCrest"
-        },
-        {
-            "id": "MoorwingTrans"
-        },
-        {
-            "id": "Mask1"
-        },
-        {
-            "id": "ClingGrip"
-        },
-        {
-            "id": "Widow"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "10 Achievements Subcategory": "No Major Glitches"
-    }
+  "categoryName": "10 Achievements",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpear"},
+    {"id": "MaskShard1"},
+    {"id": "SpoolFragment1"},
+    {"id": "BellBeastTrans"},
+    {"id": "MaskShard2"},
+    {"id": "SwiftStep"},
+    {"id": "Spool1"},
+    {"id": "Lace1Trans"},
+    {"id": "WardingBell"},
+    {"id": "DriftersCloak"},
+    {"id": "MaskShard3"},
+    {"id": "FourthChorus"},
+    {"id": "EnterGreymoor"},
+    {"id": "ReaperCrest"},
+    {"id": "MoorwingTrans"},
+    {"id": "Mask1"},
+    {"id": "ClingGrip"},
+    {"id": "Widow"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "10 Achievements Subcategory": "No Major Glitches"
+  }
 }

@@ -1,78 +1,32 @@
 {
-    "categoryName": "Glutton%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "GreymoorBell"
-        },
-        {
-            "id": "MoorwingTrans"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "ShellwoodBell"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "MetMergwin"
-        },
-        {
-            "id": "CollectedWhitewardKey"
-        },
-        {
-            "id": "Clawline"
-        },
-        {
-            "id": "Crustnut"
-        },
-        {
-            "id": "BeastCrest"
-        },
-        {
-            "id": "MossberryStew"
-        },
-        {
-            "id": "VintageNectar"
-        },
-        {
-            "id": "PickledMuckmaggot"
-        },
-        {
-            "id": "DeliveredCouriersRasher"
-        },
-        {
-            "id": "GreatTasteReward"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Glutton% Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Glutton%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStepTrans"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "GreymoorBell"},
+    {"id": "MoorwingTrans"},
+    {"id": "ClingGripTrans"},
+    {"id": "Widow"},
+    {"id": "ShellwoodBell"},
+    {"id": "Act2Started"},
+    {"id": "MetMergwin"},
+    {"id": "CollectedWhitewardKey"},
+    {"id": "Clawline"},
+    {"id": "Crustnut"},
+    {"id": "BeastCrest"},
+    {"id": "MossberryStew"},
+    {"id": "VintageNectar"},
+    {"id": "PickledMuckmaggot"},
+    {"id": "DeliveredCouriersRasher"},
+    {"id": "GreatTasteReward"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Glutton% Subcategory": "No Major Glitches"
+  }
 }

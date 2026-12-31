@@ -1,54 +1,28 @@
 {
-    "categoryName": "Any%",
-    "splits": [
-        {
-            "id": "KingsPass"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "Dashmaster"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "LurienDreamer"
-        },
-        {
-            "id": "TransShadeSoul"
-        },
-        {
-            "id": "TeachersArchive"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "MonomonDreamer"
-        },
-        {
-            "id": "HegemolDreamer"
-        },
-        {
-            "id": "UnchainedHollowKnight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "Any% Glitch": "No Main Menu Storage"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "Any%",
+  "splits": [
+    {"id": "KingsPass"},
+    {"id": "MantisClaw"},
+    {"id": "Dashmaster"},
+    {"id": "MothwingCloak"},
+    {"id": "VengefulSpirit"},
+    {"id": "DreamNail"},
+    {"id": "LurienDreamer"},
+    {"id": "TransShadeSoul"},
+    {"id": "TeachersArchive"},
+    {"id": "Uumuu"},
+    {"id": "MonomonDreamer"},
+    {"id": "HegemolDreamer"},
+    {"id": "UnchainedHollowKnight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "Any% Glitch": "No Main Menu Storage"
+  },
+  "pauseOnMainMenu": true
 }

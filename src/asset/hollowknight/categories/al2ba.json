@@ -1,38 +1,17 @@
 {
-    "categoryName": "Al2ba%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "Aluba",
-            "name": "A1uba"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "SporeShroom"
-        },
-        {
-            "id": "DeepnestSpa"
-        },
-        {
-            "id": "QueensGardensEntry"
-        },
-        {
-            "id": "ManualSplit",
-            "icon": "Aluba",
-            "name": "Al2ba (Manual Split)"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Al2ba%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "Aluba", "name": "A1uba"},
+    {"id": "MantisClaw"},
+    {"id": "SporeShroom"},
+    {"id": "DeepnestSpa"},
+    {"id": "QueensGardensEntry"},
+    {"id": "ManualSplit", "name": "Al2ba (Manual Split)", "icon": "Aluba"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

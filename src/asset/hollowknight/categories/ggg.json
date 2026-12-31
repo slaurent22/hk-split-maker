@@ -1,20 +1,11 @@
 {
-    "categoryName": "Gaslight, Gatekeep, Girlboss",
-    "splits": [
-        {
-            "id": "NightmareLantern",
-            "name": "Gaslight"
-        },
-        {
-            "id": "CityGateOpen",
-            "name": "Gatekeep"
-        },
-        {
-            "id": "MetEmilitia",
-            "name": "Girlboss"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Gaslight, Gatekeep, Girlboss",
+  "splits": [
+    {"id": "NightmareLantern", "name": "Gaslight"},
+    {"id": "CityGateOpen", "name": "Gatekeep"},
+    {"id": "MetEmilitia", "name": "Girlboss"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

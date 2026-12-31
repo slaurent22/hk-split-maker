@@ -1,43 +1,19 @@
 {
-    "categoryName": "12 Mask Shards",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "FungalWastesEntry"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "Mask1",
-            "name": "Fungal Core Shard"
-        },
-        {
-            "id": "Mask3",
-            "name": "12 Mask Shards"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "12 Mask Shards",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "FungalWastesEntry"},
+    {"id": "MantisClaw"},
+    {"id": "Lemm2"},
+    {"id": "LumaflyLantern"},
+    {"id": "KingsStationStation"},
+    {"id": "MonarchWings"},
+    {"id": "Mask1", "name": "Fungal Core Shard"},
+    {"id": "Mask3", "name": "12 Mask Shards"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

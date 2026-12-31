@@ -1,39 +1,23 @@
 {
-    "categoryName": "Any% Steel Soul",
-    "splits": [
-        {
-            "id": "KingsPass"
-        },
-        {
-            "id": "FungalWastesEntry"
-        },
-        {
-            "id": "MenuClaw"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "DreamGate"
-        },
-        {
-            "id": "Dreamer3"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "Steel Soul Glitch": "No Main Menu Storage"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "Any% Steel Soul",
+  "splits": [
+    {"id": "KingsPass"},
+    {"id": "FungalWastesEntry"},
+    {"id": "MenuClaw"},
+    {"id": "MothwingCloak"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "DreamGate"},
+    {"id": "Dreamer3"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "Steel Soul Glitch": "No Main Menu Storage"
+  },
+  "pauseOnMainMenu": true
 }

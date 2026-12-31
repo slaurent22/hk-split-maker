@@ -1,39 +1,21 @@
 {
-    "categoryName": "Low% All Bindings",
-    "splits": [
-        {
-            "id": "GruzMother"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "BlackKnight"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "Monomon"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight Mods",
-    "pauseOnMainMenu": true
+  "categoryName": "Low% All Bindings",
+  "splits": [
+    {"id": "GruzMother"},
+    {"id": "DreamNail"},
+    {"id": "MantisClaw"},
+    {"id": "Hegemol"},
+    {"id": "BlackKnight"},
+    {"id": "Lurien"},
+    {"id": "CrystalHeart"},
+    {"id": "Uumuu"},
+    {"id": "Monomon"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight Mods",
+  "pauseOnMainMenu": true
 }

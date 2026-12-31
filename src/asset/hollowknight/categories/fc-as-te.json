@@ -1,93 +1,39 @@
 {
-    "categoryName": "Forgotten Corners AS TE",
-    "splits": [
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "IsmasTear"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "GalienEssence"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "ShamanStone"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "DreamGate"
-        },
-        {
-            "id": "DescendingDark"
-        },
-        {
-            "id": "DashSlash"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "LoveKey"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "CycloneSlash"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "GreatSlash"
-        },
-        {
-            "id": "DreamNail2"
-        },
-        {
-            "id": "HowlingWraiths"
-        },
-        {
-            "id": "AbyssShriek"
-        },
-        {
-            "id": "VoidHeart"
-        },
-        {
-            "id": "HollowKnightDreamnail"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight Mods",
-    "pauseOnMainMenu": true
+  "categoryName": "Forgotten Corners AS TE",
+  "splits": [
+    {"id": "CrystalHeart"},
+    {"id": "VengefulSpirit"},
+    {"id": "MothwingCloak"},
+    {"id": "IsmasTear"},
+    {"id": "MantisClaw"},
+    {"id": "DreamNail"},
+    {"id": "MonarchWings"},
+    {"id": "GalienEssence"},
+    {"id": "Hegemol"},
+    {"id": "ShamanStone"},
+    {"id": "DesolateDive"},
+    {"id": "DreamGate"},
+    {"id": "DescendingDark"},
+    {"id": "DashSlash"},
+    {"id": "Lurien"},
+    {"id": "ShadeCloak"},
+    {"id": "LoveKey"},
+    {"id": "Monomon"},
+    {"id": "KingsBrand"},
+    {"id": "CycloneSlash"},
+    {"id": "ShadeSoul"},
+    {"id": "GreatSlash"},
+    {"id": "DreamNail2"},
+    {"id": "HowlingWraiths"},
+    {"id": "AbyssShriek"},
+    {"id": "VoidHeart"},
+    {"id": "HollowKnightDreamnail"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight Mods",
+  "pauseOnMainMenu": true
 }

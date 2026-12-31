@@ -1,66 +1,32 @@
 {
-    "categoryName": "All Skills",
-    "splits": [
-        {
-            "id": "CycloneSlash"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "GreatSlash"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "DescendingDark"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "HowlingWraiths"
-        },
-        {
-            "id": "Dreamer1"
-        },
-        {
-            "id": "Dreamer2"
-        },
-        {
-            "id": "Dreamer3"
-        },
-        {
-            "id": "DashSlash"
-        },
-        {
-            "id": "IsmasTear"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "AbyssShriek"
-        },
-        {
-            "id": "ShadeCloak"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "All Skills Glitch": "All Glitches"
-    },
-    "pauseOnMainMenu": false
+  "categoryName": "All Skills",
+  "splits": [
+    {"id": "CycloneSlash"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "GreatSlash"},
+    {"id": "CrystalHeart"},
+    {"id": "DescendingDark"},
+    {"id": "DreamNail"},
+    {"id": "ShadeSoul"},
+    {"id": "HowlingWraiths"},
+    {"id": "Dreamer1"},
+    {"id": "Dreamer2"},
+    {"id": "Dreamer3"},
+    {"id": "DashSlash"},
+    {"id": "IsmasTear"},
+    {"id": "MonarchWings"},
+    {"id": "AbyssShriek"},
+    {"id": "ShadeCloak"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "All Skills Glitch": "All Glitches"
+  },
+  "pauseOnMainMenu": false
 }

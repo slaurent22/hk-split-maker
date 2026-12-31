@@ -1,168 +1,66 @@
 {
-    "categoryName": "Low% True Ending Dropless",
-    "splits": [
-        {
-            "id": "-CrossroadsStation"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "-EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "-DeepnestSpa"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "-HiddenStationStation"
-        },
-        {
-            "id": "-KingsStationStation"
-        },
-        {
-            "id": "-DreamNail"
-        },
-        {
-            "id": "SlyRescued"
-        },
-        {
-            "id": "-TreeWaterways"
-        },
-        {
-            "id": "-WatcherChandelier"
-        },
-        {
-            "id": "-BlackKnight"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "-Lemm2"
-        },
-        {
-            "id": "-EnterSanctum"
-        },
-        {
-            "id": "-SoulMaster"
-        },
-        {
-            "id": "SoulTyrantEssence"
-        },
-        {
-            "id": "-TreeCity"
-        },
-        {
-            "id": "-LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "-EnterHornet2"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "-TreeKingdomsEdge"
-        },
-        {
-            "id": "-BenchRGStag"
-        },
-        {
-            "id": "-BrokenVessel"
-        },
-        {
-            "id": "LostKinEssence"
-        },
-        {
-            "id": "-DreamWielder"
-        },
-        {
-            "id": "FailedChampionEssence"
-        },
-        {
-            "id": "-DreamGate"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "MarkothEssence"
-        },
-        {
-            "id": "-OnObtainGhostGravedigger"
-        },
-        {
-            "id": "-TreeCrossroads"
-        },
-        {
-            "id": "-TreeMound"
-        },
-        {
-            "id": "-TreeLegEater"
-        },
-        {
-            "id": "-UumuuEncountered"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "-QueensGardensEntry"
-        },
-        {
-            "id": "-TreeQueensGardens"
-        },
-        {
-            "id": "-QueensGardensPostArenaTransition"
-        },
-        {
-            "id": "WhiteFragmentLeft"
-        },
-        {
-            "id": "-TreeDeepnest"
-        },
-        {
-            "id": "GalienEssence"
-        },
-        {
-            "id": "-BeastsDenTrapBench"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "-DreamNail2"
-        },
-        {
-            "id": "-Kingsoul"
-        },
-        {
-            "id": "VoidHeart"
-        },
-        {
-            "id": "-HollowKnightDreamnail"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight Category Extensions",
-    "variables": {
-        "True Ending Glitch": "1.4.3.2+ NMG"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "Low% True Ending Dropless",
+  "splits": [
+    {"id": "-CrossroadsStation"},
+    {"id": "VengefulSpirit"},
+    {"id": "-EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "-DeepnestSpa"},
+    {"id": "TramPass"},
+    {"id": "-HiddenStationStation"},
+    {"id": "-KingsStationStation"},
+    {"id": "-DreamNail"},
+    {"id": "SlyRescued"},
+    {"id": "-TreeWaterways"},
+    {"id": "-WatcherChandelier"},
+    {"id": "-BlackKnight"},
+    {"id": "Lurien"},
+    {"id": "-Lemm2"},
+    {"id": "-EnterSanctum"},
+    {"id": "-SoulMaster"},
+    {"id": "SoulTyrantEssence"},
+    {"id": "-TreeCity"},
+    {"id": "-LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "-EnterHornet2"},
+    {"id": "KingsBrand"},
+    {"id": "-TreeKingdomsEdge"},
+    {"id": "-BenchRGStag"},
+    {"id": "-BrokenVessel"},
+    {"id": "LostKinEssence"},
+    {"id": "-DreamWielder"},
+    {"id": "FailedChampionEssence"},
+    {"id": "-DreamGate"},
+    {"id": "ShadeCloak"},
+    {"id": "MarkothEssence"},
+    {"id": "-OnObtainGhostGravedigger"},
+    {"id": "-TreeCrossroads"},
+    {"id": "-TreeMound"},
+    {"id": "-TreeLegEater"},
+    {"id": "-UumuuEncountered"},
+    {"id": "Monomon"},
+    {"id": "-QueensGardensEntry"},
+    {"id": "-TreeQueensGardens"},
+    {"id": "-QueensGardensPostArenaTransition"},
+    {"id": "WhiteFragmentLeft"},
+    {"id": "-TreeDeepnest"},
+    {"id": "GalienEssence"},
+    {"id": "-BeastsDenTrapBench"},
+    {"id": "Hegemol"},
+    {"id": "-DreamNail2"},
+    {"id": "-Kingsoul"},
+    {"id": "VoidHeart"},
+    {"id": "-HollowKnightDreamnail"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight Category Extensions",
+  "variables": {
+    "True Ending Glitch": "1.4.3.2+ NMG"
+  },
+  "pauseOnMainMenu": true
 }

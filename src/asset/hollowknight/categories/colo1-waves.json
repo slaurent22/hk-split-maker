@@ -1,60 +1,26 @@
 {
-    "categoryName": "Trial of the Warrior",
-    "startTriggeringAutosplit": "ColosseumBronzeEntry",
-    "splits": [
-        {
-            "id": "Bronze1a"
-        },
-        {
-            "id": "Bronze1b"
-        },
-        {
-            "id": "Bronze1c"
-        },
-        {
-            "id": "Bronze2"
-        },
-        {
-            "id": "Bronze3a"
-        },
-        {
-            "id": "Bronze3b"
-        },
-        {
-            "id": "Bronze4"
-        },
-        {
-            "id": "Bronze5"
-        },
-        {
-            "id": "Bronze6"
-        },
-        {
-            "id": "Bronze7"
-        },
-        {
-            "id": "Bronze8a"
-        },
-        {
-            "id": "Bronze8b"
-        },
-        {
-            "id": "Bronze9"
-        },
-        {
-            "id": "Bronze10"
-        },
-        {
-            "id": "Bronze11a"
-        },
-        {
-            "id": "Bronze11b"
-        },
-        {
-            "id": "BronzeEnd"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "Trial of the Warrior",
+  "startTriggeringAutosplit": "ColosseumBronzeEntry",
+  "splits": [
+    {"id": "Bronze1a"},
+    {"id": "Bronze1b"},
+    {"id": "Bronze1c"},
+    {"id": "Bronze2"},
+    {"id": "Bronze3a"},
+    {"id": "Bronze3b"},
+    {"id": "Bronze4"},
+    {"id": "Bronze5"},
+    {"id": "Bronze6"},
+    {"id": "Bronze7"},
+    {"id": "Bronze8a"},
+    {"id": "Bronze8b"},
+    {"id": "Bronze9"},
+    {"id": "Bronze10"},
+    {"id": "Bronze11a"},
+    {"id": "Bronze11b"},
+    {"id": "BronzeEnd"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

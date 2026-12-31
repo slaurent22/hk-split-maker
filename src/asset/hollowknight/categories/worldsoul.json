@@ -1,94 +1,34 @@
 {
-    "categoryName": "Worldsoul",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "VesselFragment1",
-            "name": "VF 1: Storeooms"
-        },
-        {
-            "id": "ShamanStone"
-        },
-        {
-            "id": "SlyKey"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "VesselFragment2",
-            "name": "VF 2: King's Station"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "MegaMossCharger"
-        },
-        {
-            "id": "Vessel1",
-            "name": "VF 3: Greenpath"
-        },
-        {
-            "id": "DeepnestSpa"
-        },
-        {
-            "id": "VesselFragment4",
-            "name": "VF 4: Deepnest"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "GalienEssence"
-        },
-        {
-            "id": "VesselFragment5",
-            "name": "VF 5: Basin Fountain"
-        },
-        {
-            "id": "BrokenVessel"
-        },
-        {
-            "id": "LostKinEssence"
-        },
-        {
-            "id": "VesselFragment7",
-            "name": "VF 6 & 7: Sly"
-        },
-        {
-            "id": "GorbEssence"
-        },
-        {
-            "id": "VesselFragment8",
-            "name": "VF 8: Stagnest"
-        },
-        {
-            "id": "Vessel3",
-            "name": "VF 9: Seer"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Worldsoul",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "EnterSanctum"},
+    {"id": "DesolateDive"},
+    {"id": "VesselFragment1", "name": "VF 1: Storeooms"},
+    {"id": "ShamanStone"},
+    {"id": "SlyKey"},
+    {"id": "CrystalHeart"},
+    {"id": "DreamNail"},
+    {"id": "VesselFragment2", "name": "VF 2: King's Station"},
+    {"id": "Lemm2"},
+    {"id": "MegaMossCharger"},
+    {"id": "Vessel1", "name": "VF 3: Greenpath"},
+    {"id": "DeepnestSpa"},
+    {"id": "VesselFragment4", "name": "VF 4: Deepnest"},
+    {"id": "TramPass"},
+    {"id": "GalienEssence"},
+    {"id": "VesselFragment5", "name": "VF 5: Basin Fountain"},
+    {"id": "BrokenVessel"},
+    {"id": "LostKinEssence"},
+    {"id": "VesselFragment7", "name": "VF 6 & 7: Sly"},
+    {"id": "GorbEssence"},
+    {"id": "VesselFragment8", "name": "VF 8: Stagnest"},
+    {"id": "Vessel3", "name": "VF 9: Seer"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

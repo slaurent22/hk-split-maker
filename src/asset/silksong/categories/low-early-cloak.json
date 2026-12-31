@@ -1,92 +1,37 @@
 {
-    "categoryName": "Low%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "EnterMosshome"
-        },
-        {
-            "id": "BoneBottomSimpleKey"
-        },
-        {
-            "id": "EnterUpperWormways"
-        },
-        {
-            "id": "EnterShellwood"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "EnterBellhart"
-        },
-        {
-            "id": "BellhartBell"
-        },
-        {
-            "id": "EnterSinnersRoad"
-        },
-        {
-            "id": "EnterExhaustOrgan"
-        },
-        {
-            "id": "PhantomTrans"
-        },
-        {
-            "id": "EnterCogworkDancers"
-        },
-        {
-            "id": "-CogworkDancers"
-        },
-        {
-            "id": "EnterCogworkCore"
-        },
-        {
-            "id": "EnterWhisperingVaults"
-        },
-        {
-            "id": "TrobbioTrans"
-        },
-        {
-            "id": "Clawline"
-        },
-        {
-            "id": "VaultkeepersMelodyTrans"
-        },
-        {
-            "id": "ArchitectsMelodyTrans"
-        },
-        {
-            "id": "EnterHighHallsArena"
-        },
-        {
-            "id": "HighHallsArenaExit"
-        },
-        {
-            "id": "EnterLace2"
-        },
-        {
-            "id": "PostLace2ArenaTrans"
-        },
-        {
-            "id": "EndingSplit",
-            "name": "Grand Mother Silk"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "Low% Subcategory": "No Major Glitches",
-        "Low% Ending": "Standard"
-    }
+  "categoryName": "Low%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "EnterMosshome"},
+    {"id": "BoneBottomSimpleKey"},
+    {"id": "EnterUpperWormways"},
+    {"id": "EnterShellwood"},
+    {"id": "ClingGripTrans"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "EnterBellhart"},
+    {"id": "BellhartBell"},
+    {"id": "EnterSinnersRoad"},
+    {"id": "EnterExhaustOrgan"},
+    {"id": "PhantomTrans"},
+    {"id": "EnterCogworkDancers"},
+    {"id": "-CogworkDancers"},
+    {"id": "EnterCogworkCore"},
+    {"id": "EnterWhisperingVaults"},
+    {"id": "TrobbioTrans"},
+    {"id": "Clawline"},
+    {"id": "VaultkeepersMelodyTrans"},
+    {"id": "ArchitectsMelodyTrans"},
+    {"id": "EnterHighHallsArena"},
+    {"id": "HighHallsArenaExit"},
+    {"id": "EnterLace2"},
+    {"id": "PostLace2ArenaTrans"},
+    {"id": "EndingSplit", "name": "Grand Mother Silk"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "Low% Subcategory": "No Major Glitches",
+    "Low% Ending": "Standard"
+  }
 }

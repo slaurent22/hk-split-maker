@@ -1,21 +1,14 @@
 {
-    "categoryName": "Who%",
-    "splits": [
-        {
-            "id": "KingsPass"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "Grub1",
-            "name": "Grub Queen's Gardens Upper"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "variables": {
-        "Who% Glitch": "No Main Menu Storage"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "Who%",
+  "splits": [
+    {"id": "KingsPass"},
+    {"id": "VengefulSpirit"},
+    {"id": "Grub1", "name": "Grub Queen's Gardens Upper"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "variables": {
+    "Who% Glitch": "No Main Menu Storage"
+  },
+  "pauseOnMainMenu": true
 }

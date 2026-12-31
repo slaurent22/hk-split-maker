@@ -1,195 +1,66 @@
 {
-    "categoryName": "ACNKGPZ%",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "Zote1"
-        },
-        {
-            "id": "GreenpathStation"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "NotchShrumalOgres"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "Dashmaster"
-        },
-        {
-            "id": "BrettaRescued"
-        },
-        {
-            "id": "CityGateOpen"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "SpellTwister"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "OnObtainSimpleKey"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "SlyKey"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "GruzMother"
-        },
-        {
-            "id": "SlyRescued"
-        },
-        {
-            "id": "NotchSalubra1"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "BaldurShell"
-        },
-        {
-            "id": "NightmareLantern"
-        },
-        {
-            "id": "Dreamshield"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "Grimmchild"
-        },
-        {
-            "id": "SoulEater"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "WaterwaysEntry"
-        },
-        {
-            "id": "Flukenest"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "Flame1",
-            "name": "Storerooms Flame"
-        },
-        {
-            "id": "Flame2",
-            "name": "Greenpath Flame"
-        },
-        {
-            "id": "ThornsOfAgony"
-        },
-        {
-            "id": "Flame3",
-            "name": "Peak Flame"
-        },
-        {
-            "id": "Grimmchild2"
-        },
-        {
-            "id": "Flame1",
-            "name": "King's Pass Flame"
-        },
-        {
-            "id": "Flame2",
-            "name": "Resting Grounds Flame"
-        },
-        {
-            "id": "Flame3",
-            "name": "Kingdom's Edge Flame"
-        },
-        {
-            "id": "NotchGrimm"
-        },
-        {
-            "id": "WaywardCompass"
-        },
-        {
-            "id": "NotchFogCanyon"
-        },
-        {
-            "id": "FragileStrength",
-            "name": "Leg Eater"
-        },
-        {
-            "id": "SporeShroom"
-        },
-        {
-            "id": "Zote2"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "Weaversong"
-        },
-        {
-            "id": "BrummFlame"
-        },
-        {
-            "id": "Flame2",
-            "name": "Basin Flame"
-        },
-        {
-            "id": "Flame3",
-            "name": "Hive Flame"
-        },
-        {
-            "id": "LittleFool"
-        },
-        {
-            "id": "ColosseumBronze"
-        },
-        {
-            "id": "Sprintmaster",
-            "name": "Sly"
-        },
-        {
-            "id": "QuickFocus",
-            "name": "Salubra"
-        },
-        {
-            "id": "-NotchSalubra4",
-            "name": "All Charm Notches"
-        },
-        {
-            "id": "-NightmareKingGrimm"
-        },
-        {
-            "id": "GreyPrince",
-            "name": "{ACNKGPZ} %s"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "ACNKGPZ%",
+  "splits": [
+    {"id": "FuryOfTheFallen"},
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "Zote1"},
+    {"id": "GreenpathStation"},
+    {"id": "MothwingCloak"},
+    {"id": "NotchShrumalOgres"},
+    {"id": "MantisClaw"},
+    {"id": "Dashmaster"},
+    {"id": "BrettaRescued"},
+    {"id": "CityGateOpen"},
+    {"id": "EnterSanctum"},
+    {"id": "SpellTwister"},
+    {"id": "DesolateDive"},
+    {"id": "OnObtainSimpleKey"},
+    {"id": "StoreroomsStation"},
+    {"id": "SlyKey"},
+    {"id": "CrystalHeart"},
+    {"id": "GruzMother"},
+    {"id": "SlyRescued"},
+    {"id": "NotchSalubra1"},
+    {"id": "DreamNail"},
+    {"id": "BaldurShell"},
+    {"id": "NightmareLantern"},
+    {"id": "Dreamshield"},
+    {"id": "ElegantKey"},
+    {"id": "Grimmchild"},
+    {"id": "SoulEater"},
+    {"id": "ShadeSoul"},
+    {"id": "WaterwaysEntry"},
+    {"id": "Flukenest"},
+    {"id": "MonarchWings"},
+    {"id": "Flame1", "name": "Storerooms Flame"},
+    {"id": "Flame2", "name": "Greenpath Flame"},
+    {"id": "ThornsOfAgony"},
+    {"id": "Flame3", "name": "Peak Flame"},
+    {"id": "Grimmchild2"},
+    {"id": "Flame1", "name": "King's Pass Flame"},
+    {"id": "Flame2", "name": "Resting Grounds Flame"},
+    {"id": "Flame3", "name": "Kingdom's Edge Flame"},
+    {"id": "NotchGrimm"},
+    {"id": "WaywardCompass"},
+    {"id": "NotchFogCanyon"},
+    {"id": "FragileStrength", "name": "Leg Eater"},
+    {"id": "SporeShroom"},
+    {"id": "Zote2"},
+    {"id": "TramPass"},
+    {"id": "Weaversong"},
+    {"id": "BrummFlame"},
+    {"id": "Flame2", "name": "Basin Flame"},
+    {"id": "Flame3", "name": "Hive Flame"},
+    {"id": "LittleFool"},
+    {"id": "ColosseumBronze"},
+    {"id": "Sprintmaster", "name": "Sly"},
+    {"id": "QuickFocus", "name": "Salubra"},
+    {"id": "-NotchSalubra4", "name": "All Charm Notches"},
+    {"id": "-NightmareKingGrimm"},
+    {"id": "GreyPrince", "name": "{ACNKGPZ} %s"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

@@ -1,39 +1,18 @@
 {
-    "categoryName": "Myla's Revenge",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "FungalWastesEntry"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "PlayerDeath",
-            "name": "Myla's Revenge"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Myla's Revenge",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "FungalWastesEntry"},
+    {"id": "MantisClaw"},
+    {"id": "Lemm2"},
+    {"id": "StoreroomsStation"},
+    {"id": "LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "PlayerDeath", "name": "Myla's Revenge"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

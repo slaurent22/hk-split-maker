@@ -1,49 +1,23 @@
 {
-    "categoryName": "Act 1",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "GreymoorBell"
-        },
-        {
-            "id": "MoorwingTrans"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "BellhartBell"
-        },
-        {
-            "id": "ShellwoodBell"
-        },
-        {
-            "id": "Act2Started"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "Act 1 Route": "Judgement",
-        "Act 1 Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Act 1",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStepTrans"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "GreymoorBell"},
+    {"id": "MoorwingTrans"},
+    {"id": "ClingGripTrans"},
+    {"id": "BellhartBell"},
+    {"id": "ShellwoodBell"},
+    {"id": "Act2Started"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "Act 1 Route": "Judgement",
+    "Act 1 Subcategory": "No Major Glitches"
+  }
 }

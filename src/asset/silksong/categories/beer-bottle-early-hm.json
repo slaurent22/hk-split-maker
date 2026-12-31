@@ -1,57 +1,25 @@
 {
-    "categoryName": "Beer Bottle%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMother"
-        },
-        {
-            "id": "SilkSpear"
-        },
-        {
-            "id": "BellBeast"
-        },
-        {
-            "id": "EnterHuntersMarch"
-        },
-        {
-            "id": "SavedFleaHuntersMarch"
-        },
-        {
-            "id": "HuntersMarchPostMiddleArenaTransition"
-        },
-        {
-            "id": "SwiftStep"
-        },
-        {
-            "id": "SavedFleaDeepDocksSprint"
-        },
-        {
-            "id": "DeepDocksStation"
-        },
-        {
-            "id": "SavedFleaDeepDocksBellway"
-        },
-        {
-            "id": "BoneBottomSimpleKey"
-        },
-        {
-            "id": "SavedFleaWormways"
-        },
-        {
-            "id": "SavedFleaMarrow"
-        },
-        {
-            "id": "CaravanTroupeGreymoor"
-        },
-        {
-            "id": "Lace1"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "Beer Bottle% Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Beer Bottle%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMother"},
+    {"id": "SilkSpear"},
+    {"id": "BellBeast"},
+    {"id": "EnterHuntersMarch"},
+    {"id": "SavedFleaHuntersMarch"},
+    {"id": "HuntersMarchPostMiddleArenaTransition"},
+    {"id": "SwiftStep"},
+    {"id": "SavedFleaDeepDocksSprint"},
+    {"id": "DeepDocksStation"},
+    {"id": "SavedFleaDeepDocksBellway"},
+    {"id": "BoneBottomSimpleKey"},
+    {"id": "SavedFleaWormways"},
+    {"id": "SavedFleaMarrow"},
+    {"id": "CaravanTroupeGreymoor"},
+    {"id": "Lace1"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "Beer Bottle% Subcategory": "No Major Glitches"
+  }
 }

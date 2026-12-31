@@ -1,104 +1,38 @@
 {
-    "categoryName": "Stinky",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "CityGateOpen"
-        },
-        {
-            "id": "NailUpgrade1"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "SimpleKey"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "ShamanStone"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "WaterwaysEntry"
-        },
-        {
-            "id": "Flukenest"
-        },
-        {
-            "id": "DungDefender"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "QueensGardensEntry"
-        },
-        {
-            "id": "BeastsDenTrapBench"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "EnterAnyDream",
-            "name": "Enter White Defender"
-        },
-        {
-            "id": "WhiteDefender",
-            "name": "%s 1"
-        },
-        {
-            "id": "OnDefeatWhiteDefender",
-            "name": "White Defender 2"
-        },
-        {
-            "id": "OnDefeatWhiteDefender",
-            "name": "White Defender 3"
-        },
-        {
-            "id": "OnDefeatWhiteDefender",
-            "name": "White Defender 4"
-        },
-        {
-            "id": "WhiteDefenderStatueUnlocked",
-            "name": "%s Statue"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Stinky",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "CityGateOpen"},
+    {"id": "NailUpgrade1"},
+    {"id": "EnterSanctum"},
+    {"id": "DesolateDive"},
+    {"id": "SimpleKey"},
+    {"id": "StoreroomsStation"},
+    {"id": "CrystalHeart"},
+    {"id": "DreamNail"},
+    {"id": "ShamanStone"},
+    {"id": "ElegantKey"},
+    {"id": "ShadeSoul"},
+    {"id": "WaterwaysEntry"},
+    {"id": "Flukenest"},
+    {"id": "DungDefender"},
+    {"id": "Lurien"},
+    {"id": "KingsStationStation"},
+    {"id": "Monomon"},
+    {"id": "QueensGardensEntry"},
+    {"id": "BeastsDenTrapBench"},
+    {"id": "Hegemol"},
+    {"id": "EnterAnyDream", "name": "Enter White Defender"},
+    {"id": "WhiteDefender", "name": "%s 1"},
+    {"id": "OnDefeatWhiteDefender", "name": "White Defender 2"},
+    {"id": "OnDefeatWhiteDefender", "name": "White Defender 3"},
+    {"id": "OnDefeatWhiteDefender", "name": "White Defender 4"},
+    {"id": "WhiteDefenderStatueUnlocked", "name": "%s Statue"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

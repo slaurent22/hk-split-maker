@@ -1,44 +1,20 @@
 {
-    "categoryName": "4 Mask Shards 0 Geo",
-    "splits": [
-        {
-            "id": "KingsPass"
-        },
-        {
-            "id": "GrubCrossroadsVengefly"
-        },
-        {
-            "id": "MaskFragment1"
-        },
-        {
-            "id": "GrubCrossroadsWall"
-        },
-        {
-            "id": "GrubCrossroadsSpikes"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "MaskFragment2"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "GrubGreenpathCornifer"
-        },
-        {
-            "id": "GrubGreenpathHunter"
-        },
-        {
-            "id": "MaskFragment3"
-        },
-        {
-            "id": "Mask1"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "4 Mask Shards 0 Geo",
+  "splits": [
+    {"id": "KingsPass"},
+    {"id": "GrubCrossroadsVengefly"},
+    {"id": "MaskFragment1"},
+    {"id": "GrubCrossroadsWall"},
+    {"id": "GrubCrossroadsSpikes"},
+    {"id": "VengefulSpirit"},
+    {"id": "MaskFragment2"},
+    {"id": "EnterGreenpath"},
+    {"id": "GrubGreenpathCornifer"},
+    {"id": "GrubGreenpathHunter"},
+    {"id": "MaskFragment3"},
+    {"id": "Mask1"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

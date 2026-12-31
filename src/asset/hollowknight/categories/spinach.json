@@ -1,463 +1,131 @@
 {
-    "categoryName": "SPINACH%",
-    "splits": [
-        {
-            "id": "-CrossroadsStation"
-        },
-        {
-            "id": "-CityKey"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "-SoulCatcher",
-            "name": "%s (1)"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "-GreenpathStation"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "-NotchShrumalOgres",
-            "name": "%s [4]"
-        },
-        {
-            "id": "-Dashmaster",
-            "name": "%s (2)"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "-GrubFungalBouncy",
-            "name": "%s (1)"
-        },
-        {
-            "id": "-Lemm2"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "-SpellTwister",
-            "name": "%s (3)"
-        },
-        {
-            "id": "-EnterSoulMaster"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "-GrubCitySanctum",
-            "name": "%s (2)"
-        },
-        {
-            "id": "-OnObtainSimpleKey",
-            "name": "Storerooms Key"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "-GrubCrossroadsWall",
-            "name": "[2U] %s (3)"
-        },
-        {
-            "id": "-GrubCrossroadsGuarded",
-            "name": "%s (4)"
-        },
-        {
-            "id": "-GrubCrystalPeaksSpikes",
-            "name": "%s (5)"
-        },
-        {
-            "id": "-OnObtainKingsIdol",
-            "name": "CPeak Idol (1)"
-        },
-        {
-            "id": "-SlyKey"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "-GrubCrystalPeaksCrystalHeart",
-            "name": "%s (6)"
-        },
-        {
-            "id": "-GrubCrystalPeaksBottomLever",
-            "name": "%s (7)"
-        },
-        {
-            "id": "-GrubCrystalPeaksMound",
-            "name": "%s (8)"
-        },
-        {
-            "id": "-TransDescendingDark"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "-RestingGroundsStation"
-        },
-        {
-            "id": "-GrubRestingGroundsCrypts",
-            "name": "%s (9)"
-        },
-        {
-            "id": "-SoulEater",
-            "name": "%s (4)"
-        },
-        {
-            "id": "-ShamanStone",
-            "name": "%s (5)"
-        },
-        {
-            "id": "NotchSalubra1",
-            "name": "%s [5]"
-        },
-        {
-            "id": "-GrubCrossroadsSpikes",
-            "name": "%s (10)"
-        },
-        {
-            "id": "-BenchGreenpathStag",
-            "name": "[1D] %s"
-        },
-        {
-            "id": "-GrubGreenpathMossKnight",
-            "name": "%s (11)"
-        },
-        {
-            "id": "-BaldurShell",
-            "name": "%s (6)"
-        },
-        {
-            "id": "-GrubCliffsBaldurShell",
-            "name": "%s (12)"
-        },
-        {
-            "id": "-OnObtainKingsIdol",
-            "name": "Cliffs Idol (2)"
-        },
-        {
-            "id": "NightmareLantern"
-        },
-        {
-            "id": "-ElegantKey",
-            "name": "[2U] %s"
-        },
-        {
-            "id": "-Grimmchild",
-            "name": "%s (7)"
-        },
-        {
-            "id": "-ThornsOfAgony",
-            "name": "%s (8)"
-        },
-        {
-            "id": "-Flame1",
-            "name": "Greenpath Flame"
-        },
-        {
-            "id": "-GrubGreenpathHunter",
-            "name": "%s (13)"
-        },
-        {
-            "id": "-GrubGreenpathCornifer",
-            "name": "%s (14)"
-        },
-        {
-            "id": "GrubGreenpathVesselFragment",
-            "name": "MMC Grub (15) S+Q"
-        },
-        {
-            "id": "-Flame2",
-            "name": "[1D] Storerooms Flame"
-        },
-        {
-            "id": "-ShadeSoul"
-        },
-        {
-            "id": "-GrubCityBelowSanctum",
-            "name": "%s (16)"
-        },
-        {
-            "id": "WaterwaysEntry"
-        },
-        {
-            "id": "-GrubWaterwaysCenter",
-            "name": "%s (17)"
-        },
-        {
-            "id": "-Flukenest",
-            "name": "%s (9)"
-        },
-        {
-            "id": "DefendersCrest",
-            "name": "%s (10)"
-        },
-        {
-            "id": "-OnObtainKingsIdol",
-            "name": "Dung Defender Idol (3)"
-        },
-        {
-            "id": "-BasinEntry"
-        },
-        {
-            "id": "-BrokenVessel"
-        },
-        {
-            "id": "-LostKinEssence"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "-GrubBasinWings",
-            "name": "%s (18)"
-        },
-        {
-            "id": "-HiddenStationStation"
-        },
-        {
-            "id": "-GrubCrystalPeaksMimics",
-            "name": "[1D] %s (19)"
-        },
-        {
-            "id": "-Flame3",
-            "name": "Crystal Peaks Flame"
-        },
-        {
-            "id": "-GrubCrystalPeaksCrown",
-            "name": "%s (20)"
-        },
-        {
-            "id": "-OnObtainPaleOre",
-            "name": "Crown Ore (1)"
-        },
-        {
-            "id": "-GrubCrystalPeaksCrushers",
-            "name": "%s (21)"
-        },
-        {
-            "id": "DeepFocus",
-            "name": "%s (11)"
-        },
-        {
-            "id": "-Grimmchild2"
-        },
-        {
-            "id": "-FuryOfTheFallen",
-            "name": "%s (12)"
-        },
-        {
-            "id": "Flame1",
-            "name": "King's Pass Flame"
-        },
-        {
-            "id": "-GrubCrossroadsVengefly",
-            "name": "%s (22)"
-        },
-        {
-            "id": "-GrubCrossroadsAcid",
-            "name": "%s (23)"
-        },
-        {
-            "id": "-NotchFogCanyon",
-            "name": "%s [6]"
-        },
-        {
-            "id": "-GrubFogCanyonArchives",
-            "name": "%s (24)"
-        },
-        {
-            "id": "HowlingWraiths"
-        },
-        {
-            "id": "-GrubFungalSporeShroom",
-            "name": "%s (25)"
-        },
-        {
-            "id": "-SporeShroom",
-            "name": "%s (13)"
-        },
-        {
-            "id": "-GrubDeepnestMimics",
-            "name": "%s (26)"
-        },
-        {
-            "id": "-GrubDeepnestNosk",
-            "name": "%s (27)"
-        },
-        {
-            "id": "OnObtainPaleOre",
-            "name": "Nosk Ore (2)"
-        },
-        {
-            "id": "-GrubDeepnestSpikes",
-            "name": "%s (28)"
-        },
-        {
-            "id": "-OnObtainKingsIdol",
-            "name": "Zote Idol (4)"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "-GrubDeepnestDark",
-            "name": "%s (29)"
-        },
-        {
-            "id": "-Weaversong",
-            "name": "%s (14)"
-        },
-        {
-            "id": "TramDeepnest"
-        },
-        {
-            "id": "-GrubBasinDive",
-            "name": "%s (30)"
-        },
-        {
-            "id": "-OnObtainPaleOre",
-            "name": "Basin Ore (3)"
-        },
-        {
-            "id": "-HiveEntry"
-        },
-        {
-            "id": "-GrubHiveInternal",
-            "name": "%s (31)"
-        },
-        {
-            "id": "-GrubHiveExternal",
-            "name": "%s (32)"
-        },
-        {
-            "id": "-GrubWaterwaysHwurmps",
-            "name": "%s (33)"
-        },
-        {
-            "id": "-GrubWaterwaysIsma",
-            "name": "%s (34)"
-        },
-        {
-            "id": "KingdomsEdgeEntry"
-        },
-        {
-            "id": "-Flame2",
-            "name": "Kingdom's Edge Flame"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "-GrubKingdomsEdgeCenter",
-            "name": "%s (35)"
-        },
-        {
-            "id": "-OnObtainKingsIdol",
-            "name": "Hopper Idol (5)"
-        },
-        {
-            "id": "-LittleFool"
-        },
-        {
-            "id": "-ColosseumBronzeExit"
-        },
-        {
-            "id": "ColosseumSilverExit"
-        },
-        {
-            "id": "-OnObtainKingsIdol",
-            "name": "Lurker Idol (6)"
-        },
-        {
-            "id": "-KingsStationStation"
-        },
-        {
-            "id": "-GrubCityBelowLoveTower",
-            "name": "%s (36)"
-        },
-        {
-            "id": "-GrubCityGuardHouse",
-            "name": "%s (37)"
-        },
-        {
-            "id": "-GrubCitySpire",
-            "name": "%s (38)"
-        },
-        {
-            "id": "-BenchHiddenStation",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "AbyssShriek"
-        },
-        {
-            "id": "-Grubsong",
-            "name": "[1D] %s (15)"
-        },
-        {
-            "id": "-OnObtainPaleOre",
-            "name": "Grubfather Ore (5)"
-        },
-        {
-            "id": "-OnObtainKingsIdol",
-            "name": "Grubfather Idol (7)"
-        },
-        {
-            "id": "-Sprintmaster",
-            "name": "%s (19)"
-        },
-        {
-            "id": "WaywardCompass",
-            "name": "%s (20)"
-        },
-        {
-            "id": "-Dreamshield",
-            "name": "[2U] %s (21)"
-        },
-        {
-            "id": "-OnObtainHallownestSeal",
-            "name": "Seereal"
-        },
-        {
-            "id": "-OnObtainPaleOre",
-            "name": "Seer Ore (6)"
-        },
-        {
-            "id": "-OnObtainKingsIdol",
-            "name": "Glade Idol (8)"
-        },
-        {
-            "id": "-Flame3",
-            "name": "Resting Grounds Flame"
-        },
-        {
-            "id": "NotchSalubra4",
-            "name": "%s [10]"
-        },
-        {
-            "id": "NotchGrimm",
-            "name": "%s [11]"
-        },
-        {
-            "id": "NailUpgrade4",
-            "name": "[3D] %s"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "SPINACH%",
+  "splits": [
+    {"id": "-CrossroadsStation"},
+    {"id": "-CityKey"},
+    {"id": "VengefulSpirit"},
+    {"id": "-SoulCatcher", "name": "%s (1)"},
+    {"id": "EnterGreenpath"},
+    {"id": "-GreenpathStation"},
+    {"id": "MothwingCloak"},
+    {"id": "-NotchShrumalOgres", "name": "%s [4]"},
+    {"id": "-Dashmaster", "name": "%s (2)"},
+    {"id": "MantisClaw"},
+    {"id": "-GrubFungalBouncy", "name": "%s (1)"},
+    {"id": "-Lemm2"},
+    {"id": "EnterSanctum"},
+    {"id": "-SpellTwister", "name": "%s (3)"},
+    {"id": "-EnterSoulMaster"},
+    {"id": "DesolateDive"},
+    {"id": "-GrubCitySanctum", "name": "%s (2)"},
+    {"id": "-OnObtainSimpleKey", "name": "Storerooms Key"},
+    {"id": "StoreroomsStation"},
+    {"id": "-GrubCrossroadsWall", "name": "[2U] %s (3)"},
+    {"id": "-GrubCrossroadsGuarded", "name": "%s (4)"},
+    {"id": "-GrubCrystalPeaksSpikes", "name": "%s (5)"},
+    {"id": "-OnObtainKingsIdol", "name": "CPeak Idol (1)"},
+    {"id": "-SlyKey"},
+    {"id": "CrystalHeart"},
+    {"id": "-GrubCrystalPeaksCrystalHeart", "name": "%s (6)"},
+    {"id": "-GrubCrystalPeaksBottomLever", "name": "%s (7)"},
+    {"id": "-GrubCrystalPeaksMound", "name": "%s (8)"},
+    {"id": "-TransDescendingDark"},
+    {"id": "DreamNail"},
+    {"id": "-RestingGroundsStation"},
+    {"id": "-GrubRestingGroundsCrypts", "name": "%s (9)"},
+    {"id": "-SoulEater", "name": "%s (4)"},
+    {"id": "-ShamanStone", "name": "%s (5)"},
+    {"id": "NotchSalubra1", "name": "%s [5]"},
+    {"id": "-GrubCrossroadsSpikes", "name": "%s (10)"},
+    {"id": "-BenchGreenpathStag", "name": "[1D] %s"},
+    {"id": "-GrubGreenpathMossKnight", "name": "%s (11)"},
+    {"id": "-BaldurShell", "name": "%s (6)"},
+    {"id": "-GrubCliffsBaldurShell", "name": "%s (12)"},
+    {"id": "-OnObtainKingsIdol", "name": "Cliffs Idol (2)"},
+    {"id": "NightmareLantern"},
+    {"id": "-ElegantKey", "name": "[2U] %s"},
+    {"id": "-Grimmchild", "name": "%s (7)"},
+    {"id": "-ThornsOfAgony", "name": "%s (8)"},
+    {"id": "-Flame1", "name": "Greenpath Flame"},
+    {"id": "-GrubGreenpathHunter", "name": "%s (13)"},
+    {"id": "-GrubGreenpathCornifer", "name": "%s (14)"},
+    {"id": "GrubGreenpathVesselFragment", "name": "MMC Grub (15) S+Q"},
+    {"id": "-Flame2", "name": "[1D] Storerooms Flame"},
+    {"id": "-ShadeSoul"},
+    {"id": "-GrubCityBelowSanctum", "name": "%s (16)"},
+    {"id": "WaterwaysEntry"},
+    {"id": "-GrubWaterwaysCenter", "name": "%s (17)"},
+    {"id": "-Flukenest", "name": "%s (9)"},
+    {"id": "DefendersCrest", "name": "%s (10)"},
+    {"id": "-OnObtainKingsIdol", "name": "Dung Defender Idol (3)"},
+    {"id": "-BasinEntry"},
+    {"id": "-BrokenVessel"},
+    {"id": "-LostKinEssence"},
+    {"id": "MonarchWings"},
+    {"id": "-GrubBasinWings", "name": "%s (18)"},
+    {"id": "-HiddenStationStation"},
+    {"id": "-GrubCrystalPeaksMimics", "name": "[1D] %s (19)"},
+    {"id": "-Flame3", "name": "Crystal Peaks Flame"},
+    {"id": "-GrubCrystalPeaksCrown", "name": "%s (20)"},
+    {"id": "-OnObtainPaleOre", "name": "Crown Ore (1)"},
+    {"id": "-GrubCrystalPeaksCrushers", "name": "%s (21)"},
+    {"id": "DeepFocus", "name": "%s (11)"},
+    {"id": "-Grimmchild2"},
+    {"id": "-FuryOfTheFallen", "name": "%s (12)"},
+    {"id": "Flame1", "name": "King's Pass Flame"},
+    {"id": "-GrubCrossroadsVengefly", "name": "%s (22)"},
+    {"id": "-GrubCrossroadsAcid", "name": "%s (23)"},
+    {"id": "-NotchFogCanyon", "name": "%s [6]"},
+    {"id": "-GrubFogCanyonArchives", "name": "%s (24)"},
+    {"id": "HowlingWraiths"},
+    {"id": "-GrubFungalSporeShroom", "name": "%s (25)"},
+    {"id": "-SporeShroom", "name": "%s (13)"},
+    {"id": "-GrubDeepnestMimics", "name": "%s (26)"},
+    {"id": "-GrubDeepnestNosk", "name": "%s (27)"},
+    {"id": "OnObtainPaleOre", "name": "Nosk Ore (2)"},
+    {"id": "-GrubDeepnestSpikes", "name": "%s (28)"},
+    {"id": "-OnObtainKingsIdol", "name": "Zote Idol (4)"},
+    {"id": "TramPass"},
+    {"id": "-GrubDeepnestDark", "name": "%s (29)"},
+    {"id": "-Weaversong", "name": "%s (14)"},
+    {"id": "TramDeepnest"},
+    {"id": "-GrubBasinDive", "name": "%s (30)"},
+    {"id": "-OnObtainPaleOre", "name": "Basin Ore (3)"},
+    {"id": "-HiveEntry"},
+    {"id": "-GrubHiveInternal", "name": "%s (31)"},
+    {"id": "-GrubHiveExternal", "name": "%s (32)"},
+    {"id": "-GrubWaterwaysHwurmps", "name": "%s (33)"},
+    {"id": "-GrubWaterwaysIsma", "name": "%s (34)"},
+    {"id": "KingdomsEdgeEntry"},
+    {"id": "-Flame2", "name": "Kingdom's Edge Flame"},
+    {"id": "KingsBrand"},
+    {"id": "-GrubKingdomsEdgeCenter", "name": "%s (35)"},
+    {"id": "-OnObtainKingsIdol", "name": "Hopper Idol (5)"},
+    {"id": "-LittleFool"},
+    {"id": "-ColosseumBronzeExit"},
+    {"id": "ColosseumSilverExit"},
+    {"id": "-OnObtainKingsIdol", "name": "Lurker Idol (6)"},
+    {"id": "-KingsStationStation"},
+    {"id": "-GrubCityBelowLoveTower", "name": "%s (36)"},
+    {"id": "-GrubCityGuardHouse", "name": "%s (37)"},
+    {"id": "-GrubCitySpire", "name": "%s (38)"},
+    {"id": "-BenchHiddenStation", "name": "[2D] %s"},
+    {"id": "AbyssShriek"},
+    {"id": "-Grubsong", "name": "[1D] %s (15)"},
+    {"id": "-OnObtainPaleOre", "name": "Grubfather Ore (5)"},
+    {"id": "-OnObtainKingsIdol", "name": "Grubfather Idol (7)"},
+    {"id": "-Sprintmaster", "name": "%s (19)"},
+    {"id": "WaywardCompass", "name": "%s (20)"},
+    {"id": "-Dreamshield", "name": "[2U] %s (21)"},
+    {"id": "-OnObtainHallownestSeal", "name": "Seereal"},
+    {"id": "-OnObtainPaleOre", "name": "Seer Ore (6)"},
+    {"id": "-OnObtainKingsIdol", "name": "Glade Idol (8)"},
+    {"id": "-Flame3", "name": "Resting Grounds Flame"},
+    {"id": "NotchSalubra4", "name": "%s [10]"},
+    {"id": "NotchGrimm", "name": "%s [11]"},
+    {"id": "NailUpgrade4", "name": "[3D] %s"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

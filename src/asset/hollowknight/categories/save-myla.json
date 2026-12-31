@@ -1,51 +1,25 @@
 {
-    "categoryName": "Save Myla",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "DashSlash"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "BasinEntry"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "IsmasTear"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "Hegemol"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Save Myla",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "DashSlash"},
+    {"id": "Lurien"},
+    {"id": "BasinEntry"},
+    {"id": "MonarchWings"},
+    {"id": "IsmasTear"},
+    {"id": "Monomon"},
+    {"id": "Hegemol"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

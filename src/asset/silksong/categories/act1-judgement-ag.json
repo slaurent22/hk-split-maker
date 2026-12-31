@@ -1,38 +1,20 @@
 {
-    "categoryName": "Act 1",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "EnterBoneBottom"
-        },
-        {
-            "id": "DeepDocksBell"
-        },
-        {
-            "id": "GreymoorBell"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "BellhartBell"
-        },
-        {
-            "id": "ShellwoodBell"
-        },
-        {
-            "id": "LastJudge"
-        },
-        {
-            "id": "Act2Started"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "Act 1 Route": "Judgement",
-        "Act 1 Subcategory": "All Glitches"
-    },
-    "pauseOnFileSelect": false
+  "categoryName": "Act 1",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "EnterBoneBottom"},
+    {"id": "DeepDocksBell"},
+    {"id": "GreymoorBell"},
+    {"id": "MarrowBell"},
+    {"id": "BellhartBell"},
+    {"id": "ShellwoodBell"},
+    {"id": "LastJudge"},
+    {"id": "Act2Started"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "Act 1 Route": "Judgement",
+    "Act 1 Subcategory": "All Glitches"
+  },
+  "pauseOnFileSelect": false
 }

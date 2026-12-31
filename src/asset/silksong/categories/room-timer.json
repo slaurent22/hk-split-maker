@@ -1,13 +1,8 @@
 {
-    "categoryName": "Room Timer",
-    "splits": [
-        {
-            "id": "TransitionExcludingDiscontinuities"
-        },
-        {
-            "id": "TransitionExcludingDiscontinuities",
-            "name": "Exit Room"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong"
+  "categoryName": "Room Timer",
+  "splits": [
+    {"id": "TransitionExcludingDiscontinuities"},
+    {"id": "TransitionExcludingDiscontinuities", "name": "Exit Room"}
+  ],
+  "gameName": "Hollow Knight: Silksong"
 }

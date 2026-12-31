@@ -1,39 +1,19 @@
 {
-    "categoryName": "Twisted%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "EnterBoneBottom"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "ClingGrip"
-        },
-        {
-            "id": "EnterBlastedSteps"
-        },
-        {
-            "id": "Menu",
-            "name": "Twisted Bud (Menu)"
-        },
-        {
-            "id": "CurseCrest"
-        },
-        {
-            "id": "ChoralChambersTube"
-        },
-        {
-            "id": "EndingSplit",
-            "name": "Grand Mother Silk"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Twisted% Subcategory": "All Glitches"
-    },
-    "pauseOnFileSelect": false
+  "categoryName": "Twisted%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "EnterBoneBottom"},
+    {"id": "SwiftStepTrans"},
+    {"id": "ClingGrip"},
+    {"id": "EnterBlastedSteps"},
+    {"id": "Menu", "name": "Twisted Bud (Menu)"},
+    {"id": "CurseCrest"},
+    {"id": "ChoralChambersTube"},
+    {"id": "EndingSplit", "name": "Grand Mother Silk"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Twisted% Subcategory": "All Glitches"
+  },
+  "pauseOnFileSelect": false
 }

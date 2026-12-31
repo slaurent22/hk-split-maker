@@ -1,263 +1,93 @@
 {
-    "categoryName": "Florist%",
-    "splits": [
-        {
-            "id": "-KingsPass"
-        },
-        {
-            "id": "-FalseKnight"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "-EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "-MegaMossCharger"
-        },
-        {
-            "id": "-FogCanyonEntry"
-        },
-        {
-            "id": "-QueensStationStation"
-        },
-        {
-            "id": "-NotchShrumalOgres"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "MantisLords"
-        },
-        {
-            "id": "-FragileHeart"
-        },
-        {
-            "id": "-CityGateOpen"
-        },
-        {
-            "id": "-killedSoulTwister"
-        },
-        {
-            "id": "-SpellTwister"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "-TollBenchCity"
-        },
-        {
-            "id": "-OnObtainSimpleKey"
-        },
-        {
-            "id": "GruzMother"
-        },
-        {
-            "id": "-ShamanStone"
-        },
-        {
-            "id": "-CrystalPeakEntry"
-        },
-        {
-            "id": "-CrystalGuardian1"
-        },
-        {
-            "id": "-SlyKey"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "DescendingDark"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "-RestingGroundsStation"
-        },
-        {
-            "id": "-ElegantKey"
-        },
-        {
-            "id": "BroodingMawlek"
-        },
-        {
-            "id": "-FogCanyonEntry"
-        },
-        {
-            "id": "-NotchFogCanyon"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "-Lemm2"
-        },
-        {
-            "id": "-DungDefender"
-        },
-        {
-            "id": "-IsmasTear"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "-KingsStationStation"
-        },
-        {
-            "id": "-Ore1"
-        },
-        {
-            "id": "-TollBenchBasin"
-        },
-        {
-            "id": "-OnObtainSimpleKey"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "-HiddenStationStation"
-        },
-        {
-            "id": "QueensGardensEntry"
-        },
-        {
-            "id": "-EnterDeepnest"
-        },
-        {
-            "id": "Nosk"
-        },
-        {
-            "id": "-QueensGardensFrogsTrans"
-        },
-        {
-            "id": "-Marmu"
-        },
-        {
-            "id": "TraitorLord"
-        },
-        {
-            "id": "-NailUpgrade2"
-        },
-        {
-            "id": "-ColosseumBronze"
-        },
-        {
-            "id": "ColosseumSilver"
-        },
-        {
-            "id": "Xero"
-        },
-        {
-            "id": "Gorb"
-        },
-        {
-            "id": "-Ore3"
-        },
-        {
-            "id": "-Flukemarm"
-        },
-        {
-            "id": "NailUpgrade3"
-        },
-        {
-            "id": "-VengeflyKingP"
-        },
-        {
-            "id": "-GruzMotherP"
-        },
-        {
-            "id": "-FalseKnightP"
-        },
-        {
-            "id": "-MassiveMossChargerP"
-        },
-        {
-            "id": "-Hornet1P"
-        },
-        {
-            "id": "-GorbP"
-        },
-        {
-            "id": "-DungDefenderP"
-        },
-        {
-            "id": "-SoulWarriorP"
-        },
-        {
-            "id": "-BroodingMawlekP"
-        },
-        {
-            "id": "-OroMatoNailBrosP"
-        },
-        {
-            "id": "Pantheon1"
-        },
-        {
-            "id": "-XeroP"
-        },
-        {
-            "id": "-CrystalGuardianP"
-        },
-        {
-            "id": "-SoulMasterP"
-        },
-        {
-            "id": "-OblobblesP"
-        },
-        {
-            "id": "-MantisLordsP"
-        },
-        {
-            "id": "-MarmuP"
-        },
-        {
-            "id": "-NoskP"
-        },
-        {
-            "id": "-FlukemarmP"
-        },
-        {
-            "id": "-BrokenVesselP"
-        },
-        {
-            "id": "-SheoPaintmasterP"
-        },
-        {
-            "id": "Pantheon2"
-        },
-        {
-            "id": "-ElderbugFlower"
-        },
-        {
-            "id": "-givenOroFlower"
-        },
-        {
-            "id": "-FlowerQuest"
-        },
-        {
-            "id": "-givenWhiteLadyFlower"
-        },
-        {
-            "id": "-givenEmilitiaFlower"
-        },
-        {
-            "id": "givenGodseekerFlower"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Florist%",
+  "splits": [
+    {"id": "-KingsPass"},
+    {"id": "-FalseKnight"},
+    {"id": "VengefulSpirit"},
+    {"id": "-EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "-MegaMossCharger"},
+    {"id": "-FogCanyonEntry"},
+    {"id": "-QueensStationStation"},
+    {"id": "-NotchShrumalOgres"},
+    {"id": "MantisClaw"},
+    {"id": "MantisLords"},
+    {"id": "-FragileHeart"},
+    {"id": "-CityGateOpen"},
+    {"id": "-killedSoulTwister"},
+    {"id": "-SpellTwister"},
+    {"id": "DesolateDive"},
+    {"id": "-TollBenchCity"},
+    {"id": "-OnObtainSimpleKey"},
+    {"id": "GruzMother"},
+    {"id": "-ShamanStone"},
+    {"id": "-CrystalPeakEntry"},
+    {"id": "-CrystalGuardian1"},
+    {"id": "-SlyKey"},
+    {"id": "CrystalHeart"},
+    {"id": "DescendingDark"},
+    {"id": "DreamNail"},
+    {"id": "-RestingGroundsStation"},
+    {"id": "-ElegantKey"},
+    {"id": "BroodingMawlek"},
+    {"id": "-FogCanyonEntry"},
+    {"id": "-NotchFogCanyon"},
+    {"id": "ShadeSoul"},
+    {"id": "-Lemm2"},
+    {"id": "-DungDefender"},
+    {"id": "-IsmasTear"},
+    {"id": "KingsBrand"},
+    {"id": "-KingsStationStation"},
+    {"id": "-Ore1"},
+    {"id": "-TollBenchBasin"},
+    {"id": "-OnObtainSimpleKey"},
+    {"id": "MonarchWings"},
+    {"id": "ShadeCloak"},
+    {"id": "-HiddenStationStation"},
+    {"id": "QueensGardensEntry"},
+    {"id": "-EnterDeepnest"},
+    {"id": "Nosk"},
+    {"id": "-QueensGardensFrogsTrans"},
+    {"id": "-Marmu"},
+    {"id": "TraitorLord"},
+    {"id": "-NailUpgrade2"},
+    {"id": "-ColosseumBronze"},
+    {"id": "ColosseumSilver"},
+    {"id": "Xero"},
+    {"id": "Gorb"},
+    {"id": "-Ore3"},
+    {"id": "-Flukemarm"},
+    {"id": "NailUpgrade3"},
+    {"id": "-VengeflyKingP"},
+    {"id": "-GruzMotherP"},
+    {"id": "-FalseKnightP"},
+    {"id": "-MassiveMossChargerP"},
+    {"id": "-Hornet1P"},
+    {"id": "-GorbP"},
+    {"id": "-DungDefenderP"},
+    {"id": "-SoulWarriorP"},
+    {"id": "-BroodingMawlekP"},
+    {"id": "-OroMatoNailBrosP"},
+    {"id": "Pantheon1"},
+    {"id": "-XeroP"},
+    {"id": "-CrystalGuardianP"},
+    {"id": "-SoulMasterP"},
+    {"id": "-OblobblesP"},
+    {"id": "-MantisLordsP"},
+    {"id": "-MarmuP"},
+    {"id": "-NoskP"},
+    {"id": "-FlukemarmP"},
+    {"id": "-BrokenVesselP"},
+    {"id": "-SheoPaintmasterP"},
+    {"id": "Pantheon2"},
+    {"id": "-ElderbugFlower"},
+    {"id": "-givenOroFlower"},
+    {"id": "-FlowerQuest"},
+    {"id": "-givenWhiteLadyFlower"},
+    {"id": "-givenEmilitiaFlower"},
+    {"id": "givenGodseekerFlower"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

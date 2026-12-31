@@ -1,29 +1,14 @@
 {
-    "categoryName": "Scattered and Lost",
-    "startTriggeringAutosplit": "TransitionAfterSaveState",
-    "splits": [
-        {
-            "id": "TransitionAfterSaveState",
-            "name": "Zippers"
-        },
-        {
-            "id": "TransitionAfterSaveState",
-            "name": "Switches"
-        },
-        {
-            "id": "TransitionAfterSaveState",
-            "name": "Bumpers"
-        },
-        {
-            "id": "OnGhostCoinsIncremented",
-            "name": "Bubbles"
-        },
-        {
-            "id": "OnGhostCoinsIncremented",
-            "name": "Brettor Lords"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Mods",
-    "pauseOnMainMenu": true
+  "categoryName": "Scattered and Lost",
+  "startTriggeringAutosplit": "TransitionAfterSaveState",
+  "splits": [
+    {"id": "TransitionAfterSaveState", "name": "Zippers"},
+    {"id": "TransitionAfterSaveState", "name": "Switches"},
+    {"id": "TransitionAfterSaveState", "name": "Bumpers"},
+    {"id": "OnGhostCoinsIncremented", "name": "Bubbles"},
+    {"id": "OnGhostCoinsIncremented", "name": "Brettor Lords"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Mods",
+  "pauseOnMainMenu": true
 }

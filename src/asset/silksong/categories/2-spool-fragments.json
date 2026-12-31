@@ -1,27 +1,15 @@
 {
-    "categoryName": "2 Spool Fragments",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "SpoolFragment1"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "Spool1"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "2 Spool Fragments Subcategory": "No Major Glitches"
-    }
+  "categoryName": "2 Spool Fragments",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "SpoolFragment1"},
+    {"id": "MarrowBell"},
+    {"id": "Spool1"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "2 Spool Fragments Subcategory": "No Major Glitches"
+  }
 }

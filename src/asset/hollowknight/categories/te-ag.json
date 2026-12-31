@@ -1,28 +1,19 @@
 {
-    "categoryName": "True Ending",
-    "splits": [
-        {
-            "id": "KingsPass",
-            "icon": "VoidHeart"
-        },
-        {
-            "id": "CrossroadsStation"
-        },
-        {
-            "id": "Dreamer3"
-        },
-        {
-            "id": "HollowKnightDreamnail"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "True Ending Glitch": "All Glitches"
-    },
-    "pauseOnMainMenu": false
+  "categoryName": "True Ending",
+  "splits": [
+    {"id": "KingsPass", "icon": "VoidHeart"},
+    {"id": "CrossroadsStation"},
+    {"id": "Dreamer3"},
+    {"id": "HollowKnightDreamnail"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "True Ending Glitch": "All Glitches"
+  },
+  "pauseOnMainMenu": false
 }

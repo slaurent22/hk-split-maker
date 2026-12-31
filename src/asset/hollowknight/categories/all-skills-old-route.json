@@ -1,90 +1,40 @@
 {
-    "categoryName": "All Skills",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MenuClaw"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "MenuGorgeousHusk"
-        },
-        {
-            "id": "DashSlash"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "DescendingDark"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "BasinEntry"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "CycloneSlash"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "GreatSlash"
-        },
-        {
-            "id": "HowlingWraiths"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "AbyssShriek"
-        },
-        {
-            "id": "UnchainedHollowKnight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "All Skills Glitch": "No Major Glitches"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "All Skills",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MenuClaw"},
+    {"id": "BlueLake"},
+    {"id": "MenuGorgeousHusk"},
+    {"id": "DashSlash"},
+    {"id": "ShadeSoul"},
+    {"id": "DesolateDive"},
+    {"id": "KingsStationStation"},
+    {"id": "CrystalHeart"},
+    {"id": "DescendingDark"},
+    {"id": "DreamNail"},
+    {"id": "Lurien"},
+    {"id": "BasinEntry"},
+    {"id": "MonarchWings"},
+    {"id": "KingsBrand"},
+    {"id": "CycloneSlash"},
+    {"id": "Monomon"},
+    {"id": "GreatSlash"},
+    {"id": "HowlingWraiths"},
+    {"id": "Hegemol"},
+    {"id": "ShadeCloak"},
+    {"id": "AbyssShriek"},
+    {"id": "UnchainedHollowKnight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "All Skills Glitch": "No Major Glitches"
+  },
+  "pauseOnMainMenu": true
 }

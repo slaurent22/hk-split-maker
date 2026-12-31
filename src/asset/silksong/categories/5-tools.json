@@ -1,36 +1,18 @@
 {
-    "categoryName": "5 Tools",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "Compass"
-        },
-        {
-            "id": "SilkSpear"
-        },
-        {
-            "id": "DruidsEye"
-        },
-        {
-            "id": "BellBeast"
-        },
-        {
-            "id": "ShardPendant"
-        },
-        {
-            "id": "StraightPin"
-        },
-        {
-            "id": "MagnetiteBrooch"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "5 Tools Subcategory": "No Major Glitches"
-    }
+  "categoryName": "5 Tools",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "Compass"},
+    {"id": "SilkSpear"},
+    {"id": "DruidsEye"},
+    {"id": "BellBeast"},
+    {"id": "ShardPendant"},
+    {"id": "StraightPin"},
+    {"id": "MagnetiteBrooch"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "5 Tools Subcategory": "No Major Glitches"
+  }
 }

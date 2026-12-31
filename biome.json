@@ -40,7 +40,8 @@
             "!**/node_modules/**",
             "!**/dist/**",
             "!**/.vscode/**",
-            "!src/external-lib/**"
+            "!src/external-lib/**",
+            "!src/asset/*/categories/*.json"
         ],
         "indentStyle": "space",
         "indentWidth": 2,

@@ -1,100 +1,38 @@
 {
-    "categoryName": "Twisted%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "EnterWormways"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "EnterShellwood"
-        },
-        {
-            "id": "EnterGreymoor"
-        },
-        {
-            "id": "EnterMist"
-        },
-        {
-            "id": "LeaveMist"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "-CogworkDancers"
-        },
-        {
-            "id": "EnterCogworkCore"
-        },
-        {
-            "id": "EnterWhisperingVaults"
-        },
-        {
-            "id": "TrobbioTrans"
-        },
-        {
-            "id": "PostClawlineArenaTrans"
-        },
-        {
-            "id": "VaultkeepersMelodyTrans"
-        },
-        {
-            "id": "-TwistedBud"
-        },
-        {
-            "id": "TransitionExcludingDiscontinuities",
-            "icon": "TwistedBud",
-            "name": "Twisted Bud Exit"
-        },
-        {
-            "id": "ArchitectsMelodyTrans"
-        },
-        {
-            "id": "EnterHighHallsArena"
-        },
-        {
-            "id": "ConductorsMelodyTrans"
-        },
-        {
-            "id": "EnterLace2"
-        },
-        {
-            "id": "PostLace2ArenaTrans"
-        },
-        {
-            "id": "-GainedCurse"
-        },
-        {
-            "id": "EnterTheCradle",
-            "icon": "GainedCurse"
-        },
-        {
-            "id": "EndingSplit",
-            "name": "Grand Mother Silk"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Twisted% Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Twisted%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStepTrans"},
+    {"id": "EnterWormways"},
+    {"id": "ClingGripTrans"},
+    {"id": "Widow"},
+    {"id": "EnterShellwood"},
+    {"id": "EnterGreymoor"},
+    {"id": "EnterMist"},
+    {"id": "LeaveMist"},
+    {"id": "Act2Started"},
+    {"id": "-CogworkDancers"},
+    {"id": "EnterCogworkCore"},
+    {"id": "EnterWhisperingVaults"},
+    {"id": "TrobbioTrans"},
+    {"id": "PostClawlineArenaTrans"},
+    {"id": "VaultkeepersMelodyTrans"},
+    {"id": "-TwistedBud"},
+    {"id": "TransitionExcludingDiscontinuities", "name": "Twisted Bud Exit", "icon": "TwistedBud"},
+    {"id": "ArchitectsMelodyTrans"},
+    {"id": "EnterHighHallsArena"},
+    {"id": "ConductorsMelodyTrans"},
+    {"id": "EnterLace2"},
+    {"id": "PostLace2ArenaTrans"},
+    {"id": "-GainedCurse"},
+    {"id": "EnterTheCradle", "icon": "GainedCurse"},
+    {"id": "EndingSplit", "name": "Grand Mother Silk"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Twisted% Subcategory": "No Major Glitches"
+  }
 }

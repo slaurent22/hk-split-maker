@@ -1,38 +1,17 @@
 {
-    "categoryName": "Moss Grotto",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "AnyTransition",
-            "name": "Tut_01"
-        },
-        {
-            "id": "AnyTransition",
-            "name": "Tut_02"
-        },
-        {
-            "id": "AnyTransition",
-            "name": "Tut_01"
-        },
-        {
-            "id": "AnyTransition",
-            "name": "Tut_01b"
-        },
-        {
-            "id": "AnyTransition",
-            "name": "Tut_01"
-        },
-        {
-            "id": "MossMother"
-        },
-        {
-            "id": "MossMotherTrans"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Moss Grotto Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Moss Grotto",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "AnyTransition", "name": "Tut_01"},
+    {"id": "AnyTransition", "name": "Tut_02"},
+    {"id": "AnyTransition", "name": "Tut_01"},
+    {"id": "AnyTransition", "name": "Tut_01b"},
+    {"id": "AnyTransition", "name": "Tut_01"},
+    {"id": "MossMother"},
+    {"id": "MossMotherTrans"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Moss Grotto Subcategory": "No Major Glitches"
+  }
 }

@@ -1,35 +1,17 @@
 {
-    "categoryName": "Lifeblood Core%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "GorgeousHusk"
-        },
-        {
-            "id": "JonisBlessing"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "LifebloodCore"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Lifeblood Core%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "BlueLake"},
+    {"id": "GorgeousHusk"},
+    {"id": "JonisBlessing"},
+    {"id": "KingsBrand"},
+    {"id": "LifebloodCore"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

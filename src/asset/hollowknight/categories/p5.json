@@ -1,135 +1,53 @@
 {
-    "categoryName": "Pantheon of Hallownest",
-    "splits": [
-        {
-            "id": "VengeflyKingP"
-        },
-        {
-            "id": "GruzMotherP"
-        },
-        {
-            "id": "FalseKnightP"
-        },
-        {
-            "id": "MassiveMossChargerP"
-        },
-        {
-            "id": "Hornet1P"
-        },
-        {
-            "id": "GorbP"
-        },
-        {
-            "id": "DungDefenderP"
-        },
-        {
-            "id": "SoulWarriorP"
-        },
-        {
-            "id": "BroodingMawlekP"
-        },
-        {
-            "id": "OroMatoNailBrosP"
-        },
-        {
-            "id": "XeroP"
-        },
-        {
-            "id": "CrystalGuardianP"
-        },
-        {
-            "id": "SoulMasterP"
-        },
-        {
-            "id": "OblobblesP"
-        },
-        {
-            "id": "MantisLordsP"
-        },
-        {
-            "id": "MarmuP"
-        },
-        {
-            "id": "FlukemarmP"
-        },
-        {
-            "id": "BrokenVesselP"
-        },
-        {
-            "id": "GalienP"
-        },
-        {
-            "id": "SheoPaintmasterP"
-        },
-        {
-            "id": "HiveKnightP"
-        },
-        {
-            "id": "ElderHuP"
-        },
-        {
-            "id": "CollectorP"
-        },
-        {
-            "id": "GodTamerP"
-        },
-        {
-            "id": "TroupeMasterGrimmP"
-        },
-        {
-            "id": "WatcherKnightsP"
-        },
-        {
-            "id": "UumuuP"
-        },
-        {
-            "id": "NoskHornetP"
-        },
-        {
-            "id": "SlyP"
-        },
-        {
-            "id": "Hornet2P"
-        },
-        {
-            "id": "EnragedGuardianP"
-        },
-        {
-            "id": "LostKinP"
-        },
-        {
-            "id": "NoEyesP"
-        },
-        {
-            "id": "TraitorLordP"
-        },
-        {
-            "id": "WhiteDefenderP"
-        },
-        {
-            "id": "SoulTyrantP"
-        },
-        {
-            "id": "MarkothP"
-        },
-        {
-            "id": "GreyPrinceZoteP"
-        },
-        {
-            "id": "FailedChampionP"
-        },
-        {
-            "id": "NightmareKingGrimmP"
-        },
-        {
-            "id": "PureVesselP"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Absolute Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "Pantheon of Hallownest",
+  "splits": [
+    {"id": "VengeflyKingP"},
+    {"id": "GruzMotherP"},
+    {"id": "FalseKnightP"},
+    {"id": "MassiveMossChargerP"},
+    {"id": "Hornet1P"},
+    {"id": "GorbP"},
+    {"id": "DungDefenderP"},
+    {"id": "SoulWarriorP"},
+    {"id": "BroodingMawlekP"},
+    {"id": "OroMatoNailBrosP"},
+    {"id": "XeroP"},
+    {"id": "CrystalGuardianP"},
+    {"id": "SoulMasterP"},
+    {"id": "OblobblesP"},
+    {"id": "MantisLordsP"},
+    {"id": "MarmuP"},
+    {"id": "FlukemarmP"},
+    {"id": "BrokenVesselP"},
+    {"id": "GalienP"},
+    {"id": "SheoPaintmasterP"},
+    {"id": "HiveKnightP"},
+    {"id": "ElderHuP"},
+    {"id": "CollectorP"},
+    {"id": "GodTamerP"},
+    {"id": "TroupeMasterGrimmP"},
+    {"id": "WatcherKnightsP"},
+    {"id": "UumuuP"},
+    {"id": "NoskHornetP"},
+    {"id": "SlyP"},
+    {"id": "Hornet2P"},
+    {"id": "EnragedGuardianP"},
+    {"id": "LostKinP"},
+    {"id": "NoEyesP"},
+    {"id": "TraitorLordP"},
+    {"id": "WhiteDefenderP"},
+    {"id": "SoulTyrantP"},
+    {"id": "MarkothP"},
+    {"id": "GreyPrinceZoteP"},
+    {"id": "FailedChampionP"},
+    {"id": "NightmareKingGrimmP"},
+    {"id": "PureVesselP"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Absolute Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

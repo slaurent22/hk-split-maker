@@ -1,52 +1,22 @@
 {
-    "categoryName": "Marissa Audience",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "SporeShroom"
-        },
-        {
-            "id": "Weaversong"
-        },
-        {
-            "id": "GlowingWomb"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "NightmareLantern"
-        },
-        {
-            "id": "Grimmchild"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "ManualSplit",
-            "icon": "OnObtainGhostMarissa",
-            "name": "Audience (manual split)"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Marissa Audience",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "SporeShroom"},
+    {"id": "Weaversong"},
+    {"id": "GlowingWomb"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "NightmareLantern"},
+    {"id": "Grimmchild"},
+    {"id": "Lemm2"},
+    {"id": "KingsStationStation"},
+    {"id": "ManualSplit", "name": "Audience (manual split)", "icon": "OnObtainGhostMarissa"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

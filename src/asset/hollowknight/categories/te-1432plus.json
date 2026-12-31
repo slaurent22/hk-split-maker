@@ -1,111 +1,47 @@
 {
-    "categoryName": "True Ending",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "ElderHuEssence"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "SpiritGladeOpen"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "HowlingWraiths"
-        },
-        {
-            "id": "NoEyesEssence"
-        },
-        {
-            "id": "GorbEssence"
-        },
-        {
-            "id": "BrokenVessel"
-        },
-        {
-            "id": "LostKinEssence"
-        },
-        {
-            "id": "DreamGate"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "AbyssShriek"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "MarkothEssence"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "FailedChampionEssence"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "TollBenchQG"
-        },
-        {
-            "id": "MarmuEssence"
-        },
-        {
-            "id": "WhiteFragmentLeft"
-        },
-        {
-            "id": "GalienEssence"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "WhitePalaceEntry"
-        },
-        {
-            "id": "Kingsoul"
-        },
-        {
-            "id": "VoidHeart"
-        },
-        {
-            "id": "HollowKnightDreamnail"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "True Ending Glitch": "1.4.3.2+ NMG"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "True Ending",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "ElderHuEssence"},
+    {"id": "MantisClaw"},
+    {"id": "SpiritGladeOpen"},
+    {"id": "LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "HowlingWraiths"},
+    {"id": "NoEyesEssence"},
+    {"id": "GorbEssence"},
+    {"id": "BrokenVessel"},
+    {"id": "LostKinEssence"},
+    {"id": "DreamGate"},
+    {"id": "KingsBrand"},
+    {"id": "AbyssShriek"},
+    {"id": "ShadeCloak"},
+    {"id": "MarkothEssence"},
+    {"id": "Lurien"},
+    {"id": "FailedChampionEssence"},
+    {"id": "Monomon"},
+    {"id": "TollBenchQG"},
+    {"id": "MarmuEssence"},
+    {"id": "WhiteFragmentLeft"},
+    {"id": "GalienEssence"},
+    {"id": "Hegemol"},
+    {"id": "WhitePalaceEntry"},
+    {"id": "Kingsoul"},
+    {"id": "VoidHeart"},
+    {"id": "HollowKnightDreamnail"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "True Ending Glitch": "1.4.3.2+ NMG"
+  },
+  "pauseOnMainMenu": true
 }

@@ -1,57 +1,25 @@
 {
-    "categoryName": "Bath%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStep"
-        },
-        {
-            "id": "SavedFleaDeepDocksSprint"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "SavedFleaFarFieldsTrap"
-        },
-        {
-            "id": "DeepDocksStation"
-        },
-        {
-            "id": "SavedFleaDeepDocksBellway"
-        },
-        {
-            "id": "SavedFleaHuntersMarch"
-        },
-        {
-            "id": "SavedFleaMarrow"
-        },
-        {
-            "id": "CaravanTroupeGreymoor"
-        },
-        {
-            "id": "ClingGrip"
-        },
-        {
-            "id": "SavedFleaKratt"
-        },
-        {
-            "id": "MaggotsRemoved"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Bath% Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Bath%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStep"},
+    {"id": "SavedFleaDeepDocksSprint"},
+    {"id": "Lace1Trans"},
+    {"id": "SavedFleaFarFieldsTrap"},
+    {"id": "DeepDocksStation"},
+    {"id": "SavedFleaDeepDocksBellway"},
+    {"id": "SavedFleaHuntersMarch"},
+    {"id": "SavedFleaMarrow"},
+    {"id": "CaravanTroupeGreymoor"},
+    {"id": "ClingGrip"},
+    {"id": "SavedFleaKratt"},
+    {"id": "MaggotsRemoved"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Bath% Subcategory": "No Major Glitches"
+  }
 }

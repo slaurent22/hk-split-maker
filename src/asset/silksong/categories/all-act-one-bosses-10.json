@@ -1,88 +1,36 @@
 {
-    "categoryName": "All Bosses",
-    "variables": {
-        "All Bosses Subcategory": "No Major Glitches",
-        "All Bosses Version": "1.0",
-        "All Bosses Acts": "Act 1"
-    },
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "GreymoorBell"
-        },
-        {
-            "id": "MoorwingTrans"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "SisterSplinterTrans"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "BellhartStation"
-        },
-        {
-            "id": "SkullTyrant1"
-        },
-        {
-            "id": "HuntersMarchPostMiddleArenaTransition"
-        },
-        {
-            "id": "SavageBeastfly1"
-        },
-        {
-            "id": "-EnterWeavenestAtla"
-        },
-        {
-            "id": "Menu",
-            "icon": "MossMother",
-            "name": "Moss Mothers (%s)"
-        },
-        {
-            "id": "ShellwoodBell"
-        },
-        {
-            "id": "GreatConchfliesTrans"
-        },
-        {
-            "id": "LastJudge"
-        },
-        {
-            "id": "EnterMist"
-        },
-        {
-            "id": "LeaveMist"
-        },
-        {
-            "id": "Phantom"
-        },
-        {
-            "id": "Act2Started"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong"
+  "categoryName": "All Bosses",
+  "variables": {
+    "All Bosses Subcategory": "No Major Glitches",
+    "All Bosses Version": "1.0",
+    "All Bosses Acts": "Act 1"
+  },
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStepTrans"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "GreymoorBell"},
+    {"id": "MoorwingTrans"},
+    {"id": "ClingGripTrans"},
+    {"id": "SisterSplinterTrans"},
+    {"id": "Widow"},
+    {"id": "BellhartStation"},
+    {"id": "SkullTyrant1"},
+    {"id": "HuntersMarchPostMiddleArenaTransition"},
+    {"id": "SavageBeastfly1"},
+    {"id": "-EnterWeavenestAtla"},
+    {"id": "Menu", "name": "Moss Mothers (%s)", "icon": "MossMother"},
+    {"id": "ShellwoodBell"},
+    {"id": "GreatConchfliesTrans"},
+    {"id": "LastJudge"},
+    {"id": "EnterMist"},
+    {"id": "LeaveMist"},
+    {"id": "Phantom"},
+    {"id": "Act2Started"}
+  ],
+  "gameName": "Hollow Knight: Silksong"
 }

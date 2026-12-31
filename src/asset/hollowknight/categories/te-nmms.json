@@ -1,51 +1,27 @@
 {
-    "categoryName": "True Ending",
-    "splits": [
-        {
-            "id": "AncestralMound"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "Dashmaster"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "DreamGate"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "VoidHeart"
-        },
-        {
-            "id": "Dreamer3"
-        },
-        {
-            "id": "HollowKnightDreamnail"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "True Ending Glitch": "No Main Menu Storage"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "True Ending",
+  "splits": [
+    {"id": "AncestralMound"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "Dashmaster"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "DreamGate"},
+    {"id": "ShadeSoul"},
+    {"id": "VoidHeart"},
+    {"id": "Dreamer3"},
+    {"id": "HollowKnightDreamnail"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "True Ending Glitch": "No Main Menu Storage"
+  },
+  "pauseOnMainMenu": true
 }

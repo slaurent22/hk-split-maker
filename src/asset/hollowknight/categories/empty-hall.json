@@ -1,68 +1,28 @@
 {
-    "categoryName": "Empty Hall",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "SoulCatcher"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "FungalWastesEntry"
-        },
-        {
-            "id": "NotchShrumalOgres"
-        },
-        {
-            "id": "PlayerDeath"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "DeepnestSpa"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "TramDeepnest"
-        },
-        {
-            "id": "SlyRescued"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "TollBenchCity"
-        },
-        {
-            "id": "SimpleKey"
-        },
-        {
-            "id": "SlySimpleKey"
-        },
-        {
-            "id": "WaterwaysEntry"
-        },
-        {
-            "id": "EnterGodhome"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Empty Hall",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "SoulCatcher"},
+    {"id": "EnterGreenpath"},
+    {"id": "FungalWastesEntry"},
+    {"id": "NotchShrumalOgres"},
+    {"id": "PlayerDeath"},
+    {"id": "MantisClaw"},
+    {"id": "DeepnestSpa"},
+    {"id": "TramPass"},
+    {"id": "TramDeepnest"},
+    {"id": "SlyRescued"},
+    {"id": "DreamNail"},
+    {"id": "Lemm2"},
+    {"id": "EnterSanctum"},
+    {"id": "DesolateDive"},
+    {"id": "TollBenchCity"},
+    {"id": "SimpleKey"},
+    {"id": "SlySimpleKey"},
+    {"id": "WaterwaysEntry"},
+    {"id": "EnterGodhome"}
+  ],
+  "endTriggeringAutosplit": false,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

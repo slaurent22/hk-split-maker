@@ -1,63 +1,29 @@
 {
-    "categoryName": "Low%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "FungalWastesEntry"
-        },
-        {
-            "id": "TransClaw"
-        },
-        {
-            "id": "DeepnestSpa"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "DeepnestStation"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "WatcherChandelier"
-        },
-        {
-            "id": "BlackKnightTrans"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "BeastsDenTrapBench"
-        },
-        {
-            "id": "HegemolDreamer"
-        },
-        {
-            "id": "UnchainedHollowKnight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "Low%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "FungalWastesEntry"},
+    {"id": "TransClaw"},
+    {"id": "DeepnestSpa"},
+    {"id": "TramPass"},
+    {"id": "DeepnestStation"},
+    {"id": "DreamNail"},
+    {"id": "WatcherChandelier"},
+    {"id": "BlackKnightTrans"},
+    {"id": "Lemm2"},
+    {"id": "LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "Uumuu"},
+    {"id": "BeastsDenTrapBench"},
+    {"id": "HegemolDreamer"},
+    {"id": "UnchainedHollowKnight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

@@ -1,32 +1,20 @@
 {
-    "categoryName": "True Ending (Dupeless)",
-    "splits": [
-        {
-            "id": "KingsPass"
-        },
-        {
-            "id": "QueensGardensEntry"
-        },
-        {
-            "id": "Dreamer2",
-            "name": "Herrah"
-        },
-        {
-            "id": "Dreamer3",
-            "name": "Lurien"
-        },
-        {
-            "id": "HollowKnightDreamnail"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "True Ending Glitch": "All Glitches"
-    },
-    "pauseOnMainMenu": false
+  "categoryName": "True Ending (Dupeless)",
+  "splits": [
+    {"id": "KingsPass"},
+    {"id": "QueensGardensEntry"},
+    {"id": "Dreamer2", "name": "Herrah"},
+    {"id": "Dreamer3", "name": "Lurien"},
+    {"id": "HollowKnightDreamnail"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "True Ending Glitch": "All Glitches"
+  },
+  "pauseOnMainMenu": false
 }

@@ -1,63 +1,31 @@
 {
-    "categoryName": "Low%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "FungalWastesEntry"
-        },
-        {
-            "id": "TransClaw"
-        },
-        {
-            "id": "DeepnestSpa"
-        },
-        {
-            "id": "Menu"
-        },
-        {
-            "id": "DeepnestStation"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "WatcherChandelier"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "LemmShopExit"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "UumuuEncountered"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "UnchainedHollowKnight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "Low% Glitch": "1.4.3.2+ NMG"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "Low%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "FungalWastesEntry"},
+    {"id": "TransClaw"},
+    {"id": "DeepnestSpa"},
+    {"id": "Menu"},
+    {"id": "DeepnestStation"},
+    {"id": "DreamNail"},
+    {"id": "WatcherChandelier"},
+    {"id": "Lurien"},
+    {"id": "LemmShopExit"},
+    {"id": "LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "Hegemol"},
+    {"id": "UumuuEncountered"},
+    {"id": "Monomon"},
+    {"id": "UnchainedHollowKnight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "Low% Glitch": "1.4.3.2+ NMG"
+  },
+  "pauseOnMainMenu": true
 }

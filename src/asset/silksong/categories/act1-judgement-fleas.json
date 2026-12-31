@@ -1,64 +1,28 @@
 {
-    "categoryName": "Act 1",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "-SavedFleaDeepDocksSprint"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "SavedFleaFarFieldsTrap"
-        },
-        {
-            "id": "SavedFleaDeepDocksBellway"
-        },
-        {
-            "id": "SavedFleaHuntersMarch"
-        },
-        {
-            "id": "SavedFleaMarrow"
-        },
-        {
-            "id": "CaravanTroupeGreymoor"
-        },
-        {
-            "id": "GreymoorBell"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "BellhartBell"
-        },
-        {
-            "id": "ShellwoodBell"
-        },
-        {
-            "id": "EnterLastJudge"
-        },
-        {
-            "id": "Act2Started"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "Act 1 Route": "Judgement",
-        "Act 1 Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Act 1",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "-SavedFleaDeepDocksSprint"},
+    {"id": "SwiftStepTrans"},
+    {"id": "Lace1Trans"},
+    {"id": "SavedFleaFarFieldsTrap"},
+    {"id": "SavedFleaDeepDocksBellway"},
+    {"id": "SavedFleaHuntersMarch"},
+    {"id": "SavedFleaMarrow"},
+    {"id": "CaravanTroupeGreymoor"},
+    {"id": "GreymoorBell"},
+    {"id": "ClingGripTrans"},
+    {"id": "BellhartBell"},
+    {"id": "ShellwoodBell"},
+    {"id": "EnterLastJudge"},
+    {"id": "Act2Started"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "Act 1 Route": "Judgement",
+    "Act 1 Subcategory": "No Major Glitches"
+  }
 }

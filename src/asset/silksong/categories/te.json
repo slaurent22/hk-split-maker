@@ -1,477 +1,153 @@
 {
-    "categoryName": "True Ending",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "BellBeastArenaExit"
-        },
-        {
-            "id": "-SavedFleaMarrow"
-        },
-        {
-            "id": "EnterHuntersMarch"
-        },
-        {
-            "id": "-SavedFleaHuntersMarch"
-        },
-        {
-            "id": "-HuntersMarchPostMiddleArenaTransition",
-            "name": "Hunters March Arena"
-        },
-        {
-            "id": "-SavedFleaDeepDocksSprint"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "-SavedFleaDeepDocksBellway"
-        },
-        {
-            "id": "-DeepDocksStation"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "-SavedFleaFarFieldsTrap"
-        },
-        {
-            "id": "-FarFieldsStation"
-        },
-        {
-            "id": "-FleaBrew",
-            "name": "[2U] %s"
-        },
-        {
-            "id": "EnterShellwood"
-        },
-        {
-            "id": "-SavedFleaShellwood"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "-SavedFleaBellhart"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "-BellhartBell"
-        },
-        {
-            "id": "EnterShellwood",
-            "name": "Bellvein Exit"
-        },
-        {
-            "id": "-NeedleUpgrade1"
-        },
-        {
-            "id": "BellwayTrans",
-            "name": "[1U] Bellway Far Fields"
-        },
-        {
-            "id": "-SilkspeedAnklets"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "-SavedFleaFarFieldsPilgrimsRest"
-        },
-        {
-            "id": "GreymoorBell"
-        },
-        {
-            "id": "-BellwayTrans",
-            "name": "[1D] Bellway Bellhart"
-        },
-        {
-            "id": "ShellwoodBell"
-        },
-        {
-            "id": "Menu",
-            "name": "Druid's Eye SQ"
-        },
-        {
-            "id": "LastJudgeEncountered"
-        },
-        {
-            "id": "-LastJudge"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "-SavedFleaChoralChambersCage"
-        },
-        {
-            "id": "EnterCogworkDancers"
-        },
-        {
-            "id": "-CogworkDancers"
-        },
-        {
-            "id": "EnterCogworkCore"
-        },
-        {
-            "id": "EnterWhisperingVaults",
-            "name": "Whispering Vaults Arena Exit"
-        },
-        {
-            "id": "-CollectedWhitewardKey"
-        },
-        {
-            "id": "EnterWhisperingVaults",
-            "name": "Songclave Exit"
-        },
-        {
-            "id": "-TrobbioEncountered"
-        },
-        {
-            "id": "TrobbioTrans"
-        },
-        {
-            "id": "-SavedFleaUnderworksCauldron"
-        },
-        {
-            "id": "PostClawlineArenaTrans"
-        },
-        {
-            "id": "-SavedFleaWhisperingVaults"
-        },
-        {
-            "id": "-PaleOil1"
-        },
-        {
-            "id": "EnterChoralChambers",
-            "name": "Pale Oil Exit"
-        },
-        {
-            "id": "-GrandBellwayStation"
-        },
-        {
-            "id": "-GrandBellwayTube"
-        },
-        {
-            "id": "Menu",
-            "name": "[1U] Needle 2 SQ"
-        },
-        {
-            "id": "EnterMountFay"
-        },
-        {
-            "id": "-UpperMountFayTrans"
-        },
-        {
-            "id": "FaydownCloakTrans"
-        },
-        {
-            "id": "-SavedFleaMountFay"
-        },
-        {
-            "id": "-SavedFleaSlabBellway"
-        },
-        {
-            "id": "-BenchAny",
-            "name": "[1D] Bone Bottom Bench"
-        },
-        {
-            "id": "SnareSetter",
-            "name": "%s SQ"
-        },
-        {
-            "id": "VaultkeepersMelodyMenu",
-            "name": "Vaultkeepers Melody SQ"
-        },
-        {
-            "id": "-EnterHighHalls"
-        },
-        {
-            "id": "EnterHighHallsArena"
-        },
-        {
-            "id": "-HighHallsArena"
-        },
-        {
-            "id": "ConductorsMelodyTrans"
-        },
-        {
-            "id": "-SavedFleaChoralChambersWind"
-        },
-        {
-            "id": "-EnterWhiteward"
-        },
-        {
-            "id": "Menu",
-            "name": "Whiteward SQ"
-        },
-        {
-            "id": "-SpoolFragment1"
-        },
-        {
-            "id": "Menu",
-            "name": "Sherma Saved SQ"
-        },
-        {
-            "id": "-EnterCogworkCore"
-        },
-        {
-            "id": "ArchitectsMelodyTrans"
-        },
-        {
-            "id": "EnterLace2"
-        },
-        {
-            "id": "PostLace2ArenaTrans"
-        },
-        {
-            "id": "-EnterMemorium",
-            "name": "[V-1D] %s"
-        },
-        {
-            "id": "EnterPutrifiedDucts"
-        },
-        {
-            "id": "-SeenFleatopiaEmpty"
-        },
-        {
-            "id": "EnterUpperPharloomBay"
-        },
-        {
-            "id": "EnterPharloomBay"
-        },
-        {
-            "id": "-Menu",
-            "name": "Groll Eggs SQ"
-        },
-        {
-            "id": "EnterBilewater",
-            "name": "Leave Pharloom Bay"
-        },
-        {
-            "id": "-SeenShakraBilewater"
-        },
-        {
-            "id": "-SavedFleaBilewaterTrap"
-        },
-        {
-            "id": "EnterGroal"
-        },
-        {
-            "id": "-Groal"
-        },
-        {
-            "id": "SeekersSoul"
-        },
-        {
-            "id": "-PutrifiedDuctsStation"
-        },
-        {
-            "id": "EnterHalfwayHome",
-            "name": "[4U] %s"
-        },
-        {
-            "id": "-SavedFleaGreymoorLake"
-        },
-        {
-            "id": "Menu",
-            "name": "Pelts SQ"
-        },
-        {
-            "id": "-SavedFleaKratt"
-        },
-        {
-            "id": "-SavedFleaSinnersRoad"
-        },
-        {
-            "id": "-SavedFleaBilewaterThieves"
-        },
-        {
-            "id": "Menu",
-            "name": "Flea Bilewater Thieves SQ"
-        },
-        {
-            "id": "-SeenShakraSinnersRoad"
-        },
-        {
-            "id": "Menu",
-            "name": "Sinners Road SQ"
-        },
-        {
-            "id": "-SavedFleaGreymoorRoof"
-        },
-        {
-            "id": "-CaravanTroupeBlastedSteps"
-        },
-        {
-            "id": "-GreatConchflies"
-        },
-        {
-            "id": "GreatConchfliesTrans"
-        },
-        {
-            "id": "-SavedFleaSandsOfKarak"
-        },
-        {
-            "id": "ShakraMapBuyout"
-        },
-        {
-            "id": "-SavedFleaBlastedSteps"
-        },
-        {
-            "id": "-BlastedStepsStation",
-            "name": "%s SQ"
-        },
-        {
-            "id": "-CaravanTroupeFleatopia"
-        },
-        {
-            "id": "-BellwayTrans",
-            "name": "[1U] Bellway Bellhart"
-        },
-        {
-            "id": "EnterMarrow"
-        },
-        {
-            "id": "-SkullTyrant1Exit"
-        },
-        {
-            "id": "Menu",
-            "name": "Bone Bottom Donation 3"
-        },
-        {
-            "id": "TrailsEndMenu",
-            "name": "[4D] %s"
-        },
-        {
-            "id": "-BellhouseKeyConversation"
-        },
-        {
-            "id": "SilkAndSoulOffered",
-            "name": "[3D] %s"
-        },
-        {
-            "id": "MaidensSoul",
-            "name": "[3U, 4U] %s"
-        },
-        {
-            "id": "EndingSplit",
-            "name": "Grand Mother Silk"
-        },
-        {
-            "id": "EnterDestroyedCogworks"
-        },
-        {
-            "id": "-DestroyedCogworksVoidArena"
-        },
-        {
-            "id": "-GreenPrinceInVerdania"
-        },
-        {
-            "id": "EnterBellEater"
-        },
-        {
-            "id": "BeastlingCall"
-        },
-        {
-            "id": "EnterDeepDocks",
-            "name": "[4U, 3U] Enter Deeper Docks"
-        },
-        {
-            "id": "ForebrothersTrans"
-        },
-        {
-            "id": "EnterAbyss"
-        },
-        {
-            "id": "SilkSoarTrans"
-        },
-        {
-            "id": "AbyssEscape"
-        },
-        {
-            "id": "-ElegyOfTheDeep",
-            "name": "[BC, 4U] %s"
-        },
-        {
-            "id": "AnyTransition",
-            "name": "Elegy Of The Deep Exit"
-        },
-        {
-            "id": "EnterSeth",
-            "name": "[BC, 1D] %s"
-        },
-        {
-            "id": "-Seth"
-        },
-        {
-            "id": "EnterNylethMemory"
-        },
-        {
-            "id": "-NylethEncountered"
-        },
-        {
-            "id": "-Nyleth"
-        },
-        {
-            "id": "HeartNyleth"
-        },
-        {
-            "id": "HuntersMarchPostMiddleArenaTransition",
-            "name": "[1U] Voided HM Arena"
-        },
-        {
-            "id": "EnterKarmelitaMemory"
-        },
-        {
-            "id": "-SkarrsingerKarmelita"
-        },
-        {
-            "id": "HeartKarmelita"
-        },
-        {
-            "id": "EnterVerdaniaMemory"
-        },
-        {
-            "id": "PalestagTrans"
-        },
-        {
-            "id": "EnterVerdaniaCastle"
-        },
-        {
-            "id": "HeartClover"
-        },
-        {
-            "id": "EnterRedMemory",
-            "name": "[BC, 4U] %s"
-        },
-        {
-            "id": "RedMemory"
-        },
-        {
-            "id": "LostLaceEncountered",
-            "name": "[BC, 2D] %s"
-        },
-        {
-            "id": "EndingSplit",
-            "icon": "LostLace",
-            "name": "Lost Lace"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "True Ending Subcategory": "No Major Glitches"
-    },
-    "pauseOnFileSelect": true
+  "categoryName": "True Ending",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "BellBeastArenaExit"},
+    {"id": "-SavedFleaMarrow"},
+    {"id": "EnterHuntersMarch"},
+    {"id": "-SavedFleaHuntersMarch"},
+    {"id": "-HuntersMarchPostMiddleArenaTransition", "name": "Hunters March Arena"},
+    {"id": "-SavedFleaDeepDocksSprint"},
+    {"id": "SwiftStepTrans"},
+    {"id": "-SavedFleaDeepDocksBellway"},
+    {"id": "-DeepDocksStation"},
+    {"id": "Lace1Trans"},
+    {"id": "-SavedFleaFarFieldsTrap"},
+    {"id": "-FarFieldsStation"},
+    {"id": "-FleaBrew", "name": "[2U] %s"},
+    {"id": "EnterShellwood"},
+    {"id": "-SavedFleaShellwood"},
+    {"id": "ClingGripTrans"},
+    {"id": "-SavedFleaBellhart"},
+    {"id": "Widow"},
+    {"id": "-BellhartBell"},
+    {"id": "EnterShellwood", "name": "Bellvein Exit"},
+    {"id": "-NeedleUpgrade1"},
+    {"id": "BellwayTrans", "name": "[1U] Bellway Far Fields"},
+    {"id": "-SilkspeedAnklets"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "-SavedFleaFarFieldsPilgrimsRest"},
+    {"id": "GreymoorBell"},
+    {"id": "-BellwayTrans", "name": "[1D] Bellway Bellhart"},
+    {"id": "ShellwoodBell"},
+    {"id": "Menu", "name": "Druid's Eye SQ"},
+    {"id": "LastJudgeEncountered"},
+    {"id": "-LastJudge"},
+    {"id": "Act2Started"},
+    {"id": "-SavedFleaChoralChambersCage"},
+    {"id": "EnterCogworkDancers"},
+    {"id": "-CogworkDancers"},
+    {"id": "EnterCogworkCore"},
+    {"id": "EnterWhisperingVaults", "name": "Whispering Vaults Arena Exit"},
+    {"id": "-CollectedWhitewardKey"},
+    {"id": "EnterWhisperingVaults", "name": "Songclave Exit"},
+    {"id": "-TrobbioEncountered"},
+    {"id": "TrobbioTrans"},
+    {"id": "-SavedFleaUnderworksCauldron"},
+    {"id": "PostClawlineArenaTrans"},
+    {"id": "-SavedFleaWhisperingVaults"},
+    {"id": "-PaleOil1"},
+    {"id": "EnterChoralChambers", "name": "Pale Oil Exit"},
+    {"id": "-GrandBellwayStation"},
+    {"id": "-GrandBellwayTube"},
+    {"id": "Menu", "name": "[1U] Needle 2 SQ"},
+    {"id": "EnterMountFay"},
+    {"id": "-UpperMountFayTrans"},
+    {"id": "FaydownCloakTrans"},
+    {"id": "-SavedFleaMountFay"},
+    {"id": "-SavedFleaSlabBellway"},
+    {"id": "-BenchAny", "name": "[1D] Bone Bottom Bench"},
+    {"id": "SnareSetter", "name": "%s SQ"},
+    {"id": "VaultkeepersMelodyMenu", "name": "Vaultkeepers Melody SQ"},
+    {"id": "-EnterHighHalls"},
+    {"id": "EnterHighHallsArena"},
+    {"id": "-HighHallsArena"},
+    {"id": "ConductorsMelodyTrans"},
+    {"id": "-SavedFleaChoralChambersWind"},
+    {"id": "-EnterWhiteward"},
+    {"id": "Menu", "name": "Whiteward SQ"},
+    {"id": "-SpoolFragment1"},
+    {"id": "Menu", "name": "Sherma Saved SQ"},
+    {"id": "-EnterCogworkCore"},
+    {"id": "ArchitectsMelodyTrans"},
+    {"id": "EnterLace2"},
+    {"id": "PostLace2ArenaTrans"},
+    {"id": "-EnterMemorium", "name": "[V-1D] %s"},
+    {"id": "EnterPutrifiedDucts"},
+    {"id": "-SeenFleatopiaEmpty"},
+    {"id": "EnterUpperPharloomBay"},
+    {"id": "EnterPharloomBay"},
+    {"id": "-Menu", "name": "Groll Eggs SQ"},
+    {"id": "EnterBilewater", "name": "Leave Pharloom Bay"},
+    {"id": "-SeenShakraBilewater"},
+    {"id": "-SavedFleaBilewaterTrap"},
+    {"id": "EnterGroal"},
+    {"id": "-Groal"},
+    {"id": "SeekersSoul"},
+    {"id": "-PutrifiedDuctsStation"},
+    {"id": "EnterHalfwayHome", "name": "[4U] %s"},
+    {"id": "-SavedFleaGreymoorLake"},
+    {"id": "Menu", "name": "Pelts SQ"},
+    {"id": "-SavedFleaKratt"},
+    {"id": "-SavedFleaSinnersRoad"},
+    {"id": "-SavedFleaBilewaterThieves"},
+    {"id": "Menu", "name": "Flea Bilewater Thieves SQ"},
+    {"id": "-SeenShakraSinnersRoad"},
+    {"id": "Menu", "name": "Sinners Road SQ"},
+    {"id": "-SavedFleaGreymoorRoof"},
+    {"id": "-CaravanTroupeBlastedSteps"},
+    {"id": "-GreatConchflies"},
+    {"id": "GreatConchfliesTrans"},
+    {"id": "-SavedFleaSandsOfKarak"},
+    {"id": "ShakraMapBuyout"},
+    {"id": "-SavedFleaBlastedSteps"},
+    {"id": "-BlastedStepsStation", "name": "%s SQ"},
+    {"id": "-CaravanTroupeFleatopia"},
+    {"id": "-BellwayTrans", "name": "[1U] Bellway Bellhart"},
+    {"id": "EnterMarrow"},
+    {"id": "-SkullTyrant1Exit"},
+    {"id": "Menu", "name": "Bone Bottom Donation 3"},
+    {"id": "TrailsEndMenu", "name": "[4D] %s"},
+    {"id": "-BellhouseKeyConversation"},
+    {"id": "SilkAndSoulOffered", "name": "[3D] %s"},
+    {"id": "MaidensSoul", "name": "[3U, 4U] %s"},
+    {"id": "EndingSplit", "name": "Grand Mother Silk"},
+    {"id": "EnterDestroyedCogworks"},
+    {"id": "-DestroyedCogworksVoidArena"},
+    {"id": "-GreenPrinceInVerdania"},
+    {"id": "EnterBellEater"},
+    {"id": "BeastlingCall"},
+    {"id": "EnterDeepDocks", "name": "[4U, 3U] Enter Deeper Docks"},
+    {"id": "ForebrothersTrans"},
+    {"id": "EnterAbyss"},
+    {"id": "SilkSoarTrans"},
+    {"id": "AbyssEscape"},
+    {"id": "-ElegyOfTheDeep", "name": "[BC, 4U] %s"},
+    {"id": "AnyTransition", "name": "Elegy Of The Deep Exit"},
+    {"id": "EnterSeth", "name": "[BC, 1D] %s"},
+    {"id": "-Seth"},
+    {"id": "EnterNylethMemory"},
+    {"id": "-NylethEncountered"},
+    {"id": "-Nyleth"},
+    {"id": "HeartNyleth"},
+    {"id": "HuntersMarchPostMiddleArenaTransition", "name": "[1U] Voided HM Arena"},
+    {"id": "EnterKarmelitaMemory"},
+    {"id": "-SkarrsingerKarmelita"},
+    {"id": "HeartKarmelita"},
+    {"id": "EnterVerdaniaMemory"},
+    {"id": "PalestagTrans"},
+    {"id": "EnterVerdaniaCastle"},
+    {"id": "HeartClover"},
+    {"id": "EnterRedMemory", "name": "[BC, 4U] %s"},
+    {"id": "RedMemory"},
+    {"id": "LostLaceEncountered", "name": "[BC, 2D] %s"},
+    {"id": "EndingSplit", "name": "Lost Lace", "icon": "LostLace"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "True Ending Subcategory": "No Major Glitches"
+  },
+  "pauseOnFileSelect": true
 }

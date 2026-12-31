@@ -1,73 +1,28 @@
 {
-    "categoryName": "9 Silkeaters",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "MoorwingTrans"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "EnterBlastedSteps"
-        },
-        {
-            "id": "BellhartBell"
-        },
-        {
-            "id": "EnterSinnersRoad"
-        },
-        {
-            "id": "EnterMist"
-        },
-        {
-            "id": "LeaveMist"
-        },
-        {
-            "id": "CollectedWhitewardKey"
-        },
-        {
-            "id": "CogworkDancers"
-        },
-        {
-            "id": "EnterWhisperingVaults"
-        },
-        {
-            "id": "EnterWhiteward"
-        },
-        {
-            "id": "PostClawlineArenaTrans"
-        },
-        {
-            "id": "UnderworksTube"
-        },
-        {
-            "id": "Forebrothers"
-        },
-        {
-            "id": "ManualSplit",
-            "name": "9 Silkeaters (%s)"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions"
+  "categoryName": "9 Silkeaters",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStepTrans"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "MoorwingTrans"},
+    {"id": "ClingGripTrans"},
+    {"id": "EnterBlastedSteps"},
+    {"id": "BellhartBell"},
+    {"id": "EnterSinnersRoad"},
+    {"id": "EnterMist"},
+    {"id": "LeaveMist"},
+    {"id": "CollectedWhitewardKey"},
+    {"id": "CogworkDancers"},
+    {"id": "EnterWhisperingVaults"},
+    {"id": "EnterWhiteward"},
+    {"id": "PostClawlineArenaTrans"},
+    {"id": "UnderworksTube"},
+    {"id": "Forebrothers"},
+    {"id": "ManualSplit", "name": "9 Silkeaters (%s)"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions"
 }

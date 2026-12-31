@@ -1,62 +1,26 @@
 {
-    "categoryName": "Pure Snail",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "GreenpathStation"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "NotchShrumalOgres"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "SporeShroom"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "BaldurShell"
-        },
-        {
-            "id": "GorgeousHusk"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "IsmasTear"
-        },
-        {
-            "id": "ShapeOfUnn"
-        },
-        {
-            "id": "NotchFogCanyon"
-        },
-        {
-            "id": "PureSnail"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Pure Snail",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "GreenpathStation"},
+    {"id": "MothwingCloak"},
+    {"id": "NotchShrumalOgres"},
+    {"id": "MantisClaw"},
+    {"id": "SporeShroom"},
+    {"id": "BlueLake"},
+    {"id": "KingsStationStation"},
+    {"id": "BaldurShell"},
+    {"id": "GorgeousHusk"},
+    {"id": "Lemm2"},
+    {"id": "LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "IsmasTear"},
+    {"id": "ShapeOfUnn"},
+    {"id": "NotchFogCanyon"},
+    {"id": "PureSnail"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

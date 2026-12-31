@@ -1,160 +1,57 @@
 {
-    "categoryName": "112% APB",
-    "splits": [
-        {
-            "id": "FungalWastesEntry"
-        },
-        {
-            "id": "MenuClaw"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "SeerDeparts"
-        },
-        {
-            "id": "NightmareLantern"
-        },
-        {
-            "id": "Grimmchild"
-        },
-        {
-            "id": "TransFlame3",
-            "name": "Grimmkin Novice Exit"
-        },
-        {
-            "id": "Grimmchild2"
-        },
-        {
-            "id": "TransFlame3",
-            "name": "Grimmkin Master Exit"
-        },
-        {
-            "id": "NightmareKingGrimm"
-        },
-        {
-            "id": "CatacombsEntry"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "Collector"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "LittleFool"
-        },
-        {
-            "id": "ColosseumSilverUnlocked",
-            "name": "Trial of the Warrior"
-        },
-        {
-            "id": "ColosseumGoldUnlocked",
-            "name": "Trial of the Conqueror"
-        },
-        {
-            "id": "ColosseumGold",
-            "name": "Trial of the Fool"
-        },
-        {
-            "id": "FalseKnight"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "MantisLords"
-        },
-        {
-            "id": "HegemolDreamer"
-        },
-        {
-            "id": "Pantheon1to4Entry",
-            "name": "Enter Pantheon 1"
-        },
-        {
-            "id": "-GodhomeBench",
-            "name": "Enter Gorb"
-        },
-        {
-            "id": "Pantheon1"
-        },
-        {
-            "id": "-GodhomeBench",
-            "name": "Enter Marmu"
-        },
-        {
-            "id": "Pantheon2"
-        },
-        {
-            "id": "-GodhomeBench",
-            "name": "Enter Galien"
-        },
-        {
-            "id": "Pantheon3"
-        },
-        {
-            "id": "-GodhomeBench",
-            "name": "Enter Failed Champion"
-        },
-        {
-            "id": "Pantheon4"
-        },
-        {
-            "id": "Pantheon5Entry"
-        },
-        {
-            "id": "-GodhomeBench",
-            "name": "Enter Xero"
-        },
-        {
-            "id": "-GodhomeBench",
-            "name": "Enter Marmu"
-        },
-        {
-            "id": "-GodhomeBench",
-            "name": "Enter Hive Knight"
-        },
-        {
-            "id": "-GodhomeLoreRoom",
-            "name": "Enter Watcher Knights"
-        },
-        {
-            "id": "-GodhomeBench",
-            "name": "Enter Enraged Guardian"
-        },
-        {
-            "id": "-GodhomeLoreRoom",
-            "name": "Enter Soul Tyrant"
-        },
-        {
-            "id": "-GodhomeLoreRoom",
-            "name": "Enter Pure Vessel"
-        },
-        {
-            "id": "RadianceP",
-            "name": "Pantheon of Hallownest"
-        },
-        {
-            "id": "UnchainedHollowKnight",
-            "name": "Hollow Knight Scream"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "112% Glitch": "All Glitches"
-    },
-    "pauseOnMainMenu": false
+  "categoryName": "112% APB",
+  "splits": [
+    {"id": "FungalWastesEntry"},
+    {"id": "MenuClaw"},
+    {"id": "MothwingCloak"},
+    {"id": "DreamNail"},
+    {"id": "SeerDeparts"},
+    {"id": "NightmareLantern"},
+    {"id": "Grimmchild"},
+    {"id": "TransFlame3", "name": "Grimmkin Novice Exit"},
+    {"id": "Grimmchild2"},
+    {"id": "TransFlame3", "name": "Grimmkin Master Exit"},
+    {"id": "NightmareKingGrimm"},
+    {"id": "CatacombsEntry"},
+    {"id": "Lurien"},
+    {"id": "Collector"},
+    {"id": "KingsBrand"},
+    {"id": "LittleFool"},
+    {"id": "ColosseumSilverUnlocked", "name": "Trial of the Warrior"},
+    {"id": "ColosseumGoldUnlocked", "name": "Trial of the Conqueror"},
+    {"id": "ColosseumGold", "name": "Trial of the Fool"},
+    {"id": "FalseKnight"},
+    {"id": "Monomon"},
+    {"id": "MantisLords"},
+    {"id": "HegemolDreamer"},
+    {"id": "Pantheon1to4Entry", "name": "Enter Pantheon 1"},
+    {"id": "-GodhomeBench", "name": "Enter Gorb"},
+    {"id": "Pantheon1"},
+    {"id": "-GodhomeBench", "name": "Enter Marmu"},
+    {"id": "Pantheon2"},
+    {"id": "-GodhomeBench", "name": "Enter Galien"},
+    {"id": "Pantheon3"},
+    {"id": "-GodhomeBench", "name": "Enter Failed Champion"},
+    {"id": "Pantheon4"},
+    {"id": "Pantheon5Entry"},
+    {"id": "-GodhomeBench", "name": "Enter Xero"},
+    {"id": "-GodhomeBench", "name": "Enter Marmu"},
+    {"id": "-GodhomeBench", "name": "Enter Hive Knight"},
+    {"id": "-GodhomeLoreRoom", "name": "Enter Watcher Knights"},
+    {"id": "-GodhomeBench", "name": "Enter Enraged Guardian"},
+    {"id": "-GodhomeLoreRoom", "name": "Enter Soul Tyrant"},
+    {"id": "-GodhomeLoreRoom", "name": "Enter Pure Vessel"},
+    {"id": "RadianceP", "name": "Pantheon of Hallownest"},
+    {"id": "UnchainedHollowKnight", "name": "Hollow Knight Scream"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "112% Glitch": "All Glitches"
+  },
+  "pauseOnMainMenu": false
 }

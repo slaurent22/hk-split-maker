@@ -1,83 +1,33 @@
 {
-    "categoryName": "Round%",
-    "splits": [
-        {
-            "id": "FalseKnight"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "SoulMaster"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "DescendingDark"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "BlackKnight"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "SoulTyrant"
-        },
-        {
-            "id": "ElderHu"
-        },
-        {
-            "id": "FailedKnight"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "Galien"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "WaterwaysEntry"
-        },
-        {
-            "id": "DungDefender"
-        },
-        {
-            "id": "WhiteDefender"
-        },
-        {
-            "id": "LittleFool"
-        },
-        {
-            "id": "ColosseumBronze"
-        },
-        {
-            "id": "KilledOblobbles"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Round%",
+  "splits": [
+    {"id": "FalseKnight"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "EnterSanctum"},
+    {"id": "SoulMaster"},
+    {"id": "StoreroomsStation"},
+    {"id": "CrystalHeart"},
+    {"id": "DescendingDark"},
+    {"id": "DreamNail"},
+    {"id": "ElegantKey"},
+    {"id": "BlackKnight"},
+    {"id": "ShadeSoul"},
+    {"id": "SoulTyrant"},
+    {"id": "ElderHu"},
+    {"id": "FailedKnight"},
+    {"id": "Uumuu"},
+    {"id": "Galien"},
+    {"id": "Hegemol"},
+    {"id": "WaterwaysEntry"},
+    {"id": "DungDefender"},
+    {"id": "WhiteDefender"},
+    {"id": "LittleFool"},
+    {"id": "ColosseumBronze"},
+    {"id": "KilledOblobbles"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

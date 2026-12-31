@@ -1,114 +1,42 @@
 {
-    "categoryName": "All Bellways",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "-SilkSpearTrans"
-        },
-        {
-            "id": "BellBeastTrans"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "-DeepDocksStation"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "-DriftersCloakTrans"
-        },
-        {
-            "id": "-FarFieldsStation"
-        },
-        {
-            "id": "EnterGreymoor"
-        },
-        {
-            "id": "-GreymoorStation"
-        },
-        {
-            "id": "MoorwingTrans"
-        },
-        {
-            "id": "-ClingGripTrans"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "BellhartStation"
-        },
-        {
-            "id": "-EnterSinnersRoad"
-        },
-        {
-            "id": "-EnterBilewater"
-        },
-        {
-            "id": "BilewaterStation"
-        },
-        {
-            "id": "-EnterMist"
-        },
-        {
-            "id": "-LeaveMist"
-        },
-        {
-            "id": "Phantom"
-        },
-        {
-            "id": "-GrandBellwayStation",
-            "name": "%s(bench)+ventrica"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "-SongclaveTube"
-        },
-        {
-            "id": "-CollectedWhitewardKey",
-            "name": "%s(sq)"
-        },
-        {
-            "id": "SlabStation",
-            "name": "%s(bench WW+sq)"
-        },
-        {
-            "id": "-Clawline"
-        },
-        {
-            "id": "-UnderworksTube"
-        },
-        {
-            "id": "FaydownCloak",
-            "name": "%s(VU1,BU1)"
-        },
-        {
-            "id": "-EnterMemorium",
-            "name": "%s(BD1,VU1)"
-        },
-        {
-            "id": "PutrifiedDuctsStation"
-        },
-        {
-            "id": "-EnterBlastedSteps",
-            "name": "%s(BU5)"
-        },
-        {
-            "id": "BlastedStepsStation"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "All Bellways Subcategory": "No Major Glitches"
-    }
+  "categoryName": "All Bellways",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "-SilkSpearTrans"},
+    {"id": "BellBeastTrans"},
+    {"id": "SwiftStepTrans"},
+    {"id": "-DeepDocksStation"},
+    {"id": "Lace1Trans"},
+    {"id": "-DriftersCloakTrans"},
+    {"id": "-FarFieldsStation"},
+    {"id": "EnterGreymoor"},
+    {"id": "-GreymoorStation"},
+    {"id": "MoorwingTrans"},
+    {"id": "-ClingGripTrans"},
+    {"id": "Widow"},
+    {"id": "BellhartStation"},
+    {"id": "-EnterSinnersRoad"},
+    {"id": "-EnterBilewater"},
+    {"id": "BilewaterStation"},
+    {"id": "-EnterMist"},
+    {"id": "-LeaveMist"},
+    {"id": "Phantom"},
+    {"id": "-GrandBellwayStation", "name": "%s(bench)+ventrica"},
+    {"id": "Act2Started"},
+    {"id": "-SongclaveTube"},
+    {"id": "-CollectedWhitewardKey", "name": "%s(sq)"},
+    {"id": "SlabStation", "name": "%s(bench WW+sq)"},
+    {"id": "-Clawline"},
+    {"id": "-UnderworksTube"},
+    {"id": "FaydownCloak", "name": "%s(VU1,BU1)"},
+    {"id": "-EnterMemorium", "name": "%s(BD1,VU1)"},
+    {"id": "PutrifiedDuctsStation"},
+    {"id": "-EnterBlastedSteps", "name": "%s(BU5)"},
+    {"id": "BlastedStepsStation"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "All Bellways Subcategory": "No Major Glitches"
+  }
 }

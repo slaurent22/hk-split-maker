@@ -1,24 +1,14 @@
 {
-    "categoryName": "White Palace",
-    "startTriggeringAutosplit": "WhitePalaceEntry",
-    "splits": [
-        {
-            "id": "WhitePalaceOrb1"
-        },
-        {
-            "id": "WhitePalaceOrb3"
-        },
-        {
-            "id": "WhitePalaceOrb2"
-        },
-        {
-            "id": "WhitePalaceTopLeverRoom"
-        },
-        {
-            "id": "Kingsoul"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "White Palace",
+  "startTriggeringAutosplit": "WhitePalaceEntry",
+  "splits": [
+    {"id": "WhitePalaceOrb1"},
+    {"id": "WhitePalaceOrb3"},
+    {"id": "WhitePalaceOrb2"},
+    {"id": "WhitePalaceTopLeverRoom"},
+    {"id": "Kingsoul"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }
