@@ -3,6 +3,7 @@ import type { ItemInterface } from "react-sortablejs";
 import { ReactSortable } from "react-sortablejs";
 import type { Game } from "../../lib/game-param";
 import type { Config, Split } from "../../lib/lss";
+import Loader from "../Loader";
 import AddAutosplit from "./AddAutosplit";
 import AddFirstAutosplit from "./AddFirstAutosplit";
 import EndTriggeringAutosplit from "./EndTriggeringAutosplit";
@@ -44,14 +45,16 @@ interface Props {
   config: Partial<Config>;
   disabled: boolean;
   game: Game;
+  isLoading: boolean;
   onChange: (value: Partial<Config>) => void;
 }
 
 export default function SplitConfigUIEditor({
   config,
-  onChange,
   disabled,
   game,
+  isLoading,
+  onChange,
 }: Props): ReactNode {
   const sortableSetList = (items: Array<SplitIdItemInterface>): void => {
     const splits = items.map(({ split }) => split);
@@ -68,45 +71,50 @@ export default function SplitConfigUIEditor({
 
   return (
     <>
-      {game === "hollowknight" && (
-        <EndTriggeringAutosplit
-          disabled={disabled}
-          onChange={onChange}
-          parsedConfig={config}
-        />
-      )}
-      {hasSplits(config) ? (
+      {isLoading ? <Loader /> : null}
+      {isLoading ? null : (
         <>
-          <AddAutosplit
-            index={-1}
-            label="Add split at the start"
-            onChange={onChange}
-            parsedConfig={config}
-          />
-          <ReactSortable
-            dragClass="bg-frosted"
-            filter={shouldPreventDrag}
-            ghostClass="bg-frosted"
-            list={getItemInterfaceArr(config.splits)}
-            preventOnFilter={false}
-            setList={sortableSetList}
-          >
-            {config.splits.map((split, index) => (
-              <SingleAutosplitSelect
-                disabled={disabled}
-                id={`single-autosplit-select-${index}`}
-                index={index}
-                // biome-ignore lint/suspicious/noArrayIndexKey: designing a robust unique-key system for this list is too complicated for now
-                key={index}
+          {game === "hollowknight" && (
+            <EndTriggeringAutosplit
+              disabled={disabled}
+              onChange={onChange}
+              parsedConfig={config}
+            />
+          )}
+          {hasSplits(config) ? (
+            <>
+              <AddAutosplit
+                index={-1}
+                label="Add split at the start"
                 onChange={onChange}
                 parsedConfig={config}
-                split={split}
               />
-            ))}
-          </ReactSortable>
+              <ReactSortable
+                dragClass="bg-frosted"
+                filter={shouldPreventDrag}
+                ghostClass="bg-frosted"
+                list={getItemInterfaceArr(config.splits)}
+                preventOnFilter={false}
+                setList={sortableSetList}
+              >
+                {config.splits.map((split, index) => (
+                  <SingleAutosplitSelect
+                    disabled={disabled}
+                    id={`single-autosplit-select-${index}`}
+                    index={index}
+                    // biome-ignore lint/suspicious/noArrayIndexKey: designing a robust unique-key system for this list is too complicated for now
+                    key={index}
+                    onChange={onChange}
+                    parsedConfig={config}
+                    split={split}
+                  />
+                ))}
+              </ReactSortable>
+            </>
+          ) : (
+            <AddFirstAutosplit onChange={onChange} parsedConfig={config} />
+          )}
         </>
-      ) : (
-        <AddFirstAutosplit onChange={onChange} parsedConfig={config} />
       )}
     </>
   );

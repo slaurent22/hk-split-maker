@@ -35,15 +35,21 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
   // biome-ignore lint/correctness/useExhaustiveDependencies: mount-only
   useEffect(() => {
     let cancelled = false;
-    // biome-ignore lint/nursery/noFloatingPromises: valid inside useEffect
-    getInitialConfigJSON(game, searchParams).then((json) => {
-      if (!cancelled) {
-        setConfigInput((prev) => (prev === "{}" ? json : prev));
-      }
-    });
-    return (): void => {
+    // biome-ignore lint/nursery/useReactCompiler: this makes sense
+    setConfigInputIsLoading(true);
+    const cleanup = (): void => {
+      setConfigInputIsLoading(false);
       cancelled = true;
     };
+    // biome-ignore lint/nursery/noFloatingPromises: valid inside useEffect
+    getInitialConfigJSON(game, searchParams)
+      .then((json) => {
+        if (!cancelled) {
+          setConfigInput((prev) => (prev === "{}" ? json : prev));
+        }
+      })
+      .finally(cleanup);
+    return cleanup;
   }, []);
 
   useEffect(

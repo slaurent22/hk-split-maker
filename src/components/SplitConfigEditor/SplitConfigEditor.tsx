@@ -123,6 +123,7 @@ export default function SplitConfigEditor(props: Props): ReactNode {
               config={parsedConfigResult.parsedConfig}
               disabled={disabled}
               game={game}
+              isLoading={props.isLoading}
               onChange={onChangeParsedConfig}
             />
           ) : (
