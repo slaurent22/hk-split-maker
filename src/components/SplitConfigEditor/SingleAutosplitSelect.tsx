@@ -13,6 +13,7 @@ import Tooltip from "../Tooltip";
 import AddAutosplit from "./AddAutosplit";
 import DeleteAutosplit from "./DeleteAutosplit";
 import MoveAnchor from "./MoveAnchor";
+import RenameSplit from "./RenameSplit";
 import SplitLabel from "./Splitlabel.tsx";
 import SplitSelect from "./SplitSelect";
 import type { SplitOption } from "./SplitSelectOption";
@@ -141,11 +142,13 @@ export default function SingleAutosplitSelect({
                   <LuPencil />
                 </button>
               </Tooltip>
-              {split.name !== undefined && (
-                <span className="text-primary-light text-sm max-lg:line-clamp-2 lg:text-lg">
-                  {split.name}
-                </span>
-              )}
+              <RenameSplit
+                disabled={disabled}
+                index={index}
+                label={name}
+                onChange={onChange}
+                parsedConfig={parsedConfig}
+              />
             </div>
           )}
         </div>
