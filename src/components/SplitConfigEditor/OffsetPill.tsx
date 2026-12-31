@@ -29,10 +29,13 @@ export default function OffsetPill({
 
   const save = (event: FocusEvent<HTMLInputElement>): void => {
     if (draft !== null && draft !== offset && event.target.validity.valid) {
+      const newConfig = { ...parsedConfig };
+      delete newConfig.offset;
+      const defaultOffset = draft === DEFAULT_OFFSET || draft === "";
       onChange({
         // keep offset first so it shows up at the top of the JSON
-        offset: draft === DEFAULT_OFFSET ? undefined : draft,
-        ...parsedConfig,
+        offset: defaultOffset ? undefined : draft,
+        ...newConfig,
       });
     }
     setDraft(null);
@@ -59,7 +62,6 @@ export default function OffsetPill({
           onKeyDown={onKeyDown}
           pattern="\d{2}:\d{2}:\d{2}(\.\d{1,7})?"
           ref={inputRef}
-          required={true}
           title="Use the format 00:00:00 or 00:00:00.0000000"
           value={draft ?? offset}
         />
