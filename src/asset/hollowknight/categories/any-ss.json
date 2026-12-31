@@ -1,60 +1,28 @@
 {
-    "categoryName": "Any% Steel Soul",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "GruzMother"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "BeastsDenTrapBench"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "WatcherChandelier"
-        },
-        {
-            "id": "BlackKnight"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "UnchainedHollowKnight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "Any% Steel Soul",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "TramPass"},
+    {"id": "KingsStationStation"},
+    {"id": "GruzMother"},
+    {"id": "DreamNail"},
+    {"id": "BeastsDenTrapBench"},
+    {"id": "Hegemol"},
+    {"id": "WatcherChandelier"},
+    {"id": "BlackKnight"},
+    {"id": "LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "Uumuu"},
+    {"id": "UnchainedHollowKnight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

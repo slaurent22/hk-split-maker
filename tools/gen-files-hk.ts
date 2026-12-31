@@ -5,7 +5,7 @@ import {
   createIconImportsBase,
   parseSplitsDefinitions,
 } from "./gen-files-utils.ts";
-import { readJSON, writeJSON } from "./utils.ts";
+import { readJSON, writeConfig, writeJSON } from "./utils.ts";
 
 const FILE = {
   EVERY: "./src/asset/hollowknight/categories/every.json",
@@ -49,7 +49,7 @@ async function createEvery(parsedSplits: Array<ParsedSplit>): Promise<void> {
     endTriggeringAutosplit: false,
     gameName: "Hollow Knight Category Extensions",
   };
-  await writeJSON(FILE.EVERY, every);
+  await writeConfig(FILE.EVERY, every);
 }
 
 const NEW_ID_MAP: Record<string, string> = {

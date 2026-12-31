@@ -1,128 +1,47 @@
 {
-    "categoryName": "True Ending",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "PlayerDeath",
-            "name": "Baldur %s"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MenuClaw",
-            "name": "Mantis Claw"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "OnObtainKingsIdol",
-            "name": "[1D] Cliffs Idol"
-        },
-        {
-            "id": "TransGorgeousHusk",
-            "name": "[1U] Gorgeous Husk"
-        },
-        {
-            "id": "LumaflyLantern",
-            "name": "[2U] %s"
-        },
-        {
-            "id": "CrystalHeart",
-            "name": "[1D] %s"
-        },
-        {
-            "id": "MenuShadeSoul",
-            "name": "[2D] Shade Soul"
-        },
-        {
-            "id": "EnterAnyDream",
-            "name": "Lurien"
-        },
-        {
-            "id": "TollBenchBasin"
-        },
-        {
-            "id": "LostKinEssence"
-        },
-        {
-            "id": "EnterAnyDream",
-            "name": "[1U 2U] Enter Failed Champ"
-        },
-        {
-            "id": "FailedChampionEssence"
-        },
-        {
-            "id": "KingsBrand",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "ShadeCloak",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "MarkothEssence"
-        },
-        {
-            "id": "ElderHuEssence",
-            "name": "[2U] %s"
-        },
-        {
-            "id": "EnterAnyDream",
-            "name": "Monomon"
-        },
-        {
-            "id": "NoEyesEssence"
-        },
-        {
-            "id": "TollBenchQG"
-        },
-        {
-            "id": "MarmuEssence"
-        },
-        {
-            "id": "WhiteFragmentLeft"
-        },
-        {
-            "id": "GalienEssence"
-        },
-        {
-            "id": "EnterAnyDream",
-            "name": "Herrah"
-        },
-        {
-            "id": "WhitePalaceLowerEntry",
-            "name": "[1U 2D] Enter White Palace"
-        },
-        {
-            "id": "WhiteFragmentRight",
-            "name": "Kingsoul"
-        },
-        {
-            "id": "VoidHeart"
-        },
-        {
-            "id": "HollowKnightDreamnail",
-            "name": "[1D] %s"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "True Ending Glitch": "No Major Glitches"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "True Ending",
+  "splits": [
+    {"id": "FuryOfTheFallen"},
+    {"id": "PlayerDeath", "name": "Baldur %s"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MenuClaw", "name": "Mantis Claw"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "OnObtainKingsIdol", "name": "[1D] Cliffs Idol"},
+    {"id": "TransGorgeousHusk", "name": "[1U] Gorgeous Husk"},
+    {"id": "LumaflyLantern", "name": "[2U] %s"},
+    {"id": "CrystalHeart", "name": "[1D] %s"},
+    {"id": "MenuShadeSoul", "name": "[2D] Shade Soul"},
+    {"id": "EnterAnyDream", "name": "Lurien"},
+    {"id": "TollBenchBasin"},
+    {"id": "LostKinEssence"},
+    {"id": "EnterAnyDream", "name": "[1U 2U] Enter Failed Champ"},
+    {"id": "FailedChampionEssence"},
+    {"id": "KingsBrand", "name": "[1U] %s"},
+    {"id": "ShadeCloak", "name": "[2D] %s"},
+    {"id": "MarkothEssence"},
+    {"id": "ElderHuEssence", "name": "[2U] %s"},
+    {"id": "EnterAnyDream", "name": "Monomon"},
+    {"id": "NoEyesEssence"},
+    {"id": "TollBenchQG"},
+    {"id": "MarmuEssence"},
+    {"id": "WhiteFragmentLeft"},
+    {"id": "GalienEssence"},
+    {"id": "EnterAnyDream", "name": "Herrah"},
+    {"id": "WhitePalaceLowerEntry", "name": "[1U 2D] Enter White Palace"},
+    {"id": "WhiteFragmentRight", "name": "Kingsoul"},
+    {"id": "VoidHeart"},
+    {"id": "HollowKnightDreamnail", "name": "[1D] %s"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "True Ending Glitch": "No Major Glitches"
+  },
+  "pauseOnMainMenu": true
 }

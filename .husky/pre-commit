@@ -1,4 +1,4 @@
 #!/bin/sh
 . "$(dirname "$0")/_/husky.sh"
 
-npx lint-staged && npm run typecheck
+npx lint-staged && npm run typecheck && npm run configs:check -- --verbose

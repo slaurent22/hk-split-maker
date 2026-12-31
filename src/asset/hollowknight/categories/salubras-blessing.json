@@ -1,393 +1,131 @@
 {
-    "categoryName": "Salubra's Blessing%",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "NotchShrumalOgres"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "GrubFungalBouncy"
-        },
-        {
-            "id": "CityGateOpen"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "SpellTwister"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "GrubCitySanctum"
-        },
-        {
-            "id": "TollBenchCity"
-        },
-        {
-            "id": "SimpleKey"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "GrubCrossroadsWall",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "GrubCrossroadsGuarded"
-        },
-        {
-            "id": "GrubCrystalPeaksSpikes"
-        },
-        {
-            "id": "SlyKey"
-        },
-        {
-            "id": "GrubCrystalPeaksCrown"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "GrubCrystalPeaksCrystalHeart"
-        },
-        {
-            "id": "GrubCrystalPeaksCrushers"
-        },
-        {
-            "id": "GrubCrystalPeaksBottomLever"
-        },
-        {
-            "id": "GrubCrystalPeaksMound"
-        },
-        {
-            "id": "TransDescendingDark"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "RestingGroundsStation"
-        },
-        {
-            "id": "GrubRestingGroundsCrypts"
-        },
-        {
-            "id": "SoulEater"
-        },
-        {
-            "id": "NotchSalubra1"
-        },
-        {
-            "id": "GrubCrossroadsSpikes"
-        },
-        {
-            "id": "ElegantKey",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "SoulTyrantEssence"
-        },
-        {
-            "id": "GrubCityBelowSanctum"
-        },
-        {
-            "id": "WaterwaysEntry"
-        },
-        {
-            "id": "Flukenest"
-        },
-        {
-            "id": "DefendersCrest"
-        },
-        {
-            "id": "GrubWaterwaysIsma"
-        },
-        {
-            "id": "IsmasTear"
-        },
-        {
-            "id": "TollBenchBasin"
-        },
-        {
-            "id": "BrokenVessel"
-        },
-        {
-            "id": "LostKinEssence"
-        },
-        {
-            "id": "GrubBasinWings"
-        },
-        {
-            "id": "GlowingWomb",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "FailedChampionEssence"
-        },
-        {
-            "id": "DreamGate",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "CycloneSlash",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "GorbEssence"
-        },
-        {
-            "id": "JonisBlessing"
-        },
-        {
-            "id": "NightmareLantern"
-        },
-        {
-            "id": "GrubCliffsBaldurShell"
-        },
-        {
-            "id": "BaldurShell"
-        },
-        {
-            "id": "GrubGreenpathMossKnight"
-        },
-        {
-            "id": "ShapeOfUnn"
-        },
-        {
-            "id": "GreatSlash"
-        },
-        {
-            "id": "ThornsOfAgony"
-        },
-        {
-            "id": "GrubGreenpathHunter"
-        },
-        {
-            "id": "GrubGreenpathCornifer"
-        },
-        {
-            "id": "GrubGreenpathVesselFragment"
-        },
-        {
-            "id": "LumaflyLantern",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "NoEyesEssence"
-        },
-        {
-            "id": "XeroEssence"
-        },
-        {
-            "id": "GrubCityGuardHouse"
-        },
-        {
-            "id": "GrubCitySpire"
-        },
-        {
-            "id": "WaterwaysEntry"
-        },
-        {
-            "id": "GrubWaterwaysCenter"
-        },
-        {
-            "id": "MaskFragment1"
-        },
-        {
-            "id": "Dashmaster"
-        },
-        {
-            "id": "MantisLords"
-        },
-        {
-            "id": "MarkOfPride"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "GrubKingdomsEdgeCenter"
-        },
-        {
-            "id": "DashSlash"
-        },
-        {
-            "id": "GrubKingdomsEdgeOro"
-        },
-        {
-            "id": "QuickSlash"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "ShadeCloak",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "Grimmchild",
-            "name": "[1D] %s"
-        },
-        {
-            "id": "GrubCrystalPeaksMimics"
-        },
-        {
-            "id": "DeepFocus"
-        },
-        {
-            "id": "GrubCrossroadsVengefly"
-        },
-        {
-            "id": "GrubCrossroadsAcid"
-        },
-        {
-            "id": "FragileStrength",
-            "name": "Leg Eater"
-        },
-        {
-            "id": "GrubFogCanyonArchives"
-        },
-        {
-            "id": "QueensGardensEntry"
-        },
-        {
-            "id": "LoveKey"
-        },
-        {
-            "id": "GrubFungalSporeShroom"
-        },
-        {
-            "id": "SporeShroom"
-        },
-        {
-            "id": "GrubDeepnestMimics"
-        },
-        {
-            "id": "GrubQueensGardensBelowStag"
-        },
-        {
-            "id": "GrubQueensGardensUpper"
-        },
-        {
-            "id": "GrubQueensGardensWhiteLady"
-        },
-        {
-            "id": "WhiteFragmentLeft"
-        },
-        {
-            "id": "GrubDeepnestBeastsDen"
-        },
-        {
-            "id": "GrubDeepnestDark"
-        },
-        {
-            "id": "Weaversong"
-        },
-        {
-            "id": "GalienEssence"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "GrubDeepnestSpikes"
-        },
-        {
-            "id": "GrubDeepnestNosk"
-        },
-        {
-            "id": "SharpShadow"
-        },
-        {
-            "id": "GrubBasinDive"
-        },
-        {
-            "id": "HiveEntry"
-        },
-        {
-            "id": "GrubHiveInternal"
-        },
-        {
-            "id": "Hiveblood"
-        },
-        {
-            "id": "GrubWaterwaysHwurmps"
-        },
-        {
-            "id": "GrubHiveExternal"
-        },
-        {
-            "id": "MarkothEssence"
-        },
-        {
-            "id": "Collector"
-        },
-        {
-            "id": "GrubCityCollectorAll"
-        },
-        {
-            "id": "Grub46",
-            "name": "Tunnel Grub (Grub 46)"
-        },
-        {
-            "id": "Dreamshield",
-            "name": "[1D] %s"
-        },
-        {
-            "id": "DreamNail2"
-        },
-        {
-            "id": "WaywardCompass",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "GrubberflysElegy"
-        },
-        {
-            "id": "Sprintmaster"
-        },
-        {
-            "id": "Mask1",
-            "name": "Sly (Shoptimization)"
-        },
-        {
-            "id": "NotchSalubra4",
-            "name": "[1D] %s"
-        },
-        {
-            "id": "LifebloodCore",
-            "name": "[1U, 2U] %s"
-        },
-        {
-            "id": "Kingsoul",
-            "name": "[2U] White Palace"
-        },
-        {
-            "id": "SalubrasBlessing"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Salubra's Blessing%",
+  "splits": [
+    {"id": "FuryOfTheFallen"},
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "NotchShrumalOgres"},
+    {"id": "MantisClaw"},
+    {"id": "GrubFungalBouncy"},
+    {"id": "CityGateOpen"},
+    {"id": "EnterSanctum"},
+    {"id": "SpellTwister"},
+    {"id": "DesolateDive"},
+    {"id": "GrubCitySanctum"},
+    {"id": "TollBenchCity"},
+    {"id": "SimpleKey"},
+    {"id": "StoreroomsStation"},
+    {"id": "GrubCrossroadsWall", "name": "[1U] %s"},
+    {"id": "GrubCrossroadsGuarded"},
+    {"id": "GrubCrystalPeaksSpikes"},
+    {"id": "SlyKey"},
+    {"id": "GrubCrystalPeaksCrown"},
+    {"id": "CrystalHeart"},
+    {"id": "GrubCrystalPeaksCrystalHeart"},
+    {"id": "GrubCrystalPeaksCrushers"},
+    {"id": "GrubCrystalPeaksBottomLever"},
+    {"id": "GrubCrystalPeaksMound"},
+    {"id": "TransDescendingDark"},
+    {"id": "DreamNail"},
+    {"id": "RestingGroundsStation"},
+    {"id": "GrubRestingGroundsCrypts"},
+    {"id": "SoulEater"},
+    {"id": "NotchSalubra1"},
+    {"id": "GrubCrossroadsSpikes"},
+    {"id": "ElegantKey", "name": "[1U] %s"},
+    {"id": "ShadeSoul"},
+    {"id": "SoulTyrantEssence"},
+    {"id": "GrubCityBelowSanctum"},
+    {"id": "WaterwaysEntry"},
+    {"id": "Flukenest"},
+    {"id": "DefendersCrest"},
+    {"id": "GrubWaterwaysIsma"},
+    {"id": "IsmasTear"},
+    {"id": "TollBenchBasin"},
+    {"id": "BrokenVessel"},
+    {"id": "LostKinEssence"},
+    {"id": "GrubBasinWings"},
+    {"id": "GlowingWomb", "name": "[2D] %s"},
+    {"id": "FailedChampionEssence"},
+    {"id": "DreamGate", "name": "[2D] %s"},
+    {"id": "CycloneSlash", "name": "[2D] %s"},
+    {"id": "GorbEssence"},
+    {"id": "JonisBlessing"},
+    {"id": "NightmareLantern"},
+    {"id": "GrubCliffsBaldurShell"},
+    {"id": "BaldurShell"},
+    {"id": "GrubGreenpathMossKnight"},
+    {"id": "ShapeOfUnn"},
+    {"id": "GreatSlash"},
+    {"id": "ThornsOfAgony"},
+    {"id": "GrubGreenpathHunter"},
+    {"id": "GrubGreenpathCornifer"},
+    {"id": "GrubGreenpathVesselFragment"},
+    {"id": "LumaflyLantern", "name": "[2D] %s"},
+    {"id": "NoEyesEssence"},
+    {"id": "XeroEssence"},
+    {"id": "GrubCityGuardHouse"},
+    {"id": "GrubCitySpire"},
+    {"id": "WaterwaysEntry"},
+    {"id": "GrubWaterwaysCenter"},
+    {"id": "MaskFragment1"},
+    {"id": "Dashmaster"},
+    {"id": "MantisLords"},
+    {"id": "MarkOfPride"},
+    {"id": "KingsStationStation"},
+    {"id": "GrubKingdomsEdgeCenter"},
+    {"id": "DashSlash"},
+    {"id": "GrubKingdomsEdgeOro"},
+    {"id": "QuickSlash"},
+    {"id": "KingsBrand"},
+    {"id": "ShadeCloak", "name": "[2D] %s"},
+    {"id": "Grimmchild", "name": "[1D] %s"},
+    {"id": "GrubCrystalPeaksMimics"},
+    {"id": "DeepFocus"},
+    {"id": "GrubCrossroadsVengefly"},
+    {"id": "GrubCrossroadsAcid"},
+    {"id": "FragileStrength", "name": "Leg Eater"},
+    {"id": "GrubFogCanyonArchives"},
+    {"id": "QueensGardensEntry"},
+    {"id": "LoveKey"},
+    {"id": "GrubFungalSporeShroom"},
+    {"id": "SporeShroom"},
+    {"id": "GrubDeepnestMimics"},
+    {"id": "GrubQueensGardensBelowStag"},
+    {"id": "GrubQueensGardensUpper"},
+    {"id": "GrubQueensGardensWhiteLady"},
+    {"id": "WhiteFragmentLeft"},
+    {"id": "GrubDeepnestBeastsDen"},
+    {"id": "GrubDeepnestDark"},
+    {"id": "Weaversong"},
+    {"id": "GalienEssence"},
+    {"id": "TramPass"},
+    {"id": "GrubDeepnestSpikes"},
+    {"id": "GrubDeepnestNosk"},
+    {"id": "SharpShadow"},
+    {"id": "GrubBasinDive"},
+    {"id": "HiveEntry"},
+    {"id": "GrubHiveInternal"},
+    {"id": "Hiveblood"},
+    {"id": "GrubWaterwaysHwurmps"},
+    {"id": "GrubHiveExternal"},
+    {"id": "MarkothEssence"},
+    {"id": "Collector"},
+    {"id": "GrubCityCollectorAll"},
+    {"id": "Grub46", "name": "Tunnel Grub (Grub 46)"},
+    {"id": "Dreamshield", "name": "[1D] %s"},
+    {"id": "DreamNail2"},
+    {"id": "WaywardCompass", "name": "[2D] %s"},
+    {"id": "GrubberflysElegy"},
+    {"id": "Sprintmaster"},
+    {"id": "Mask1", "name": "Sly (Shoptimization)"},
+    {"id": "NotchSalubra4", "name": "[1D] %s"},
+    {"id": "LifebloodCore", "name": "[1U, 2U] %s"},
+    {"id": "Kingsoul", "name": "[2U] White Palace"},
+    {"id": "SalubrasBlessing"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

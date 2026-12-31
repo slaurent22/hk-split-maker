@@ -1,10 +1,8 @@
 {
-    "categoryName": "Category Name",
-    "offset": "00:00:21.76",
-    "splits": [
-        {
-            "id": "Act1Start"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong"
+  "categoryName": "Category Name",
+  "offset": "00:00:21.76",
+  "splits": [
+    {"id": "Act1Start"}
+  ],
+  "gameName": "Hollow Knight: Silksong"
 }

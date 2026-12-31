@@ -1,1545 +1,519 @@
 {
-    "categoryName": "EVERY AUTOSPLIT",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "ManualSplit"
-        },
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "Act1Start"
-        },
-        {
-            "id": "EndingSplit"
-        },
-        {
-            "id": "EndingA"
-        },
-        {
-            "id": "Menu"
-        },
-        {
-            "id": "BenchAny"
-        },
-        {
-            "id": "PlayerDeath"
-        },
-        {
-            "id": "MaggotsRemoved"
-        },
-        {
-            "id": "AnyTransition"
-        },
-        {
-            "id": "TransitionExcludingDiscontinuities"
-        },
-        {
-            "id": "MossMother"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "EnterBoneBottom"
-        },
-        {
-            "id": "EnterMosshome"
-        },
-        {
-            "id": "SilkSpear"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "BoneBottomSimpleKey"
-        },
-        {
-            "id": "EnterWeavenestAtla"
-        },
-        {
-            "id": "EnterMarrow"
-        },
-        {
-            "id": "BellBeast"
-        },
-        {
-            "id": "BellBeastTrans"
-        },
-        {
-            "id": "BellBeastArenaExit"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "MarrowBellExit"
-        },
-        {
-            "id": "EnterDeepDocks"
-        },
-        {
-            "id": "SwiftStep"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "Lace1"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DeepDocksBell"
-        },
-        {
-            "id": "DeepDocksBellExit"
-        },
-        {
-            "id": "EnterWormways"
-        },
-        {
-            "id": "EnterUpperWormways"
-        },
-        {
-            "id": "Sharpdart"
-        },
-        {
-            "id": "SharpdartTrans"
-        },
-        {
-            "id": "PlasmifiedZangoEncountered"
-        },
-        {
-            "id": "EnterHuntersMarch"
-        },
-        {
-            "id": "HuntersMarchPostMiddleArenaTransition"
-        },
-        {
-            "id": "Skarrgard2"
-        },
-        {
-            "id": "EnterFarFields"
-        },
-        {
-            "id": "DriftersCloak"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "FourthChorus"
-        },
-        {
-            "id": "GurrTheOutcastEncountered"
-        },
-        {
-            "id": "GurrTheOutcast"
-        },
-        {
-            "id": "Skarrgard3"
-        },
-        {
-            "id": "EnterSprintmasterCave"
-        },
-        {
-            "id": "SprintmasterMemento"
-        },
-        {
-            "id": "EnterGreymoor"
-        },
-        {
-            "id": "GreymoorBell"
-        },
-        {
-            "id": "GreymoorBellExit"
-        },
-        {
-            "id": "GreymoorHalfwayArena"
-        },
-        {
-            "id": "GreymoorHalfwayArenaExit"
-        },
-        {
-            "id": "Moorwing"
-        },
-        {
-            "id": "MoorwingTrans"
-        },
-        {
-            "id": "ThreadStorm"
-        },
-        {
-            "id": "ThreadStormTrans"
-        },
-        {
-            "id": "EnterHalfwayHome"
-        },
-        {
-            "id": "BenchHalfwayHome"
-        },
-        {
-            "id": "EnterHalfwayHomeBasement"
-        },
-        {
-            "id": "YarnabySlap"
-        },
-        {
-            "id": "EnterCrawCourtroom"
-        },
-        {
-            "id": "Crawfather"
-        },
-        {
-            "id": "CrawMemento"
-        },
-        {
-            "id": "HuntersMemento"
-        },
-        {
-            "id": "EnterWispThicket"
-        },
-        {
-            "id": "EnterFatherOfTheFlame"
-        },
-        {
-            "id": "FatherOfTheFlame"
-        },
-        {
-            "id": "EnterShellwood"
-        },
-        {
-            "id": "SisterSplinterEncountered"
-        },
-        {
-            "id": "SisterSplinter"
-        },
-        {
-            "id": "SisterSplinterTrans"
-        },
-        {
-            "id": "ClingGrip"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "ShellwoodBell"
-        },
-        {
-            "id": "ShellwoodBellExit"
-        },
-        {
-            "id": "EnterBellhart"
-        },
-        {
-            "id": "WidowEncountered"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "MenuNeedolinMemory"
-        },
-        {
-            "id": "BellhartBell"
-        },
-        {
-            "id": "BellhartBellExit"
-        },
-        {
-            "id": "EnterBlastedSteps"
-        },
-        {
-            "id": "GreatConchflies"
-        },
-        {
-            "id": "GreatConchfliesTrans"
-        },
-        {
-            "id": "EnterGreatConchflies"
-        },
-        {
-            "id": "NeedleStrike"
-        },
-        {
-            "id": "NeedleStrikeTrans"
-        },
-        {
-            "id": "EnterLastJudge"
-        },
-        {
-            "id": "LastJudgeEncountered"
-        },
-        {
-            "id": "LastJudge"
-        },
-        {
-            "id": "LostGarmond"
-        },
-        {
-            "id": "EnterSinnersRoad"
-        },
-        {
-            "id": "SinnersRoadSimpleKey"
-        },
-        {
-            "id": "Lugoli"
-        },
-        {
-            "id": "EnterMist"
-        },
-        {
-            "id": "MistCrossing"
-        },
-        {
-            "id": "LeaveMist"
-        },
-        {
-            "id": "EnterBilewater"
-        },
-        {
-            "id": "EnterExhaustOrgan"
-        },
-        {
-            "id": "Phantom"
-        },
-        {
-            "id": "PhantomTrans"
-        },
-        {
-            "id": "CrossStitch"
-        },
-        {
-            "id": "CrossStitchTrans"
-        },
-        {
-            "id": "EnterQuickSling"
-        },
-        {
-            "id": "EnterGroal"
-        },
-        {
-            "id": "TrailsEndTrans"
-        },
-        {
-            "id": "TrailsEndMenu"
-        },
-        {
-            "id": "EnterTheSlab"
-        },
-        {
-            "id": "WardenflyCaptureTrans"
-        },
-        {
-            "id": "SlabKeyIndolent"
-        },
-        {
-            "id": "SlabKeyHeretic"
-        },
-        {
-            "id": "SlabKeyApostate"
-        },
-        {
-            "id": "Broodmother"
-        },
-        {
-            "id": "EnterFirstSinner"
-        },
-        {
-            "id": "FirstSinnerEncountered"
-        },
-        {
-            "id": "FirstSinner"
-        },
-        {
-            "id": "RuneRage"
-        },
-        {
-            "id": "RuneRageTrans"
-        },
-        {
-            "id": "FirstSinnerArenaExit"
-        },
-        {
-            "id": "EnterMountFay"
-        },
-        {
-            "id": "EnterBrightvein"
-        },
-        {
-            "id": "UpperMountFayTrans"
-        },
-        {
-            "id": "FaydownCloak"
-        },
-        {
-            "id": "FaydownCloakTrans"
-        },
-        {
-            "id": "EnterSandsOfKarak"
-        },
-        {
-            "id": "KarakSimpleKeyExit"
-        },
-        {
-            "id": "EnterVoltnest"
-        },
-        {
-            "id": "Voltvyrm"
-        },
-        {
-            "id": "RagingConchfly"
-        },
-        {
-            "id": "RagingConchflyTrans"
-        },
-        {
-            "id": "WatcherAtTheEdge"
-        },
-        {
-            "id": "GreyMemento"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "EnterCogworkDancers"
-        },
-        {
-            "id": "CogworkDancersEncountered"
-        },
-        {
-            "id": "CogworkDancers"
-        },
-        {
-            "id": "EnterCogworkCore"
-        },
-        {
-            "id": "SecondSentinelAwoken"
-        },
-        {
-            "id": "EnterWhisperingVaults"
-        },
-        {
-            "id": "WhisperingVaultsArena"
-        },
-        {
-            "id": "EnterGrandGate"
-        },
-        {
-            "id": "EnterChoralChambers"
-        },
-        {
-            "id": "EnterSongclave"
-        },
-        {
-            "id": "JubilanaSimpleKey"
-        },
-        {
-            "id": "BenchChoralChambersBelowDining"
-        },
-        {
-            "id": "TrobbioEncountered"
-        },
-        {
-            "id": "Trobbio"
-        },
-        {
-            "id": "TrobbioTrans"
-        },
-        {
-            "id": "TormentedTrobbioEncountered"
-        },
-        {
-            "id": "TormentedTrobbio"
-        },
-        {
-            "id": "TormentedTrobbioTrans"
-        },
-        {
-            "id": "MetMergwin"
-        },
-        {
-            "id": "DeliveredCouriersRasher"
-        },
-        {
-            "id": "GreatTasteReward"
-        },
-        {
-            "id": "EnterUnderworks"
-        },
-        {
-            "id": "Clawline"
-        },
-        {
-            "id": "PostClawlineArenaTrans"
-        },
-        {
-            "id": "EnterHighHalls"
-        },
-        {
-            "id": "EnterHighHallsArena"
-        },
-        {
-            "id": "HighHallsArena"
-        },
-        {
-            "id": "HighHallsArenaExit"
-        },
-        {
-            "id": "EnterSecondSentinel"
-        },
-        {
-            "id": "SecondSentinelBossEncountered"
-        },
-        {
-            "id": "SecondSentinel"
-        },
-        {
-            "id": "EnterWhiteward"
-        },
-        {
-            "id": "PostWhitewardElevatorTrans"
-        },
-        {
-            "id": "SeenWhiteward"
-        },
-        {
-            "id": "CollectedWhitewardKey"
-        },
-        {
-            "id": "CollectedSurgeonsKey"
-        },
-        {
-            "id": "TheUnravelledEncountered"
-        },
-        {
-            "id": "TheUnravelled"
-        },
-        {
-            "id": "TheUnravelledArenaExit"
-        },
-        {
-            "id": "EnterMemorium"
-        },
-        {
-            "id": "EnterPutrifiedDucts"
-        },
-        {
-            "id": "FleaFestivalBegin"
-        },
-        {
-            "id": "FleaFestivalEnd"
-        },
-        {
-            "id": "GuardiansMemento"
-        },
-        {
-            "id": "EnterLace2"
-        },
-        {
-            "id": "Lace2"
-        },
-        {
-            "id": "PostLace2ArenaTrans"
-        },
-        {
-            "id": "EnterTheCradle"
-        },
-        {
-            "id": "PaleNails"
-        },
-        {
-            "id": "PaleNailsTrans"
-        },
-        {
-            "id": "VaultkeepersMelody"
-        },
-        {
-            "id": "VaultkeepersMelodyTrans"
-        },
-        {
-            "id": "VaultkeepersMelodyMenu"
-        },
-        {
-            "id": "ArchitectsMelody"
-        },
-        {
-            "id": "ArchitectsMelodyTrans"
-        },
-        {
-            "id": "ConductorsMelody"
-        },
-        {
-            "id": "ConductorsMelodyTrans"
-        },
-        {
-            "id": "ConductorsMelodyMenu"
-        },
-        {
-            "id": "UnlockedMelodyLift"
-        },
-        {
-            "id": "NeedleUpgrade1"
-        },
-        {
-            "id": "NeedleUpgrade2"
-        },
-        {
-            "id": "NeedleUpgrade3"
-        },
-        {
-            "id": "NeedleUpgrade4"
-        },
-        {
-            "id": "OnObtainMaskShard"
-        },
-        {
-            "id": "MaskShard1"
-        },
-        {
-            "id": "MaskShard2"
-        },
-        {
-            "id": "MaskShard3"
-        },
-        {
-            "id": "Mask1"
-        },
-        {
-            "id": "MaskShard5"
-        },
-        {
-            "id": "MaskShard6"
-        },
-        {
-            "id": "MaskShard7"
-        },
-        {
-            "id": "Mask2"
-        },
-        {
-            "id": "MaskShard9"
-        },
-        {
-            "id": "MaskShard10"
-        },
-        {
-            "id": "MaskShard11"
-        },
-        {
-            "id": "Mask3"
-        },
-        {
-            "id": "MaskShard13"
-        },
-        {
-            "id": "MaskShard14"
-        },
-        {
-            "id": "MaskShard15"
-        },
-        {
-            "id": "Mask4"
-        },
-        {
-            "id": "MaskShard17"
-        },
-        {
-            "id": "MaskShard18"
-        },
-        {
-            "id": "MaskShard19"
-        },
-        {
-            "id": "Mask5"
-        },
-        {
-            "id": "OnObtainSpoolFragment"
-        },
-        {
-            "id": "SpoolFragment1"
-        },
-        {
-            "id": "Spool1"
-        },
-        {
-            "id": "SpoolFragment3"
-        },
-        {
-            "id": "Spool2"
-        },
-        {
-            "id": "SpoolFragment5"
-        },
-        {
-            "id": "Spool3"
-        },
-        {
-            "id": "SpoolFragment7"
-        },
-        {
-            "id": "Spool4"
-        },
-        {
-            "id": "SpoolFragment9"
-        },
-        {
-            "id": "Spool5"
-        },
-        {
-            "id": "SpoolFragment11"
-        },
-        {
-            "id": "Spool6"
-        },
-        {
-            "id": "SpoolFragment13"
-        },
-        {
-            "id": "Spool7"
-        },
-        {
-            "id": "SpoolFragment15"
-        },
-        {
-            "id": "Spool8"
-        },
-        {
-            "id": "SpoolFragment17"
-        },
-        {
-            "id": "Spool9"
-        },
-        {
-            "id": "ToolPouch1"
-        },
-        {
-            "id": "ToolPouch2"
-        },
-        {
-            "id": "ToolPouch3"
-        },
-        {
-            "id": "ToolPouch4"
-        },
-        {
-            "id": "CraftingKit1"
-        },
-        {
-            "id": "CraftingKit2"
-        },
-        {
-            "id": "CraftingKit3"
-        },
-        {
-            "id": "CraftingKit4"
-        },
-        {
-            "id": "ReaperCrest"
-        },
-        {
-            "id": "ReaperCrestTrans"
-        },
-        {
-            "id": "WandererCrest"
-        },
-        {
-            "id": "WandererCrestTrans"
-        },
-        {
-            "id": "BeastCrest"
-        },
-        {
-            "id": "BeastCrestTrans"
-        },
-        {
-            "id": "ArchitectCrest"
-        },
-        {
-            "id": "ArchitectCrestTrans"
-        },
-        {
-            "id": "CurseCrest"
-        },
-        {
-            "id": "GainedCurse"
-        },
-        {
-            "id": "WitchCrest"
-        },
-        {
-            "id": "WitchCrestTrans"
-        },
-        {
-            "id": "ShamanCrest"
-        },
-        {
-            "id": "ShamanCrestTrans"
-        },
-        {
-            "id": "HunterCrestEvo1"
-        },
-        {
-            "id": "VesticrestYellowSlot"
-        },
-        {
-            "id": "VesticrestBlueSlot"
-        },
-        {
-            "id": "HunterCrestEvo2"
-        },
-        {
-            "id": "Sylphsong"
-        },
-        {
-            "id": "SylphsongTrans"
-        },
-        {
-            "id": "SeafarerCrest"
-        },
-        {
-            "id": "SeafarerCrestTrans"
-        },
-        {
-            "id": "SeafarerCrestEvo"
-        },
-        {
-            "id": "SavedFleaHuntersMarch"
-        },
-        {
-            "id": "SavedFleaBellhart"
-        },
-        {
-            "id": "SavedFleaMarrow"
-        },
-        {
-            "id": "SavedFleaDeepDocksSprint"
-        },
-        {
-            "id": "SavedFleaFarFieldsPilgrimsRest"
-        },
-        {
-            "id": "SavedFleaFarFieldsTrap"
-        },
-        {
-            "id": "SavedFleaSandsOfKarak"
-        },
-        {
-            "id": "SavedFleaBlastedSteps"
-        },
-        {
-            "id": "SavedFleaWormways"
-        },
-        {
-            "id": "SavedFleaDeepDocksArena"
-        },
-        {
-            "id": "SavedFleaDeepDocksBellway"
-        },
-        {
-            "id": "SavedFleaBilewaterOrgan"
-        },
-        {
-            "id": "SavedFleaSinnersRoad"
-        },
-        {
-            "id": "SavedFleaGreymoorRoof"
-        },
-        {
-            "id": "SavedFleaGreymoorLake"
-        },
-        {
-            "id": "SavedFleaWhisperingVaults"
-        },
-        {
-            "id": "SavedFleaSongclave"
-        },
-        {
-            "id": "SavedFleaMountFay"
-        },
-        {
-            "id": "SavedFleaBilewaterTrap"
-        },
-        {
-            "id": "SavedFleaBilewaterThieves"
-        },
-        {
-            "id": "SavedFleaShellwood"
-        },
-        {
-            "id": "SavedFleaSlabBellway"
-        },
-        {
-            "id": "SavedFleaSlabCage"
-        },
-        {
-            "id": "SavedFleaChoralChambersWind"
-        },
-        {
-            "id": "SavedFleaChoralChambersCage"
-        },
-        {
-            "id": "SavedFleaUnderworksCauldron"
-        },
-        {
-            "id": "SavedFleaUnderworksWispThicket"
-        },
-        {
-            "id": "SavedFleaGiantFlea"
-        },
-        {
-            "id": "SavedFleaVog"
-        },
-        {
-            "id": "SavedFleaKratt"
-        },
-        {
-            "id": "PutrifiedDuctsStation"
-        },
-        {
-            "id": "BellhartStation"
-        },
-        {
-            "id": "FarFieldsStation"
-        },
-        {
-            "id": "GrandBellwayStation"
-        },
-        {
-            "id": "BlastedStepsStation"
-        },
-        {
-            "id": "DeepDocksStation"
-        },
-        {
-            "id": "GreymoorStation"
-        },
-        {
-            "id": "SlabStation"
-        },
-        {
-            "id": "BilewaterStation"
-        },
-        {
-            "id": "ShellwoodStation"
-        },
-        {
-            "id": "BellwayTrans"
-        },
-        {
-            "id": "ChoralChambersTube"
-        },
-        {
-            "id": "UnderworksTube"
-        },
-        {
-            "id": "GrandBellwayTube"
-        },
-        {
-            "id": "HighHallsTube"
-        },
-        {
-            "id": "SongclaveTube"
-        },
-        {
-            "id": "MemoriumTube"
-        },
-        {
-            "id": "VentricaTrans"
-        },
-        {
-            "id": "BoatbugTrans"
-        },
-        {
-            "id": "SubmarineTrans"
-        },
-        {
-            "id": "UnlockSubmarine"
-        },
-        {
-            "id": "EnterResearchBasement"
-        },
-        {
-            "id": "EnterResearchLab"
-        },
-        {
-            "id": "PlasmalaxEncountered"
-        },
-        {
-            "id": "PlasmalaxTrans"
-        },
-        {
-            "id": "CaptainBluebloodEncountered"
-        },
-        {
-            "id": "AbershamTheInsatiable"
-        },
-        {
-            "id": "AbershamTheInsatiableMenu"
-        },
-        {
-            "id": "EnterDauntilus"
-        },
-        {
-            "id": "DestroyedDauntilusEngine"
-        },
-        {
-            "id": "DauntilusEscape"
-        },
-        {
-            "id": "EnterPharloomBay"
-        },
-        {
-            "id": "EnterUpperPharloomBay"
-        },
-        {
-            "id": "BayAmbush"
-        },
-        {
-            "id": "DreadclawArenaEncountered"
-        },
-        {
-            "id": "Dreadclaw"
-        },
-        {
-            "id": "EncounteredPlasmidia"
-        },
-        {
-            "id": "Plasmidia"
-        },
-        {
-            "id": "PlasmidiaMenu"
-        },
-        {
-            "id": "ReelersMemento"
-        },
-        {
-            "id": "SeenShakraBonebottom"
-        },
-        {
-            "id": "SeenShakraMarrow"
-        },
-        {
-            "id": "SeenShakraDeepDocks"
-        },
-        {
-            "id": "SeenShakraFarFields"
-        },
-        {
-            "id": "SeenShakraWormways"
-        },
-        {
-            "id": "SeenShakraGreymoor"
-        },
-        {
-            "id": "SeenShakraBellhart"
-        },
-        {
-            "id": "SeenShakraShellwood"
-        },
-        {
-            "id": "SeenShakraHuntersMarch"
-        },
-        {
-            "id": "SeenShakraBlastedSteps"
-        },
-        {
-            "id": "SeenShakraSinnersRoad"
-        },
-        {
-            "id": "SeenShakraMountFay"
-        },
-        {
-            "id": "SeenShakraBilewater"
-        },
-        {
-            "id": "SeenShakraSandsOfKarak"
-        },
-        {
-            "id": "ShakraMapBuyout"
-        },
-        {
-            "id": "MetJubilanaEnclave"
-        },
-        {
-            "id": "MetShermaEnclave"
-        },
-        {
-            "id": "UnlockedPrinceCage"
-        },
-        {
-            "id": "GreenPrinceInVerdania"
-        },
-        {
-            "id": "SeenFleatopiaEmpty"
-        },
-        {
-            "id": "EnterBellEater"
-        },
-        {
-            "id": "BeastlingCall"
-        },
-        {
-            "id": "SilkSoar"
-        },
-        {
-            "id": "SilkSoarTrans"
-        },
-        {
-            "id": "ElegyOfTheDeep"
-        },
-        {
-            "id": "EnterNylethMemory"
-        },
-        {
-            "id": "NylethEncountered"
-        },
-        {
-            "id": "Nyleth"
-        },
-        {
-            "id": "HeartNyleth"
-        },
-        {
-            "id": "EnterKhannMemory"
-        },
-        {
-            "id": "KhannEncountered"
-        },
-        {
-            "id": "CrustKingKhann"
-        },
-        {
-            "id": "HeartKhann"
-        },
-        {
-            "id": "EnterKarmelitaMemory"
-        },
-        {
-            "id": "SkarrsingerKarmelita"
-        },
-        {
-            "id": "HeartKarmelita"
-        },
-        {
-            "id": "EnterVerdaniaMemory"
-        },
-        {
-            "id": "EnterVerdaniaCastle"
-        },
-        {
-            "id": "Palestag"
-        },
-        {
-            "id": "PalestagTrans"
-        },
-        {
-            "id": "CloverDancersEncountered"
-        },
-        {
-            "id": "CloverDancers"
-        },
-        {
-            "id": "HeartClover"
-        },
-        {
-            "id": "EnterRedMemory"
-        },
-        {
-            "id": "RedMemory"
-        },
-        {
-            "id": "BellhouseKeyConversation"
-        },
-        {
-            "id": "VerdaniaLakeFountainOrbs"
-        },
-        {
-            "id": "VerdaniaOrbsCollected"
-        },
-        {
-            "id": "Forebrothers"
-        },
-        {
-            "id": "ForebrothersTrans"
-        },
-        {
-            "id": "Groal"
-        },
-        {
-            "id": "SavageBeastfly1"
-        },
-        {
-            "id": "SavageBeastfly2"
-        },
-        {
-            "id": "CaravanTroupeGreymoor"
-        },
-        {
-            "id": "CaravanTroupeBlastedSteps"
-        },
-        {
-            "id": "CaravanTroupeFleatopia"
-        },
-        {
-            "id": "SoldRelic"
-        },
-        {
-            "id": "PavoTimePassed"
-        },
-        {
-            "id": "SongclaveBell"
-        },
-        {
-            "id": "SongclaveBellExit"
-        },
-        {
-            "id": "SkullTyrant1"
-        },
-        {
-            "id": "SkullTyrant1Exit"
-        },
-        {
-            "id": "ShermaReturned"
-        },
-        {
-            "id": "JubilanaRescuedMemorium"
-        },
-        {
-            "id": "JubilanaRescuedChoralChambers"
-        },
-        {
-            "id": "SilkAndSoulOffered"
-        },
-        {
-            "id": "SoulSnareReady"
-        },
-        {
-            "id": "EnterDestroyedCogworks"
-        },
-        {
-            "id": "DestroyedCogworksVoidArena"
-        },
-        {
-            "id": "EnterSeth"
-        },
-        {
-            "id": "Seth"
-        },
-        {
-            "id": "BallowMoved"
-        },
-        {
-            "id": "Act3Started"
-        },
-        {
-            "id": "DivingBellAbyssTrans"
-        },
-        {
-            "id": "EnterAbyss"
-        },
-        {
-            "id": "AbyssEscape"
-        },
-        {
-            "id": "ReverseAbyssEscapeTrans"
-        },
-        {
-            "id": "LastDiveTrans"
-        },
-        {
-            "id": "LostLaceEncountered"
-        },
-        {
-            "id": "AscendantsGrip"
-        },
-        {
-            "id": "BarbedBracelet"
-        },
-        {
-            "id": "ClawMirror"
-        },
-        {
-            "id": "ClawMirrors"
-        },
-        {
-            "id": "Cogfly"
-        },
-        {
-            "id": "CogworkWheel"
-        },
-        {
-            "id": "Compass"
-        },
-        {
-            "id": "Conchcutter"
-        },
-        {
-            "id": "Curveclaw"
-        },
-        {
-            "id": "Curvesickle"
-        },
-        {
-            "id": "DeadBugsPurse"
-        },
-        {
-            "id": "DeepPearl"
-        },
-        {
-            "id": "DelversDrill"
-        },
-        {
-            "id": "DruidsEye"
-        },
-        {
-            "id": "DruidsEyes"
-        },
-        {
-            "id": "EggofFlealia"
-        },
-        {
-            "id": "FleaBrew"
-        },
-        {
-            "id": "Flintslate"
-        },
-        {
-            "id": "FracturedMask"
-        },
-        {
-            "id": "InjectorBand"
-        },
-        {
-            "id": "LavaLure"
-        },
-        {
-            "id": "LifebloodLure"
-        },
-        {
-            "id": "Linecaster"
-        },
-        {
-            "id": "Longclaw"
-        },
-        {
-            "id": "Longpin"
-        },
-        {
-            "id": "MagmaBell"
-        },
-        {
-            "id": "MagnetiteBrooch"
-        },
-        {
-            "id": "MagnetiteDice"
-        },
-        {
-            "id": "MemoryCrystal"
-        },
-        {
-            "id": "Multibinder"
-        },
-        {
-            "id": "NeedlePhial"
-        },
-        {
-            "id": "Pimpillo"
-        },
-        {
-            "id": "PinBadge"
-        },
-        {
-            "id": "PlasmiumPhial"
-        },
-        {
-            "id": "PollipPouch"
-        },
-        {
-            "id": "QuickSling"
-        },
-        {
-            "id": "ReserveBind"
-        },
-        {
-            "id": "RosaryCannon"
-        },
-        {
-            "id": "Saltpillo"
-        },
-        {
-            "id": "SaltSatchel"
-        },
-        {
-            "id": "SawtoothCirclet"
-        },
-        {
-            "id": "Scuttlebrace"
-        },
-        {
-            "id": "ShardPendant"
-        },
-        {
-            "id": "ShellSatchel"
-        },
-        {
-            "id": "SilkshotArchitect"
-        },
-        {
-            "id": "SilkshotForge"
-        },
-        {
-            "id": "SilkshotWeaver"
-        },
-        {
-            "id": "SilkspeedAnklets"
-        },
-        {
-            "id": "SnareSetter"
-        },
-        {
-            "id": "SnitchPick"
-        },
-        {
-            "id": "SpiderStrings"
-        },
-        {
-            "id": "SpoolExtender"
-        },
-        {
-            "id": "StingShard"
-        },
-        {
-            "id": "StraightPin"
-        },
-        {
-            "id": "Tacks"
-        },
-        {
-            "id": "ThiefsMark"
-        },
-        {
-            "id": "ThreefoldPin"
-        },
-        {
-            "id": "ThrowingRing"
-        },
-        {
-            "id": "Trextant"
-        },
-        {
-            "id": "VoltFilament"
-        },
-        {
-            "id": "Voltvessels"
-        },
-        {
-            "id": "WardingBell"
-        },
-        {
-            "id": "Weavelight"
-        },
-        {
-            "id": "WeightedBelt"
-        },
-        {
-            "id": "WispfireLantern"
-        },
-        {
-            "id": "WreathofPurity"
-        },
-        {
-            "id": "StraightPinTrans"
-        },
-        {
-            "id": "PimpilloTrans"
-        },
-        {
-            "id": "CogheartPiece1"
-        },
-        {
-            "id": "CogheartPiece2"
-        },
-        {
-            "id": "CogheartPiece3"
-        },
-        {
-            "id": "OnObtainCogheartPiece"
-        },
-        {
-            "id": "OnObtainMemoryLocket"
-        },
-        {
-            "id": "OnObtainCraftmetal"
-        },
-        {
-            "id": "Crustnut"
-        },
-        {
-            "id": "MossberryStew"
-        },
-        {
-            "id": "VintageNectar"
-        },
-        {
-            "id": "PickledMuckmaggot"
-        },
-        {
-            "id": "PaleOil1"
-        },
-        {
-            "id": "PaleOil2"
-        },
-        {
-            "id": "PaleOil3"
-        },
-        {
-            "id": "RuinedTool"
-        },
-        {
-            "id": "TwistedBud"
-        },
-        {
-            "id": "TwistedBudTrans"
-        },
-        {
-            "id": "SteelSpines"
-        },
-        {
-            "id": "MaidensSoul"
-        },
-        {
-            "id": "HermitsSoul"
-        },
-        {
-            "id": "SeekersSoul"
-        },
-        {
-            "id": "Lodestone"
-        },
-        {
-            "id": "Reelbug12"
-        },
-        {
-            "id": "Reelbug22"
-        },
-        {
-            "id": "Reelbug36"
-        },
-        {
-            "id": "Reelbug60"
-        },
-        {
-            "id": "OnObtainReelbug"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions"
+  "categoryName": "EVERY AUTOSPLIT",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "ManualSplit"},
+    {"id": "StartNewGame"},
+    {"id": "Act1Start"},
+    {"id": "EndingSplit"},
+    {"id": "EndingA"},
+    {"id": "Menu"},
+    {"id": "BenchAny"},
+    {"id": "PlayerDeath"},
+    {"id": "MaggotsRemoved"},
+    {"id": "AnyTransition"},
+    {"id": "TransitionExcludingDiscontinuities"},
+    {"id": "MossMother"},
+    {"id": "MossMotherTrans"},
+    {"id": "EnterBoneBottom"},
+    {"id": "EnterMosshome"},
+    {"id": "SilkSpear"},
+    {"id": "SilkSpearTrans"},
+    {"id": "BoneBottomSimpleKey"},
+    {"id": "EnterWeavenestAtla"},
+    {"id": "EnterMarrow"},
+    {"id": "BellBeast"},
+    {"id": "BellBeastTrans"},
+    {"id": "BellBeastArenaExit"},
+    {"id": "MarrowBell"},
+    {"id": "MarrowBellExit"},
+    {"id": "EnterDeepDocks"},
+    {"id": "SwiftStep"},
+    {"id": "SwiftStepTrans"},
+    {"id": "Lace1"},
+    {"id": "Lace1Trans"},
+    {"id": "DeepDocksBell"},
+    {"id": "DeepDocksBellExit"},
+    {"id": "EnterWormways"},
+    {"id": "EnterUpperWormways"},
+    {"id": "Sharpdart"},
+    {"id": "SharpdartTrans"},
+    {"id": "PlasmifiedZangoEncountered"},
+    {"id": "EnterHuntersMarch"},
+    {"id": "HuntersMarchPostMiddleArenaTransition"},
+    {"id": "Skarrgard2"},
+    {"id": "EnterFarFields"},
+    {"id": "DriftersCloak"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "FourthChorus"},
+    {"id": "GurrTheOutcastEncountered"},
+    {"id": "GurrTheOutcast"},
+    {"id": "Skarrgard3"},
+    {"id": "EnterSprintmasterCave"},
+    {"id": "SprintmasterMemento"},
+    {"id": "EnterGreymoor"},
+    {"id": "GreymoorBell"},
+    {"id": "GreymoorBellExit"},
+    {"id": "GreymoorHalfwayArena"},
+    {"id": "GreymoorHalfwayArenaExit"},
+    {"id": "Moorwing"},
+    {"id": "MoorwingTrans"},
+    {"id": "ThreadStorm"},
+    {"id": "ThreadStormTrans"},
+    {"id": "EnterHalfwayHome"},
+    {"id": "BenchHalfwayHome"},
+    {"id": "EnterHalfwayHomeBasement"},
+    {"id": "YarnabySlap"},
+    {"id": "EnterCrawCourtroom"},
+    {"id": "Crawfather"},
+    {"id": "CrawMemento"},
+    {"id": "HuntersMemento"},
+    {"id": "EnterWispThicket"},
+    {"id": "EnterFatherOfTheFlame"},
+    {"id": "FatherOfTheFlame"},
+    {"id": "EnterShellwood"},
+    {"id": "SisterSplinterEncountered"},
+    {"id": "SisterSplinter"},
+    {"id": "SisterSplinterTrans"},
+    {"id": "ClingGrip"},
+    {"id": "ClingGripTrans"},
+    {"id": "ShellwoodBell"},
+    {"id": "ShellwoodBellExit"},
+    {"id": "EnterBellhart"},
+    {"id": "WidowEncountered"},
+    {"id": "Widow"},
+    {"id": "MenuNeedolinMemory"},
+    {"id": "BellhartBell"},
+    {"id": "BellhartBellExit"},
+    {"id": "EnterBlastedSteps"},
+    {"id": "GreatConchflies"},
+    {"id": "GreatConchfliesTrans"},
+    {"id": "EnterGreatConchflies"},
+    {"id": "NeedleStrike"},
+    {"id": "NeedleStrikeTrans"},
+    {"id": "EnterLastJudge"},
+    {"id": "LastJudgeEncountered"},
+    {"id": "LastJudge"},
+    {"id": "LostGarmond"},
+    {"id": "EnterSinnersRoad"},
+    {"id": "SinnersRoadSimpleKey"},
+    {"id": "Lugoli"},
+    {"id": "EnterMist"},
+    {"id": "MistCrossing"},
+    {"id": "LeaveMist"},
+    {"id": "EnterBilewater"},
+    {"id": "EnterExhaustOrgan"},
+    {"id": "Phantom"},
+    {"id": "PhantomTrans"},
+    {"id": "CrossStitch"},
+    {"id": "CrossStitchTrans"},
+    {"id": "EnterQuickSling"},
+    {"id": "EnterGroal"},
+    {"id": "TrailsEndTrans"},
+    {"id": "TrailsEndMenu"},
+    {"id": "EnterTheSlab"},
+    {"id": "WardenflyCaptureTrans"},
+    {"id": "SlabKeyIndolent"},
+    {"id": "SlabKeyHeretic"},
+    {"id": "SlabKeyApostate"},
+    {"id": "Broodmother"},
+    {"id": "EnterFirstSinner"},
+    {"id": "FirstSinnerEncountered"},
+    {"id": "FirstSinner"},
+    {"id": "RuneRage"},
+    {"id": "RuneRageTrans"},
+    {"id": "FirstSinnerArenaExit"},
+    {"id": "EnterMountFay"},
+    {"id": "EnterBrightvein"},
+    {"id": "UpperMountFayTrans"},
+    {"id": "FaydownCloak"},
+    {"id": "FaydownCloakTrans"},
+    {"id": "EnterSandsOfKarak"},
+    {"id": "KarakSimpleKeyExit"},
+    {"id": "EnterVoltnest"},
+    {"id": "Voltvyrm"},
+    {"id": "RagingConchfly"},
+    {"id": "RagingConchflyTrans"},
+    {"id": "WatcherAtTheEdge"},
+    {"id": "GreyMemento"},
+    {"id": "Act2Started"},
+    {"id": "EnterCogworkDancers"},
+    {"id": "CogworkDancersEncountered"},
+    {"id": "CogworkDancers"},
+    {"id": "EnterCogworkCore"},
+    {"id": "SecondSentinelAwoken"},
+    {"id": "EnterWhisperingVaults"},
+    {"id": "WhisperingVaultsArena"},
+    {"id": "EnterGrandGate"},
+    {"id": "EnterChoralChambers"},
+    {"id": "EnterSongclave"},
+    {"id": "JubilanaSimpleKey"},
+    {"id": "BenchChoralChambersBelowDining"},
+    {"id": "TrobbioEncountered"},
+    {"id": "Trobbio"},
+    {"id": "TrobbioTrans"},
+    {"id": "TormentedTrobbioEncountered"},
+    {"id": "TormentedTrobbio"},
+    {"id": "TormentedTrobbioTrans"},
+    {"id": "MetMergwin"},
+    {"id": "DeliveredCouriersRasher"},
+    {"id": "GreatTasteReward"},
+    {"id": "EnterUnderworks"},
+    {"id": "Clawline"},
+    {"id": "PostClawlineArenaTrans"},
+    {"id": "EnterHighHalls"},
+    {"id": "EnterHighHallsArena"},
+    {"id": "HighHallsArena"},
+    {"id": "HighHallsArenaExit"},
+    {"id": "EnterSecondSentinel"},
+    {"id": "SecondSentinelBossEncountered"},
+    {"id": "SecondSentinel"},
+    {"id": "EnterWhiteward"},
+    {"id": "PostWhitewardElevatorTrans"},
+    {"id": "SeenWhiteward"},
+    {"id": "CollectedWhitewardKey"},
+    {"id": "CollectedSurgeonsKey"},
+    {"id": "TheUnravelledEncountered"},
+    {"id": "TheUnravelled"},
+    {"id": "TheUnravelledArenaExit"},
+    {"id": "EnterMemorium"},
+    {"id": "EnterPutrifiedDucts"},
+    {"id": "FleaFestivalBegin"},
+    {"id": "FleaFestivalEnd"},
+    {"id": "GuardiansMemento"},
+    {"id": "EnterLace2"},
+    {"id": "Lace2"},
+    {"id": "PostLace2ArenaTrans"},
+    {"id": "EnterTheCradle"},
+    {"id": "PaleNails"},
+    {"id": "PaleNailsTrans"},
+    {"id": "VaultkeepersMelody"},
+    {"id": "VaultkeepersMelodyTrans"},
+    {"id": "VaultkeepersMelodyMenu"},
+    {"id": "ArchitectsMelody"},
+    {"id": "ArchitectsMelodyTrans"},
+    {"id": "ConductorsMelody"},
+    {"id": "ConductorsMelodyTrans"},
+    {"id": "ConductorsMelodyMenu"},
+    {"id": "UnlockedMelodyLift"},
+    {"id": "NeedleUpgrade1"},
+    {"id": "NeedleUpgrade2"},
+    {"id": "NeedleUpgrade3"},
+    {"id": "NeedleUpgrade4"},
+    {"id": "OnObtainMaskShard"},
+    {"id": "MaskShard1"},
+    {"id": "MaskShard2"},
+    {"id": "MaskShard3"},
+    {"id": "Mask1"},
+    {"id": "MaskShard5"},
+    {"id": "MaskShard6"},
+    {"id": "MaskShard7"},
+    {"id": "Mask2"},
+    {"id": "MaskShard9"},
+    {"id": "MaskShard10"},
+    {"id": "MaskShard11"},
+    {"id": "Mask3"},
+    {"id": "MaskShard13"},
+    {"id": "MaskShard14"},
+    {"id": "MaskShard15"},
+    {"id": "Mask4"},
+    {"id": "MaskShard17"},
+    {"id": "MaskShard18"},
+    {"id": "MaskShard19"},
+    {"id": "Mask5"},
+    {"id": "OnObtainSpoolFragment"},
+    {"id": "SpoolFragment1"},
+    {"id": "Spool1"},
+    {"id": "SpoolFragment3"},
+    {"id": "Spool2"},
+    {"id": "SpoolFragment5"},
+    {"id": "Spool3"},
+    {"id": "SpoolFragment7"},
+    {"id": "Spool4"},
+    {"id": "SpoolFragment9"},
+    {"id": "Spool5"},
+    {"id": "SpoolFragment11"},
+    {"id": "Spool6"},
+    {"id": "SpoolFragment13"},
+    {"id": "Spool7"},
+    {"id": "SpoolFragment15"},
+    {"id": "Spool8"},
+    {"id": "SpoolFragment17"},
+    {"id": "Spool9"},
+    {"id": "ToolPouch1"},
+    {"id": "ToolPouch2"},
+    {"id": "ToolPouch3"},
+    {"id": "ToolPouch4"},
+    {"id": "CraftingKit1"},
+    {"id": "CraftingKit2"},
+    {"id": "CraftingKit3"},
+    {"id": "CraftingKit4"},
+    {"id": "ReaperCrest"},
+    {"id": "ReaperCrestTrans"},
+    {"id": "WandererCrest"},
+    {"id": "WandererCrestTrans"},
+    {"id": "BeastCrest"},
+    {"id": "BeastCrestTrans"},
+    {"id": "ArchitectCrest"},
+    {"id": "ArchitectCrestTrans"},
+    {"id": "CurseCrest"},
+    {"id": "GainedCurse"},
+    {"id": "WitchCrest"},
+    {"id": "WitchCrestTrans"},
+    {"id": "ShamanCrest"},
+    {"id": "ShamanCrestTrans"},
+    {"id": "HunterCrestEvo1"},
+    {"id": "VesticrestYellowSlot"},
+    {"id": "VesticrestBlueSlot"},
+    {"id": "HunterCrestEvo2"},
+    {"id": "Sylphsong"},
+    {"id": "SylphsongTrans"},
+    {"id": "SeafarerCrest"},
+    {"id": "SeafarerCrestTrans"},
+    {"id": "SeafarerCrestEvo"},
+    {"id": "SavedFleaHuntersMarch"},
+    {"id": "SavedFleaBellhart"},
+    {"id": "SavedFleaMarrow"},
+    {"id": "SavedFleaDeepDocksSprint"},
+    {"id": "SavedFleaFarFieldsPilgrimsRest"},
+    {"id": "SavedFleaFarFieldsTrap"},
+    {"id": "SavedFleaSandsOfKarak"},
+    {"id": "SavedFleaBlastedSteps"},
+    {"id": "SavedFleaWormways"},
+    {"id": "SavedFleaDeepDocksArena"},
+    {"id": "SavedFleaDeepDocksBellway"},
+    {"id": "SavedFleaBilewaterOrgan"},
+    {"id": "SavedFleaSinnersRoad"},
+    {"id": "SavedFleaGreymoorRoof"},
+    {"id": "SavedFleaGreymoorLake"},
+    {"id": "SavedFleaWhisperingVaults"},
+    {"id": "SavedFleaSongclave"},
+    {"id": "SavedFleaMountFay"},
+    {"id": "SavedFleaBilewaterTrap"},
+    {"id": "SavedFleaBilewaterThieves"},
+    {"id": "SavedFleaShellwood"},
+    {"id": "SavedFleaSlabBellway"},
+    {"id": "SavedFleaSlabCage"},
+    {"id": "SavedFleaChoralChambersWind"},
+    {"id": "SavedFleaChoralChambersCage"},
+    {"id": "SavedFleaUnderworksCauldron"},
+    {"id": "SavedFleaUnderworksWispThicket"},
+    {"id": "SavedFleaGiantFlea"},
+    {"id": "SavedFleaVog"},
+    {"id": "SavedFleaKratt"},
+    {"id": "PutrifiedDuctsStation"},
+    {"id": "BellhartStation"},
+    {"id": "FarFieldsStation"},
+    {"id": "GrandBellwayStation"},
+    {"id": "BlastedStepsStation"},
+    {"id": "DeepDocksStation"},
+    {"id": "GreymoorStation"},
+    {"id": "SlabStation"},
+    {"id": "BilewaterStation"},
+    {"id": "ShellwoodStation"},
+    {"id": "BellwayTrans"},
+    {"id": "ChoralChambersTube"},
+    {"id": "UnderworksTube"},
+    {"id": "GrandBellwayTube"},
+    {"id": "HighHallsTube"},
+    {"id": "SongclaveTube"},
+    {"id": "MemoriumTube"},
+    {"id": "VentricaTrans"},
+    {"id": "BoatbugTrans"},
+    {"id": "SubmarineTrans"},
+    {"id": "UnlockSubmarine"},
+    {"id": "EnterResearchBasement"},
+    {"id": "EnterResearchLab"},
+    {"id": "PlasmalaxEncountered"},
+    {"id": "PlasmalaxTrans"},
+    {"id": "CaptainBluebloodEncountered"},
+    {"id": "AbershamTheInsatiable"},
+    {"id": "AbershamTheInsatiableMenu"},
+    {"id": "EnterDauntilus"},
+    {"id": "DestroyedDauntilusEngine"},
+    {"id": "DauntilusEscape"},
+    {"id": "EnterPharloomBay"},
+    {"id": "EnterUpperPharloomBay"},
+    {"id": "BayAmbush"},
+    {"id": "DreadclawArenaEncountered"},
+    {"id": "Dreadclaw"},
+    {"id": "EncounteredPlasmidia"},
+    {"id": "Plasmidia"},
+    {"id": "PlasmidiaMenu"},
+    {"id": "ReelersMemento"},
+    {"id": "SeenShakraBonebottom"},
+    {"id": "SeenShakraMarrow"},
+    {"id": "SeenShakraDeepDocks"},
+    {"id": "SeenShakraFarFields"},
+    {"id": "SeenShakraWormways"},
+    {"id": "SeenShakraGreymoor"},
+    {"id": "SeenShakraBellhart"},
+    {"id": "SeenShakraShellwood"},
+    {"id": "SeenShakraHuntersMarch"},
+    {"id": "SeenShakraBlastedSteps"},
+    {"id": "SeenShakraSinnersRoad"},
+    {"id": "SeenShakraMountFay"},
+    {"id": "SeenShakraBilewater"},
+    {"id": "SeenShakraSandsOfKarak"},
+    {"id": "ShakraMapBuyout"},
+    {"id": "MetJubilanaEnclave"},
+    {"id": "MetShermaEnclave"},
+    {"id": "UnlockedPrinceCage"},
+    {"id": "GreenPrinceInVerdania"},
+    {"id": "SeenFleatopiaEmpty"},
+    {"id": "EnterBellEater"},
+    {"id": "BeastlingCall"},
+    {"id": "SilkSoar"},
+    {"id": "SilkSoarTrans"},
+    {"id": "ElegyOfTheDeep"},
+    {"id": "EnterNylethMemory"},
+    {"id": "NylethEncountered"},
+    {"id": "Nyleth"},
+    {"id": "HeartNyleth"},
+    {"id": "EnterKhannMemory"},
+    {"id": "KhannEncountered"},
+    {"id": "CrustKingKhann"},
+    {"id": "HeartKhann"},
+    {"id": "EnterKarmelitaMemory"},
+    {"id": "SkarrsingerKarmelita"},
+    {"id": "HeartKarmelita"},
+    {"id": "EnterVerdaniaMemory"},
+    {"id": "EnterVerdaniaCastle"},
+    {"id": "Palestag"},
+    {"id": "PalestagTrans"},
+    {"id": "CloverDancersEncountered"},
+    {"id": "CloverDancers"},
+    {"id": "HeartClover"},
+    {"id": "EnterRedMemory"},
+    {"id": "RedMemory"},
+    {"id": "BellhouseKeyConversation"},
+    {"id": "VerdaniaLakeFountainOrbs"},
+    {"id": "VerdaniaOrbsCollected"},
+    {"id": "Forebrothers"},
+    {"id": "ForebrothersTrans"},
+    {"id": "Groal"},
+    {"id": "SavageBeastfly1"},
+    {"id": "SavageBeastfly2"},
+    {"id": "CaravanTroupeGreymoor"},
+    {"id": "CaravanTroupeBlastedSteps"},
+    {"id": "CaravanTroupeFleatopia"},
+    {"id": "SoldRelic"},
+    {"id": "PavoTimePassed"},
+    {"id": "SongclaveBell"},
+    {"id": "SongclaveBellExit"},
+    {"id": "SkullTyrant1"},
+    {"id": "SkullTyrant1Exit"},
+    {"id": "ShermaReturned"},
+    {"id": "JubilanaRescuedMemorium"},
+    {"id": "JubilanaRescuedChoralChambers"},
+    {"id": "SilkAndSoulOffered"},
+    {"id": "SoulSnareReady"},
+    {"id": "EnterDestroyedCogworks"},
+    {"id": "DestroyedCogworksVoidArena"},
+    {"id": "EnterSeth"},
+    {"id": "Seth"},
+    {"id": "BallowMoved"},
+    {"id": "Act3Started"},
+    {"id": "DivingBellAbyssTrans"},
+    {"id": "EnterAbyss"},
+    {"id": "AbyssEscape"},
+    {"id": "ReverseAbyssEscapeTrans"},
+    {"id": "LastDiveTrans"},
+    {"id": "LostLaceEncountered"},
+    {"id": "AscendantsGrip"},
+    {"id": "BarbedBracelet"},
+    {"id": "ClawMirror"},
+    {"id": "ClawMirrors"},
+    {"id": "Cogfly"},
+    {"id": "CogworkWheel"},
+    {"id": "Compass"},
+    {"id": "Conchcutter"},
+    {"id": "Curveclaw"},
+    {"id": "Curvesickle"},
+    {"id": "DeadBugsPurse"},
+    {"id": "DeepPearl"},
+    {"id": "DelversDrill"},
+    {"id": "DruidsEye"},
+    {"id": "DruidsEyes"},
+    {"id": "EggofFlealia"},
+    {"id": "FleaBrew"},
+    {"id": "Flintslate"},
+    {"id": "FracturedMask"},
+    {"id": "InjectorBand"},
+    {"id": "LavaLure"},
+    {"id": "LifebloodLure"},
+    {"id": "Linecaster"},
+    {"id": "Longclaw"},
+    {"id": "Longpin"},
+    {"id": "MagmaBell"},
+    {"id": "MagnetiteBrooch"},
+    {"id": "MagnetiteDice"},
+    {"id": "MemoryCrystal"},
+    {"id": "Multibinder"},
+    {"id": "NeedlePhial"},
+    {"id": "Pimpillo"},
+    {"id": "PinBadge"},
+    {"id": "PlasmiumPhial"},
+    {"id": "PollipPouch"},
+    {"id": "QuickSling"},
+    {"id": "ReserveBind"},
+    {"id": "RosaryCannon"},
+    {"id": "Saltpillo"},
+    {"id": "SaltSatchel"},
+    {"id": "SawtoothCirclet"},
+    {"id": "Scuttlebrace"},
+    {"id": "ShardPendant"},
+    {"id": "ShellSatchel"},
+    {"id": "SilkshotArchitect"},
+    {"id": "SilkshotForge"},
+    {"id": "SilkshotWeaver"},
+    {"id": "SilkspeedAnklets"},
+    {"id": "SnareSetter"},
+    {"id": "SnitchPick"},
+    {"id": "SpiderStrings"},
+    {"id": "SpoolExtender"},
+    {"id": "StingShard"},
+    {"id": "StraightPin"},
+    {"id": "Tacks"},
+    {"id": "ThiefsMark"},
+    {"id": "ThreefoldPin"},
+    {"id": "ThrowingRing"},
+    {"id": "Trextant"},
+    {"id": "VoltFilament"},
+    {"id": "Voltvessels"},
+    {"id": "WardingBell"},
+    {"id": "Weavelight"},
+    {"id": "WeightedBelt"},
+    {"id": "WispfireLantern"},
+    {"id": "WreathofPurity"},
+    {"id": "StraightPinTrans"},
+    {"id": "PimpilloTrans"},
+    {"id": "CogheartPiece1"},
+    {"id": "CogheartPiece2"},
+    {"id": "CogheartPiece3"},
+    {"id": "OnObtainCogheartPiece"},
+    {"id": "OnObtainMemoryLocket"},
+    {"id": "OnObtainCraftmetal"},
+    {"id": "Crustnut"},
+    {"id": "MossberryStew"},
+    {"id": "VintageNectar"},
+    {"id": "PickledMuckmaggot"},
+    {"id": "PaleOil1"},
+    {"id": "PaleOil2"},
+    {"id": "PaleOil3"},
+    {"id": "RuinedTool"},
+    {"id": "TwistedBud"},
+    {"id": "TwistedBudTrans"},
+    {"id": "SteelSpines"},
+    {"id": "MaidensSoul"},
+    {"id": "HermitsSoul"},
+    {"id": "SeekersSoul"},
+    {"id": "Lodestone"},
+    {"id": "Reelbug12"},
+    {"id": "Reelbug22"},
+    {"id": "Reelbug36"},
+    {"id": "Reelbug60"},
+    {"id": "OnObtainReelbug"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions"
 }

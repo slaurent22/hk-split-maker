@@ -1,661 +1,213 @@
 {
-    "categoryName": "All Achievements",
-    "splits": [
-        {
-            "id": "-VengefulSpirit"
-        },
-        {
-            "id": "-MothwingCloak"
-        },
-        {
-            "id": "-MantisClaw"
-        },
-        {
-            "id": "-CityGateOpen"
-        },
-        {
-            "id": "-EnterSanctum"
-        },
-        {
-            "id": "-DesolateDive"
-        },
-        {
-            "id": "-StoreroomsStation"
-        },
-        {
-            "id": "-CrystalHeart"
-        },
-        {
-            "id": "-TransDescendingDark"
-        },
-        {
-            "id": "-DreamNail"
-        },
-        {
-            "id": "-KingsStationStation"
-        },
-        {
-            "id": "-ElegantKey"
-        },
-        {
-            "id": "-ShadeSoul"
-        },
-        {
-            "id": "-Lurien"
-        },
-        {
-            "id": "-MonarchWings"
-        },
-        {
-            "id": "-LostKinEssence"
-        },
-        {
-            "id": "-NightmareLantern"
-        },
-        {
-            "id": "-Monomon"
-        },
-        {
-            "id": "-Nosk"
-        },
-        {
-            "id": "-Hegemol"
-        },
-        {
-            "id": "-GrubGreenpathCornifer"
-        },
-        {
-            "id": "-Grimmchild2"
-        },
-        {
-            "id": "-KingdomsEdgeEntry"
-        },
-        {
-            "id": "-ColosseumBronzeUnlocked"
-        },
-        {
-            "id": "-ColosseumSilverUnlocked"
-        },
-        {
-            "id": "-ColosseumSilverExit"
-        },
-        {
-            "id": "-Grimmchild3"
-        },
-        {
-            "id": "-NightmareLanternDestroyed"
-        },
-        {
-            "id": "-NailsmithKilled"
-        },
-        {
-            "id": "EndingSplit",
-            "icon": "TheHollowKnight",
-            "name": "Run 1: Banishment, Purity"
-        },
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "CityGateOpen"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "SpellTwister"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "GrubCrossroadsGuarded"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "TransDescendingDark"
-        },
-        {
-            "id": "RestingGroundsStation"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "SoulTyrantEssence"
-        },
-        {
-            "id": "MaskFragment1",
-            "name": "Waterways Shard"
-        },
-        {
-            "id": "DefendersCrest"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "LostKinEssence"
-        },
-        {
-            "id": "FailedChampionEssence"
-        },
-        {
-            "id": "CycloneSlash"
-        },
-        {
-            "id": "BaldurShell"
-        },
-        {
-            "id": "ShapeOfUnn"
-        },
-        {
-            "id": "VesselFragment2",
-            "name": "Storerooms Fragment"
-        },
-        {
-            "id": "GreatSlash"
-        },
-        {
-            "id": "GrubGreenpathCornifer"
-        },
-        {
-            "id": "Vessel1",
-            "name": "Greenpath Fragment"
-        },
-        {
-            "id": "HowlingWraiths"
-        },
-        {
-            "id": "MaskFragment3",
-            "name": "No Eyes Shard"
-        },
-        {
-            "id": "DeepFocus"
-        },
-        {
-            "id": "Mask1",
-            "name": "Enraged Guardian Shard"
-        },
-        {
-            "id": "Ore2",
-            "name": "Crown Pale Ore"
-        },
-        {
-            "id": "Flame1",
-            "name": "Peak Flame"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "GrubWaterwaysIsma"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "AbyssShriek"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "NotchGrimm",
-            "name": "Troupe Master Grimm"
-        },
-        {
-            "id": "BroodingMawlek"
-        },
-        {
-            "id": "ElderHuEssence"
-        },
-        {
-            "id": "MaskFragment6",
-            "name": "Fungal Core Shard"
-        },
-        {
-            "id": "MantisLords"
-        },
-        {
-            "id": "BrettaRescued"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "LoveKey"
-        },
-        {
-            "id": "GrubDeepnestMimics"
-        },
-        {
-            "id": "MarmuEssence"
-        },
-        {
-            "id": "WhiteFragmentLeft"
-        },
-        {
-            "id": "BrummFlame"
-        },
-        {
-            "id": "MrMushroom1",
-            "name": "Mr Mushroom Fungal"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "Zote2"
-        },
-        {
-            "id": "Nosk"
-        },
-        {
-            "id": "VesselFragment5",
-            "name": "Deepnest Fragment"
-        },
-        {
-            "id": "MrMushroom2",
-            "name": "Mr Mushroom Outside Hive"
-        },
-        {
-            "id": "Hiveblood"
-        },
-        {
-            "id": "MarkothEssence"
-        },
-        {
-            "id": "QuickSlash"
-        },
-        {
-            "id": "Collector"
-        },
-        {
-            "id": "NailUpgrade3"
-        },
-        {
-            "id": "MrMushroom4",
-            "name": "Mr Mushroom Mato"
-        },
-        {
-            "id": "SlyShopFinished",
-            "name": "Sly"
-        },
-        {
-            "id": "DreamNail2"
-        },
-        {
-            "id": "MetGreyMourner"
-        },
-        {
-            "id": "NotchSalubra4",
-            "name": "Salubra"
-        },
-        {
-            "id": "MaskFragment15",
-            "name": "Goam Shard"
-        },
-        {
-            "id": "Mask4",
-            "name": "Grey Mourner Shard"
-        },
-        {
-            "id": "LittleFool"
-        },
-        {
-            "id": "-ColosseumBronzeExit"
-        },
-        {
-            "id": "-ColosseumSilverExit"
-        },
-        {
-            "id": "-ColosseumGoldExit"
-        },
-        {
-            "id": "PaleLurkerKey"
-        },
-        {
-            "id": "Kingsoul",
-            "name": "White Palace"
-        },
-        {
-            "id": "Vessel3"
-        },
-        {
-            "id": "MrMushroom5",
-            "name": "Mr Mushroom Wings Room"
-        },
-        {
-            "id": "LifebloodCore"
-        },
-        {
-            "id": "VoidHeart"
-        },
-        {
-            "id": "NailUpgrade4"
-        },
-        {
-            "id": "Pantheon1to4Entry",
-            "name": "Enter Pantheon 1"
-        },
-        {
-            "id": "-VengeflyKingP"
-        },
-        {
-            "id": "-GruzMotherP"
-        },
-        {
-            "id": "-FalseKnightP"
-        },
-        {
-            "id": "-MassiveMossChargerP"
-        },
-        {
-            "id": "-Hornet1P"
-        },
-        {
-            "id": "-GorbP"
-        },
-        {
-            "id": "-DungDefenderP"
-        },
-        {
-            "id": "-SoulWarriorP"
-        },
-        {
-            "id": "-BroodingMawlekP"
-        },
-        {
-            "id": "OroMatoNailBrosP",
-            "name": "{Pantheon of the Master} Oro & Mato"
-        },
-        {
-            "id": "-XeroP"
-        },
-        {
-            "id": "-CrystalGuardianP"
-        },
-        {
-            "id": "-SoulMasterP"
-        },
-        {
-            "id": "-OblobblesP"
-        },
-        {
-            "id": "-MantisLordsP"
-        },
-        {
-            "id": "-MarmuP"
-        },
-        {
-            "id": "-NoskP"
-        },
-        {
-            "id": "-FlukemarmP"
-        },
-        {
-            "id": "-BrokenVesselP"
-        },
-        {
-            "id": "SheoPaintmasterP",
-            "name": "{Pantheon of the Artist} Sheo"
-        },
-        {
-            "id": "-HiveKnightP"
-        },
-        {
-            "id": "-ElderHuP"
-        },
-        {
-            "id": "-CollectorP"
-        },
-        {
-            "id": "-GodTamerP"
-        },
-        {
-            "id": "-TroupeMasterGrimmP"
-        },
-        {
-            "id": "-GalienP"
-        },
-        {
-            "id": "-UumuuP"
-        },
-        {
-            "id": "-Hornet2P"
-        },
-        {
-            "id": "SlyP",
-            "name": "{Pantheon of the Sage} Sly"
-        },
-        {
-            "id": "-EnragedGuardianP"
-        },
-        {
-            "id": "-LostKinP"
-        },
-        {
-            "id": "-NoEyesP"
-        },
-        {
-            "id": "-TraitorLordP"
-        },
-        {
-            "id": "-WhiteDefenderP"
-        },
-        {
-            "id": "-FailedChampionP"
-        },
-        {
-            "id": "-MarkothP"
-        },
-        {
-            "id": "-WatcherKnightsP"
-        },
-        {
-            "id": "-SoulTyrantP"
-        },
-        {
-            "id": "PureVesselP",
-            "name": "{Pantheon of the Knight} Pure Vessel"
-        },
-        {
-            "id": "Pantheon5Entry"
-        },
-        {
-            "id": "-VengeflyKingP"
-        },
-        {
-            "id": "-GruzMotherP"
-        },
-        {
-            "id": "-FalseKnightP"
-        },
-        {
-            "id": "-MassiveMossChargerP"
-        },
-        {
-            "id": "-Hornet1P"
-        },
-        {
-            "id": "-GorbP"
-        },
-        {
-            "id": "-DungDefenderP"
-        },
-        {
-            "id": "-SoulWarriorP"
-        },
-        {
-            "id": "-BroodingMawlekP"
-        },
-        {
-            "id": "-OroMatoNailBrosP",
-            "name": "Oro & Mato"
-        },
-        {
-            "id": "-XeroP"
-        },
-        {
-            "id": "-CrystalGuardianP"
-        },
-        {
-            "id": "-SoulMasterP"
-        },
-        {
-            "id": "-OblobblesP"
-        },
-        {
-            "id": "-MantisLordsP"
-        },
-        {
-            "id": "-MarmuP"
-        },
-        {
-            "id": "-FlukemarmP"
-        },
-        {
-            "id": "-BrokenVesselP"
-        },
-        {
-            "id": "-GalienP"
-        },
-        {
-            "id": "-SheoPaintmasterP",
-            "name": "Sheo"
-        },
-        {
-            "id": "-HiveKnightP"
-        },
-        {
-            "id": "-ElderHuP"
-        },
-        {
-            "id": "-CollectorP"
-        },
-        {
-            "id": "-GodTamerP"
-        },
-        {
-            "id": "-TroupeMasterGrimmP"
-        },
-        {
-            "id": "-WatcherKnightsP"
-        },
-        {
-            "id": "-UumuuP"
-        },
-        {
-            "id": "-NoskHornetP"
-        },
-        {
-            "id": "-SlyP",
-            "name": "Sly"
-        },
-        {
-            "id": "-Hornet2P"
-        },
-        {
-            "id": "-EnragedGuardianP"
-        },
-        {
-            "id": "-LostKinP"
-        },
-        {
-            "id": "-NoEyesP"
-        },
-        {
-            "id": "-TraitorLordP"
-        },
-        {
-            "id": "-WhiteDefenderP"
-        },
-        {
-            "id": "-SoulTyrantP"
-        },
-        {
-            "id": "-MarkothP"
-        },
-        {
-            "id": "-FailedChampionP"
-        },
-        {
-            "id": "-NightmareKingGrimmP"
-        },
-        {
-            "id": "-PureVesselP",
-            "name": "Pure Vessel"
-        },
-        {
-            "id": "EndingSplit",
-            "icon": "Pantheon5",
-            "name": "{Pantheon of Hallownest} Absolute Radiance"
-        },
-        {
-            "id": "mapRoyalGardens"
-        },
-        {
-            "id": "GreyPrinceEssence"
-        },
-        {
-            "id": "SalubrasBlessing"
-        },
-        {
-            "id": "MrMushroom6",
-            "name": "Mr Mushroom Fog Canyon"
-        },
-        {
-            "id": "HappyCouplePlayerDataEvent"
-        },
-        {
-            "id": "HuntersMark"
-        },
-        {
-            "id": "NightmareKingGrimm"
-        },
-        {
-            "id": "MrMushroom7",
-            "name": "Mr Mushroom King's Pass"
-        },
-        {
-            "id": "EndingSplit",
-            "icon": "SealedSiblings",
-            "name": "Sealed Siblings"
-        },
-        {
-            "id": "BenchAny"
-        },
-        {
-            "id": "EndingSplit",
-            "icon": "DreamNoMore",
-            "name": "Dream No More"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "All Achievements",
+  "splits": [
+    {"id": "-VengefulSpirit"},
+    {"id": "-MothwingCloak"},
+    {"id": "-MantisClaw"},
+    {"id": "-CityGateOpen"},
+    {"id": "-EnterSanctum"},
+    {"id": "-DesolateDive"},
+    {"id": "-StoreroomsStation"},
+    {"id": "-CrystalHeart"},
+    {"id": "-TransDescendingDark"},
+    {"id": "-DreamNail"},
+    {"id": "-KingsStationStation"},
+    {"id": "-ElegantKey"},
+    {"id": "-ShadeSoul"},
+    {"id": "-Lurien"},
+    {"id": "-MonarchWings"},
+    {"id": "-LostKinEssence"},
+    {"id": "-NightmareLantern"},
+    {"id": "-Monomon"},
+    {"id": "-Nosk"},
+    {"id": "-Hegemol"},
+    {"id": "-GrubGreenpathCornifer"},
+    {"id": "-Grimmchild2"},
+    {"id": "-KingdomsEdgeEntry"},
+    {"id": "-ColosseumBronzeUnlocked"},
+    {"id": "-ColosseumSilverUnlocked"},
+    {"id": "-ColosseumSilverExit"},
+    {"id": "-Grimmchild3"},
+    {"id": "-NightmareLanternDestroyed"},
+    {"id": "-NailsmithKilled"},
+    {"id": "EndingSplit", "name": "Run 1: Banishment, Purity", "icon": "TheHollowKnight"},
+    {"id": "FuryOfTheFallen"},
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "CityGateOpen"},
+    {"id": "EnterSanctum"},
+    {"id": "SpellTwister"},
+    {"id": "DesolateDive"},
+    {"id": "StoreroomsStation"},
+    {"id": "GrubCrossroadsGuarded"},
+    {"id": "CrystalHeart"},
+    {"id": "TransDescendingDark"},
+    {"id": "RestingGroundsStation"},
+    {"id": "ElegantKey"},
+    {"id": "ShadeSoul"},
+    {"id": "SoulTyrantEssence"},
+    {"id": "MaskFragment1", "name": "Waterways Shard"},
+    {"id": "DefendersCrest"},
+    {"id": "MonarchWings"},
+    {"id": "LostKinEssence"},
+    {"id": "FailedChampionEssence"},
+    {"id": "CycloneSlash"},
+    {"id": "BaldurShell"},
+    {"id": "ShapeOfUnn"},
+    {"id": "VesselFragment2", "name": "Storerooms Fragment"},
+    {"id": "GreatSlash"},
+    {"id": "GrubGreenpathCornifer"},
+    {"id": "Vessel1", "name": "Greenpath Fragment"},
+    {"id": "HowlingWraiths"},
+    {"id": "MaskFragment3", "name": "No Eyes Shard"},
+    {"id": "DeepFocus"},
+    {"id": "Mask1", "name": "Enraged Guardian Shard"},
+    {"id": "Ore2", "name": "Crown Pale Ore"},
+    {"id": "Flame1", "name": "Peak Flame"},
+    {"id": "KingsStationStation"},
+    {"id": "GrubWaterwaysIsma"},
+    {"id": "KingsBrand"},
+    {"id": "AbyssShriek"},
+    {"id": "ShadeCloak"},
+    {"id": "Lurien"},
+    {"id": "NotchGrimm", "name": "Troupe Master Grimm"},
+    {"id": "BroodingMawlek"},
+    {"id": "ElderHuEssence"},
+    {"id": "MaskFragment6", "name": "Fungal Core Shard"},
+    {"id": "MantisLords"},
+    {"id": "BrettaRescued"},
+    {"id": "Monomon"},
+    {"id": "LoveKey"},
+    {"id": "GrubDeepnestMimics"},
+    {"id": "MarmuEssence"},
+    {"id": "WhiteFragmentLeft"},
+    {"id": "BrummFlame"},
+    {"id": "MrMushroom1", "name": "Mr Mushroom Fungal"},
+    {"id": "TramPass"},
+    {"id": "Zote2"},
+    {"id": "Nosk"},
+    {"id": "VesselFragment5", "name": "Deepnest Fragment"},
+    {"id": "MrMushroom2", "name": "Mr Mushroom Outside Hive"},
+    {"id": "Hiveblood"},
+    {"id": "MarkothEssence"},
+    {"id": "QuickSlash"},
+    {"id": "Collector"},
+    {"id": "NailUpgrade3"},
+    {"id": "MrMushroom4", "name": "Mr Mushroom Mato"},
+    {"id": "SlyShopFinished", "name": "Sly"},
+    {"id": "DreamNail2"},
+    {"id": "MetGreyMourner"},
+    {"id": "NotchSalubra4", "name": "Salubra"},
+    {"id": "MaskFragment15", "name": "Goam Shard"},
+    {"id": "Mask4", "name": "Grey Mourner Shard"},
+    {"id": "LittleFool"},
+    {"id": "-ColosseumBronzeExit"},
+    {"id": "-ColosseumSilverExit"},
+    {"id": "-ColosseumGoldExit"},
+    {"id": "PaleLurkerKey"},
+    {"id": "Kingsoul", "name": "White Palace"},
+    {"id": "Vessel3"},
+    {"id": "MrMushroom5", "name": "Mr Mushroom Wings Room"},
+    {"id": "LifebloodCore"},
+    {"id": "VoidHeart"},
+    {"id": "NailUpgrade4"},
+    {"id": "Pantheon1to4Entry", "name": "Enter Pantheon 1"},
+    {"id": "-VengeflyKingP"},
+    {"id": "-GruzMotherP"},
+    {"id": "-FalseKnightP"},
+    {"id": "-MassiveMossChargerP"},
+    {"id": "-Hornet1P"},
+    {"id": "-GorbP"},
+    {"id": "-DungDefenderP"},
+    {"id": "-SoulWarriorP"},
+    {"id": "-BroodingMawlekP"},
+    {"id": "OroMatoNailBrosP", "name": "{Pantheon of the Master} Oro & Mato"},
+    {"id": "-XeroP"},
+    {"id": "-CrystalGuardianP"},
+    {"id": "-SoulMasterP"},
+    {"id": "-OblobblesP"},
+    {"id": "-MantisLordsP"},
+    {"id": "-MarmuP"},
+    {"id": "-NoskP"},
+    {"id": "-FlukemarmP"},
+    {"id": "-BrokenVesselP"},
+    {"id": "SheoPaintmasterP", "name": "{Pantheon of the Artist} Sheo"},
+    {"id": "-HiveKnightP"},
+    {"id": "-ElderHuP"},
+    {"id": "-CollectorP"},
+    {"id": "-GodTamerP"},
+    {"id": "-TroupeMasterGrimmP"},
+    {"id": "-GalienP"},
+    {"id": "-UumuuP"},
+    {"id": "-Hornet2P"},
+    {"id": "SlyP", "name": "{Pantheon of the Sage} Sly"},
+    {"id": "-EnragedGuardianP"},
+    {"id": "-LostKinP"},
+    {"id": "-NoEyesP"},
+    {"id": "-TraitorLordP"},
+    {"id": "-WhiteDefenderP"},
+    {"id": "-FailedChampionP"},
+    {"id": "-MarkothP"},
+    {"id": "-WatcherKnightsP"},
+    {"id": "-SoulTyrantP"},
+    {"id": "PureVesselP", "name": "{Pantheon of the Knight} Pure Vessel"},
+    {"id": "Pantheon5Entry"},
+    {"id": "-VengeflyKingP"},
+    {"id": "-GruzMotherP"},
+    {"id": "-FalseKnightP"},
+    {"id": "-MassiveMossChargerP"},
+    {"id": "-Hornet1P"},
+    {"id": "-GorbP"},
+    {"id": "-DungDefenderP"},
+    {"id": "-SoulWarriorP"},
+    {"id": "-BroodingMawlekP"},
+    {"id": "-OroMatoNailBrosP", "name": "Oro & Mato"},
+    {"id": "-XeroP"},
+    {"id": "-CrystalGuardianP"},
+    {"id": "-SoulMasterP"},
+    {"id": "-OblobblesP"},
+    {"id": "-MantisLordsP"},
+    {"id": "-MarmuP"},
+    {"id": "-FlukemarmP"},
+    {"id": "-BrokenVesselP"},
+    {"id": "-GalienP"},
+    {"id": "-SheoPaintmasterP", "name": "Sheo"},
+    {"id": "-HiveKnightP"},
+    {"id": "-ElderHuP"},
+    {"id": "-CollectorP"},
+    {"id": "-GodTamerP"},
+    {"id": "-TroupeMasterGrimmP"},
+    {"id": "-WatcherKnightsP"},
+    {"id": "-UumuuP"},
+    {"id": "-NoskHornetP"},
+    {"id": "-SlyP", "name": "Sly"},
+    {"id": "-Hornet2P"},
+    {"id": "-EnragedGuardianP"},
+    {"id": "-LostKinP"},
+    {"id": "-NoEyesP"},
+    {"id": "-TraitorLordP"},
+    {"id": "-WhiteDefenderP"},
+    {"id": "-SoulTyrantP"},
+    {"id": "-MarkothP"},
+    {"id": "-FailedChampionP"},
+    {"id": "-NightmareKingGrimmP"},
+    {"id": "-PureVesselP", "name": "Pure Vessel"},
+    {"id": "EndingSplit", "name": "{Pantheon of Hallownest} Absolute Radiance", "icon": "Pantheon5"},
+    {"id": "mapRoyalGardens"},
+    {"id": "GreyPrinceEssence"},
+    {"id": "SalubrasBlessing"},
+    {"id": "MrMushroom6", "name": "Mr Mushroom Fog Canyon"},
+    {"id": "HappyCouplePlayerDataEvent"},
+    {"id": "HuntersMark"},
+    {"id": "NightmareKingGrimm"},
+    {"id": "MrMushroom7", "name": "Mr Mushroom King's Pass"},
+    {"id": "EndingSplit", "name": "Sealed Siblings", "icon": "SealedSiblings"},
+    {"id": "BenchAny"},
+    {"id": "EndingSplit", "name": "Dream No More", "icon": "DreamNoMore"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

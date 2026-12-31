@@ -1,162 +1,57 @@
 {
-    "categoryName": "Awoo%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "-MossMotherTrans"
-        },
-        {
-            "id": "-SilkSpearTrans"
-        },
-        {
-            "id": "-MarrowBell"
-        },
-        {
-            "id": "SavedFleaDeepDocksSprint"
-        },
-        {
-            "id": "SavedFleaDeepDocksBellway"
-        },
-        {
-            "id": "SavedFleaFarFieldsTrap"
-        },
-        {
-            "id": "SavedFleaHuntersMarch",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "SavedFleaMarrow"
-        },
-        {
-            "id": "SavedFleaShellwood"
-        },
-        {
-            "id": "-ClingGripTrans"
-        },
-        {
-            "id": "SavedFleaBellhart"
-        },
-        {
-            "id": "-Widow"
-        },
-        {
-            "id": "-NeedleUpgrade1"
-        },
-        {
-            "id": "-DriftersCloakTrans",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "SavedFleaGreymoorLake"
-        },
-        {
-            "id": "-ShellwoodBell",
-            "name": "[1D] %s"
-        },
-        {
-            "id": "SavedFleaWormways"
-        },
-        {
-            "id": "-LastJudge"
-        },
-        {
-            "id": "-SlabStation"
-        },
-        {
-            "id": "SavedFleaChoralChambersCage"
-        },
-        {
-            "id": "SavedFleaChoralChambersWind"
-        },
-        {
-            "id": "-CogworkDancers"
-        },
-        {
-            "id": "-TrobbioTrans"
-        },
-        {
-            "id": "SavedFleaUnderworksCauldron"
-        },
-        {
-            "id": "-Clawline"
-        },
-        {
-            "id": "-FaydownCloak",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "SavedFleaMountFay"
-        },
-        {
-            "id": "SavedFleaWhisperingVaults",
-            "name": "[1D] %s"
-        },
-        {
-            "id": "SavedFleaSongclave"
-        },
-        {
-            "id": "SavedFleaGiantFlea"
-        },
-        {
-            "id": "-SeenFleatopiaEmpty"
-        },
-        {
-            "id": "SavedFleaVog"
-        },
-        {
-            "id": "SavedFleaSlabBellway",
-            "name": "[2U] %s"
-        },
-        {
-            "id": "SavedFleaSlabCage"
-        },
-        {
-            "id": "SavedFleaUnderworksWispThicket",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "SavedFleaGreymoorRoof"
-        },
-        {
-            "id": "SavedFleaKratt"
-        },
-        {
-            "id": "SavedFleaSinnersRoad"
-        },
-        {
-            "id": "SavedFleaBilewaterThieves"
-        },
-        {
-            "id": "SavedFleaBilewaterOrgan"
-        },
-        {
-            "id": "SavedFleaBilewaterTrap"
-        },
-        {
-            "id": "SavedFleaDeepDocksArena",
-            "name": "[4D] %s"
-        },
-        {
-            "id": "SavedFleaFarFieldsPilgrimsRest"
-        },
-        {
-            "id": "-GreatConchflies",
-            "name": "[1D] %s"
-        },
-        {
-            "id": "SavedFleaBlastedSteps"
-        },
-        {
-            "id": "SavedFleaSandsOfKarak"
-        },
-        {
-            "id": "EggofFlealia"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Awoo% Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Awoo%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "-MossMotherTrans"},
+    {"id": "-SilkSpearTrans"},
+    {"id": "-MarrowBell"},
+    {"id": "SavedFleaDeepDocksSprint"},
+    {"id": "SavedFleaDeepDocksBellway"},
+    {"id": "SavedFleaFarFieldsTrap"},
+    {"id": "SavedFleaHuntersMarch", "name": "[1U] %s"},
+    {"id": "SavedFleaMarrow"},
+    {"id": "SavedFleaShellwood"},
+    {"id": "-ClingGripTrans"},
+    {"id": "SavedFleaBellhart"},
+    {"id": "-Widow"},
+    {"id": "-NeedleUpgrade1"},
+    {"id": "-DriftersCloakTrans", "name": "[1U] %s"},
+    {"id": "SavedFleaGreymoorLake"},
+    {"id": "-ShellwoodBell", "name": "[1D] %s"},
+    {"id": "SavedFleaWormways"},
+    {"id": "-LastJudge"},
+    {"id": "-SlabStation"},
+    {"id": "SavedFleaChoralChambersCage"},
+    {"id": "SavedFleaChoralChambersWind"},
+    {"id": "-CogworkDancers"},
+    {"id": "-TrobbioTrans"},
+    {"id": "SavedFleaUnderworksCauldron"},
+    {"id": "-Clawline"},
+    {"id": "-FaydownCloak", "name": "[1U] %s"},
+    {"id": "SavedFleaMountFay"},
+    {"id": "SavedFleaWhisperingVaults", "name": "[1D] %s"},
+    {"id": "SavedFleaSongclave"},
+    {"id": "SavedFleaGiantFlea"},
+    {"id": "-SeenFleatopiaEmpty"},
+    {"id": "SavedFleaVog"},
+    {"id": "SavedFleaSlabBellway", "name": "[2U] %s"},
+    {"id": "SavedFleaSlabCage"},
+    {"id": "SavedFleaUnderworksWispThicket", "name": "[1U] %s"},
+    {"id": "SavedFleaGreymoorRoof"},
+    {"id": "SavedFleaKratt"},
+    {"id": "SavedFleaSinnersRoad"},
+    {"id": "SavedFleaBilewaterThieves"},
+    {"id": "SavedFleaBilewaterOrgan"},
+    {"id": "SavedFleaBilewaterTrap"},
+    {"id": "SavedFleaDeepDocksArena", "name": "[4D] %s"},
+    {"id": "SavedFleaFarFieldsPilgrimsRest"},
+    {"id": "-GreatConchflies", "name": "[1D] %s"},
+    {"id": "SavedFleaBlastedSteps"},
+    {"id": "SavedFleaSandsOfKarak"},
+    {"id": "EggofFlealia"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Awoo% Subcategory": "No Major Glitches"
+  }
 }

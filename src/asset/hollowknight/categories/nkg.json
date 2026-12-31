@@ -1,80 +1,31 @@
 {
-    "categoryName": "NKG%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "NotchShrumalOgres"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "NightmareLantern"
-        },
-        {
-            "id": "GorgeousHusk"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "Grimmchild"
-        },
-        {
-            "id": "CrystalGuardian1"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "Grimmchild2"
-        },
-        {
-            "id": "Flame3",
-            "name": "Resting Grounds Flame"
-        },
-        {
-            "id": "TroupeMasterGrimm"
-        },
-        {
-            "id": "BrummFlame"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "Flame2",
-            "name": "Hive Flame"
-        },
-        {
-            "id": "EnterNKG",
-            "name": "Enter NKG"
-        },
-        {
-            "id": "NightmareKingGrimm"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "NKG%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "NotchShrumalOgres"},
+    {"id": "MantisClaw"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "NightmareLantern"},
+    {"id": "GorgeousHusk"},
+    {"id": "Lemm2"},
+    {"id": "Grimmchild"},
+    {"id": "CrystalGuardian1"},
+    {"id": "CrystalHeart"},
+    {"id": "ElegantKey"},
+    {"id": "ShadeSoul"},
+    {"id": "Grimmchild2"},
+    {"id": "Flame3", "name": "Resting Grounds Flame"},
+    {"id": "TroupeMasterGrimm"},
+    {"id": "BrummFlame"},
+    {"id": "TramPass"},
+    {"id": "Flame2", "name": "Hive Flame"},
+    {"id": "EnterNKG", "name": "Enter NKG"},
+    {"id": "NightmareKingGrimm"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

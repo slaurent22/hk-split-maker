@@ -1,38 +1,18 @@
 {
-    "categoryName": "Shriek%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "HowlingWraiths"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "KingdomsEdgeEntry"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "BasinEntry"
-        },
-        {
-            "id": "AbyssShriek"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Shriek%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "HowlingWraiths"},
+    {"id": "BlueLake"},
+    {"id": "KingdomsEdgeEntry"},
+    {"id": "KingsBrand"},
+    {"id": "BasinEntry"},
+    {"id": "AbyssShriek"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

@@ -1,99 +1,42 @@
 {
-    "categoryName": "All Skills",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "PlayerDeath"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MenuClaw"
-        },
-        {
-            "id": "CycloneSlash"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "Menu",
-            "name": "Lemm Quitout"
-        },
-        {
-            "id": "DashSlash"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "BlackKnightTrans"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "DescendingDark"
-        },
-        {
-            "id": "MenuIsmasTear"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "BasinEntry"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "HiddenStationStation"
-        },
-        {
-            "id": "EnterAnyDream",
-            "icon": "Monomon",
-            "name": "Enter Monomon"
-        },
-        {
-            "id": "GreatSlash"
-        },
-        {
-            "id": "HowlingWraiths"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "AbyssShriek"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "All Skills Glitch": "No Major Glitches"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "All Skills",
+  "splits": [
+    {"id": "FuryOfTheFallen"},
+    {"id": "PlayerDeath"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MenuClaw"},
+    {"id": "CycloneSlash"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "Menu", "name": "Lemm Quitout"},
+    {"id": "DashSlash"},
+    {"id": "ShadeSoul"},
+    {"id": "DesolateDive"},
+    {"id": "BlackKnightTrans"},
+    {"id": "KingsStationStation"},
+    {"id": "CrystalHeart"},
+    {"id": "DescendingDark"},
+    {"id": "MenuIsmasTear"},
+    {"id": "KingsBrand"},
+    {"id": "BasinEntry"},
+    {"id": "MonarchWings"},
+    {"id": "ShadeCloak"},
+    {"id": "HiddenStationStation"},
+    {"id": "EnterAnyDream", "name": "Enter Monomon", "icon": "Monomon"},
+    {"id": "GreatSlash"},
+    {"id": "HowlingWraiths"},
+    {"id": "Hegemol"},
+    {"id": "AbyssShriek"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "All Skills Glitch": "No Major Glitches"
+  },
+  "pauseOnMainMenu": true
 }

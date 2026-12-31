@@ -1,248 +1,77 @@
 {
-    "categoryName": "16 Mask Shards",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMother"
-        },
-        {
-            "id": "SilkSpear"
-        },
-        {
-            "id": "BellBeast"
-        },
-        {
-            "id": "EnterHuntersMarch"
-        },
-        {
-            "id": "HuntersMarchPostMiddleArenaTransition"
-        },
-        {
-            "id": "SwiftStep"
-        },
-        {
-            "id": "Lace1"
-        },
-        {
-            "id": "EnterFarFields"
-        },
-        {
-            "id": "DriftersCloak"
-        },
-        {
-            "id": "FourthChorus"
-        },
-        {
-            "id": "EnterGreymoor"
-        },
-        {
-            "id": "Moorwing"
-        },
-        {
-            "id": "EnterShellwood"
-        },
-        {
-            "id": "ClingGrip"
-        },
-        {
-            "id": "ShellwoodStation"
-        },
-        {
-            "id": "-WidowEncountered"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "NeedleUpgrade1"
-        },
-        {
-            "id": "-EnterMist"
-        },
-        {
-            "id": "-MistCrossing"
-        },
-        {
-            "id": "LeaveMist",
-            "name": "{The Mist} %s"
-        },
-        {
-            "id": "Phantom"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "SongclaveBell"
-        },
-        {
-            "id": "-CogworkDancersEncountered"
-        },
-        {
-            "id": "CogworkDancers"
-        },
-        {
-            "id": "MaskShard1",
-            "name": "Cogwork Core Shard (1)"
-        },
-        {
-            "id": "-BenchAny",
-            "name": "That One Bench"
-        },
-        {
-            "id": "-EnterTheSlab"
-        },
-        {
-            "id": "-SlabStation"
-        },
-        {
-            "id": "-JubilanaRescuedChoralChambers"
-        },
-        {
-            "id": "-EnterWhiteward"
-        },
-        {
-            "id": "-Clawline"
-        },
-        {
-            "id": "PostClawlineArenaTrans",
-            "name": "{Clawline} Clawline Arena"
-        },
-        {
-            "id": "VentricaTrans",
-            "name": "Underworks Ventrica"
-        },
-        {
-            "id": "-EnterMountFay"
-        },
-        {
-            "id": "-FaydownCloak"
-        },
-        {
-            "id": "-BenchAny",
-            "name": "3rd Mt. Fay Bench"
-        },
-        {
-            "id": "-MaskShard2",
-            "name": "Mt Fay Shard (2)"
-        },
-        {
-            "id": "BellwayTrans",
-            "name": "{Mount Fay} Shellwood Bellway"
-        },
-        {
-            "id": "-MaskShard3",
-            "name": "Shellwood Shard (3)"
-        },
-        {
-            "id": "-ShellwoodBell"
-        },
-        {
-            "id": "-Mask1",
-            "name": "Blasted Steps Shard (4)"
-        },
-        {
-            "id": "-MaskShard5",
-            "name": "Wormways Shard (5)"
-        },
-        {
-            "id": "-MaskShard6",
-            "name": "Pebb Shard (6)"
-        },
-        {
-            "id": "-EnterWeavenestAtla"
-        },
-        {
-            "id": "MaskShard7",
-            "name": "{Left Side Cleanup} Atla Shard (7)"
-        },
-        {
-            "id": "-BellwayTrans",
-            "name": "Bellway to Bellheart"
-        },
-        {
-            "id": "-Mask2",
-            "name": "Marrow Arena Shard (8)"
-        },
-        {
-            "id": "SavageBeastfly1",
-            "name": "{Bellvein Cleanup} %s"
-        },
-        {
-            "id": "-BellwayTrans",
-            "name": "Far Fields Bellway"
-        },
-        {
-            "id": "-SavageBeastfly2"
-        },
-        {
-            "id": "-MaskShard9",
-            "name": "Float Shard (9)"
-        },
-        {
-            "id": "MaskShard10",
-            "name": "{Far Fields Cleanup} Cave Shard (10)"
-        },
-        {
-            "id": "-MaskShard11",
-            "name": "SB2 Wish Shard (11)"
-        },
-        {
-            "id": "-EnterWispThicket"
-        },
-        {
-            "id": "-Mask3",
-            "name": "Wisp Thicket Shard (12)"
-        },
-        {
-            "id": "SoldRelic",
-            "name": "{Bellheart Cleanup} Sell Relics"
-        },
-        {
-            "id": "VentricaTrans",
-            "name": "Songclave Ventrica"
-        },
-        {
-            "id": "MaskShard13",
-            "name": "Jube Shard (13)"
-        },
-        {
-            "id": "EnterMemorium"
-        },
-        {
-            "id": "-WhisperingVaultsArena"
-        },
-        {
-            "id": "-EnterWhisperingVaults"
-        },
-        {
-            "id": "-MaskShard14",
-            "name": "Vaults Shard (14)"
-        },
-        {
-            "id": "-EnterBilewater"
-        },
-        {
-            "id": "MaskShard15",
-            "name": "{Vaults/Bilewater} Bilewater Shard (15)"
-        },
-        {
-            "id": "-EnterPutrifiedDucts"
-        },
-        {
-            "id": "SlabKeyApostate",
-            "name": "{Apostate Key} %s"
-        },
-        {
-            "id": "BellwayTrans",
-            "name": "Bellway To Slab"
-        },
-        {
-            "id": "Mask4",
-            "name": "Slab Shard (16)"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions"
+  "categoryName": "16 Mask Shards",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMother"},
+    {"id": "SilkSpear"},
+    {"id": "BellBeast"},
+    {"id": "EnterHuntersMarch"},
+    {"id": "HuntersMarchPostMiddleArenaTransition"},
+    {"id": "SwiftStep"},
+    {"id": "Lace1"},
+    {"id": "EnterFarFields"},
+    {"id": "DriftersCloak"},
+    {"id": "FourthChorus"},
+    {"id": "EnterGreymoor"},
+    {"id": "Moorwing"},
+    {"id": "EnterShellwood"},
+    {"id": "ClingGrip"},
+    {"id": "ShellwoodStation"},
+    {"id": "-WidowEncountered"},
+    {"id": "Widow"},
+    {"id": "NeedleUpgrade1"},
+    {"id": "-EnterMist"},
+    {"id": "-MistCrossing"},
+    {"id": "LeaveMist", "name": "{The Mist} %s"},
+    {"id": "Phantom"},
+    {"id": "Act2Started"},
+    {"id": "SongclaveBell"},
+    {"id": "-CogworkDancersEncountered"},
+    {"id": "CogworkDancers"},
+    {"id": "MaskShard1", "name": "Cogwork Core Shard (1)"},
+    {"id": "-BenchAny", "name": "That One Bench"},
+    {"id": "-EnterTheSlab"},
+    {"id": "-SlabStation"},
+    {"id": "-JubilanaRescuedChoralChambers"},
+    {"id": "-EnterWhiteward"},
+    {"id": "-Clawline"},
+    {"id": "PostClawlineArenaTrans", "name": "{Clawline} Clawline Arena"},
+    {"id": "VentricaTrans", "name": "Underworks Ventrica"},
+    {"id": "-EnterMountFay"},
+    {"id": "-FaydownCloak"},
+    {"id": "-BenchAny", "name": "3rd Mt. Fay Bench"},
+    {"id": "-MaskShard2", "name": "Mt Fay Shard (2)"},
+    {"id": "BellwayTrans", "name": "{Mount Fay} Shellwood Bellway"},
+    {"id": "-MaskShard3", "name": "Shellwood Shard (3)"},
+    {"id": "-ShellwoodBell"},
+    {"id": "-Mask1", "name": "Blasted Steps Shard (4)"},
+    {"id": "-MaskShard5", "name": "Wormways Shard (5)"},
+    {"id": "-MaskShard6", "name": "Pebb Shard (6)"},
+    {"id": "-EnterWeavenestAtla"},
+    {"id": "MaskShard7", "name": "{Left Side Cleanup} Atla Shard (7)"},
+    {"id": "-BellwayTrans", "name": "Bellway to Bellheart"},
+    {"id": "-Mask2", "name": "Marrow Arena Shard (8)"},
+    {"id": "SavageBeastfly1", "name": "{Bellvein Cleanup} %s"},
+    {"id": "-BellwayTrans", "name": "Far Fields Bellway"},
+    {"id": "-SavageBeastfly2"},
+    {"id": "-MaskShard9", "name": "Float Shard (9)"},
+    {"id": "MaskShard10", "name": "{Far Fields Cleanup} Cave Shard (10)"},
+    {"id": "-MaskShard11", "name": "SB2 Wish Shard (11)"},
+    {"id": "-EnterWispThicket"},
+    {"id": "-Mask3", "name": "Wisp Thicket Shard (12)"},
+    {"id": "SoldRelic", "name": "{Bellheart Cleanup} Sell Relics"},
+    {"id": "VentricaTrans", "name": "Songclave Ventrica"},
+    {"id": "MaskShard13", "name": "Jube Shard (13)"},
+    {"id": "EnterMemorium"},
+    {"id": "-WhisperingVaultsArena"},
+    {"id": "-EnterWhisperingVaults"},
+    {"id": "-MaskShard14", "name": "Vaults Shard (14)"},
+    {"id": "-EnterBilewater"},
+    {"id": "MaskShard15", "name": "{Vaults/Bilewater} Bilewater Shard (15)"},
+    {"id": "-EnterPutrifiedDucts"},
+    {"id": "SlabKeyApostate", "name": "{Apostate Key} %s"},
+    {"id": "BellwayTrans", "name": "Bellway To Slab"},
+    {"id": "Mask4", "name": "Slab Shard (16)"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions"
 }

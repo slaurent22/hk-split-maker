@@ -1,216 +1,77 @@
 {
-    "categoryName": "All Bosses",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "TransClaw"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "SpellTwister"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "ShamanStone"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "SoulTyrantEssence",
-            "name": "Soul Tyrant"
-        },
-        {
-            "id": "Flukenest"
-        },
-        {
-            "id": "BrettaRescued"
-        },
-        {
-            "id": "MantisLords"
-        },
-        {
-            "id": "DungDefender"
-        },
-        {
-            "id": "TollBenchBasin",
-            "name": "Basin Toll Bench"
-        },
-        {
-            "id": "BrokenVessel"
-        },
-        {
-            "id": "LostKinEssence",
-            "name": "Lost Kin"
-        },
-        {
-            "id": "FailedChampionEssence",
-            "name": "Failed Champion"
-        },
-        {
-            "id": "Gorb"
-        },
-        {
-            "id": "NightmareLantern"
-        },
-        {
-            "id": "CrystalGuardian2"
-        },
-        {
-            "id": "Grimmchild2"
-        },
-        {
-            "id": "DreamGate"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "TroupeMasterGrimm"
-        },
-        {
-            "id": "BroodingMawlek"
-        },
-        {
-            "id": "ElderHu"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "NoEyesEssence",
-            "name": "No Eyes"
-        },
-        {
-            "id": "LoveKey"
-        },
-        {
-            "id": "TollBenchQG"
-        },
-        {
-            "id": "MarmuEssence",
-            "name": "Marmu"
-        },
-        {
-            "id": "WhiteFragmentLeft",
-            "name": "White Lady"
-        },
-        {
-            "id": "BrummFlame"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "GalienEssence",
-            "name": "Galien"
-        },
-        {
-            "id": "Zote2"
-        },
-        {
-            "id": "Nosk"
-        },
-        {
-            "id": "Ore3",
-            "name": "Basin ore"
-        },
-        {
-            "id": "Flame3",
-            "name": "Hive Flame"
-        },
-        {
-            "id": "Markoth"
-        },
-        {
-            "id": "Collector"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "NailUpgrade3",
-            "name": "Coiled Nail"
-        },
-        {
-            "id": "WhiteDefenderEssence",
-            "name": "White Defender"
-        },
-        {
-            "id": "LittleFool"
-        },
-        {
-            "id": "ColosseumSilverUnlocked",
-            "name": "Colo 1"
-        },
-        {
-            "id": "ColosseumGoldUnlocked",
-            "name": "Colo 2"
-        },
-        {
-            "id": "GodTamer",
-            "name": "Colo 3"
-        },
-        {
-            "id": "DreamNail2"
-        },
-        {
-            "id": "Kingsoul",
-            "name": "White Palace"
-        },
-        {
-            "id": "VoidHeart"
-        },
-        {
-            "id": "NightmareKingGrimm"
-        },
-        {
-            "id": "GreyPrince"
-        },
-        {
-            "id": "HollowKnightDreamnail",
-            "name": "The Hollow Knight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "All Bosses Patch": "Grimm Troupe",
-        "All Bosses Glitch": "No Major Glitches"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "All Bosses",
+  "splits": [
+    {"id": "FuryOfTheFallen"},
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "TransClaw"},
+    {"id": "Lemm2"},
+    {"id": "SpellTwister"},
+    {"id": "DesolateDive"},
+    {"id": "StoreroomsStation"},
+    {"id": "CrystalHeart"},
+    {"id": "ShamanStone"},
+    {"id": "DreamNail"},
+    {"id": "ElegantKey"},
+    {"id": "ShadeSoul"},
+    {"id": "SoulTyrantEssence", "name": "Soul Tyrant"},
+    {"id": "Flukenest"},
+    {"id": "BrettaRescued"},
+    {"id": "MantisLords"},
+    {"id": "DungDefender"},
+    {"id": "TollBenchBasin", "name": "Basin Toll Bench"},
+    {"id": "BrokenVessel"},
+    {"id": "LostKinEssence", "name": "Lost Kin"},
+    {"id": "FailedChampionEssence", "name": "Failed Champion"},
+    {"id": "Gorb"},
+    {"id": "NightmareLantern"},
+    {"id": "CrystalGuardian2"},
+    {"id": "Grimmchild2"},
+    {"id": "DreamGate"},
+    {"id": "KingsBrand"},
+    {"id": "ShadeCloak"},
+    {"id": "TroupeMasterGrimm"},
+    {"id": "BroodingMawlek"},
+    {"id": "ElderHu"},
+    {"id": "Monomon"},
+    {"id": "NoEyesEssence", "name": "No Eyes"},
+    {"id": "LoveKey"},
+    {"id": "TollBenchQG"},
+    {"id": "MarmuEssence", "name": "Marmu"},
+    {"id": "WhiteFragmentLeft", "name": "White Lady"},
+    {"id": "BrummFlame"},
+    {"id": "Hegemol"},
+    {"id": "GalienEssence", "name": "Galien"},
+    {"id": "Zote2"},
+    {"id": "Nosk"},
+    {"id": "Ore3", "name": "Basin ore"},
+    {"id": "Flame3", "name": "Hive Flame"},
+    {"id": "Markoth"},
+    {"id": "Collector"},
+    {"id": "Lurien"},
+    {"id": "NailUpgrade3", "name": "Coiled Nail"},
+    {"id": "WhiteDefenderEssence", "name": "White Defender"},
+    {"id": "LittleFool"},
+    {"id": "ColosseumSilverUnlocked", "name": "Colo 1"},
+    {"id": "ColosseumGoldUnlocked", "name": "Colo 2"},
+    {"id": "GodTamer", "name": "Colo 3"},
+    {"id": "DreamNail2"},
+    {"id": "Kingsoul", "name": "White Palace"},
+    {"id": "VoidHeart"},
+    {"id": "NightmareKingGrimm"},
+    {"id": "GreyPrince"},
+    {"id": "HollowKnightDreamnail", "name": "The Hollow Knight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "All Bosses Patch": "Grimm Troupe",
+    "All Bosses Glitch": "No Major Glitches"
+  },
+  "pauseOnMainMenu": true
 }

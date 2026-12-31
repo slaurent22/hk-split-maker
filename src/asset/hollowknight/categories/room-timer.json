@@ -1,12 +1,9 @@
 {
-    "categoryName": "Room Timer",
-    "startTriggeringAutosplit": "TransitionAfterSaveState",
-    "splits": [
-        {
-            "id": "TransitionAfterSaveState",
-            "name": "Exit Room"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions"
+  "categoryName": "Room Timer",
+  "startTriggeringAutosplit": "TransitionAfterSaveState",
+  "splits": [
+    {"id": "TransitionAfterSaveState", "name": "Exit Room"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions"
 }

@@ -1,193 +1,68 @@
 {
-    "categoryName": "Happy Couple",
-    "splits": [
-        {
-            "id": "GrubCrossroadsWall"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "GreenpathStation"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "GrubFungalBouncy"
-        },
-        {
-            "id": "CityGateOpen"
-        },
-        {
-            "id": "GrubCityBelowSanctum"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "GrubCitySanctum"
-        },
-        {
-            "id": "GrubCrossroadsGuarded"
-        },
-        {
-            "id": "GrubCrystalPeaksSpikes"
-        },
-        {
-            "id": "SlyKey"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "GrubCrystalPeaksCrystalHeart"
-        },
-        {
-            "id": "GrubCrystalPeaksCrushers"
-        },
-        {
-            "id": "GrubCrystalPeaksBottomLever"
-        },
-        {
-            "id": "GrubCrystalPeaksMound"
-        },
-        {
-            "id": "DescendingDark"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "RestingGroundsStation"
-        },
-        {
-            "id": "GrubRestingGroundsCrypts"
-        },
-        {
-            "id": "ShamanStone"
-        },
-        {
-            "id": "GrubCrossroadsSpikes"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "GrubCrossroadsVengefly"
-        },
-        {
-            "id": "GrubCrossroadsAcid"
-        },
-        {
-            "id": "GrubFogCanyonArchives"
-        },
-        {
-            "id": "GrubFungalSporeShroom"
-        },
-        {
-            "id": "GrubDeepnestMimics"
-        },
-        {
-            "id": "GrubDeepnestNosk"
-        },
-        {
-            "id": "Nosk"
-        },
-        {
-            "id": "GrubDeepnestSpikes"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "LostKin"
-        },
-        {
-            "id": "GrubBasinWings"
-        },
-        {
-            "id": "GrubBasinDive"
-        },
-        {
-            "id": "Ore2",
-            "name": "Basin Pale Ore"
-        },
-        {
-            "id": "GrubWaterwaysHwurmps"
-        },
-        {
-            "id": "GrubHiveExternal"
-        },
-        {
-            "id": "GrubKingdomsEdgeCenter"
-        },
-        {
-            "id": "LittleFool"
-        },
-        {
-            "id": "ColosseumBronze"
-        },
-        {
-            "id": "ColosseumSilver"
-        },
-        {
-            "id": "GrubCityGuardHouse"
-        },
-        {
-            "id": "GrubCityBelowLoveTower"
-        },
-        {
-            "id": "Ore4",
-            "name": "Seer Pale Ore"
-        },
-        {
-            "id": "GrubGreenpathMossKnight"
-        },
-        {
-            "id": "GrubGreenpathHunter"
-        },
-        {
-            "id": "GrubGreenpathCornifer"
-        },
-        {
-            "id": "GrubCrystalPeaksMimics"
-        },
-        {
-            "id": "Grub31",
-            "name": "Grub 31 - Crown Grub"
-        },
-        {
-            "id": "Ore5",
-            "name": "Crown Pale Ore"
-        },
-        {
-            "id": "Ore6",
-            "name": "Grubfather Pale Ore"
-        },
-        {
-            "id": "NailUpgrade4"
-        },
-        {
-            "id": "HappyCouplePlayerDataEvent"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Happy Couple",
+  "splits": [
+    {"id": "GrubCrossroadsWall"},
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "GreenpathStation"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "GrubFungalBouncy"},
+    {"id": "CityGateOpen"},
+    {"id": "GrubCityBelowSanctum"},
+    {"id": "EnterSanctum"},
+    {"id": "DesolateDive"},
+    {"id": "GrubCitySanctum"},
+    {"id": "GrubCrossroadsGuarded"},
+    {"id": "GrubCrystalPeaksSpikes"},
+    {"id": "SlyKey"},
+    {"id": "CrystalHeart"},
+    {"id": "GrubCrystalPeaksCrystalHeart"},
+    {"id": "GrubCrystalPeaksCrushers"},
+    {"id": "GrubCrystalPeaksBottomLever"},
+    {"id": "GrubCrystalPeaksMound"},
+    {"id": "DescendingDark"},
+    {"id": "DreamNail"},
+    {"id": "RestingGroundsStation"},
+    {"id": "GrubRestingGroundsCrypts"},
+    {"id": "ShamanStone"},
+    {"id": "GrubCrossroadsSpikes"},
+    {"id": "ElegantKey"},
+    {"id": "ShadeSoul"},
+    {"id": "GrubCrossroadsVengefly"},
+    {"id": "GrubCrossroadsAcid"},
+    {"id": "GrubFogCanyonArchives"},
+    {"id": "GrubFungalSporeShroom"},
+    {"id": "GrubDeepnestMimics"},
+    {"id": "GrubDeepnestNosk"},
+    {"id": "Nosk"},
+    {"id": "GrubDeepnestSpikes"},
+    {"id": "TramPass"},
+    {"id": "MonarchWings"},
+    {"id": "LostKin"},
+    {"id": "GrubBasinWings"},
+    {"id": "GrubBasinDive"},
+    {"id": "Ore2", "name": "Basin Pale Ore"},
+    {"id": "GrubWaterwaysHwurmps"},
+    {"id": "GrubHiveExternal"},
+    {"id": "GrubKingdomsEdgeCenter"},
+    {"id": "LittleFool"},
+    {"id": "ColosseumBronze"},
+    {"id": "ColosseumSilver"},
+    {"id": "GrubCityGuardHouse"},
+    {"id": "GrubCityBelowLoveTower"},
+    {"id": "Ore4", "name": "Seer Pale Ore"},
+    {"id": "GrubGreenpathMossKnight"},
+    {"id": "GrubGreenpathHunter"},
+    {"id": "GrubGreenpathCornifer"},
+    {"id": "GrubCrystalPeaksMimics"},
+    {"id": "Grub31", "name": "Grub 31 - Crown Grub"},
+    {"id": "Ore5", "name": "Crown Pale Ore"},
+    {"id": "Ore6", "name": "Grubfather Pale Ore"},
+    {"id": "NailUpgrade4"},
+    {"id": "HappyCouplePlayerDataEvent"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

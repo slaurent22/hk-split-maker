@@ -1,38 +1,20 @@
 {
-    "categoryName": "NKG%",
-    "splits": [
-        {
-            "id": "KingsPass"
-        },
-        {
-            "id": "FungalWastesEntry"
-        },
-        {
-            "id": "MenuClaw"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "DreamGate"
-        },
-        {
-            "id": "NightmareLantern"
-        },
-        {
-            "id": "NightmareKingGrimm"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "variables": {
-        "NKG% Glitch": "No Main Menu Storage"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "NKG%",
+  "splits": [
+    {"id": "KingsPass"},
+    {"id": "FungalWastesEntry"},
+    {"id": "MenuClaw"},
+    {"id": "MothwingCloak"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "DreamGate"},
+    {"id": "NightmareLantern"},
+    {"id": "NightmareKingGrimm"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "variables": {
+    "NKG% Glitch": "No Main Menu Storage"
+  },
+  "pauseOnMainMenu": true
 }

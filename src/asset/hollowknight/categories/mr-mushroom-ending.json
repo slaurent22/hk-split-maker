@@ -1,54 +1,26 @@
 {
-    "categoryName": "Mr. Mushroom Ending",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "BlackKnight"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "SporeShroom"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "MrMushroom1"
-        },
-        {
-            "id": "MrMushroom7"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Mr. Mushroom Ending",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "BlackKnight"},
+    {"id": "LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "Uumuu"},
+    {"id": "SporeShroom"},
+    {"id": "Hegemol"},
+    {"id": "MrMushroom1"},
+    {"id": "MrMushroom7"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

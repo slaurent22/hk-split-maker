@@ -1,33 +1,21 @@
 {
-    "categoryName": "Low%",
-    "splits": [
-        {
-            "id": "KingsPass"
-        },
-        {
-            "id": "FogCanyonEntry"
-        },
-        {
-            "id": "Dreamer1"
-        },
-        {
-            "id": "Dreamer2"
-        },
-        {
-            "id": "Dreamer3"
-        },
-        {
-            "id": "UnchainedHollowKnight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "Low% Glitch": "All Glitches"
-    },
-    "pauseOnMainMenu": false
+  "categoryName": "Low%",
+  "splits": [
+    {"id": "KingsPass"},
+    {"id": "FogCanyonEntry"},
+    {"id": "Dreamer1"},
+    {"id": "Dreamer2"},
+    {"id": "Dreamer3"},
+    {"id": "UnchainedHollowKnight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "Low% Glitch": "All Glitches"
+  },
+  "pauseOnMainMenu": false
 }

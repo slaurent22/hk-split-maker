@@ -1,53 +1,22 @@
 {
-    "categoryName": "All Keys",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "GorgeousHusk"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "SlyKey"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "OnObtainSimpleKey",
-            "name": "Basin Key"
-        },
-        {
-            "id": "OnObtainSimpleKey",
-            "name": "Pale Lurker Key"
-        },
-        {
-            "id": "OnObtainSimpleKey",
-            "name": "Storerooms Key"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "LoveKey"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "All Keys",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "BlueLake"},
+    {"id": "GorgeousHusk"},
+    {"id": "LumaflyLantern"},
+    {"id": "SlyKey"},
+    {"id": "CrystalHeart"},
+    {"id": "OnObtainSimpleKey", "name": "Basin Key"},
+    {"id": "OnObtainSimpleKey", "name": "Pale Lurker Key"},
+    {"id": "OnObtainSimpleKey", "name": "Storerooms Key"},
+    {"id": "ElegantKey"},
+    {"id": "LoveKey"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

@@ -1,46 +1,22 @@
 {
-    "categoryName": "Act 1",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "EnterWormways"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "EnterGreymoor"
-        },
-        {
-            "id": "EnterMist"
-        },
-        {
-            "id": "LeaveMist"
-        },
-        {
-            "id": "Act2Started"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "Act 1 Route": "Sinner",
-        "Act 1 Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Act 1",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStepTrans"},
+    {"id": "EnterWormways"},
+    {"id": "ClingGripTrans"},
+    {"id": "Widow"},
+    {"id": "EnterGreymoor"},
+    {"id": "EnterMist"},
+    {"id": "LeaveMist"},
+    {"id": "Act2Started"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "Act 1 Route": "Sinner",
+    "Act 1 Subcategory": "No Major Glitches"
+  }
 }

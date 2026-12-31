@@ -1,60 +1,22 @@
 {
-    "categoryName": "Grubsong%",
-    "splits": [
-        {
-            "id": "GrubCrossroadsSpikes",
-            "name": "Spike Grub"
-        },
-        {
-            "id": "GrubCrossroadsWall",
-            "name": "Wall Grub"
-        },
-        {
-            "id": "GrubCrossroadsGuarded",
-            "name": "Guarded Grub"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "GrubGreenpathMossKnight",
-            "name": "Moss Knight Grub"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "GrubGreenpathCornifer",
-            "name": "Cornifer Grub"
-        },
-        {
-            "id": "GrubGreenpathHunter",
-            "name": "Hunter Grub"
-        },
-        {
-            "id": "GrubGreenpathVesselFragment",
-            "name": "Vessel Fragment Grub"
-        },
-        {
-            "id": "GrubCrossroadsAcid",
-            "name": "Acid Grub"
-        },
-        {
-            "id": "GrubFungalBouncy",
-            "name": "Bouncy Grub"
-        },
-        {
-            "id": "GrubCrossroadsVengefly",
-            "name": "Vengefly Grub"
-        },
-        {
-            "id": "Grubsong"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Grubsong%",
+  "splits": [
+    {"id": "GrubCrossroadsSpikes", "name": "Spike Grub"},
+    {"id": "GrubCrossroadsWall", "name": "Wall Grub"},
+    {"id": "GrubCrossroadsGuarded", "name": "Guarded Grub"},
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "GrubGreenpathMossKnight", "name": "Moss Knight Grub"},
+    {"id": "MothwingCloak"},
+    {"id": "GrubGreenpathCornifer", "name": "Cornifer Grub"},
+    {"id": "GrubGreenpathHunter", "name": "Hunter Grub"},
+    {"id": "GrubGreenpathVesselFragment", "name": "Vessel Fragment Grub"},
+    {"id": "GrubCrossroadsAcid", "name": "Acid Grub"},
+    {"id": "GrubFungalBouncy", "name": "Bouncy Grub"},
+    {"id": "GrubCrossroadsVengefly", "name": "Vengefly Grub"},
+    {"id": "Grubsong"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

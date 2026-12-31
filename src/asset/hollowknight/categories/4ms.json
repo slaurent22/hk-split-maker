@@ -1,56 +1,21 @@
 {
-    "categoryName": "4 Mask Shards",
-    "splits": [
-        {
-            "id": "KingsPass"
-        },
-        {
-            "id": "Grub1",
-            "name": "%s - Vengefly Pogo"
-        },
-        {
-            "id": "EnterBroodingMawlek"
-        },
-        {
-            "id": "MaskFragment1",
-            "name": "Shard 1 - Mawlek"
-        },
-        {
-            "id": "Grub2",
-            "name": "%s - Acid"
-        },
-        {
-            "id": "MaskFragment2",
-            "name": "Shard 2 - Goams"
-        },
-        {
-            "id": "GruzMother"
-        },
-        {
-            "id": "SlyRescued"
-        },
-        {
-            "id": "Grub3",
-            "name": "%s - Spikes"
-        },
-        {
-            "id": "Grub4",
-            "name": "%s - Wall"
-        },
-        {
-            "id": "Grub5",
-            "name": "%s - Guarded"
-        },
-        {
-            "id": "MaskFragment3",
-            "name": "Shard 3 - Grubfather"
-        },
-        {
-            "id": "Mask1",
-            "name": "Shard 4 - Sly"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "4 Mask Shards",
+  "splits": [
+    {"id": "KingsPass"},
+    {"id": "Grub1", "name": "%s - Vengefly Pogo"},
+    {"id": "EnterBroodingMawlek"},
+    {"id": "MaskFragment1", "name": "Shard 1 - Mawlek"},
+    {"id": "Grub2", "name": "%s - Acid"},
+    {"id": "MaskFragment2", "name": "Shard 2 - Goams"},
+    {"id": "GruzMother"},
+    {"id": "SlyRescued"},
+    {"id": "Grub3", "name": "%s - Spikes"},
+    {"id": "Grub4", "name": "%s - Wall"},
+    {"id": "Grub5", "name": "%s - Guarded"},
+    {"id": "MaskFragment3", "name": "Shard 3 - Grubfather"},
+    {"id": "Mask1", "name": "Shard 4 - Sly"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

@@ -1,139 +1,42 @@
 {
-    "categoryName": "All Geo Rocks",
-    "splits": [
-        {
-            "id": "VengefulSpirit",
-            "name": "[7] %s"
-        },
-        {
-            "id": "EnterGreenpath",
-            "name": "[11] %s"
-        },
-        {
-            "id": "MothwingCloak",
-            "name": "[24] %s"
-        },
-        {
-            "id": "Dashmaster",
-            "name": "[29] %s"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "CityGateOpen",
-            "name": "[38] %s"
-        },
-        {
-            "id": "EnterSanctum",
-            "name": "[42] %s"
-        },
-        {
-            "id": "EnterSoulMaster"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "GruzMother",
-            "name": "[45] %s"
-        },
-        {
-            "id": "CrystalPeakEntry",
-            "name": "(1D) [53] %s"
-        },
-        {
-            "id": "EnterCrown",
-            "name": "[57] %s"
-        },
-        {
-            "id": "CrystalHeart",
-            "name": "[68] %s"
-        },
-        {
-            "id": "TransDescendingDark",
-            "name": "[70] %s"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "KingsStationStation",
-            "name": "[74] %s"
-        },
-        {
-            "id": "TollBenchBasin",
-            "name": "[82] %s"
-        },
-        {
-            "id": "MonarchWings",
-            "name": "[84] %s"
-        },
-        {
-            "id": "CycloneSlash",
-            "name": "(1D) [88] %s"
-        },
-        {
-            "id": "BenchAny",
-            "name": "[106] %s"
-        },
-        {
-            "id": "FogCanyonEntry",
-            "name": "[122] %s"
-        },
-        {
-            "id": "WaterwaysEntry",
-            "name": "(2D) [126] %s"
-        },
-        {
-            "id": "FungalWastesEntry",
-            "name": "[133] %s"
-        },
-        {
-            "id": "EnterDeepnest",
-            "name": "[142] %s"
-        },
-        {
-            "id": "DeepnestSpa",
-            "name": "[150] %s"
-        },
-        {
-            "id": "TramPass",
-            "name": "[158] %s"
-        },
-        {
-            "id": "BeastsDenTrapBench",
-            "name": "[161] %s"
-        },
-        {
-            "id": "TollBenchQG",
-            "name": "[173] %s"
-        },
-        {
-            "id": "QueensGardensPostArenaTransition",
-            "name": "[180] %s"
-        },
-        {
-            "id": "QueensGardensStation",
-            "name": "[181] %s"
-        },
-        {
-            "id": "KingdomsEdgeEntry",
-            "name": "(2D) [194] %s"
-        },
-        {
-            "id": "EnterHornet2",
-            "name": "[198] %s"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "HuntersMark",
-            "name": "(1D) [207] %s"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Mods",
-    "pauseOnMainMenu": true
+  "categoryName": "All Geo Rocks",
+  "splits": [
+    {"id": "VengefulSpirit", "name": "[7] %s"},
+    {"id": "EnterGreenpath", "name": "[11] %s"},
+    {"id": "MothwingCloak", "name": "[24] %s"},
+    {"id": "Dashmaster", "name": "[29] %s"},
+    {"id": "MantisClaw"},
+    {"id": "CityGateOpen", "name": "[38] %s"},
+    {"id": "EnterSanctum", "name": "[42] %s"},
+    {"id": "EnterSoulMaster"},
+    {"id": "DesolateDive"},
+    {"id": "GruzMother", "name": "[45] %s"},
+    {"id": "CrystalPeakEntry", "name": "(1D) [53] %s"},
+    {"id": "EnterCrown", "name": "[57] %s"},
+    {"id": "CrystalHeart", "name": "[68] %s"},
+    {"id": "TransDescendingDark", "name": "[70] %s"},
+    {"id": "DreamNail"},
+    {"id": "KingsStationStation", "name": "[74] %s"},
+    {"id": "TollBenchBasin", "name": "[82] %s"},
+    {"id": "MonarchWings", "name": "[84] %s"},
+    {"id": "CycloneSlash", "name": "(1D) [88] %s"},
+    {"id": "BenchAny", "name": "[106] %s"},
+    {"id": "FogCanyonEntry", "name": "[122] %s"},
+    {"id": "WaterwaysEntry", "name": "(2D) [126] %s"},
+    {"id": "FungalWastesEntry", "name": "[133] %s"},
+    {"id": "EnterDeepnest", "name": "[142] %s"},
+    {"id": "DeepnestSpa", "name": "[150] %s"},
+    {"id": "TramPass", "name": "[158] %s"},
+    {"id": "BeastsDenTrapBench", "name": "[161] %s"},
+    {"id": "TollBenchQG", "name": "[173] %s"},
+    {"id": "QueensGardensPostArenaTransition", "name": "[180] %s"},
+    {"id": "QueensGardensStation", "name": "[181] %s"},
+    {"id": "KingdomsEdgeEntry", "name": "(2D) [194] %s"},
+    {"id": "EnterHornet2", "name": "[198] %s"},
+    {"id": "KingsBrand"},
+    {"id": "HuntersMark", "name": "(1D) [207] %s"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Mods",
+  "pauseOnMainMenu": true
 }

@@ -1,81 +1,31 @@
 {
-    "categoryName": "Any%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "NotchShrumalOgres",
-            "icon": "MothwingCloak",
-            "name": "Mothwing Cloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "GruzMother"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "LumaflyLantern",
-            "icon": "WatcherChandelier",
-            "name": "Chandelier"
-        },
-        {
-            "id": "SlyKey",
-            "icon": "BlackKnightTrans",
-            "name": "Watcher Knight Exit"
-        },
-        {
-            "id": "Sprintmaster",
-            "icon": "EnterRafters",
-            "name": "Enter Rafters"
-        },
-        {
-            "id": "GrubCityGuardHouse",
-            "icon": "LumaflyLantern",
-            "name": "Lumafly Lantern"
-        },
-        {
-            "id": "Grubsong",
-            "icon": "CrystalHeart",
-            "name": "Crystal Heart"
-        },
-        {
-            "id": "CrystalHeart",
-            "icon": "Uumuu",
-            "name": "Uumuu"
-        },
-        {
-            "id": "BlackKnightTrans",
-            "icon": "QueensGardensEntry",
-            "name": "Enter Queen's Gardens"
-        },
-        {
-            "id": "Uumuu",
-            "icon": "BeastsDenTrapBench",
-            "name": "Trap Bench"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "UnchainedHollowKnight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "Any% Glitch": "1.4.3.2+ NMG"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "Any%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "NotchShrumalOgres", "name": "Mothwing Cloak", "icon": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "GruzMother"},
+    {"id": "DreamNail"},
+    {"id": "LumaflyLantern", "name": "Chandelier", "icon": "WatcherChandelier"},
+    {"id": "SlyKey", "name": "Watcher Knight Exit", "icon": "BlackKnightTrans"},
+    {"id": "Sprintmaster", "name": "Enter Rafters", "icon": "EnterRafters"},
+    {"id": "GrubCityGuardHouse", "name": "Lumafly Lantern", "icon": "LumaflyLantern"},
+    {"id": "Grubsong", "name": "Crystal Heart", "icon": "CrystalHeart"},
+    {"id": "CrystalHeart", "name": "Uumuu", "icon": "Uumuu"},
+    {"id": "BlackKnightTrans", "name": "Enter Queen's Gardens", "icon": "QueensGardensEntry"},
+    {"id": "Uumuu", "name": "Trap Bench", "icon": "BeastsDenTrapBench"},
+    {"id": "Hegemol"},
+    {"id": "UnchainedHollowKnight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "Any% Glitch": "1.4.3.2+ NMG"
+  },
+  "pauseOnMainMenu": true
 }

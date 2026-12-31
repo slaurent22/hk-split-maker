@@ -1,60 +1,26 @@
 {
-    "categoryName": "Trial of the Conqueror",
-    "startTriggeringAutosplit": "ColosseumSilverEntry",
-    "splits": [
-        {
-            "id": "Silver1"
-        },
-        {
-            "id": "Silver2"
-        },
-        {
-            "id": "Silver3"
-        },
-        {
-            "id": "Silver4"
-        },
-        {
-            "id": "Silver5"
-        },
-        {
-            "id": "Silver6"
-        },
-        {
-            "id": "Silver7"
-        },
-        {
-            "id": "Silver8"
-        },
-        {
-            "id": "Silver9"
-        },
-        {
-            "id": "Silver10"
-        },
-        {
-            "id": "Silver11"
-        },
-        {
-            "id": "Silver12"
-        },
-        {
-            "id": "Silver13"
-        },
-        {
-            "id": "Silver14"
-        },
-        {
-            "id": "Silver15"
-        },
-        {
-            "id": "Silver16"
-        },
-        {
-            "id": "SilverEnd"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "Trial of the Conqueror",
+  "startTriggeringAutosplit": "ColosseumSilverEntry",
+  "splits": [
+    {"id": "Silver1"},
+    {"id": "Silver2"},
+    {"id": "Silver3"},
+    {"id": "Silver4"},
+    {"id": "Silver5"},
+    {"id": "Silver6"},
+    {"id": "Silver7"},
+    {"id": "Silver8"},
+    {"id": "Silver9"},
+    {"id": "Silver10"},
+    {"id": "Silver11"},
+    {"id": "Silver12"},
+    {"id": "Silver13"},
+    {"id": "Silver14"},
+    {"id": "Silver15"},
+    {"id": "Silver16"},
+    {"id": "SilverEnd"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

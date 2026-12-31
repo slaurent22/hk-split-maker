@@ -1,131 +1,49 @@
 {
-    "categoryName": "Salubra's Blessing% CMO",
-    "splits": [
-        {
-            "id": "WaywardCompass"
-        },
-        {
-            "id": "GatheringSwarm"
-        },
-        {
-            "id": "StalwartShell"
-        },
-        {
-            "id": "SoulCatcher"
-        },
-        {
-            "id": "ShamanStone"
-        },
-        {
-            "id": "SoulEater"
-        },
-        {
-            "id": "Dashmaster"
-        },
-        {
-            "id": "Sprintmaster"
-        },
-        {
-            "id": "Grubsong"
-        },
-        {
-            "id": "GrubberflysElegy"
-        },
-        {
-            "id": "FragileHeart"
-        },
-        {
-            "id": "FragileGreed"
-        },
-        {
-            "id": "FragileStrength"
-        },
-        {
-            "id": "SpellTwister"
-        },
-        {
-            "id": "SteadyBody"
-        },
-        {
-            "id": "HeavyBlow"
-        },
-        {
-            "id": "QuickSlash"
-        },
-        {
-            "id": "Longnail"
-        },
-        {
-            "id": "MarkOfPride"
-        },
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "ThornsOfAgony"
-        },
-        {
-            "id": "BaldurShell"
-        },
-        {
-            "id": "Flukenest"
-        },
-        {
-            "id": "DefendersCrest"
-        },
-        {
-            "id": "GlowingWomb"
-        },
-        {
-            "id": "QuickFocus"
-        },
-        {
-            "id": "DeepFocus"
-        },
-        {
-            "id": "LifebloodHeart"
-        },
-        {
-            "id": "LifebloodCore"
-        },
-        {
-            "id": "JonisBlessing"
-        },
-        {
-            "id": "Hiveblood"
-        },
-        {
-            "id": "SporeShroom"
-        },
-        {
-            "id": "SharpShadow"
-        },
-        {
-            "id": "ShapeOfUnn"
-        },
-        {
-            "id": "NailmastersGlory"
-        },
-        {
-            "id": "Weaversong"
-        },
-        {
-            "id": "DreamWielder"
-        },
-        {
-            "id": "Dreamshield"
-        },
-        {
-            "id": "Grimmchild"
-        },
-        {
-            "id": "Kingsoul"
-        },
-        {
-            "id": "SalubrasBlessing"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Salubra's Blessing% CMO",
+  "splits": [
+    {"id": "WaywardCompass"},
+    {"id": "GatheringSwarm"},
+    {"id": "StalwartShell"},
+    {"id": "SoulCatcher"},
+    {"id": "ShamanStone"},
+    {"id": "SoulEater"},
+    {"id": "Dashmaster"},
+    {"id": "Sprintmaster"},
+    {"id": "Grubsong"},
+    {"id": "GrubberflysElegy"},
+    {"id": "FragileHeart"},
+    {"id": "FragileGreed"},
+    {"id": "FragileStrength"},
+    {"id": "SpellTwister"},
+    {"id": "SteadyBody"},
+    {"id": "HeavyBlow"},
+    {"id": "QuickSlash"},
+    {"id": "Longnail"},
+    {"id": "MarkOfPride"},
+    {"id": "FuryOfTheFallen"},
+    {"id": "ThornsOfAgony"},
+    {"id": "BaldurShell"},
+    {"id": "Flukenest"},
+    {"id": "DefendersCrest"},
+    {"id": "GlowingWomb"},
+    {"id": "QuickFocus"},
+    {"id": "DeepFocus"},
+    {"id": "LifebloodHeart"},
+    {"id": "LifebloodCore"},
+    {"id": "JonisBlessing"},
+    {"id": "Hiveblood"},
+    {"id": "SporeShroom"},
+    {"id": "SharpShadow"},
+    {"id": "ShapeOfUnn"},
+    {"id": "NailmastersGlory"},
+    {"id": "Weaversong"},
+    {"id": "DreamWielder"},
+    {"id": "Dreamshield"},
+    {"id": "Grimmchild"},
+    {"id": "Kingsoul"},
+    {"id": "SalubrasBlessing"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

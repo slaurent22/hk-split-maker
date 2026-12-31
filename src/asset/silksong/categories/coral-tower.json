@@ -1,28 +1,12 @@
 {
-    "categoryName": "Coral Tower",
-    "splits": [
-        {
-            "id": "EnterKhannMemory"
-        },
-        {
-            "id": "ManualSplit",
-            "name": "Arena 1 (Manual)"
-        },
-        {
-            "id": "ManualSplit",
-            "name": "Arena 2 (Manual)"
-        },
-        {
-            "id": "ManualSplit",
-            "name": "Arena 3 (Manual)"
-        },
-        {
-            "id": "ManualSplit",
-            "name": "Arena 4 (Manual)"
-        },
-        {
-            "id": "CrustKingKhann"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong"
+  "categoryName": "Coral Tower",
+  "splits": [
+    {"id": "EnterKhannMemory"},
+    {"id": "ManualSplit", "name": "Arena 1 (Manual)"},
+    {"id": "ManualSplit", "name": "Arena 2 (Manual)"},
+    {"id": "ManualSplit", "name": "Arena 3 (Manual)"},
+    {"id": "ManualSplit", "name": "Arena 4 (Manual)"},
+    {"id": "CrustKingKhann"}
+  ],
+  "gameName": "Hollow Knight: Silksong"
 }

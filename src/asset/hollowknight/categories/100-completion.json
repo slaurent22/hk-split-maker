@@ -1,384 +1,105 @@
 {
-    "categoryName": "100% Completion",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen",
-            "name": "1%"
-        },
-        {
-            "id": "FalseKnight",
-            "name": "2%"
-        },
-        {
-            "id": "VengefulSpirit",
-            "name": "3%"
-        },
-        {
-            "id": "SoulCatcher",
-            "name": "4%"
-        },
-        {
-            "id": "Hornet1",
-            "name": "5%"
-        },
-        {
-            "id": "MothwingCloak",
-            "name": "7%"
-        },
-        {
-            "id": "MantisClaw",
-            "name": "9%"
-        },
-        {
-            "id": "SpellTwister",
-            "name": "10%"
-        },
-        {
-            "id": "SoulMaster",
-            "name": "11%"
-        },
-        {
-            "id": "DesolateDive",
-            "name": "12%"
-        },
-        {
-            "id": "CrystalHeart",
-            "name": "14%"
-        },
-        {
-            "id": "DescendingDark",
-            "name": "15%"
-        },
-        {
-            "id": "DreamNail",
-            "name": "16%"
-        },
-        {
-            "id": "SoulEater",
-            "name": "17%"
-        },
-        {
-            "id": "ShamanStone",
-            "name": "18%"
-        },
-        {
-            "id": "GruzMother",
-            "name": "19%"
-        },
-        {
-            "id": "ShadeSoul",
-            "name": "20%"
-        },
-        {
-            "id": "Flukenest",
-            "name": "21%"
-        },
-        {
-            "id": "DungDefender",
-            "name": "22%"
-        },
-        {
-            "id": "DefendersCrest",
-            "name": "23%"
-        },
-        {
-            "id": "BrokenVessel",
-            "name": "24%"
-        },
-        {
-            "id": "MonarchWings",
-            "name": "26%"
-        },
-        {
-            "id": "GlowingWomb",
-            "name": "27%"
-        },
-        {
-            "id": "CycloneSlash",
-            "name": "28%"
-        },
-        {
-            "id": "Gorb",
-            "name": "29%"
-        },
-        {
-            "id": "JonisBlessing",
-            "name": "30%"
-        },
-        {
-            "id": "Grimmchild",
-            "name": "31%"
-        },
-        {
-            "id": "Xero",
-            "name": "32%"
-        },
-        {
-            "id": "Dreamshield",
-            "name": "33%"
-        },
-        {
-            "id": "DreamWielder",
-            "name": "34%"
-        },
-        {
-            "id": "Vessel1",
-            "name": "35%"
-        },
-        {
-            "id": "DeepFocus",
-            "name": "36%"
-        },
-        {
-            "id": "GreatSlash",
-            "name": "37%"
-        },
-        {
-            "id": "ThornsOfAgony",
-            "name": "38%"
-        },
-        {
-            "id": "HowlingWraiths",
-            "name": "39%"
-        },
-        {
-            "id": "NoEyes",
-            "name": "40%"
-        },
-        {
-            "id": "IsmasTear",
-            "name": "42%"
-        },
-        {
-            "id": "Hornet2",
-            "name": "43%"
-        },
-        {
-            "id": "KingsBrand",
-            "name": "45%"
-        },
-        {
-            "id": "AbyssShriek",
-            "name": "46%"
-        },
-        {
-            "id": "ShadeCloak",
-            "name": "48%"
-        },
-        {
-            "id": "Dashmaster",
-            "name": "49%"
-        },
-        {
-            "id": "MantisLords",
-            "name": "50%"
-        },
-        {
-            "id": "MarkOfPride",
-            "name": "51%"
-        },
-        {
-            "id": "TroupeMasterGrimm",
-            "name": "52%"
-        },
-        {
-            "id": "Mask1",
-            "name": "53%"
-        },
-        {
-            "id": "Grubsong",
-            "name": "54%"
-        },
-        {
-            "id": "BroodingMawlek",
-            "name": "55%"
-        },
-        {
-            "id": "FragileHeart",
-            "name": "56%"
-        },
-        {
-            "id": "FragileGreed",
-            "name": "57%"
-        },
-        {
-            "id": "FragileStrength",
-            "name": "58%"
-        },
-        {
-            "id": "ElderHu",
-            "name": "59%"
-        },
-        {
-            "id": "Uumuu",
-            "name": "60%"
-        },
-        {
-            "id": "Monomon",
-            "name": "61%"
-        },
-        {
-            "id": "SporeShroom",
-            "name": "62%"
-        },
-        {
-            "id": "Marmu",
-            "name": "63%"
-        },
-        {
-            "id": "TraitorLord",
-            "name": "64%"
-        },
-        {
-            "id": "Hegemol",
-            "name": "65%"
-        },
-        {
-            "id": "Weaversong",
-            "name": "66%"
-        },
-        {
-            "id": "Galien",
-            "name": "67%"
-        },
-        {
-            "id": "Nosk",
-            "name": "68%"
-        },
-        {
-            "id": "SharpShadow",
-            "name": "69%"
-        },
-        {
-            "id": "Mask2",
-            "name": "70%"
-        },
-        {
-            "id": "HiveKnight",
-            "name": "71%"
-        },
-        {
-            "id": "Hiveblood",
-            "name": "72%"
-        },
-        {
-            "id": "Markoth",
-            "name": "73%"
-        },
-        {
-            "id": "DashSlash",
-            "name": "74%"
-        },
-        {
-            "id": "QuickSlash",
-            "name": "75%"
-        },
-        {
-            "id": "ColosseumBronze",
-            "name": "76%"
-        },
-        {
-            "id": "Collector",
-            "name": "77%"
-        },
-        {
-            "id": "BlackKnight",
-            "name": "78%"
-        },
-        {
-            "id": "Lurien",
-            "name": "79%"
-        },
-        {
-            "id": "NailUpgrade1",
-            "name": "80%"
-        },
-        {
-            "id": "NailUpgrade2",
-            "name": "81%"
-        },
-        {
-            "id": "NailUpgrade3",
-            "name": "82%"
-        },
-        {
-            "id": "GodTuner",
-            "name": "83%"
-        },
-        {
-            "id": "BaldurShell",
-            "name": "84%"
-        },
-        {
-            "id": "NightmareLanternDestroyed",
-            "name": "85%"
-        },
-        {
-            "id": "ShapeOfUnn",
-            "name": "86%"
-        },
-        {
-            "id": "DreamNail2",
-            "name": "87%"
-        },
-        {
-            "id": "LifebloodHeart",
-            "name": "88%"
-        },
-        {
-            "id": "Longnail",
-            "name": "89%"
-        },
-        {
-            "id": "SteadyBody",
-            "name": "90%"
-        },
-        {
-            "id": "QuickFocus",
-            "name": "91%"
-        },
-        {
-            "id": "LifebloodCore",
-            "name": "92%"
-        },
-        {
-            "id": "NailmastersGlory",
-            "name": "93%"
-        },
-        {
-            "id": "GatheringSwarm",
-            "name": "94%"
-        },
-        {
-            "id": "StalwartShell",
-            "name": "95%"
-        },
-        {
-            "id": "HeavyBlow",
-            "name": "96%"
-        },
-        {
-            "id": "Sprintmaster",
-            "name": "97%"
-        },
-        {
-            "id": "Vessel2",
-            "name": "98%"
-        },
-        {
-            "id": "WaywardCompass",
-            "name": "99%"
-        },
-        {
-            "id": "Mask3",
-            "name": "100%"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Completion",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "100% Completion",
+  "splits": [
+    {"id": "FuryOfTheFallen", "name": "1%"},
+    {"id": "FalseKnight", "name": "2%"},
+    {"id": "VengefulSpirit", "name": "3%"},
+    {"id": "SoulCatcher", "name": "4%"},
+    {"id": "Hornet1", "name": "5%"},
+    {"id": "MothwingCloak", "name": "7%"},
+    {"id": "MantisClaw", "name": "9%"},
+    {"id": "SpellTwister", "name": "10%"},
+    {"id": "SoulMaster", "name": "11%"},
+    {"id": "DesolateDive", "name": "12%"},
+    {"id": "CrystalHeart", "name": "14%"},
+    {"id": "DescendingDark", "name": "15%"},
+    {"id": "DreamNail", "name": "16%"},
+    {"id": "SoulEater", "name": "17%"},
+    {"id": "ShamanStone", "name": "18%"},
+    {"id": "GruzMother", "name": "19%"},
+    {"id": "ShadeSoul", "name": "20%"},
+    {"id": "Flukenest", "name": "21%"},
+    {"id": "DungDefender", "name": "22%"},
+    {"id": "DefendersCrest", "name": "23%"},
+    {"id": "BrokenVessel", "name": "24%"},
+    {"id": "MonarchWings", "name": "26%"},
+    {"id": "GlowingWomb", "name": "27%"},
+    {"id": "CycloneSlash", "name": "28%"},
+    {"id": "Gorb", "name": "29%"},
+    {"id": "JonisBlessing", "name": "30%"},
+    {"id": "Grimmchild", "name": "31%"},
+    {"id": "Xero", "name": "32%"},
+    {"id": "Dreamshield", "name": "33%"},
+    {"id": "DreamWielder", "name": "34%"},
+    {"id": "Vessel1", "name": "35%"},
+    {"id": "DeepFocus", "name": "36%"},
+    {"id": "GreatSlash", "name": "37%"},
+    {"id": "ThornsOfAgony", "name": "38%"},
+    {"id": "HowlingWraiths", "name": "39%"},
+    {"id": "NoEyes", "name": "40%"},
+    {"id": "IsmasTear", "name": "42%"},
+    {"id": "Hornet2", "name": "43%"},
+    {"id": "KingsBrand", "name": "45%"},
+    {"id": "AbyssShriek", "name": "46%"},
+    {"id": "ShadeCloak", "name": "48%"},
+    {"id": "Dashmaster", "name": "49%"},
+    {"id": "MantisLords", "name": "50%"},
+    {"id": "MarkOfPride", "name": "51%"},
+    {"id": "TroupeMasterGrimm", "name": "52%"},
+    {"id": "Mask1", "name": "53%"},
+    {"id": "Grubsong", "name": "54%"},
+    {"id": "BroodingMawlek", "name": "55%"},
+    {"id": "FragileHeart", "name": "56%"},
+    {"id": "FragileGreed", "name": "57%"},
+    {"id": "FragileStrength", "name": "58%"},
+    {"id": "ElderHu", "name": "59%"},
+    {"id": "Uumuu", "name": "60%"},
+    {"id": "Monomon", "name": "61%"},
+    {"id": "SporeShroom", "name": "62%"},
+    {"id": "Marmu", "name": "63%"},
+    {"id": "TraitorLord", "name": "64%"},
+    {"id": "Hegemol", "name": "65%"},
+    {"id": "Weaversong", "name": "66%"},
+    {"id": "Galien", "name": "67%"},
+    {"id": "Nosk", "name": "68%"},
+    {"id": "SharpShadow", "name": "69%"},
+    {"id": "Mask2", "name": "70%"},
+    {"id": "HiveKnight", "name": "71%"},
+    {"id": "Hiveblood", "name": "72%"},
+    {"id": "Markoth", "name": "73%"},
+    {"id": "DashSlash", "name": "74%"},
+    {"id": "QuickSlash", "name": "75%"},
+    {"id": "ColosseumBronze", "name": "76%"},
+    {"id": "Collector", "name": "77%"},
+    {"id": "BlackKnight", "name": "78%"},
+    {"id": "Lurien", "name": "79%"},
+    {"id": "NailUpgrade1", "name": "80%"},
+    {"id": "NailUpgrade2", "name": "81%"},
+    {"id": "NailUpgrade3", "name": "82%"},
+    {"id": "GodTuner", "name": "83%"},
+    {"id": "BaldurShell", "name": "84%"},
+    {"id": "NightmareLanternDestroyed", "name": "85%"},
+    {"id": "ShapeOfUnn", "name": "86%"},
+    {"id": "DreamNail2", "name": "87%"},
+    {"id": "LifebloodHeart", "name": "88%"},
+    {"id": "Longnail", "name": "89%"},
+    {"id": "SteadyBody", "name": "90%"},
+    {"id": "QuickFocus", "name": "91%"},
+    {"id": "LifebloodCore", "name": "92%"},
+    {"id": "NailmastersGlory", "name": "93%"},
+    {"id": "GatheringSwarm", "name": "94%"},
+    {"id": "StalwartShell", "name": "95%"},
+    {"id": "HeavyBlow", "name": "96%"},
+    {"id": "Sprintmaster", "name": "97%"},
+    {"id": "Vessel2", "name": "98%"},
+    {"id": "WaywardCompass", "name": "99%"},
+    {"id": "Mask3", "name": "100%"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Completion",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

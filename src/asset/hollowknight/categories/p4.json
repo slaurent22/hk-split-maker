@@ -1,38 +1,18 @@
 {
-    "categoryName": "Pantheon of the Knight",
-    "splits": [
-        {
-            "id": "EnragedGuardianP"
-        },
-        {
-            "id": "LostKinP"
-        },
-        {
-            "id": "NoEyesP"
-        },
-        {
-            "id": "TraitorLordP"
-        },
-        {
-            "id": "WhiteDefenderP"
-        },
-        {
-            "id": "FailedChampionP"
-        },
-        {
-            "id": "MarkothP"
-        },
-        {
-            "id": "WatcherKnightsP"
-        },
-        {
-            "id": "SoulTyrantP"
-        },
-        {
-            "id": "PureVesselP"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "Pantheon of the Knight",
+  "splits": [
+    {"id": "EnragedGuardianP"},
+    {"id": "LostKinP"},
+    {"id": "NoEyesP"},
+    {"id": "TraitorLordP"},
+    {"id": "WhiteDefenderP"},
+    {"id": "FailedChampionP"},
+    {"id": "MarkothP"},
+    {"id": "WatcherKnightsP"},
+    {"id": "SoulTyrantP"},
+    {"id": "PureVesselP"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

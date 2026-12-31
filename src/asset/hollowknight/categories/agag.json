@@ -1,143 +1,55 @@
 {
-    "categoryName": "Elegy%",
-    "splits": [
-        {
-            "id": "GrubCrystalPeaksMimics"
-        },
-        {
-            "id": "GrubCrystalPeaksCrushers"
-        },
-        {
-            "id": "GrubCrystalPeaksCrown"
-        },
-        {
-            "id": "GrubCrystalPeaksCrystalHeart"
-        },
-        {
-            "id": "GrubCrystalPeaksBottomLever"
-        },
-        {
-            "id": "GrubCrystalPeaksSpikes"
-        },
-        {
-            "id": "GrubCrystalPeaksMound"
-        },
-        {
-            "id": "GrubRestingGroundsCrypts"
-        },
-        {
-            "id": "GrubCityGuardHouse"
-        },
-        {
-            "id": "GrubCityBelowLoveTower"
-        },
-        {
-            "id": "GrubCityCollectorAll"
-        },
-        {
-            "id": "GrubKingdomsEdgeCenter"
-        },
-        {
-            "id": "GrubKingdomsEdgeOro"
-        },
-        {
-            "id": "GrubHiveExternal"
-        },
-        {
-            "id": "GrubHiveInternal"
-        },
-        {
-            "id": "GrubWaterwaysHwurmps"
-        },
-        {
-            "id": "GrubWaterwaysIsma"
-        },
-        {
-            "id": "GrubBasinWings"
-        },
-        {
-            "id": "GrubBasinDive"
-        },
-        {
-            "id": "GrubCliffsBaldurShell"
-        },
-        {
-            "id": "GrubGreenpathMossKnight"
-        },
-        {
-            "id": "GrubGreenpathCornifer"
-        },
-        {
-            "id": "GrubGreenpathHunter"
-        },
-        {
-            "id": "GrubGreenpathVesselFragment"
-        },
-        {
-            "id": "GrubQueensGardensUpper"
-        },
-        {
-            "id": "GrubQueensGardensWhiteLady"
-        },
-        {
-            "id": "GrubQueensGardensBelowStag"
-        },
-        {
-            "id": "GrubDeepnestDark"
-        },
-        {
-            "id": "GrubDeepnestBeastsDen"
-        },
-        {
-            "id": "GrubCrossroadsGuarded"
-        },
-        {
-            "id": "GrubCrossroadsWall"
-        },
-        {
-            "id": "GrubCrossroadsSpikes"
-        },
-        {
-            "id": "GrubCitySanctum"
-        },
-        {
-            "id": "GrubCityBelowSanctum"
-        },
-        {
-            "id": "GrubWaterwaysCenter"
-        },
-        {
-            "id": "GrubCitySpire"
-        },
-        {
-            "id": "GrubCrossroadsVengefly"
-        },
-        {
-            "id": "GrubCrossroadsAcid"
-        },
-        {
-            "id": "GrubFogCanyonArchives"
-        },
-        {
-            "id": "GrubFungalBouncy"
-        },
-        {
-            "id": "GrubFungalSporeShroom"
-        },
-        {
-            "id": "GrubDeepnestMimics"
-        },
-        {
-            "id": "GrubDeepnestSpikes"
-        },
-        {
-            "id": "GrubDeepnestNosk"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "variables": {
-        "Elegy% Glitch": "All Grubs All Glitches"
-    },
-    "pauseOnMainMenu": false
+  "categoryName": "Elegy%",
+  "splits": [
+    {"id": "GrubCrystalPeaksMimics"},
+    {"id": "GrubCrystalPeaksCrushers"},
+    {"id": "GrubCrystalPeaksCrown"},
+    {"id": "GrubCrystalPeaksCrystalHeart"},
+    {"id": "GrubCrystalPeaksBottomLever"},
+    {"id": "GrubCrystalPeaksSpikes"},
+    {"id": "GrubCrystalPeaksMound"},
+    {"id": "GrubRestingGroundsCrypts"},
+    {"id": "GrubCityGuardHouse"},
+    {"id": "GrubCityBelowLoveTower"},
+    {"id": "GrubCityCollectorAll"},
+    {"id": "GrubKingdomsEdgeCenter"},
+    {"id": "GrubKingdomsEdgeOro"},
+    {"id": "GrubHiveExternal"},
+    {"id": "GrubHiveInternal"},
+    {"id": "GrubWaterwaysHwurmps"},
+    {"id": "GrubWaterwaysIsma"},
+    {"id": "GrubBasinWings"},
+    {"id": "GrubBasinDive"},
+    {"id": "GrubCliffsBaldurShell"},
+    {"id": "GrubGreenpathMossKnight"},
+    {"id": "GrubGreenpathCornifer"},
+    {"id": "GrubGreenpathHunter"},
+    {"id": "GrubGreenpathVesselFragment"},
+    {"id": "GrubQueensGardensUpper"},
+    {"id": "GrubQueensGardensWhiteLady"},
+    {"id": "GrubQueensGardensBelowStag"},
+    {"id": "GrubDeepnestDark"},
+    {"id": "GrubDeepnestBeastsDen"},
+    {"id": "GrubCrossroadsGuarded"},
+    {"id": "GrubCrossroadsWall"},
+    {"id": "GrubCrossroadsSpikes"},
+    {"id": "GrubCitySanctum"},
+    {"id": "GrubCityBelowSanctum"},
+    {"id": "GrubWaterwaysCenter"},
+    {"id": "GrubCitySpire"},
+    {"id": "GrubCrossroadsVengefly"},
+    {"id": "GrubCrossroadsAcid"},
+    {"id": "GrubFogCanyonArchives"},
+    {"id": "GrubFungalBouncy"},
+    {"id": "GrubFungalSporeShroom"},
+    {"id": "GrubDeepnestMimics"},
+    {"id": "GrubDeepnestSpikes"},
+    {"id": "GrubDeepnestNosk"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "variables": {
+    "Elegy% Glitch": "All Grubs All Glitches"
+  },
+  "pauseOnMainMenu": false
 }

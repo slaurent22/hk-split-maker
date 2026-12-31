@@ -1,14 +1,10 @@
 {
-    "categoryName": "Menderbug%",
-    "splits": [
-        {
-            "id": "KingsPass"
-        },
-        {
-            "id": "MenderBug"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "Menderbug%",
+  "splits": [
+    {"id": "KingsPass"},
+    {"id": "MenderBug"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

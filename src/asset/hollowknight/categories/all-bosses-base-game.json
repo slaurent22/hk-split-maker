@@ -1,188 +1,68 @@
 {
-    "categoryName": "All Bosses",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "TransClaw"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "SpellTwister"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "ShamanStone"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "SoulTyrantEssence",
-            "name": "Soul Tyrant"
-        },
-        {
-            "id": "Flukemarm"
-        },
-        {
-            "id": "MantisLords"
-        },
-        {
-            "id": "DungDefender"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "TollBenchBasin",
-            "name": "Basin Toll Bench"
-        },
-        {
-            "id": "BrokenVessel"
-        },
-        {
-            "id": "LostKinEssence",
-            "name": "Lost Kin"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "MarkothEssence",
-            "name": "Markoth"
-        },
-        {
-            "id": "FailedChampionEssence",
-            "name": "Failed Champion"
-        },
-        {
-            "id": "Gorb"
-        },
-        {
-            "id": "CrystalGuardian2"
-        },
-        {
-            "id": "BroodingMawlek"
-        },
-        {
-            "id": "ElderHu"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "NoEyesEssence",
-            "name": "No Eyes"
-        },
-        {
-            "id": "LoveKey"
-        },
-        {
-            "id": "TollBenchQG"
-        },
-        {
-            "id": "MarmuEssence",
-            "name": "Marmu"
-        },
-        {
-            "id": "WhiteFragmentLeft",
-            "name": "White Lady"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "GalienEssence",
-            "name": "Galien"
-        },
-        {
-            "id": "Zote2"
-        },
-        {
-            "id": "Nosk"
-        },
-        {
-            "id": "Ore2",
-            "name": "Basin ore"
-        },
-        {
-            "id": "Xero"
-        },
-        {
-            "id": "DreamNail2"
-        },
-        {
-            "id": "Kingsoul",
-            "name": "White Palace"
-        },
-        {
-            "id": "VoidHeart"
-        },
-        {
-            "id": "NailUpgrade3",
-            "name": "Coiled Nail"
-        },
-        {
-            "id": "Collector"
-        },
-        {
-            "id": "LittleFool"
-        },
-        {
-            "id": "ColosseumSilverUnlocked",
-            "name": "Colo 1"
-        },
-        {
-            "id": "ColosseumGoldUnlocked",
-            "name": "Colo 2"
-        },
-        {
-            "id": "GodTamer",
-            "name": "Colo 3"
-        },
-        {
-            "id": "HollowKnightDreamnail",
-            "name": "The Hollow Knight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "All Bosses Patch": "Base Game",
-        "All Bosses Glitch": "No Major Glitches"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "All Bosses",
+  "splits": [
+    {"id": "FuryOfTheFallen"},
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "TransClaw"},
+    {"id": "Lemm2"},
+    {"id": "SpellTwister"},
+    {"id": "DesolateDive"},
+    {"id": "StoreroomsStation"},
+    {"id": "CrystalHeart"},
+    {"id": "ShamanStone"},
+    {"id": "DreamNail"},
+    {"id": "ElegantKey"},
+    {"id": "ShadeSoul"},
+    {"id": "SoulTyrantEssence", "name": "Soul Tyrant"},
+    {"id": "Flukemarm"},
+    {"id": "MantisLords"},
+    {"id": "DungDefender"},
+    {"id": "KingsBrand"},
+    {"id": "Lurien"},
+    {"id": "TollBenchBasin", "name": "Basin Toll Bench"},
+    {"id": "BrokenVessel"},
+    {"id": "LostKinEssence", "name": "Lost Kin"},
+    {"id": "ShadeCloak"},
+    {"id": "MarkothEssence", "name": "Markoth"},
+    {"id": "FailedChampionEssence", "name": "Failed Champion"},
+    {"id": "Gorb"},
+    {"id": "CrystalGuardian2"},
+    {"id": "BroodingMawlek"},
+    {"id": "ElderHu"},
+    {"id": "Monomon"},
+    {"id": "NoEyesEssence", "name": "No Eyes"},
+    {"id": "LoveKey"},
+    {"id": "TollBenchQG"},
+    {"id": "MarmuEssence", "name": "Marmu"},
+    {"id": "WhiteFragmentLeft", "name": "White Lady"},
+    {"id": "Hegemol"},
+    {"id": "GalienEssence", "name": "Galien"},
+    {"id": "Zote2"},
+    {"id": "Nosk"},
+    {"id": "Ore2", "name": "Basin ore"},
+    {"id": "Xero"},
+    {"id": "DreamNail2"},
+    {"id": "Kingsoul", "name": "White Palace"},
+    {"id": "VoidHeart"},
+    {"id": "NailUpgrade3", "name": "Coiled Nail"},
+    {"id": "Collector"},
+    {"id": "LittleFool"},
+    {"id": "ColosseumSilverUnlocked", "name": "Colo 1"},
+    {"id": "ColosseumGoldUnlocked", "name": "Colo 2"},
+    {"id": "GodTamer", "name": "Colo 3"},
+    {"id": "HollowKnightDreamnail", "name": "The Hollow Knight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "All Bosses Patch": "Base Game",
+    "All Bosses Glitch": "No Major Glitches"
+  },
+  "pauseOnMainMenu": true
 }

@@ -1,25 +1,15 @@
 {
-    "categoryName": "Bath%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "EnterBoneBottom"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "EnterBlastedSteps"
-        },
-        {
-            "id": "MaggotsRemoved"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Bath% Subcategory": "All Glitches"
-    },
-    "pauseOnFileSelect": false
+  "categoryName": "Bath%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "EnterBoneBottom"},
+    {"id": "SwiftStepTrans"},
+    {"id": "EnterBlastedSteps"},
+    {"id": "MaggotsRemoved"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Bath% Subcategory": "All Glitches"
+  },
+  "pauseOnFileSelect": false
 }

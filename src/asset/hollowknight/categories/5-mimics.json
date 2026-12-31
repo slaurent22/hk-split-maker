@@ -1,44 +1,20 @@
 {
-    "categoryName": "5 Mimics",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "Mimic3"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "Mimic4"
-        },
-        {
-            "id": "LittleFool"
-        },
-        {
-            "id": "ColosseumBronze"
-        },
-        {
-            "id": "Mimic5"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "5 Mimics",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "Mimic3"},
+    {"id": "BlueLake"},
+    {"id": "Lemm2"},
+    {"id": "CrystalHeart"},
+    {"id": "Mimic4"},
+    {"id": "LittleFool"},
+    {"id": "ColosseumBronze"},
+    {"id": "Mimic5"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

@@ -1,43 +1,21 @@
 {
-    "categoryName": "Slab%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "EnterWormways"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "WardenflyCaptureTrans"
-        },
-        {
-            "id": "SlabKeyIndolent"
-        },
-        {
-            "id": "SlabKeyHeretic"
-        },
-        {
-            "id": "SlabStation"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Slab% Subcategory": "No Major Glitches",
-        "Jail?": "Bellbeast"
-    }
+  "categoryName": "Slab%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStepTrans"},
+    {"id": "EnterWormways"},
+    {"id": "ClingGripTrans"},
+    {"id": "WardenflyCaptureTrans"},
+    {"id": "SlabKeyIndolent"},
+    {"id": "SlabKeyHeretic"},
+    {"id": "SlabStation"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Slab% Subcategory": "No Major Glitches",
+    "Jail?": "Bellbeast"
+  }
 }

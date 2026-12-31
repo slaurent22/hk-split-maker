@@ -1,221 +1,79 @@
 {
-    "categoryName": "All Charm Notches No Shop Charms",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "SoulCatcher"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "NotchShrumalOgres"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "SpellTwister"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "GrubCitySanctum"
-        },
-        {
-            "id": "GrubCrossroadsWall"
-        },
-        {
-            "id": "SlyKey"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "GrubCrystalPeaksCrystalHeart"
-        },
-        {
-            "id": "GrubCrystalPeaksBottomLever"
-        },
-        {
-            "id": "GrubCrystalPeaksMound"
-        },
-        {
-            "id": "DescendingDark"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "Dreamshield"
-        },
-        {
-            "id": "GrubRestingGroundsCrypts"
-        },
-        {
-            "id": "SoulEater"
-        },
-        {
-            "id": "NotchSalubra1"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "ShadeSoul"
-        },
-        {
-            "id": "WaterwaysEntry"
-        },
-        {
-            "id": "DefendersCrest"
-        },
-        {
-            "id": "IsmasTear"
-        },
-        {
-            "id": "GrubWaterwaysIsma"
-        },
-        {
-            "id": "BrokenVessel"
-        },
-        {
-            "id": "LostKinEssence"
-        },
-        {
-            "id": "XeroEssence"
-        },
-        {
-            "id": "DreamWielder"
-        },
-        {
-            "id": "GlowingWomb"
-        },
-        {
-            "id": "FailedChampionEssence"
-        },
-        {
-            "id": "CycloneSlash"
-        },
-        {
-            "id": "GorbEssence"
-        },
-        {
-            "id": "JonisBlessing"
-        },
-        {
-            "id": "NightmareLantern"
-        },
-        {
-            "id": "GrubCliffsBaldurShell"
-        },
-        {
-            "id": "BaldurShell"
-        },
-        {
-            "id": "Grimmchild"
-        },
-        {
-            "id": "DreamGate"
-        },
-        {
-            "id": "GrubCrystalPeaksMimics"
-        },
-        {
-            "id": "DeepFocus"
-        },
-        {
-            "id": "ShapeOfUnn"
-        },
-        {
-            "id": "GreatSlash"
-        },
-        {
-            "id": "ThornsOfAgony"
-        },
-        {
-            "id": "Grubsong"
-        },
-        {
-            "id": "NotchFogCanyon"
-        },
-        {
-            "id": "KingdomsEdgeEntry"
-        },
-        {
-            "id": "DashSlash"
-        },
-        {
-            "id": "QuickSlash"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "LittleFool"
-        },
-        {
-            "id": "ColosseumBronze"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "SporeShroom"
-        },
-        {
-            "id": "Weaversong"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "LifebloodCore"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "SharpShadow"
-        },
-        {
-            "id": "Hiveblood"
-        },
-        {
-            "id": "Flukenest"
-        },
-        {
-            "id": "Dashmaster"
-        },
-        {
-            "id": "MarkOfPride"
-        },
-        {
-            "id": "NailmastersGlory"
-        },
-        {
-            "id": "NotchSalubra4"
-        },
-        {
-            "id": "NotchGrimm"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "All Charm Notches No Shop Charms",
+  "splits": [
+    {"id": "FuryOfTheFallen"},
+    {"id": "VengefulSpirit"},
+    {"id": "SoulCatcher"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "NotchShrumalOgres"},
+    {"id": "MantisClaw"},
+    {"id": "Lemm2"},
+    {"id": "EnterSanctum"},
+    {"id": "SpellTwister"},
+    {"id": "DesolateDive"},
+    {"id": "GrubCitySanctum"},
+    {"id": "GrubCrossroadsWall"},
+    {"id": "SlyKey"},
+    {"id": "CrystalHeart"},
+    {"id": "GrubCrystalPeaksCrystalHeart"},
+    {"id": "GrubCrystalPeaksBottomLever"},
+    {"id": "GrubCrystalPeaksMound"},
+    {"id": "DescendingDark"},
+    {"id": "DreamNail"},
+    {"id": "Dreamshield"},
+    {"id": "GrubRestingGroundsCrypts"},
+    {"id": "SoulEater"},
+    {"id": "NotchSalubra1"},
+    {"id": "ElegantKey"},
+    {"id": "ShadeSoul"},
+    {"id": "WaterwaysEntry"},
+    {"id": "DefendersCrest"},
+    {"id": "IsmasTear"},
+    {"id": "GrubWaterwaysIsma"},
+    {"id": "BrokenVessel"},
+    {"id": "LostKinEssence"},
+    {"id": "XeroEssence"},
+    {"id": "DreamWielder"},
+    {"id": "GlowingWomb"},
+    {"id": "FailedChampionEssence"},
+    {"id": "CycloneSlash"},
+    {"id": "GorbEssence"},
+    {"id": "JonisBlessing"},
+    {"id": "NightmareLantern"},
+    {"id": "GrubCliffsBaldurShell"},
+    {"id": "BaldurShell"},
+    {"id": "Grimmchild"},
+    {"id": "DreamGate"},
+    {"id": "GrubCrystalPeaksMimics"},
+    {"id": "DeepFocus"},
+    {"id": "ShapeOfUnn"},
+    {"id": "GreatSlash"},
+    {"id": "ThornsOfAgony"},
+    {"id": "Grubsong"},
+    {"id": "NotchFogCanyon"},
+    {"id": "KingdomsEdgeEntry"},
+    {"id": "DashSlash"},
+    {"id": "QuickSlash"},
+    {"id": "KingsBrand"},
+    {"id": "LittleFool"},
+    {"id": "ColosseumBronze"},
+    {"id": "KingsStationStation"},
+    {"id": "SporeShroom"},
+    {"id": "Weaversong"},
+    {"id": "TramPass"},
+    {"id": "LifebloodCore"},
+    {"id": "ShadeCloak"},
+    {"id": "SharpShadow"},
+    {"id": "Hiveblood"},
+    {"id": "Flukenest"},
+    {"id": "Dashmaster"},
+    {"id": "MarkOfPride"},
+    {"id": "NailmastersGlory"},
+    {"id": "NotchSalubra4"},
+    {"id": "NotchGrimm"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

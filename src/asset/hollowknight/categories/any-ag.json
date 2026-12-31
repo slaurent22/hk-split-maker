@@ -1,25 +1,18 @@
 {
-    "categoryName": "Any%",
-    "splits": [
-        {
-            "id": "KingsPass",
-            "icon": "VoidHeart"
-        },
-        {
-            "id": "CrossroadsStation"
-        },
-        {
-            "id": "Dreamer3"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "Any% Glitch": "All Glitches"
-    },
-    "pauseOnMainMenu": false
+  "categoryName": "Any%",
+  "splits": [
+    {"id": "KingsPass", "icon": "VoidHeart"},
+    {"id": "CrossroadsStation"},
+    {"id": "Dreamer3"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "Any% Glitch": "All Glitches"
+  },
+  "pauseOnMainMenu": false
 }

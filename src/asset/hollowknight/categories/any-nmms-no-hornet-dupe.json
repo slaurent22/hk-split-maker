@@ -1,36 +1,22 @@
 {
-    "categoryName": "Any%",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "FungalWastesEntry"
-        },
-        {
-            "id": "Dashmaster"
-        },
-        {
-            "id": "BenchQueensStation"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "Dreamer3"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "Any% Glitch": "No Main Menu Storage"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "Any%",
+  "splits": [
+    {"id": "FuryOfTheFallen"},
+    {"id": "FungalWastesEntry"},
+    {"id": "Dashmaster"},
+    {"id": "BenchQueensStation"},
+    {"id": "MothwingCloak"},
+    {"id": "DreamNail"},
+    {"id": "Dreamer3"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "Any% Glitch": "No Main Menu Storage"
+  },
+  "pauseOnMainMenu": true
 }

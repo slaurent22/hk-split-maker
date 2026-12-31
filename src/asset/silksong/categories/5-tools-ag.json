@@ -1,31 +1,17 @@
 {
-    "categoryName": "5 Tools",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "EnterBoneBottom"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "WardingBell"
-        },
-        {
-            "id": "Flintslate"
-        },
-        {
-            "id": "FracturedMask"
-        },
-        {
-            "id": "Compass"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "5 Tools Subcategory": "All Glitches"
-    },
-    "pauseOnFileSelect": false
+  "categoryName": "5 Tools",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "EnterBoneBottom"},
+    {"id": "SwiftStepTrans"},
+    {"id": "WardingBell"},
+    {"id": "Flintslate"},
+    {"id": "FracturedMask"},
+    {"id": "Compass"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "5 Tools Subcategory": "All Glitches"
+  },
+  "pauseOnFileSelect": false
 }

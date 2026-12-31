@@ -1,85 +1,31 @@
 {
-    "categoryName": "All Geo Chests",
-    "splits": [
-        {
-            "id": "-CrossroadsStation"
-        },
-        {
-            "id": "-FalseKnight"
-        },
-        {
-            "id": "VengefulSpirit",
-            "name": "{FK Chest(1)} %s"
-        },
-        {
-            "id": "-SoulCatcher"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "-NotchShrumalOgres"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "MantisLords"
-        },
-        {
-            "id": "-CityGateOpen",
-            "name": "%s (2)"
-        },
-        {
-            "id": "-EnterSanctum"
-        },
-        {
-            "id": "-SpellTwister"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "-StoreroomsStation",
-            "name": "%s (3)"
-        },
-        {
-            "id": "-CrystalPeakEntry"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "DescendingDark",
-            "name": "%s (4)"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "-WatcherChandelier",
-            "name": "Chandelier (5)"
-        },
-        {
-            "id": "BlackKnight"
-        },
-        {
-            "id": "-TeachersArchive",
-            "name": "%s (6)"
-        },
-        {
-            "id": "QueensGardensEntry",
-            "name": "{MMC Chest(7)} %s"
-        },
-        {
-            "id": "ManualSplit",
-            "name": "Weaver's Chest (8)"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "All Geo Chests",
+  "splits": [
+    {"id": "-CrossroadsStation"},
+    {"id": "-FalseKnight"},
+    {"id": "VengefulSpirit", "name": "{FK Chest(1)} %s"},
+    {"id": "-SoulCatcher"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "-NotchShrumalOgres"},
+    {"id": "MantisClaw"},
+    {"id": "MantisLords"},
+    {"id": "-CityGateOpen", "name": "%s (2)"},
+    {"id": "-EnterSanctum"},
+    {"id": "-SpellTwister"},
+    {"id": "DesolateDive"},
+    {"id": "-StoreroomsStation", "name": "%s (3)"},
+    {"id": "-CrystalPeakEntry"},
+    {"id": "CrystalHeart"},
+    {"id": "DescendingDark", "name": "%s (4)"},
+    {"id": "DreamNail"},
+    {"id": "-WatcherChandelier", "name": "Chandelier (5)"},
+    {"id": "BlackKnight"},
+    {"id": "-TeachersArchive", "name": "%s (6)"},
+    {"id": "QueensGardensEntry", "name": "{MMC Chest(7)} %s"},
+    {"id": "ManualSplit", "name": "Weaver's Chest (8)"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

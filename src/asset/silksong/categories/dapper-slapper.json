@@ -1,91 +1,36 @@
 {
-    "categoryName": "Dapper Slapper",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "GreymoorBell"
-        },
-        {
-            "id": "MoorwingTrans"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "-WidowEncountered"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "EnterBellhart"
-        },
-        {
-            "id": "EnterBlastedSteps"
-        },
-        {
-            "id": "-LastJudgeEncountered"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "EnterCogworkDancers"
-        },
-        {
-            "id": "-CogworkDancers"
-        },
-        {
-            "id": "EnterCogworkCore"
-        },
-        {
-            "id": "EnterWhisperingVaults"
-        },
-        {
-            "id": "TrobbioTrans"
-        },
-        {
-            "id": "PostClawlineArenaTrans"
-        },
-        {
-            "id": "TwistedBud"
-        },
-        {
-            "id": "GainedCurse"
-        },
-        {
-            "id": "EnterHalfwayHome"
-        },
-        {
-            "id": "Menu",
-            "name": "Steel Spines SQ"
-        },
-        {
-            "id": "YarnabySlap"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Dapper Slapper Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Dapper Slapper",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStepTrans"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "GreymoorBell"},
+    {"id": "MoorwingTrans"},
+    {"id": "ClingGripTrans"},
+    {"id": "-WidowEncountered"},
+    {"id": "Widow"},
+    {"id": "EnterBellhart"},
+    {"id": "EnterBlastedSteps"},
+    {"id": "-LastJudgeEncountered"},
+    {"id": "Act2Started"},
+    {"id": "EnterCogworkDancers"},
+    {"id": "-CogworkDancers"},
+    {"id": "EnterCogworkCore"},
+    {"id": "EnterWhisperingVaults"},
+    {"id": "TrobbioTrans"},
+    {"id": "PostClawlineArenaTrans"},
+    {"id": "TwistedBud"},
+    {"id": "GainedCurse"},
+    {"id": "EnterHalfwayHome"},
+    {"id": "Menu", "name": "Steel Spines SQ"},
+    {"id": "YarnabySlap"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Dapper Slapper Subcategory": "No Major Glitches"
+  }
 }

@@ -1,184 +1,60 @@
 {
-    "categoryName": "Sea of Sorrow",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "BellBeastArenaExit"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "GreymoorBell"
-        },
-        {
-            "id": "EnterShellwood"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "Widow"
-        },
-        {
-            "id": "ShellwoodBell"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "-BenchChoralChambersBelowDining"
-        },
-        {
-            "id": "CollectedWhitewardKey"
-        },
-        {
-            "id": "-GrandBellwayStation"
-        },
-        {
-            "id": "-GrandBellwayTube"
-        },
-        {
-            "id": "Menu",
-            "name": "Grand Bellway SQ"
-        },
-        {
-            "id": "-SlabStation"
-        },
-        {
-            "id": "Menu",
-            "name": "Slab SQ"
-        },
-        {
-            "id": "EnterUnderworks"
-        },
-        {
-            "id": "PostClawlineArenaTrans"
-        },
-        {
-            "id": "EnterMountFay"
-        },
-        {
-            "id": "FaydownCloakTrans"
-        },
-        {
-            "id": "EnterMemorium"
-        },
-        {
-            "id": "EnterUpperPharloomBay"
-        },
-        {
-            "id": "EnterPharloomBay"
-        },
-        {
-            "id": "-BoatbugTrans",
-            "name": "(30) Enter Clambite Cove"
-        },
-        {
-            "id": "-Menu",
-            "name": "Discover Gamorga SQ"
-        },
-        {
-            "id": "-BoatbugTrans",
-            "name": "Clambite Cove Boatbug"
-        },
-        {
-            "id": "BoatbugTrans",
-            "name": "(15) Leave Clambite Cove"
-        },
-        {
-            "id": "-BoatbugTrans",
-            "name": "Salty Shell Boatbug"
-        },
-        {
-            "id": "BoatbugTrans",
-            "name": "(20) Leave Salty Shell"
-        },
-        {
-            "id": "BoatbugTrans",
-            "name": "(70) Leave Reeler's Raft"
-        },
-        {
-            "id": "EnterResearchLab"
-        },
-        {
-            "id": "PlasmalaxTrans"
-        },
-        {
-            "id": "-SubmarineTrans",
-            "name": "[2D] Leave Gamorga"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[3D] Leave Twin Isles"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[2D] Leave Sharpshoal Reef"
-        },
-        {
-            "id": "-SeafarerCrest"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[1D] Unequip the Crest"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[1U] Leave Bay After Ambush"
-        },
-        {
-            "id": "-Menu",
-            "name": "Sea of Sorrow Wish SQ"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[1D] Enter Drowned Depths"
-        },
-        {
-            "id": "-Menu",
-            "name": "Lodestone SQ"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[1U] Leave Drowned Depths"
-        },
-        {
-            "id": "SubmarineTrans",
-            "name": "[2D] Enter Bay Armada"
-        },
-        {
-            "id": "EnterDauntilus",
-            "name": "Bay Armada Exit"
-        },
-        {
-            "id": "DestroyedDauntilusEngine",
-            "name": "Dauntilus Engine Destroyed"
-        },
-        {
-            "id": "CaptainBluebloodEncountered"
-        },
-        {
-            "id": "SeafarerCrestEvo",
-            "name": "Sea of Sorrow"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "Sea of Sorrow Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Sea of Sorrow",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "BellBeastArenaExit"},
+    {"id": "SwiftStepTrans"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "GreymoorBell"},
+    {"id": "EnterShellwood"},
+    {"id": "ClingGripTrans"},
+    {"id": "Widow"},
+    {"id": "ShellwoodBell"},
+    {"id": "Act2Started"},
+    {"id": "-BenchChoralChambersBelowDining"},
+    {"id": "CollectedWhitewardKey"},
+    {"id": "-GrandBellwayStation"},
+    {"id": "-GrandBellwayTube"},
+    {"id": "Menu", "name": "Grand Bellway SQ"},
+    {"id": "-SlabStation"},
+    {"id": "Menu", "name": "Slab SQ"},
+    {"id": "EnterUnderworks"},
+    {"id": "PostClawlineArenaTrans"},
+    {"id": "EnterMountFay"},
+    {"id": "FaydownCloakTrans"},
+    {"id": "EnterMemorium"},
+    {"id": "EnterUpperPharloomBay"},
+    {"id": "EnterPharloomBay"},
+    {"id": "-BoatbugTrans", "name": "(30) Enter Clambite Cove"},
+    {"id": "-Menu", "name": "Discover Gamorga SQ"},
+    {"id": "-BoatbugTrans", "name": "Clambite Cove Boatbug"},
+    {"id": "BoatbugTrans", "name": "(15) Leave Clambite Cove"},
+    {"id": "-BoatbugTrans", "name": "Salty Shell Boatbug"},
+    {"id": "BoatbugTrans", "name": "(20) Leave Salty Shell"},
+    {"id": "BoatbugTrans", "name": "(70) Leave Reeler's Raft"},
+    {"id": "EnterResearchLab"},
+    {"id": "PlasmalaxTrans"},
+    {"id": "-SubmarineTrans", "name": "[2D] Leave Gamorga"},
+    {"id": "SubmarineTrans", "name": "[3D] Leave Twin Isles"},
+    {"id": "SubmarineTrans", "name": "[2D] Leave Sharpshoal Reef"},
+    {"id": "-SeafarerCrest"},
+    {"id": "SubmarineTrans", "name": "[1D] Unequip the Crest"},
+    {"id": "SubmarineTrans", "name": "[1U] Leave Bay After Ambush"},
+    {"id": "-Menu", "name": "Sea of Sorrow Wish SQ"},
+    {"id": "SubmarineTrans", "name": "[1D] Enter Drowned Depths"},
+    {"id": "-Menu", "name": "Lodestone SQ"},
+    {"id": "SubmarineTrans", "name": "[1U] Leave Drowned Depths"},
+    {"id": "SubmarineTrans", "name": "[2D] Enter Bay Armada"},
+    {"id": "EnterDauntilus", "name": "Bay Armada Exit"},
+    {"id": "DestroyedDauntilusEngine", "name": "Dauntilus Engine Destroyed"},
+    {"id": "CaptainBluebloodEncountered"},
+    {"id": "SeafarerCrestEvo", "name": "Sea of Sorrow"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "Sea of Sorrow Subcategory": "No Major Glitches"
+  }
 }

@@ -1,25 +1,13 @@
 {
-    "categoryName": "Path of Pain",
-    "startTriggeringAutosplit": "PathOfPainEntry",
-    "splits": [
-        {
-            "id": "PathOfPainTransition1",
-            "name": "Room 1"
-        },
-        {
-            "id": "PathOfPainTransition2",
-            "name": "Room 2"
-        },
-        {
-            "id": "PathOfPainTransition3",
-            "name": "Room 3"
-        },
-        {
-            "id": "PathOfPain",
-            "name": "Room 4"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "Path of Pain",
+  "startTriggeringAutosplit": "PathOfPainEntry",
+  "splits": [
+    {"id": "PathOfPainTransition1", "name": "Room 1"},
+    {"id": "PathOfPainTransition2", "name": "Room 2"},
+    {"id": "PathOfPainTransition3", "name": "Room 3"},
+    {"id": "PathOfPain", "name": "Room 4"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

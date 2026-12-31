@@ -1,129 +1,50 @@
 {
-    "categoryName": "Pantheon 5 Boss Order",
-    "splits": [
-        {
-            "id": "Zote1"
-        },
-        {
-            "id": "GruzMother"
-        },
-        {
-            "id": "FalseKnight"
-        },
-        {
-            "id": "MegaMossCharger"
-        },
-        {
-            "id": "Hornet1",
-            "name": "Hornet (Protector)"
-        },
-        {
-            "id": "Gorb"
-        },
-        {
-            "id": "DungDefender"
-        },
-        {
-            "id": "killedSanctumWarrior",
-            "name": "Soul Warrior"
-        },
-        {
-            "id": "BroodingMawlek"
-        },
-        {
-            "id": "Xero"
-        },
-        {
-            "id": "CrystalGuardian1"
-        },
-        {
-            "id": "SoulMaster"
-        },
-        {
-            "id": "KilledOblobbles"
-        },
-        {
-            "id": "MantisLords"
-        },
-        {
-            "id": "Marmu"
-        },
-        {
-            "id": "Flukemarm"
-        },
-        {
-            "id": "BrokenVessel"
-        },
-        {
-            "id": "Galien"
-        },
-        {
-            "id": "HiveKnight"
-        },
-        {
-            "id": "ElderHu"
-        },
-        {
-            "id": "Collector"
-        },
-        {
-            "id": "GodTamer"
-        },
-        {
-            "id": "TroupeMasterGrimm"
-        },
-        {
-            "id": "BlackKnight"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "Nosk"
-        },
-        {
-            "id": "Hornet2",
-            "name": "Hornet (Sentinel)"
-        },
-        {
-            "id": "CrystalGuardian2"
-        },
-        {
-            "id": "LostKin"
-        },
-        {
-            "id": "NoEyes"
-        },
-        {
-            "id": "TraitorLord"
-        },
-        {
-            "id": "WhiteDefender"
-        },
-        {
-            "id": "SoulTyrant"
-        },
-        {
-            "id": "Markoth"
-        },
-        {
-            "id": "GreyPrince"
-        },
-        {
-            "id": "FailedKnight"
-        },
-        {
-            "id": "NightmareKingGrimm"
-        },
-        {
-            "id": "HollowKnightDreamnail"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Radiance",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Pantheon 5 Boss Order",
+  "splits": [
+    {"id": "Zote1"},
+    {"id": "GruzMother"},
+    {"id": "FalseKnight"},
+    {"id": "MegaMossCharger"},
+    {"id": "Hornet1", "name": "Hornet (Protector)"},
+    {"id": "Gorb"},
+    {"id": "DungDefender"},
+    {"id": "killedSanctumWarrior", "name": "Soul Warrior"},
+    {"id": "BroodingMawlek"},
+    {"id": "Xero"},
+    {"id": "CrystalGuardian1"},
+    {"id": "SoulMaster"},
+    {"id": "KilledOblobbles"},
+    {"id": "MantisLords"},
+    {"id": "Marmu"},
+    {"id": "Flukemarm"},
+    {"id": "BrokenVessel"},
+    {"id": "Galien"},
+    {"id": "HiveKnight"},
+    {"id": "ElderHu"},
+    {"id": "Collector"},
+    {"id": "GodTamer"},
+    {"id": "TroupeMasterGrimm"},
+    {"id": "BlackKnight"},
+    {"id": "Uumuu"},
+    {"id": "Nosk"},
+    {"id": "Hornet2", "name": "Hornet (Sentinel)"},
+    {"id": "CrystalGuardian2"},
+    {"id": "LostKin"},
+    {"id": "NoEyes"},
+    {"id": "TraitorLord"},
+    {"id": "WhiteDefender"},
+    {"id": "SoulTyrant"},
+    {"id": "Markoth"},
+    {"id": "GreyPrince"},
+    {"id": "FailedKnight"},
+    {"id": "NightmareKingGrimm"},
+    {"id": "HollowKnightDreamnail"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Radiance",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

@@ -1,66 +1,32 @@
 {
-    "categoryName": "Any%",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "PlayerDeath"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MenuClaw"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "NailUpgrade1"
-        },
-        {
-            "id": "WatcherChandelier"
-        },
-        {
-            "id": "BlackKnightTrans"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "QueensGardensEntry"
-        },
-        {
-            "id": "BeastsDenTrapBench"
-        },
-        {
-            "id": "HegemolDreamer"
-        },
-        {
-            "id": "UnchainedHollowKnight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "Any% Glitch": "No Major Glitches"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "Any%",
+  "splits": [
+    {"id": "FuryOfTheFallen"},
+    {"id": "PlayerDeath"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MenuClaw"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "NailUpgrade1"},
+    {"id": "WatcherChandelier"},
+    {"id": "BlackKnightTrans"},
+    {"id": "LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "Uumuu"},
+    {"id": "QueensGardensEntry"},
+    {"id": "BeastsDenTrapBench"},
+    {"id": "HegemolDreamer"},
+    {"id": "UnchainedHollowKnight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "Any% Glitch": "No Major Glitches"
+  },
+  "pauseOnMainMenu": true
 }

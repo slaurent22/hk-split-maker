@@ -1,38 +1,18 @@
 {
-    "categoryName": "Who%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "DeepnestSpa"
-        },
-        {
-            "id": "TramPass"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "QueensGardensEntry"
-        },
-        {
-            "id": "QueensGardensPostArenaTransition"
-        },
-        {
-            "id": "GrubQueensGardensUpper"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Who%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "DeepnestSpa"},
+    {"id": "TramPass"},
+    {"id": "MonarchWings"},
+    {"id": "QueensGardensEntry"},
+    {"id": "QueensGardensPostArenaTransition"},
+    {"id": "GrubQueensGardensUpper"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

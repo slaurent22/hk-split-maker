@@ -1,66 +1,30 @@
 {
-    "categoryName": "Spelless",
-    "splits": [
-        {
-            "id": "FuryOfTheFallen"
-        },
-        {
-            "id": "FalseKnight"
-        },
-        {
-            "id": "Longnail"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MegaMossCharger"
-        },
-        {
-            "id": "FragileStrength"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "GorgeousHusk"
-        },
-        {
-            "id": "NailUpgrade1"
-        },
-        {
-            "id": "BlackKnight"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "SporeShroom"
-        },
-        {
-            "id": "BeastsDenTrapBench"
-        },
-        {
-            "id": "Hegemol"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Spelless",
+  "splits": [
+    {"id": "FuryOfTheFallen"},
+    {"id": "FalseKnight"},
+    {"id": "Longnail"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MegaMossCharger"},
+    {"id": "FragileStrength"},
+    {"id": "MantisClaw"},
+    {"id": "DreamNail"},
+    {"id": "GorgeousHusk"},
+    {"id": "NailUpgrade1"},
+    {"id": "BlackKnight"},
+    {"id": "LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "Uumuu"},
+    {"id": "SporeShroom"},
+    {"id": "BeastsDenTrapBench"},
+    {"id": "Hegemol"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

@@ -1,311 +1,109 @@
 {
-    "categoryName": "Egg",
-    "splits": [
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        },
-        {
-            "id": "OnObtainRancidEgg"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Egg",
+  "splits": [
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"},
+    {"id": "OnObtainRancidEgg"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

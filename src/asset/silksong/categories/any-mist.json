@@ -1,83 +1,34 @@
 {
-    "categoryName": "Any%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "Lace1Trans"
-        },
-        {
-            "id": "DriftersCloakTrans"
-        },
-        {
-            "id": "MoorwingTrans"
-        },
-        {
-            "id": "ClingGripTrans"
-        },
-        {
-            "id": "BellhartBell"
-        },
-        {
-            "id": "EnterMist"
-        },
-        {
-            "id": "LeaveMist"
-        },
-        {
-            "id": "Act2Started"
-        },
-        {
-            "id": "CogworkDancers"
-        },
-        {
-            "id": "EnterWhisperingVaults"
-        },
-        {
-            "id": "TrobbioTrans"
-        },
-        {
-            "id": "PostClawlineArenaTrans"
-        },
-        {
-            "id": "VaultkeepersMelodyTrans"
-        },
-        {
-            "id": "ArchitectsMelodyTrans"
-        },
-        {
-            "id": "EnterHighHallsArena"
-        },
-        {
-            "id": "ConductorsMelodyTrans"
-        },
-        {
-            "id": "EnterLace2"
-        },
-        {
-            "id": "PostLace2ArenaTrans"
-        },
-        {
-            "id": "EndingSplit",
-            "name": "Grand Mother Silk"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong",
-    "variables": {
-        "Any% Subcategory": "No Major Glitches",
-        "Any% Drifters Cloak?": "Cloak"
-    }
+  "categoryName": "Any%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "SwiftStepTrans"},
+    {"id": "Lace1Trans"},
+    {"id": "DriftersCloakTrans"},
+    {"id": "MoorwingTrans"},
+    {"id": "ClingGripTrans"},
+    {"id": "BellhartBell"},
+    {"id": "EnterMist"},
+    {"id": "LeaveMist"},
+    {"id": "Act2Started"},
+    {"id": "CogworkDancers"},
+    {"id": "EnterWhisperingVaults"},
+    {"id": "TrobbioTrans"},
+    {"id": "PostClawlineArenaTrans"},
+    {"id": "VaultkeepersMelodyTrans"},
+    {"id": "ArchitectsMelodyTrans"},
+    {"id": "EnterHighHallsArena"},
+    {"id": "ConductorsMelodyTrans"},
+    {"id": "EnterLace2"},
+    {"id": "PostLace2ArenaTrans"},
+    {"id": "EndingSplit", "name": "Grand Mother Silk"}
+  ],
+  "gameName": "Hollow Knight: Silksong",
+  "variables": {
+    "Any% Subcategory": "No Major Glitches",
+    "Any% Drifters Cloak?": "Cloak"
+  }
 }

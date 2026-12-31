@@ -1,290 +1,94 @@
 {
-    "categoryName": "107% AB",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "BrettaRescued"
-        },
-        {
-            "id": "CityGateOpen"
-        },
-        {
-            "id": "EnterSanctum"
-        },
-        {
-            "id": "EnterSoulMaster"
-        },
-        {
-            "id": "DesolateDive"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "CrystalHeart",
-            "name": "[1D] %s"
-        },
-        {
-            "id": "TransDescendingDark"
-        },
-        {
-            "id": "CatacombsEntry"
-        },
-        {
-            "id": "SlyRescued"
-        },
-        {
-            "id": "ShadeSoul",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "EnterAnyDream",
-            "name": "Enter Soul Tyrant"
-        },
-        {
-            "id": "SoulTyrantEssence"
-        },
-        {
-            "id": "Flukenest"
-        },
-        {
-            "id": "MaskFragment1",
-            "name": "Waterways Shard"
-        },
-        {
-            "id": "TollBenchBasin"
-        },
-        {
-            "id": "BrokenVessel"
-        },
-        {
-            "id": "GrubBasinWings"
-        },
-        {
-            "id": "EnterAnyDream",
-            "name": "[2D] Enter Failed Champion"
-        },
-        {
-            "id": "FailedChampionEssence"
-        },
-        {
-            "id": "GlowingWomb",
-            "name": "[3D] %s"
-        },
-        {
-            "id": "CycloneSlash",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "JonisBlessing"
-        },
-        {
-            "id": "Grimmchild"
-        },
-        {
-            "id": "MaskFragment2",
-            "name": "Enraged Guardian"
-        },
-        {
-            "id": "Ore2",
-            "name": "Crown Pale Ore"
-        },
-        {
-            "id": "DeepFocus"
-        },
-        {
-            "id": "Vessel1",
-            "name": "[3D] Storerooms Fragment"
-        },
-        {
-            "id": "ThornsOfAgony",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "VesselFragment4",
-            "name": "Greenpath Fragment"
-        },
-        {
-            "id": "HowlingWraiths",
-            "name": "[2D, 2D] %s"
-        },
-        {
-            "id": "MaskFragment3",
-            "name": "No Eyes Shard"
-        },
-        {
-            "id": "Vessel2",
-            "name": "King's Station Fragment"
-        },
-        {
-            "id": "EnterHornet2"
-        },
-        {
-            "id": "KingsBrand"
-        },
-        {
-            "id": "AbyssShriek",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "ShadeCloak"
-        },
-        {
-            "id": "EnterTMG",
-            "name": "[3D] %s"
-        },
-        {
-            "id": "NotchGrimm",
-            "name": "Troupe Master Grimm"
-        },
-        {
-            "id": "MaskFragment5",
-            "name": "Brooding Mawlek Shard"
-        },
-        {
-            "id": "ElderHuTrans"
-        },
-        {
-            "id": "MantisLords"
-        },
-        {
-            "id": "MaskFragment6",
-            "name": "Fungal Core Shard"
-        },
-        {
-            "id": "TeachersArchive"
-        },
-        {
-            "id": "Monomon"
-        },
-        {
-            "id": "LoveKey"
-        },
-        {
-            "id": "QueensGardensPostArenaTransition"
-        },
-        {
-            "id": "MarmuEssence"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "GalienEssence"
-        },
-        {
-            "id": "Zote2"
-        },
-        {
-            "id": "Ore3",
-            "name": "Nosk Pale Ore"
-        },
-        {
-            "id": "Ore4",
-            "name": "Basin Pale Ore"
-        },
-        {
-            "id": "MarkothEssence"
-        },
-        {
-            "id": "QuickSlash"
-        },
-        {
-            "id": "EnterHiveKnight"
-        },
-        {
-            "id": "Hiveblood"
-        },
-        {
-            "id": "Collector"
-        },
-        {
-            "id": "GrubCitySpire"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "NailUpgrade3"
-        },
-        {
-            "id": "WhiteDefenderEssence"
-        },
-        {
-            "id": "ColosseumBronzeUnlocked",
-            "name": "Begin Colosseum Trials"
-        },
-        {
-            "id": "ColosseumSilverUnlocked",
-            "name": "Trial of the Warrior"
-        },
-        {
-            "id": "ColosseumGoldUnlocked",
-            "name": "Trial of the Conqueror"
-        },
-        {
-            "id": "ColosseumGoldExit",
-            "name": "Trial of the Fool"
-        },
-        {
-            "id": "MaskFragment9",
-            "name": "[2U, 2U] Bretta Shard"
-        },
-        {
-            "id": "GreyMournerSeerAscended",
-            "name": "[3D] %s"
-        },
-        {
-            "id": "FlowerQuest"
-        },
-        {
-            "id": "Grub46",
-            "name": "(Grub 46) White Lady Grub"
-        },
-        {
-            "id": "GrubberflysElegy",
-            "name": "[3D, 2D] %s"
-        },
-        {
-            "id": "WhitePalaceEntry",
-            "name": "Enter White Palace"
-        },
-        {
-            "id": "Kingsoul"
-        },
-        {
-            "id": "LifebloodCore"
-        },
-        {
-            "id": "VoidHeart"
-        },
-        {
-            "id": "EnterNKG",
-            "name": "Enter NKG"
-        },
-        {
-            "id": "NightmareKingGrimm"
-        },
-        {
-            "id": "HollowKnightDreamnail"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Dream No More",
-        "icon": "RadianceBoss"
-    },
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "107% AB",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "BrettaRescued"},
+    {"id": "CityGateOpen"},
+    {"id": "EnterSanctum"},
+    {"id": "EnterSoulMaster"},
+    {"id": "DesolateDive"},
+    {"id": "StoreroomsStation"},
+    {"id": "CrystalHeart", "name": "[1D] %s"},
+    {"id": "TransDescendingDark"},
+    {"id": "CatacombsEntry"},
+    {"id": "SlyRescued"},
+    {"id": "ShadeSoul", "name": "[1U] %s"},
+    {"id": "EnterAnyDream", "name": "Enter Soul Tyrant"},
+    {"id": "SoulTyrantEssence"},
+    {"id": "Flukenest"},
+    {"id": "MaskFragment1", "name": "Waterways Shard"},
+    {"id": "TollBenchBasin"},
+    {"id": "BrokenVessel"},
+    {"id": "GrubBasinWings"},
+    {"id": "EnterAnyDream", "name": "[2D] Enter Failed Champion"},
+    {"id": "FailedChampionEssence"},
+    {"id": "GlowingWomb", "name": "[3D] %s"},
+    {"id": "CycloneSlash", "name": "[1U] %s"},
+    {"id": "JonisBlessing"},
+    {"id": "Grimmchild"},
+    {"id": "MaskFragment2", "name": "Enraged Guardian"},
+    {"id": "Ore2", "name": "Crown Pale Ore"},
+    {"id": "DeepFocus"},
+    {"id": "Vessel1", "name": "[3D] Storerooms Fragment"},
+    {"id": "ThornsOfAgony", "name": "[1U] %s"},
+    {"id": "VesselFragment4", "name": "Greenpath Fragment"},
+    {"id": "HowlingWraiths", "name": "[2D, 2D] %s"},
+    {"id": "MaskFragment3", "name": "No Eyes Shard"},
+    {"id": "Vessel2", "name": "King's Station Fragment"},
+    {"id": "EnterHornet2"},
+    {"id": "KingsBrand"},
+    {"id": "AbyssShriek", "name": "[2D] %s"},
+    {"id": "ShadeCloak"},
+    {"id": "EnterTMG", "name": "[3D] %s"},
+    {"id": "NotchGrimm", "name": "Troupe Master Grimm"},
+    {"id": "MaskFragment5", "name": "Brooding Mawlek Shard"},
+    {"id": "ElderHuTrans"},
+    {"id": "MantisLords"},
+    {"id": "MaskFragment6", "name": "Fungal Core Shard"},
+    {"id": "TeachersArchive"},
+    {"id": "Monomon"},
+    {"id": "LoveKey"},
+    {"id": "QueensGardensPostArenaTransition"},
+    {"id": "MarmuEssence"},
+    {"id": "Hegemol"},
+    {"id": "GalienEssence"},
+    {"id": "Zote2"},
+    {"id": "Ore3", "name": "Nosk Pale Ore"},
+    {"id": "Ore4", "name": "Basin Pale Ore"},
+    {"id": "MarkothEssence"},
+    {"id": "QuickSlash"},
+    {"id": "EnterHiveKnight"},
+    {"id": "Hiveblood"},
+    {"id": "Collector"},
+    {"id": "GrubCitySpire"},
+    {"id": "Lurien"},
+    {"id": "NailUpgrade3"},
+    {"id": "WhiteDefenderEssence"},
+    {"id": "ColosseumBronzeUnlocked", "name": "Begin Colosseum Trials"},
+    {"id": "ColosseumSilverUnlocked", "name": "Trial of the Warrior"},
+    {"id": "ColosseumGoldUnlocked", "name": "Trial of the Conqueror"},
+    {"id": "ColosseumGoldExit", "name": "Trial of the Fool"},
+    {"id": "MaskFragment9", "name": "[2U, 2U] Bretta Shard"},
+    {"id": "GreyMournerSeerAscended", "name": "[3D] %s"},
+    {"id": "FlowerQuest"},
+    {"id": "Grub46", "name": "(Grub 46) White Lady Grub"},
+    {"id": "GrubberflysElegy", "name": "[3D, 2D] %s"},
+    {"id": "WhitePalaceEntry", "name": "Enter White Palace"},
+    {"id": "Kingsoul"},
+    {"id": "LifebloodCore"},
+    {"id": "VoidHeart"},
+    {"id": "EnterNKG", "name": "Enter NKG"},
+    {"id": "NightmareKingGrimm"},
+    {"id": "HollowKnightDreamnail"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Dream No More",
+    "icon": "RadianceBoss"
+  },
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

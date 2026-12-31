@@ -1,44 +1,24 @@
 {
-    "categoryName": "Low%",
-    "splits": [
-        {
-            "id": "CrossroadsStation"
-        },
-        {
-            "id": "QueensStationStation"
-        },
-        {
-            "id": "GreenpathStation"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "KingsStationStation"
-        },
-        {
-            "id": "MaskFragment1"
-        },
-        {
-            "id": "EnterAnyDream",
-            "name": "Enter Lurien"
-        },
-        {
-            "id": "Dreamer3",
-            "icon": "Lurien"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "Low% Glitch": "No Main Menu Storage"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "Low%",
+  "splits": [
+    {"id": "CrossroadsStation"},
+    {"id": "QueensStationStation"},
+    {"id": "GreenpathStation"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "KingsStationStation"},
+    {"id": "MaskFragment1"},
+    {"id": "EnterAnyDream", "name": "Enter Lurien"},
+    {"id": "Dreamer3", "icon": "Lurien"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "Low% Glitch": "No Main Menu Storage"
+  },
+  "pauseOnMainMenu": true
 }

@@ -6,7 +6,7 @@ import {
   createIconImportsBase,
   parseSplitsDefinitions,
 } from "./gen-files-utils.ts";
-import { writeJSON } from "./utils.ts";
+import { writeConfig } from "./utils.ts";
 
 const FILE = {
   EVERY: "./src/asset/silksong/categories/every.json",
@@ -20,7 +20,7 @@ async function createEvery(parsedSplits: Array<ParsedSplit>): Promise<void> {
     splits: [{ id: "StartNewGame" }, ...parsedSplits.map(({ id }) => ({ id }))],
     gameName: "Hollow Knight: Silksong Category Extensions",
   };
-  await writeJSON(FILE.EVERY, every);
+  await writeConfig(FILE.EVERY, every);
 }
 
 const NEW_ID_MAP: Record<string, string> = {};

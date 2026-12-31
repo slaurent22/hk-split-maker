@@ -1,63 +1,31 @@
 {
-    "categoryName": "Any%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "GruzMother"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "WatcherChandelier"
-        },
-        {
-            "id": "BlackKnightTrans"
-        },
-        {
-            "id": "EnterRafters"
-        },
-        {
-            "id": "LumaflyLantern"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "DeepnestSpa"
-        },
-        {
-            "id": "BeastsDenTrapBench"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "UnchainedHollowKnight"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight",
-    "variables": {
-        "Any% Glitch": "1.4.3.2+ NMG"
-    },
-    "pauseOnMainMenu": true
+  "categoryName": "Any%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "MantisClaw"},
+    {"id": "GruzMother"},
+    {"id": "DreamNail"},
+    {"id": "WatcherChandelier"},
+    {"id": "BlackKnightTrans"},
+    {"id": "EnterRafters"},
+    {"id": "LumaflyLantern"},
+    {"id": "CrystalHeart"},
+    {"id": "Uumuu"},
+    {"id": "DeepnestSpa"},
+    {"id": "BeastsDenTrapBench"},
+    {"id": "Hegemol"},
+    {"id": "UnchainedHollowKnight"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight",
+  "variables": {
+    "Any% Glitch": "1.4.3.2+ NMG"
+  },
+  "pauseOnMainMenu": true
 }

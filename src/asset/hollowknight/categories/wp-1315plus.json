@@ -1,69 +1,24 @@
 {
-    "categoryName": "White Palace IL (1.3.1.5+)",
-    "startTriggeringAutosplit": "WhitePalaceEntry",
-    "splits": [
-        {
-            "id": "WhitePalaceLowerEntry",
-            "name": "Palace Grounds"
-        },
-        {
-            "id": "WhitePalaceLowerOrb",
-            "name": "Lower Entry"
-        },
-        {
-            "id": "WhitePalaceLowerEntry",
-            "name": "Lower Orb Room"
-        },
-        {
-            "id": "WhitePalaceAtrium",
-            "name": "Lower Entry to Hub"
-        },
-        {
-            "id": "WhitePalaceLeftEntry",
-            "name": "Hub to Left Atrium"
-        },
-        {
-            "id": "WhitePalaceLeftWingMid",
-            "name": "Left Atrium 1"
-        },
-        {
-            "id": "WhitePalaceAtrium",
-            "name": "Left Atrium 2"
-        },
-        {
-            "id": "WhitePalaceRightEntry",
-            "name": "Hub to Right Atrium"
-        },
-        {
-            "id": "WhitePalaceAtrium",
-            "name": "Right Atrium"
-        },
-        {
-            "id": "WhitePalaceTopEntry",
-            "name": "Hub to Balcony"
-        },
-        {
-            "id": "WhitePalaceTopClimb",
-            "name": "Balcony 1"
-        },
-        {
-            "id": "WhitePalaceTopLeverRoom",
-            "name": "Balcony 2"
-        },
-        {
-            "id": "WhitePalaceTopLastPlats",
-            "name": "Balcony 3"
-        },
-        {
-            "id": "WhitePalaceThroneRoom",
-            "name": "Balcony 4"
-        },
-        {
-            "id": "Kingsoul",
-            "name": "Throne Room"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight",
-    "pauseOnMainMenu": true
+  "categoryName": "White Palace IL (1.3.1.5+)",
+  "startTriggeringAutosplit": "WhitePalaceEntry",
+  "splits": [
+    {"id": "WhitePalaceLowerEntry", "name": "Palace Grounds"},
+    {"id": "WhitePalaceLowerOrb", "name": "Lower Entry"},
+    {"id": "WhitePalaceLowerEntry", "name": "Lower Orb Room"},
+    {"id": "WhitePalaceAtrium", "name": "Lower Entry to Hub"},
+    {"id": "WhitePalaceLeftEntry", "name": "Hub to Left Atrium"},
+    {"id": "WhitePalaceLeftWingMid", "name": "Left Atrium 1"},
+    {"id": "WhitePalaceAtrium", "name": "Left Atrium 2"},
+    {"id": "WhitePalaceRightEntry", "name": "Hub to Right Atrium"},
+    {"id": "WhitePalaceAtrium", "name": "Right Atrium"},
+    {"id": "WhitePalaceTopEntry", "name": "Hub to Balcony"},
+    {"id": "WhitePalaceTopClimb", "name": "Balcony 1"},
+    {"id": "WhitePalaceTopLeverRoom", "name": "Balcony 2"},
+    {"id": "WhitePalaceTopLastPlats", "name": "Balcony 3"},
+    {"id": "WhitePalaceThroneRoom", "name": "Balcony 4"},
+    {"id": "Kingsoul", "name": "Throne Room"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight",
+  "pauseOnMainMenu": true
 }

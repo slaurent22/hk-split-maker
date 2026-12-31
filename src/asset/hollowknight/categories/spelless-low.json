@@ -1,42 +1,22 @@
 {
-    "categoryName": "Low% Spelless",
-    "splits": [
-        {
-            "id": "GruzMother"
-        },
-        {
-            "id": "Mask1"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "Hegemol"
-        },
-        {
-            "id": "BlackKnight"
-        },
-        {
-            "id": "Lurien"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "Uumuu"
-        },
-        {
-            "id": "Monomon"
-        }
-    ],
-    "endTriggeringAutosplit": false,
-    "endingSplit": {
-        "name": "Hollow Knight",
-        "icon": "HollowKnightBoss"
-    },
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "Low% Spelless",
+  "splits": [
+    {"id": "GruzMother"},
+    {"id": "Mask1"},
+    {"id": "DreamNail"},
+    {"id": "MantisClaw"},
+    {"id": "Hegemol"},
+    {"id": "BlackKnight"},
+    {"id": "Lurien"},
+    {"id": "CrystalHeart"},
+    {"id": "Uumuu"},
+    {"id": "Monomon"}
+  ],
+  "endTriggeringAutosplit": false,
+  "endingSplit": {
+    "name": "Hollow Knight",
+    "icon": "HollowKnightBoss"
+  },
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }

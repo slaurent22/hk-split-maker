@@ -1,80 +1,32 @@
 {
-    "categoryName": "Firewood%",
-    "splits": [
-        {
-            "id": "StartNewGame"
-        },
-        {
-            "id": "MossMotherTrans"
-        },
-        {
-            "id": "SilkSpearTrans"
-        },
-        {
-            "id": "MarrowBell"
-        },
-        {
-            "id": "-EnterHuntersMarch"
-        },
-        {
-            "id": "-SavedFleaHuntersMarch"
-        },
-        {
-            "id": "HuntersMarchPostMiddleArenaTransition"
-        },
-        {
-            "id": "-Skarrgard2"
-        },
-        {
-            "id": "-SavedFleaDeepDocksSprint"
-        },
-        {
-            "id": "SwiftStepTrans"
-        },
-        {
-            "id": "-DeepDocksStation"
-        },
-        {
-            "id": "SavedFleaDeepDocksBellway"
-        },
-        {
-            "id": "-BoneBottomSimpleKey"
-        },
-        {
-            "id": "-BellwayTrans",
-            "name": "Bellway To Deep Docks"
-        },
-        {
-            "id": "Flintslate"
-        },
-        {
-            "id": "-EnterFarFields"
-        },
-        {
-            "id": "SavedFleaFarFieldsTrap"
-        },
-        {
-            "id": "-BellwayTrans",
-            "name": "Bellway To Marrow"
-        },
-        {
-            "id": "SavedFleaMarrow"
-        },
-        {
-            "id": "-CaravanTroupeGreymoor"
-        },
-        {
-            "id": "EnterShellwood"
-        },
-        {
-            "id": "-SisterSplinterEncountered"
-        },
-        {
-            "id": "SisterSplinter"
-        }
-    ],
-    "gameName": "Hollow Knight: Silksong Category Extensions",
-    "variables": {
-        "Firewood% Subcategory": "No Major Glitches"
-    }
+  "categoryName": "Firewood%",
+  "splits": [
+    {"id": "StartNewGame"},
+    {"id": "MossMotherTrans"},
+    {"id": "SilkSpearTrans"},
+    {"id": "MarrowBell"},
+    {"id": "-EnterHuntersMarch"},
+    {"id": "-SavedFleaHuntersMarch"},
+    {"id": "HuntersMarchPostMiddleArenaTransition"},
+    {"id": "-Skarrgard2"},
+    {"id": "-SavedFleaDeepDocksSprint"},
+    {"id": "SwiftStepTrans"},
+    {"id": "-DeepDocksStation"},
+    {"id": "SavedFleaDeepDocksBellway"},
+    {"id": "-BoneBottomSimpleKey"},
+    {"id": "-BellwayTrans", "name": "Bellway To Deep Docks"},
+    {"id": "Flintslate"},
+    {"id": "-EnterFarFields"},
+    {"id": "SavedFleaFarFieldsTrap"},
+    {"id": "-BellwayTrans", "name": "Bellway To Marrow"},
+    {"id": "SavedFleaMarrow"},
+    {"id": "-CaravanTroupeGreymoor"},
+    {"id": "EnterShellwood"},
+    {"id": "-SisterSplinterEncountered"},
+    {"id": "SisterSplinter"}
+  ],
+  "gameName": "Hollow Knight: Silksong Category Extensions",
+  "variables": {
+    "Firewood% Subcategory": "No Major Glitches"
+  }
 }

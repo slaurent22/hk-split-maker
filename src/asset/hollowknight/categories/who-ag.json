@@ -1,17 +1,13 @@
 {
-    "categoryName": "Who%",
-    "splits": [
-        {
-            "id": "BenchAny"
-        },
-        {
-            "id": "GrubQueensGardensUpper"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "variables": {
-        "Who% Glitch": "All Glitches"
-    },
-    "pauseOnMainMenu": false
+  "categoryName": "Who%",
+  "splits": [
+    {"id": "BenchAny"},
+    {"id": "GrubQueensGardensUpper"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "variables": {
+    "Who% Glitch": "All Glitches"
+  },
+  "pauseOnMainMenu": false
 }

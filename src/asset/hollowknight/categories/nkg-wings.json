@@ -1,106 +1,36 @@
 {
-    "categoryName": "NKG%",
-    "splits": [
-        {
-            "id": "VengefulSpirit"
-        },
-        {
-            "id": "EnterGreenpath"
-        },
-        {
-            "id": "MothwingCloak"
-        },
-        {
-            "id": "NotchShrumalOgres"
-        },
-        {
-            "id": "MantisClaw"
-        },
-        {
-            "id": "BlueLake"
-        },
-        {
-            "id": "DreamNail"
-        },
-        {
-            "id": "NightmareLantern",
-            "name": "[1U] %s"
-        },
-        {
-            "id": "Grimmchild",
-            "name": "[2U] %s"
-        },
-        {
-            "id": "Flame1",
-            "name": "(Seal) Greenpath Flame"
-        },
-        {
-            "id": "GorgeousHusk",
-            "name": "[1D] %s"
-        },
-        {
-            "id": "Lemm2"
-        },
-        {
-            "id": "StoreroomsStation"
-        },
-        {
-            "id": "CrystalGuardian1",
-            "name": "[3U, 1U] (Lantern) %s"
-        },
-        {
-            "id": "CrystalHeart"
-        },
-        {
-            "id": "ElegantKey"
-        },
-        {
-            "id": "ShadeSoul",
-            "name": "[3U] %s"
-        },
-        {
-            "id": "Grimmchild2",
-            "name": "[2D, 1D ] %s"
-        },
-        {
-            "id": "Flame1",
-            "name": "King's Pass Flame"
-        },
-        {
-            "id": "Flame2",
-            "name": "Resting Grounds Flame"
-        },
-        {
-            "id": "Flame3",
-            "name": "[1U] Kingdom's Edge Flame"
-        },
-        {
-            "id": "TroupeMasterGrimm",
-            "name": "[2D] %s"
-        },
-        {
-            "id": "Flame1",
-            "name": "Ancient Basin Flame"
-        },
-        {
-            "id": "MonarchWings"
-        },
-        {
-            "id": "Flame2",
-            "name": "[2D] Fungal Core Flame"
-        },
-        {
-            "id": "BrummFlame"
-        },
-        {
-            "id": "EnterNKG",
-            "name": "Enter NKG"
-        },
-        {
-            "id": "NightmareKingGrimm"
-        }
-    ],
-    "endTriggeringAutosplit": true,
-    "gameName": "Hollow Knight Category Extensions",
-    "pauseOnMainMenu": true
+  "categoryName": "NKG%",
+  "splits": [
+    {"id": "VengefulSpirit"},
+    {"id": "EnterGreenpath"},
+    {"id": "MothwingCloak"},
+    {"id": "NotchShrumalOgres"},
+    {"id": "MantisClaw"},
+    {"id": "BlueLake"},
+    {"id": "DreamNail"},
+    {"id": "NightmareLantern", "name": "[1U] %s"},
+    {"id": "Grimmchild", "name": "[2U] %s"},
+    {"id": "Flame1", "name": "(Seal) Greenpath Flame"},
+    {"id": "GorgeousHusk", "name": "[1D] %s"},
+    {"id": "Lemm2"},
+    {"id": "StoreroomsStation"},
+    {"id": "CrystalGuardian1", "name": "[3U, 1U] (Lantern) %s"},
+    {"id": "CrystalHeart"},
+    {"id": "ElegantKey"},
+    {"id": "ShadeSoul", "name": "[3U] %s"},
+    {"id": "Grimmchild2", "name": "[2D, 1D ] %s"},
+    {"id": "Flame1", "name": "King's Pass Flame"},
+    {"id": "Flame2", "name": "Resting Grounds Flame"},
+    {"id": "Flame3", "name": "[1U] Kingdom's Edge Flame"},
+    {"id": "TroupeMasterGrimm", "name": "[2D] %s"},
+    {"id": "Flame1", "name": "Ancient Basin Flame"},
+    {"id": "MonarchWings"},
+    {"id": "Flame2", "name": "[2D] Fungal Core Flame"},
+    {"id": "BrummFlame"},
+    {"id": "EnterNKG", "name": "Enter NKG"},
+    {"id": "NightmareKingGrimm"}
+  ],
+  "endTriggeringAutosplit": true,
+  "gameName": "Hollow Knight Category Extensions",
+  "pauseOnMainMenu": true
 }
