@@ -62,7 +62,7 @@ export default function OffsetPill({
           onKeyDown={onKeyDown}
           pattern="\d{2}:\d{2}:\d{2}(\.\d{1,7})?"
           ref={inputRef}
-          title="Use the format 00:00:00 or 00:00:00.0000000"
+          title="Use the format xx:xx:xx or xx:xx:xx.x (up to 7 decimal places)"
           value={draft ?? offset}
         />
       </label>
