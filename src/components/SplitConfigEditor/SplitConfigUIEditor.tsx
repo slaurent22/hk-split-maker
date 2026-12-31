@@ -90,7 +90,7 @@ export default function SplitConfigUIEditor({
             </>
           )}
           {hasSplits(config) ? (
-            <>
+            <div>
               <AddAutosplit
                 index={-1}
                 label="Add split at the start"
@@ -118,7 +118,7 @@ export default function SplitConfigUIEditor({
                   />
                 ))}
               </ReactSortable>
-            </>
+            </div>
           ) : (
             <AddFirstAutosplit onChange={onChange} parsedConfig={config} />
           )}
