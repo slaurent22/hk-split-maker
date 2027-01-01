@@ -18,7 +18,7 @@ export function getNameAndGroup({
 
   switch (id) {
     case "AspidHunter":
-      return ["Aspid Arena", qualifier];
+      return ["Aspid Arena", "Enemy"];
     case "ColosseumBronze":
       return ["Trial of the Warrior", qualifier];
     case "ColosseumGold":
@@ -34,7 +34,7 @@ export function getNameAndGroup({
     case "HollowKnightDreamnail":
       return ["Hollow Knight", qualifier];
     case "HuskMiner":
-      return ["Myla", qualifier];
+      return ["Myla", "Enemy"];
     case "MegaMossCharger":
       return ["Massive Moss Charger", qualifier];
     case "NightmareLanternDestroyed":
@@ -56,7 +56,7 @@ export function getNameAndGroup({
     case "WhiteFragmentRight":
       return ["King Fragment", qualifier];
     case "Zote1":
-      return ["Vengefly King (Zote)", qualifier];
+      return ["Vengefly King (Zote)", "Boss"];
     case "TransShadeSoul":
       return ["Shade Soul Exit", qualifier];
     case "TransMapCrossroads":
@@ -107,7 +107,7 @@ export function getNameAndGroup({
     case "QueensGardensEntry":
       return ["Enter Queen's Gardens", qualifier];
     case "PathOfPainEntry":
-      return ["Enter Path of Pain", qualifier];
+      return ["Enter Path of Pain", "Transition"];
     case "RadianceBoss":
     case "HollowKnightBoss":
       return [name, "Practice"];
@@ -179,6 +179,7 @@ export function getNameAndGroup({
     case "Killed":
     case "Mini Boss":
       return [name, "Enemy"];
+    case "Ore":
     case "Obtain":
       if (DREAM_NAIL_REGEX.test(name)) {
         return [name, "Essence"];
