@@ -14,9 +14,14 @@ export function TooltipHost(): ReactNode {
   );
 }
 
+interface TooltipAttributes {
+  "data-tooltip-content"?: string;
+  "data-tooltip-id"?: string;
+}
+
 interface Props {
   // biome-ignore lint/style/noRestrictedTypes: needs to be a proper element to clone and attach props
-  children: ReactElement;
+  children: ReactElement<TooltipAttributes>;
   content: string;
 }
 
