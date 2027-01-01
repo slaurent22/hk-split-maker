@@ -713,15 +713,12 @@ export async function createILPack(
   game: Game,
   includeIcons: boolean,
 ): Promise<{
-  output: Array<string>;
-  outputNames: Array<string>;
+  files: Array<{ content: string; name: string }>;
   zipName: string;
 }> {
   if (!config) {
     throw new Error("Invalid app state, splitConfig missing");
   }
-  const outputLss = [];
-  const outputNames = [];
 
   const configTemplate: Config = {
     categoryName: `${config.categoryName} ILs`,
@@ -741,8 +738,20 @@ export async function createILPack(
   // when time ends on credits, every split is followed by one more segment
   const addEndingSplit =
     game === "hollowknight" && !config.endTriggeringAutosplit;
-  for (let i = 0; i < config.splits.length; i++) {
-    const currentSplit = config.splits[i];
+
+  const pending: Array<Promise<{ name: string; content: string }>> = [];
+
+  function addFile(id: string): void {
+    const name = `${String(pending.length).padStart(3, "0")}_${id}.lss`;
+    const xml = createSplitsXml(
+      structuredClone(configTemplate),
+      game,
+      includeIcons,
+    );
+    pending.push(xml.then((content) => ({ content, name })));
+  }
+
+  for (const [i, currentSplit] of config.splits.entries()) {
     configTemplate.splits.push(currentSplit);
 
     if (currentSplit.id.startsWith("-")) {
@@ -757,15 +766,12 @@ export async function createILPack(
       );
     }
     if (!(game === "silksong" && i === 0)) {
-      outputLss.push(
-        createSplitsXml(structuredClone(configTemplate), game, includeIcons),
-      );
-      outputNames.push(currentSplit.id);
+      addFile(currentSplit.id);
     }
 
     // set up for next iteration
     configTemplate.splits = [];
-    configTemplate.startTriggeringAutosplit = config.splits[i].id;
+    configTemplate.startTriggeringAutosplit = currentSplit.id;
   }
 
   if (addEndingSplit) {
@@ -774,21 +780,10 @@ export async function createILPack(
       name: config.endingSplit?.name ?? "End",
     });
 
-    outputLss.push(
-      createSplitsXml(structuredClone(configTemplate), game, includeIcons),
-    );
-    outputNames.push("EndingSplit");
+    addFile("EndingSplit");
   }
 
-  const output = await Promise.all(outputLss);
-
-  for (let i = 0; i < outputNames.length; i++) {
-    const formattedCount = String(i).padStart(3, "0");
-    outputNames[i] = `${formattedCount}_${outputNames[i]}.lss`;
-  }
-
-  const splitName = buildSplitsFileName(config);
-  const zipName = `${splitName}_il_pack.zip`;
-
-  return { output, outputNames, zipName };
+  const files = await Promise.all(pending);
+  const zipName = `${buildSplitsFileName(config)}_il_pack.zip`;
+  return { files, zipName };
 }

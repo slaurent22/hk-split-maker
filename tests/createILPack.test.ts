@@ -1,6 +1,10 @@
 import { describe, expect, test, vi } from "vitest";
+import type { Game } from "../src/lib/game-param.ts";
 import type { Config } from "../src/lib/lss.ts";
-import { createILPack, importSplitsXml } from "../src/lib/lss.ts";
+import {
+  createILPack as _createILPack,
+  importSplitsXml,
+} from "../src/lib/lss.ts";
 
 const pop = {
   categoryName: "Path of Pain",
@@ -21,6 +25,21 @@ const pop = {
 vi.mock("../src/lib/image-util", () => ({
   createLiveSplitIconData: async (url: string) => `icon:${url}`,
 }));
+
+async function createILPack(
+  config: Config | null,
+  game: Game,
+  includeIcons: boolean,
+): Promise<{
+  output: Array<string>;
+  outputNames: Array<string>;
+  zipName: string;
+}> {
+  const { files, zipName } = await _createILPack(config, game, includeIcons);
+  const output = files.map(({ content }) => content);
+  const outputNames = files.map(({ name }) => name);
+  return { output, outputNames, zipName };
+}
 
 const hkSplits = [
   { id: "BenchAny" },

@@ -17,15 +17,11 @@ export default async function downloadILs({
   includeIcons,
 }: DownloadILsArgs): Promise<boolean> {
   try {
-    const { output, outputNames, zipName } = await createILPack(
-      config,
-      game,
-      includeIcons,
-    );
+    const { files, zipName } = await createILPack(config, game, includeIcons);
 
     const zipContents: Record<string, Uint8Array> = {};
-    for (let i = 0; i < output.length; i++) {
-      zipContents[outputNames[i]] = strToU8(output[i]);
+    for (const { name, content } of files) {
+      zipContents[name] = strToU8(content);
     }
 
     const zippedData = await zipAsync(zipContents);
