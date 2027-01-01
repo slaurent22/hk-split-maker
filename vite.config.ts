@@ -4,16 +4,19 @@ import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
-function git(command: string): string {
-  return execSync(`git ${command}`, { encoding: "utf8" }).trim();
+function gitVersion(): string {
+  try {
+    return execSync("git describe --always", { encoding: "utf8" }).trim();
+  } catch {
+    return "unknown";
+  }
 }
 
 export default defineConfig(() => {
-  process.env.VITE_GIT_VERSION = git("describe --always");
+  process.env.VITE_GIT_VERSION = gitVersion();
 
   return {
     build: {
-      outDir: "dist",
       sourcemap: true,
     },
     plugins: [react(), tailwindcss()],
