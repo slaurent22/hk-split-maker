@@ -19,6 +19,11 @@ export default function CategoryHeader({
   parsedConfig,
   onChange,
 }: Props): ReactNode {
+  const variableValues = Object.values(parsedConfig.variables ?? {});
+  let variableDisplay = "";
+  if (variableValues.length > 0) {
+    variableDisplay = `(${variableValues.join(", ")})`;
+  }
   return (
     <div className="flex w-full flex-col gap-2">
       <h2>
@@ -41,6 +46,7 @@ export default function CategoryHeader({
           value={parsedConfig.categoryName ?? ""}
         />
       </h2>
+      <span className={disabled ? "opacity-50" : ""}>{variableDisplay}</span>
     </div>
   );
 }
