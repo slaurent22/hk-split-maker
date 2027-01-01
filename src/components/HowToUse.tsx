@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
 import { LuCircleHelp } from "react-icons/lu";
-import { useCurrentGame } from "../hooks";
-import type { ModalAPI } from "../hooks/useModal";
-import type { Game } from "../lib/game-param";
-import Button from "./Buttons/Button";
-import ExternalLink from "./ExternalLink";
+import { useCurrentGame } from "../hooks/index.ts";
+import type { ModalAPI } from "../hooks/useModal.tsx";
+import type { Game } from "../lib/game-param.ts";
+import Button from "./Buttons/Button.tsx";
+import ExternalLink from "./ExternalLink.tsx";
 
 const SPLITS_LINK: Record<Game, { href: string; text: string }> = {
   hollowknight: {

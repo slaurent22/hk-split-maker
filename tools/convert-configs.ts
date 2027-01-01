@@ -1,6 +1,6 @@
 import { readdir } from "node:fs/promises";
 // import type { Game } from "../src/lib/game-param.ts";
-import { convertConfig2 } from "./convert-config";
+import { convertConfig2 } from "./convert-config.ts";
 
 // async function convertFolder(folder: string, game: Game): Promise<Array<void>> {
 //   const files = await readdir(folder);

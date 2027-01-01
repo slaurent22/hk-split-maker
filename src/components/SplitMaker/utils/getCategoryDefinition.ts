@@ -1,7 +1,7 @@
 import type {
   CategoryDefinition,
   CategoryDirectory,
-} from "../../../lib/categories";
+} from "../../../lib/categories.ts";
 
 export default function getCategoryDefinition(
   categories: CategoryDirectory,

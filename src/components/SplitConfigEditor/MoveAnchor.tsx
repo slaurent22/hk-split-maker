@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { LuGripVertical } from "react-icons/lu";
-import Tooltip from "../Tooltip";
+import Tooltip from "../Tooltip.tsx";
 
 export default function MoveAnchor(): ReactNode {
   return (

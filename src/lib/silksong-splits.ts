@@ -1,4 +1,4 @@
-import type { SplitDefinition } from "./splits-shared";
+import type { SplitDefinition } from "./splits-shared.ts";
 
 const DESCRIPTION_NAME_REGEX = /(?<name>.+)\s+\((?<qualifier>.+)\)/u;
 

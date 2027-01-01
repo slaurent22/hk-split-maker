@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import type { ContainerProps, GroupBase } from "react-select";
 import { components } from "react-select";
-import ExternalLink from "../ExternalLink";
-import type { CategoryOption } from "./category-select-util";
+import ExternalLink from "../ExternalLink.tsx";
+import type { CategoryOption } from "./category-select-util.ts";
 
 export default function CategorySelectSelectContainer<
   IsMulti extends boolean = false,

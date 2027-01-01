@@ -1,8 +1,8 @@
 import type { FocusEvent, KeyboardEvent, ReactNode } from "react";
 import { useState } from "react";
 import { LuTag } from "react-icons/lu";
-import type { Config } from "../../lib/lss";
-import Tooltip from "../Tooltip";
+import type { Config } from "../../lib/lss.ts";
+import Tooltip from "../Tooltip.tsx";
 
 // In a custom name, %s stands for the split's default name
 const PLACEHOLDER = "%s";

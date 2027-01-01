@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
-import type { Config } from "../src/lib/lss";
-import { buildSplitsFileName } from "../src/lib/lss";
+import type { Config } from "../src/lib/lss.ts";
+import { buildSplitsFileName } from "../src/lib/lss.ts";
 
 const config: Config = {
   categoryName: "Category Name",

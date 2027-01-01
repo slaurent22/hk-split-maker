@@ -1,1 +1,1 @@
-export { default } from "./CategorySelect";
+export { default } from "./CategorySelect.tsx";

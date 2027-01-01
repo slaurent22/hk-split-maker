@@ -1,9 +1,9 @@
 import type { Dispatch, SetStateAction } from "react";
-import type { ModalAPI } from "../../../hooks/useModal";
-import type { CategoryDirectory } from "../../../lib/categories";
-import { getCategoryConfigJSON } from "../../../lib/categories";
-import type { Game } from "../../../lib/game-param";
-import getCategoryDefinition from "./getCategoryDefinition";
+import type { ModalAPI } from "../../../hooks/useModal.tsx";
+import type { CategoryDirectory } from "../../../lib/categories.ts";
+import { getCategoryConfigJSON } from "../../../lib/categories.ts";
+import type { Game } from "../../../lib/game-param.ts";
+import getCategoryDefinition from "./getCategoryDefinition.ts";
 
 interface LoadBuiltinOptions {
   builtin: string | undefined;

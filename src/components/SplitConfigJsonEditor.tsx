@@ -5,11 +5,11 @@ import type { Monaco, OnChange, OnMount } from "@monaco-editor/react";
 import Editor, { useMonaco } from "@monaco-editor/react";
 import type { ReactNode } from "react";
 import { useCallback, useEffect } from "react";
-import { useCurrentGame } from "../hooks";
-import HKSplitConfigSchema from "../schema/hollowknight/splits.schema";
-import SSSplitConfigSchema from "../schema/silksong/splits.schema";
-import EditorLoading from "./EditorLoading";
-import { LABELS } from "./labels";
+import { useCurrentGame } from "../hooks/index.ts";
+import HKSplitConfigSchema from "../schema/hollowknight/splits.schema.ts";
+import SSSplitConfigSchema from "../schema/silksong/splits.schema.ts";
+import EditorLoading from "./EditorLoading.tsx";
+import { LABELS } from "./labels.ts";
 
 type SplitConfigSchema =
   typeof HKSplitConfigSchema | typeof SSSplitConfigSchema;

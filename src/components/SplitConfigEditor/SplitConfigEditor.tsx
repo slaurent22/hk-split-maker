@@ -3,19 +3,21 @@ import type { editor } from "monaco-editor";
 import type { ReactNode } from "react";
 import { lazy, Suspense, useRef } from "react";
 import { Tab, TabList, TabPanel, Tabs } from "react-tabs";
-import { useCurrentGame } from "../../hooks";
-import { cn } from "../../lib/cn";
-import type { Config } from "../../lib/lss";
-import EditorLoading from "../EditorLoading";
-import { LABELS } from "../labels";
-import { stringifyConfig } from "../SplitMaker/utils/stringifyConfig";
-import tryParseConfig from "../SplitMaker/utils/tryParseConfig";
-import OffsetPill from "./OffsetPill";
-import SplitConfigUIEditor from "./SplitConfigUIEditor";
-import SplitSelect from "./SplitSelect";
-import type { SplitOption } from "./SplitSelectOption";
+import { useCurrentGame } from "../../hooks/index.ts";
+import { cn } from "../../lib/cn.ts";
+import type { Config } from "../../lib/lss.ts";
+import EditorLoading from "../EditorLoading.tsx";
+import { LABELS } from "../labels.ts";
+import { stringifyConfig } from "../SplitMaker/utils/stringifyConfig.ts";
+import tryParseConfig from "../SplitMaker/utils/tryParseConfig.ts";
+import OffsetPill from "./OffsetPill.tsx";
+import SplitConfigUIEditor from "./SplitConfigUIEditor.tsx";
+import SplitSelect from "./SplitSelect.tsx";
+import type { SplitOption } from "./SplitSelectOption.tsx";
 
-const SplitConfigJsonEditor = lazy(() => import("../SplitConfigJsonEditor"));
+const SplitConfigJsonEditor = lazy(
+  () => import("../SplitConfigJsonEditor.tsx"),
+);
 
 interface Props {
   isGeneratingSplits: boolean;

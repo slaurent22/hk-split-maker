@@ -1,6 +1,6 @@
-import icons from "../../asset/silksong/icons/icons";
-import { ssParseSplitsDefinitions } from "../../lib/splits";
-import type { SplitDefinition } from "../../lib/splits-shared";
+import icons from "../../asset/silksong/icons/icons.ts";
+import { ssParseSplitsDefinitions } from "../../lib/splits.ts";
+import type { SplitDefinition } from "../../lib/splits-shared.ts";
 import SplitConfigSchemaSource from "./splits.schema.json";
 
 const SPLITS: Array<SplitDefinition> = [...ssParseSplitsDefinitions().values()];

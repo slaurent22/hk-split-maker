@@ -1,9 +1,9 @@
 import { strToU8 } from "fflate";
 import saveAs from "file-saver";
-import type { Game } from "../../../lib/game-param";
-import type { Config } from "../../../lib/lss";
-import { createILPack } from "../../../lib/lss";
-import zipAsync from "../../../lib/zip-async";
+import type { Game } from "../../../lib/game-param.ts";
+import type { Config } from "../../../lib/lss.ts";
+import { createILPack } from "../../../lib/lss.ts";
+import zipAsync from "../../../lib/zip-async.ts";
 
 interface DownloadILsArgs {
   config: Config;

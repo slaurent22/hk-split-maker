@@ -5,29 +5,29 @@ import { useSearchParams } from "react-router-dom";
 import hollowKnight from "../../asset/image/hollowknight.png";
 import logo from "../../asset/image/logo.png";
 import silksong from "../../asset/image/silksong.png";
-import type { ModalAPI } from "../../hooks/useModal";
+import type { ModalAPI } from "../../hooks/useModal.tsx";
 import type { CategoryDefinition } from "../../lib/categories.ts";
 import { getCategoryDirectory } from "../../lib/categories.ts";
-import { cn } from "../../lib/cn";
+import { cn } from "../../lib/cn.ts";
 import type { Game } from "../../lib/game-param.ts";
 import { DEFAULT_GAME, parseGameParam } from "../../lib/game-param.ts";
-import { buildSplitsFileName } from "../../lib/lss";
+import { buildSplitsFileName } from "../../lib/lss.ts";
 import Button from "../Buttons/Button.tsx";
 import CommitMessage from "../CommitMessage.tsx";
 import ExternalLink from "../ExternalLink.tsx";
-import HowToUse from "../HowToUse";
+import HowToUse from "../HowToUse.tsx";
 import type { RadioCardOption } from "../RadioCardGroup.tsx";
 import RadioCardGroup from "../RadioCardGroup.tsx";
-import downloadILs from "./utils/downloadILs";
-import downloadSplits from "./utils/downloadSplits";
-import generateLss from "./utils/generateLss";
-import generateShareUrl from "./utils/generateShareUrl";
-import getCategoryDefinition from "./utils/getCategoryDefinition";
-import getInitialConfigJSON from "./utils/getInitialConfigJSON";
-import onImportGenerator from "./utils/onImportGenerator";
-import tryParseConfig from "./utils/tryParseConfig";
+import downloadILs from "./utils/downloadILs.ts";
+import downloadSplits from "./utils/downloadSplits.ts";
+import generateLss from "./utils/generateLss.ts";
+import generateShareUrl from "./utils/generateShareUrl.ts";
+import getCategoryDefinition from "./utils/getCategoryDefinition.ts";
+import getInitialConfigJSON from "./utils/getInitialConfigJSON.ts";
+import onImportGenerator from "./utils/onImportGenerator.ts";
+import tryParseConfig from "./utils/tryParseConfig.ts";
 
-const CategorySelect = lazy(() => import("../CategorySelect"));
+const CategorySelect = lazy(() => import("../CategorySelect/index.ts"));
 
 const GAMES: Array<RadioCardOption> = [
   {

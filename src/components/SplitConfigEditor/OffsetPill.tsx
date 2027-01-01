@@ -1,9 +1,9 @@
 import type { ChangeEvent, FocusEvent, KeyboardEvent, ReactNode } from "react";
 import { useRef, useState } from "react";
 import { LuPencil } from "react-icons/lu";
-import type { Config } from "../../lib/lss";
-import { DEFAULT_OFFSET } from "../../lib/lss";
-import Tooltip from "../Tooltip";
+import type { Config } from "../../lib/lss.ts";
+import { DEFAULT_OFFSET } from "../../lib/lss.ts";
+import Tooltip from "../Tooltip.tsx";
 
 interface Props {
   disabled: boolean;

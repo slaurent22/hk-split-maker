@@ -2,9 +2,9 @@ import { describe, expect, test } from "vitest";
 import {
   getCategoryConfigJSON,
   getCategoryDirectory,
-} from "../src/lib/categories";
-import { VALID_GAMES } from "../src/lib/game-param";
-import type { Split } from "../src/lib/lss";
+} from "../src/lib/categories.ts";
+import { VALID_GAMES } from "../src/lib/game-param.ts";
+import type { Split } from "../src/lib/lss.ts";
 
 const cases = VALID_GAMES.flatMap((game) =>
   Object.values(getCategoryDirectory(game))

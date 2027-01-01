@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { LuInfo } from "react-icons/lu";
 import type { GroupBase, OptionProps } from "react-select";
 import { components } from "react-select";
-import Tooltip from "../Tooltip";
+import Tooltip from "../Tooltip.tsx";
 
 export interface SplitOption {
   group: string;

@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
 import { LuCirclePlus } from "react-icons/lu";
-import { useCurrentGame } from "../../hooks";
-import type { Config } from "../../lib/lss";
-import Tooltip from "../Tooltip";
+import { useCurrentGame } from "../../hooks/index.ts";
+import type { Config } from "../../lib/lss.ts";
+import Tooltip from "../Tooltip.tsx";
 
 interface Props {
   index: number;

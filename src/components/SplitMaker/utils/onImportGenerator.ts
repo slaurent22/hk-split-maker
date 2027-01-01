@@ -1,9 +1,9 @@
 import type { ChangeEvent, Dispatch, SetStateAction } from "react";
-import type { ModalAPI } from "../../../hooks/useModal";
-import type { Game } from "../../../lib/game-param";
-import type { Config } from "../../../lib/lss";
-import { importSplitsXml } from "../../../lib/lss";
-import { stringifyConfig } from "./stringifyConfig";
+import type { ModalAPI } from "../../../hooks/useModal.tsx";
+import type { Game } from "../../../lib/game-param.ts";
+import type { Config } from "../../../lib/lss.ts";
+import { importSplitsXml } from "../../../lib/lss.ts";
+import { stringifyConfig } from "./stringifyConfig.ts";
 
 interface OnImportOptions {
   game: Game;

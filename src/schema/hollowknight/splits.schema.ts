@@ -1,6 +1,6 @@
-import icons from "../../asset/hollowknight/icons/icons";
-import { hkParseSplitsDefinitions } from "../../lib/splits";
-import type { SplitDefinition } from "../../lib/splits-shared";
+import icons from "../../asset/hollowknight/icons/icons.ts";
+import { hkParseSplitsDefinitions } from "../../lib/splits.ts";
+import type { SplitDefinition } from "../../lib/splits-shared.ts";
 import SplitConfigSchemaSource from "./splits.schema.json";
 
 const SPLITS: Array<SplitDefinition> = [...hkParseSplitsDefinitions().values()];

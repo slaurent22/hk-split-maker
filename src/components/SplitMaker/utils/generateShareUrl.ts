@@ -1,7 +1,7 @@
 import type { SetURLSearchParams } from "react-router-dom";
-import type { ModalAPI } from "../../../hooks/useModal";
-import type { Game } from "../../../lib/game-param";
-import tryParseConfig from "./tryParseConfig";
+import type { ModalAPI } from "../../../hooks/useModal.tsx";
+import type { Game } from "../../../lib/game-param.ts";
+import tryParseConfig from "./tryParseConfig.ts";
 
 interface GenerateShareUrlOptions {
   configInput: string;

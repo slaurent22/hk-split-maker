@@ -1,6 +1,6 @@
 import { describe, expect, test, vi } from "vitest";
-import type { Config } from "../src/lib/lss";
-import { createILPack, importSplitsXml } from "../src/lib/lss";
+import type { Config } from "../src/lib/lss.ts";
+import { createILPack, importSplitsXml } from "../src/lib/lss.ts";
 
 const pop = {
   categoryName: "Path of Pain",

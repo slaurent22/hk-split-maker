@@ -1,14 +1,14 @@
 import type { ReactNode } from "react";
 import type { ItemInterface } from "react-sortablejs";
 import { ReactSortable } from "react-sortablejs";
-import type { Game } from "../../lib/game-param";
-import type { Config, Split } from "../../lib/lss";
-import Loader from "../Loader";
-import AddAutosplit from "./AddAutosplit";
-import AddFirstAutosplit from "./AddFirstAutosplit";
-import EndTriggeringAutosplit from "./EndTriggeringAutosplit";
-import SingleAutosplitSelect from "./SingleAutosplitSelect";
-import StartTriggeringAutosplit from "./StartTriggeringAutosplit";
+import type { Game } from "../../lib/game-param.ts";
+import type { Config, Split } from "../../lib/lss.ts";
+import Loader from "../Loader.tsx";
+import AddAutosplit from "./AddAutosplit.tsx";
+import AddFirstAutosplit from "./AddFirstAutosplit.tsx";
+import EndTriggeringAutosplit from "./EndTriggeringAutosplit.tsx";
+import SingleAutosplitSelect from "./SingleAutosplitSelect.tsx";
+import StartTriggeringAutosplit from "./StartTriggeringAutosplit.tsx";
 
 type SplitIdItemInterface = ItemInterface & { split: Split };
 

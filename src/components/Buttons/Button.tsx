@@ -1,5 +1,5 @@
 import type { ReactNode, Ref } from "react";
-import { cn } from "../../lib/cn";
+import { cn } from "../../lib/cn.ts";
 
 interface Props {
   children: ReactNode;

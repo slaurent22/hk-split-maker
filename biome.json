@@ -139,6 +139,7 @@
                     "level": "error",
                     "options": { "ignoreRestSiblings": false }
                 },
+                "useImportExtensions": "error",
                 "useParseIntRadix": "error",
                 "useSingleJsDocAsterisk": "error"
             },

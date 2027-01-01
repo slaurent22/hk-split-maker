@@ -1,5 +1,5 @@
-import { stringifyConfig } from "./stringifyConfig";
-import tryParseConfig from "./tryParseConfig";
+import { stringifyConfig } from "./stringifyConfig.ts";
+import tryParseConfig from "./tryParseConfig.ts";
 
 interface ToggleAct1StartOptions {
   configInput: string;

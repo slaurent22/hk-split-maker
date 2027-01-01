@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
 import { LuX } from "react-icons/lu";
-import type { Config } from "../../lib/lss";
-import Tooltip from "../Tooltip";
+import type { Config } from "../../lib/lss.ts";
+import Tooltip from "../Tooltip.tsx";
 
 interface Props {
   index: number;

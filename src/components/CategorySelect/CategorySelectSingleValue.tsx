@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import type { GroupBase, SingleValueProps } from "react-select";
 import { components } from "react-select";
-import type { CategoryOption } from "./category-select-util";
-import SchyPicture from "./SchyPicture";
+import type { CategoryOption } from "./category-select-util.ts";
+import SchyPicture from "./SchyPicture.tsx";
 
 export default function CategorySelectSingleValue<
   IsMulti extends boolean = false,

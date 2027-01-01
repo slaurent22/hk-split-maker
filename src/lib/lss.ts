@@ -1,10 +1,10 @@
 import type { Document, Element } from "@xmldom/xmldom";
 import { DOMParser } from "@xmldom/xmldom";
-import type { Game } from "../lib/game-param";
-import { createLiveSplitIconData } from "./image-util";
-import { splitsFunctions } from "./splits";
-import type { SplitDefinition } from "./splits-shared";
-import type { XmlNode } from "./xml";
+import type { Game } from "../lib/game-param.ts";
+import { createLiveSplitIconData } from "./image-util.ts";
+import { splitsFunctions } from "./splits.ts";
+import type { SplitDefinition } from "./splits-shared.ts";
+import type { XmlNode } from "./xml.ts";
 import {
   boolParse,
   boolParseStrict,
@@ -16,7 +16,7 @@ import {
   getTextContentByTagName,
   serializeXml,
   textEl,
-} from "./xml";
+} from "./xml.ts";
 
 export interface Split {
   icon?: string;

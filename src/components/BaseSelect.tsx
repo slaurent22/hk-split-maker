@@ -8,7 +8,7 @@ import type {
   Theme,
 } from "react-select";
 import Select from "react-select";
-import ScrollToSelectedMenuList from "./ScrollToSelectedMenuList";
+import ScrollToSelectedMenuList from "./ScrollToSelectedMenuList.tsx";
 
 // https://coolors.co/06080f-091d66-040e33-061f78-071752
 const GROUP_COLORS: Record<string, string | undefined> = {

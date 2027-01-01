@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { useCallback, useState } from "react";
-import type { ModalState } from "../components/Modal";
+import type { ModalState } from "../components/Modal.tsx";
 
 type ShowConfirmOptions = Omit<
   Extract<ModalState, { kind: "confirm" }>,

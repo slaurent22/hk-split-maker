@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import type { GroupBase, OptionProps } from "react-select";
 import { components } from "react-select";
-import type { CategoryOption } from "./category-select-util";
-import RouteNotesLink from "./RouteNotesLink";
-import SchyPicture from "./SchyPicture";
+import type { CategoryOption } from "./category-select-util.ts";
+import RouteNotesLink from "./RouteNotesLink.tsx";
+import SchyPicture from "./SchyPicture.tsx";
 
 export default function CategorySelectOption<
   IsMulti extends boolean = false,

@@ -1,13 +1,13 @@
 import type { ReactNode } from "react";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import { useCurrentGame } from "../../hooks";
-import type { ModalAPI } from "../../hooks/useModal";
+import { useCurrentGame } from "../../hooks/index.ts";
+import type { ModalAPI } from "../../hooks/useModal.tsx";
 import { getCategoryDirectory } from "../../lib/categories.ts";
 import Loader from "../Loader.tsx";
-import getInitialConfigJSON from "./utils/getInitialConfigJSON";
-import loadBuiltin from "./utils/loadBuiltin";
-import onUserEditGenerator from "./utils/onUserEditGenerator";
+import getInitialConfigJSON from "./utils/getInitialConfigJSON.ts";
+import loadBuiltin from "./utils/loadBuiltin.ts";
+import onUserEditGenerator from "./utils/onUserEditGenerator.ts";
 
 const Configuration = lazy(() => import("./Configuration.tsx"));
 const InputPanel = lazy(() => import("./InputPanel.tsx"));

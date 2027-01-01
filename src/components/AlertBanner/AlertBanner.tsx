@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { LuX } from "react-icons/lu";
-import { cn } from "../../lib/cn";
-import ExternalLink from "../ExternalLink";
-import { useAlertBanner } from "./AlertBannerContext";
+import { cn } from "../../lib/cn.ts";
+import ExternalLink from "../ExternalLink.tsx";
+import { useAlertBanner } from "./AlertBannerContext.tsx";
 
 export default function AlertBanner(): ReactNode {
   const { isVisible, setIsVisible } = useAlertBanner();

@@ -1,12 +1,12 @@
 import memoize from "memoize";
-import HKIcons from "../asset/hollowknight/icons/icons";
+import HKIcons from "../asset/hollowknight/icons/icons.ts";
 import HKSplits from "../asset/hollowknight/splits.json";
-import SSIcons from "../asset/silksong/icons/icons";
+import SSIcons from "../asset/silksong/icons/icons.ts";
 import SSSplits from "../asset/silksong/splits.json";
-import type { Game } from "../lib/game-param";
-import { getNameAndGroup as hkGetNameAndGroup } from "./hollowknight-splits";
-import { getNameAndGroup as ssGetNameAndGroup } from "./silksong-splits";
-import type { SplitDefinition } from "./splits-shared";
+import type { Game } from "../lib/game-param.ts";
+import { getNameAndGroup as hkGetNameAndGroup } from "./hollowknight-splits.ts";
+import { getNameAndGroup as ssGetNameAndGroup } from "./silksong-splits.ts";
+import type { SplitDefinition } from "./splits-shared.ts";
 
 function getIconURLs(icons: Record<string, string>): Map<string, string> {
   const result = new Map<string, string>();

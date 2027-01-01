@@ -3,7 +3,7 @@ import {
   DEFAULT_GAME,
   parseGameParam,
   startupNavigator,
-} from "../src/lib/game-param";
+} from "../src/lib/game-param.ts";
 
 describe("parseGameParam", () => {
   test("should accept known games", () => {

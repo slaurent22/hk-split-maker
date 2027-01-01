@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import ExternalLink from "./ExternalLink";
+import ExternalLink from "./ExternalLink.tsx";
 
 export default function CommitMessage(): ReactNode {
   const commit = import.meta.env.VITE_GIT_VERSION;

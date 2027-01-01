@@ -1,5 +1,5 @@
 import JSON5 from "json5";
-import type { Config } from "../../../lib/lss";
+import type { Config } from "../../../lib/lss.ts";
 
 export default function tryParseConfig(configInput: string): Config | null {
   try {

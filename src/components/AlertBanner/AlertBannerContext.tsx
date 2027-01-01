@@ -9,7 +9,7 @@ import {
 import {
   SessionStorageKey,
   sessionStorageUtil,
-} from "../../lib/session-storage";
+} from "../../lib/session-storage.ts";
 
 interface AlertBannerContextType {
   isVisible: boolean;

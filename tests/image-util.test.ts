@@ -1,6 +1,6 @@
 import type { Mock } from "vitest";
 import { afterEach, describe, expect, test, vi } from "vitest";
-import { createLiveSplitIconData } from "../src/lib/image-util";
+import { createLiveSplitIconData } from "../src/lib/image-util.ts";
 
 const LIVESPLIT_FORMAT_HEADER =
   "AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAOw8A";

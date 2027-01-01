@@ -3,7 +3,7 @@ import { useCallback, useEffect, useId, useRef } from "react";
 import corner from "../asset/image/corner.svg";
 import modalBottom from "../asset/image/modal-bottom.png";
 import modalTop from "../asset/image/modal-top.png";
-import { cn } from "../lib/cn";
+import { cn } from "../lib/cn.ts";
 import Button from "./Buttons/Button.tsx";
 
 export type ModalState =

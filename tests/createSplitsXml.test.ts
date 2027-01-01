@@ -1,9 +1,9 @@
 import { describe, expect, test, vi } from "vitest";
-import type { Game } from "../src/lib/game-param";
-import { createLiveSplitIconData } from "../src/lib/image-util";
-import type { Config } from "../src/lib/lss";
-import { createSplitsXml } from "../src/lib/lss";
-import { splitsFunctions } from "../src/lib/splits";
+import type { Game } from "../src/lib/game-param.ts";
+import { createLiveSplitIconData } from "../src/lib/image-util.ts";
+import type { Config } from "../src/lib/lss.ts";
+import { createSplitsXml } from "../src/lib/lss.ts";
+import { splitsFunctions } from "../src/lib/splits.ts";
 
 vi.mock("../src/lib/image-util", () => ({
   createLiveSplitIconData: vi.fn(async (url: string) => `icon:${url}`),

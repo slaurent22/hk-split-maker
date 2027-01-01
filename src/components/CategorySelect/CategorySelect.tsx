@@ -5,13 +5,17 @@ import { createFilter } from "react-select";
 import type {
   CategoryDefinition,
   CategoryDirectory,
-} from "../../lib/categories";
-import BaseSelect from "../BaseSelect";
-import CategorySelectOption from "./CategorySelectOption";
-import CategorySelectSelectContainer from "./CategorySelectSelectContainer";
-import CategorySelectSingleValue from "./CategorySelectSingleValue";
-import type { CategoryOption } from "./category-select-util";
-import { defToOption, filterConfig, optionToDef } from "./category-select-util";
+} from "../../lib/categories.ts";
+import BaseSelect from "../BaseSelect.tsx";
+import CategorySelectOption from "./CategorySelectOption.tsx";
+import CategorySelectSelectContainer from "./CategorySelectSelectContainer.tsx";
+import CategorySelectSingleValue from "./CategorySelectSingleValue.tsx";
+import type { CategoryOption } from "./category-select-util.ts";
+import {
+  defToOption,
+  filterConfig,
+  optionToDef,
+} from "./category-select-util.ts";
 
 interface Props {
   data: CategoryDirectory;

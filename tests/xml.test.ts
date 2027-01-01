@@ -14,7 +14,7 @@ import {
   getTextContentByTagName,
   serializeXml,
   textEl,
-} from "../src/lib/xml";
+} from "../src/lib/xml.ts";
 
 const DECLARATION = '<?xml version="1.0" encoding="UTF-8"?>\n';
 

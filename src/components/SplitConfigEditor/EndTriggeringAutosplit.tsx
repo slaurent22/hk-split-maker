@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { LuFlag } from "react-icons/lu";
-import type { Config } from "../../lib/lss";
-import { useSplitOption } from "./SingleAutosplitSelect";
+import type { Config } from "../../lib/lss.ts";
+import { useSplitOption } from "./SingleAutosplitSelect.tsx";
 
 interface Props {
   disabled: boolean;

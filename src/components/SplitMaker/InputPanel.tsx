@@ -1,16 +1,16 @@
 import type { ReactNode } from "react";
 import { lazy, Suspense } from "react";
 import { LuInfo, LuListStart } from "react-icons/lu";
-import type { ModalAPI } from "../../hooks/useModal";
-import type { Game } from "../../lib/game-param";
-import Button from "../Buttons/Button";
-import EditorLoading from "../EditorLoading";
-import ExternalLink from "../ExternalLink";
-import { LABELS } from "../labels";
-import toggleAct1Start from "./utils/toggleAct1Start";
+import type { ModalAPI } from "../../hooks/useModal.tsx";
+import type { Game } from "../../lib/game-param.ts";
+import Button from "../Buttons/Button.tsx";
+import EditorLoading from "../EditorLoading.tsx";
+import ExternalLink from "../ExternalLink.tsx";
+import { LABELS } from "../labels.ts";
+import toggleAct1Start from "./utils/toggleAct1Start.ts";
 
 const SplitConfigEditor = lazy(
-  () => import("../SplitConfigEditor/SplitConfigEditor"),
+  () => import("../SplitConfigEditor/SplitConfigEditor.tsx"),
 );
 
 interface Props {

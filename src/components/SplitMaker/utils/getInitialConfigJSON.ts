@@ -1,7 +1,7 @@
-import { getCategoryConfigJSON } from "../../../lib/categories";
-import type { Game } from "../../../lib/game-param";
-import { stringifyConfig } from "./stringifyConfig";
-import tryParseConfig from "./tryParseConfig";
+import { getCategoryConfigJSON } from "../../../lib/categories.ts";
+import type { Game } from "../../../lib/game-param.ts";
+import { stringifyConfig } from "./stringifyConfig.ts";
+import tryParseConfig from "./tryParseConfig.ts";
 
 export default function getInitialConfigJSON(
   game: Game,

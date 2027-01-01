@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 import { useCallback } from "react";
 import { LuArrowLeftToLine, LuArrowRightToLine } from "react-icons/lu";
 import { cn } from "../../lib/cn.ts";
-import type { Config } from "../../lib/lss";
-import Tooltip from "../Tooltip";
+import type { Config } from "../../lib/lss.ts";
+import Tooltip from "../Tooltip.tsx";
 
 interface Props {
   index: number;

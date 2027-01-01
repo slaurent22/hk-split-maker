@@ -1,8 +1,8 @@
-import type { Game } from "../../../lib/game-param";
-import type { Config } from "../../../lib/lss";
-import { createSplitsXml, isAutosplitIdSubsplit } from "../../../lib/lss";
-import { splitsFunctions } from "../../../lib/splits";
-import tryParseConfig from "./tryParseConfig";
+import type { Game } from "../../../lib/game-param.ts";
+import type { Config } from "../../../lib/lss.ts";
+import { createSplitsXml, isAutosplitIdSubsplit } from "../../../lib/lss.ts";
+import { splitsFunctions } from "../../../lib/splits.ts";
+import tryParseConfig from "./tryParseConfig.ts";
 
 const OUTDATED_HOLLOWKNIGHT_BUILTINS: Set<string> = new Set([]);
 const OUTDATED_SILKSONG_BUILTINS = new Set(["te", "te-891"]);

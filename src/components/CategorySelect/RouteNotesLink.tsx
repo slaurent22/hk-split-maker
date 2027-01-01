@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import ExternalLink from "../ExternalLink";
+import ExternalLink from "../ExternalLink.tsx";
 
 interface Props {
   isSelected: boolean;

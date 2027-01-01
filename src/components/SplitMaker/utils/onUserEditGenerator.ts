@@ -1,6 +1,6 @@
 import type { Dispatch, SetStateAction } from "react";
 import type { SetURLSearchParams } from "react-router-dom";
-import type { Game } from "../../../lib/game-param";
+import type { Game } from "../../../lib/game-param.ts";
 
 interface OnUserEditOptions {
   game: Game;

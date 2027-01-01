@@ -1,1 +1,1 @@
-export { default } from "./SplitMaker";
+export { default } from "./SplitMaker.tsx";

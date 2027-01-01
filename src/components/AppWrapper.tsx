@@ -1,8 +1,8 @@
 import type { PropsWithChildren, ReactNode } from "react";
 import { useState } from "react";
 import { Navigate, useLocation, useSearchParams } from "react-router-dom";
-import { startupNavigator } from "../lib/game-param";
-import { TooltipHost } from "./Tooltip";
+import { startupNavigator } from "../lib/game-param.ts";
+import { TooltipHost } from "./Tooltip.tsx";
 
 export default function AppWrapper({ children }: PropsWithChildren): ReactNode {
   const [searchParams] = useSearchParams();

@@ -7,10 +7,10 @@ import type {
   SelectComponentsConfig,
   SingleValue,
 } from "react-select";
-import { useSplitsFunctions } from "../../hooks";
-import BaseSelect from "../BaseSelect";
-import type { SplitOption } from "./SplitSelectOption";
-import SplitSelectOption from "./SplitSelectOption";
+import { useSplitsFunctions } from "../../hooks/index.ts";
+import BaseSelect from "../BaseSelect.tsx";
+import type { SplitOption } from "./SplitSelectOption.tsx";
+import SplitSelectOption from "./SplitSelectOption.tsx";
 
 interface Props {
   autoFocus?: boolean;

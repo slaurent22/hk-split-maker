@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import { LuPlay } from "react-icons/lu";
-import type { Config } from "../../lib/lss";
-import { useSplitOption } from "./SingleAutosplitSelect";
-import SplitSelect from "./SplitSelect";
-import type { SplitOption } from "./SplitSelectOption";
+import type { Config } from "../../lib/lss.ts";
+import { useSplitOption } from "./SingleAutosplitSelect.tsx";
+import SplitSelect from "./SplitSelect.tsx";
+import type { SplitOption } from "./SplitSelectOption.tsx";
 
 interface Props {
   disabled: boolean;

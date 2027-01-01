@@ -1,23 +1,23 @@
 import type { ReactNode } from "react";
 import { useCallback, useState } from "react";
 import { LuPencil, LuPlay } from "react-icons/lu";
-import { useCurrentGame } from "../../hooks";
-import { cn } from "../../lib/cn";
-import type { Config, Split } from "../../lib/lss";
-import { SUB_SPLIT_RE } from "../../lib/lss";
+import { useCurrentGame } from "../../hooks/index.ts";
+import { cn } from "../../lib/cn.ts";
+import type { Config, Split } from "../../lib/lss.ts";
+import { SUB_SPLIT_RE } from "../../lib/lss.ts";
 import {
   hkParseSplitsDefinitions,
   ssParseSplitsDefinitions,
-} from "../../lib/splits";
-import Tooltip from "../Tooltip";
-import AddAutosplit from "./AddAutosplit";
-import DeleteAutosplit from "./DeleteAutosplit";
-import MoveAnchor from "./MoveAnchor";
-import RenameSplit from "./RenameSplit";
+} from "../../lib/splits.ts";
+import Tooltip from "../Tooltip.tsx";
+import AddAutosplit from "./AddAutosplit.tsx";
+import DeleteAutosplit from "./DeleteAutosplit.tsx";
+import MoveAnchor from "./MoveAnchor.tsx";
+import RenameSplit from "./RenameSplit.tsx";
 import SplitLabel from "./Splitlabel.tsx";
-import SplitSelect from "./SplitSelect";
-import type { SplitOption } from "./SplitSelectOption";
-import ToggleSubsplit from "./ToggleSubsplit";
+import SplitSelect from "./SplitSelect.tsx";
+import type { SplitOption } from "./SplitSelectOption.tsx";
+import ToggleSubsplit from "./ToggleSubsplit.tsx";
 
 const hkSplitDefinitions = hkParseSplitsDefinitions();
 const ssSplitDefinitions = ssParseSplitsDefinitions();

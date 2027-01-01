@@ -1,7 +1,7 @@
 import { describe, expect, test } from "vitest";
-import type { Game } from "../src/lib/game-param";
-import { importSplitsXml } from "../src/lib/lss";
-import { splitsFunctions } from "../src/lib/splits";
+import type { Game } from "../src/lib/game-param.ts";
+import { importSplitsXml } from "../src/lib/lss.ts";
+import { splitsFunctions } from "../src/lib/splits.ts";
 import hk_custom_offset_lss from "./fixtures/hk_custom_offset.lss?raw";
 import hk_path_of_pain_lss from "./fixtures/hk_path_of_pain.lss?raw";
 import hk_pause_on_main_menu_false_lss from "./fixtures/hk_pause_on_main_menu_false.lss?raw";

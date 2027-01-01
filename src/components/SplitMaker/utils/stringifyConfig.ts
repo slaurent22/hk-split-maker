@@ -1,4 +1,4 @@
-import type { Config } from "../../../lib/lss";
+import type { Config } from "../../../lib/lss.ts";
 
 export function stringifyConfig(config: Partial<Config>): string {
   if (!config.splits?.length) {

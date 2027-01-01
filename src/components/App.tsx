@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
-import { useModal } from "../hooks/useModal";
-import AlertBanner from "./AlertBanner/AlertBanner";
-import AlertBannerProvider from "./AlertBanner/AlertBannerContext";
-import Modal from "./Modal";
-import SplitMaker from "./SplitMaker";
+import { useModal } from "../hooks/useModal.tsx";
+import AlertBanner from "./AlertBanner/AlertBanner.tsx";
+import AlertBannerProvider from "./AlertBanner/AlertBannerContext.tsx";
+import Modal from "./Modal.tsx";
+import SplitMaker from "./SplitMaker/index.ts";
 
 export default function App(): ReactNode {
   const modalAPI = useModal();

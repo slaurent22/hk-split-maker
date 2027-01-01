@@ -1,4 +1,4 @@
-import type { CategoryDefinition } from "../../lib/categories";
+import type { CategoryDefinition } from "../../lib/categories.ts";
 
 export interface CategoryOption {
   data?: {

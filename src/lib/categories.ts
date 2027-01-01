@@ -5,9 +5,9 @@
 */
 import HKCategoryDirectory from "../asset/hollowknight/category-directory.json";
 import SSCategoryDirectory from "../asset/silksong/category-directory.json";
-import { stringifyConfig } from "../components/SplitMaker/utils/stringifyConfig";
-import type { Game } from "../lib/game-param";
-import type { Config } from "./lss";
+import { stringifyConfig } from "../components/SplitMaker/utils/stringifyConfig.ts";
+import type { Game } from "../lib/game-param.ts";
+import type { Config } from "./lss.ts";
 
 export interface CategoryDefinition {
   displayName: string;

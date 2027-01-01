@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
 import { LuPlus } from "react-icons/lu";
-import type { Config } from "../../lib/lss";
+import type { Config } from "../../lib/lss.ts";
 
 interface Props {
   onChange: (newConfig: Partial<Config>) => void;
