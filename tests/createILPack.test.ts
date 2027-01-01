@@ -254,7 +254,9 @@ describe("createILPack", () => {
         [{ id: "-BenchAny" }, { id: "BeastsDenTrapBench" }],
         [{ id: "PlayerDeath" }],
       ]);
-      expect(ils[1].startTriggeringAutosplit).toBe("BeastsDenTrapBench");
+      expect((ils[1] as Config).startTriggeringAutosplit).toBe(
+        "BeastsDenTrapBench",
+      );
     });
     test("should carry pauseOnMainMenu into every IL", async () => {
       const config: Config = {

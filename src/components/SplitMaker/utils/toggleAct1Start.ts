@@ -29,14 +29,14 @@ export default function toggleAct1Start({
 
   let newConfig = structuredClone(configObject);
 
-  if (newConfig.splits?.[0].id === "StartNewGame") {
+  if (newConfig.splits?.[0]?.id === "StartNewGame") {
     newConfig.splits[0].id = "Act1Start";
     // so offset appears at the top of the serialized config
     newConfig = {
       offset: "00:00:21.7600000",
       ...newConfig,
     };
-  } else if (newConfig.splits?.[0].id === "Act1Start") {
+  } else if (newConfig.splits?.[0]?.id === "Act1Start") {
     newConfig.splits[0].id = "StartNewGame";
     delete newConfig.offset;
   } else {

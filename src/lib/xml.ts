@@ -24,16 +24,16 @@ const builder = new XMLBuilder({
 });
 
 export function findByAttr(
-  root: Element | Document,
+  root: Element | Document | undefined,
   attr: string,
   value: string,
   tag = "*",
 ): Element | null {
+  if (!root) {
+    return null;
+  }
   const all = root.getElementsByTagName(tag);
-  // LiveNodeList<Element> might walk the list on every .length read, so cache it
-  const length = all.length;
-  for (let i = 0; i < length; i++) {
-    const element = all.item(i);
+  for (const element of all) {
     if (element?.getAttribute(attr) === value) {
       return element;
     }
@@ -126,23 +126,29 @@ export function boolParseStrict(boolStr: string): boolean | undefined {
 }
 
 export function getTextContent(
-  element: Element | Node,
+  element: Element | Node | undefined,
   { trim = true }: { trim?: boolean } = {},
 ): string {
+  if (!element) {
+    return "";
+  }
   const text = element.textContent ?? "";
   return trim ? text.trim() : text;
 }
 
 export function getOptionalTextContentByTagName(
-  element: Element | Document,
+  element: Element | Document | undefined,
   tagName: string,
 ): string | undefined {
+  if (!element) {
+    return undefined;
+  }
   const found = element.getElementsByTagName(tagName)[0];
   return found ? getTextContent(found) : undefined;
 }
 
 export function getTextContentByTagName(
-  element: Element | Document,
+  element: Element | Document | undefined,
   tagName: string,
 ): string {
   return getOptionalTextContentByTagName(element, tagName) ?? "";

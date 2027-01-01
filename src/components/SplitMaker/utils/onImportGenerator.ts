@@ -24,8 +24,7 @@ export default function onImportGenerator({
   setConfigInput,
 }: OnImportOptions) {
   return (ce: ChangeEvent<HTMLInputElement>): void => {
-    // file select
-    if (!ce.target.files) {
+    if (!ce.target.files?.[0]) {
       return;
     }
     const file = ce.target.files[0];

@@ -8,12 +8,8 @@ function getNameAndGroup({
   description: string;
 }): [name: string, qualifier: string] {
   const match = DESCRIPTION_NAME_REGEX.exec(description);
-  let name = description;
-  let qualifier = "Other";
-
-  if (match?.groups) {
-    ({ name, qualifier } = match.groups);
-  }
+  const name = match?.groups?.name ?? description;
+  const qualifier = match?.groups?.name ?? "Other";
 
   return [name, qualifier];
 }

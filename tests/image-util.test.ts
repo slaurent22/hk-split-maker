@@ -85,7 +85,7 @@ describe("createLiveSplitIconData", () => {
     await createLiveSplitIconData("https://example.com/some/icon.png");
 
     expect(fetchSpy).toHaveBeenCalledTimes(1);
-    expect(fetchSpy.mock.calls[0][0]).toStrictEqual(
+    expect(fetchSpy.mock.calls[0]?.[0]).toStrictEqual(
       "https://example.com/some/icon.png",
     );
   });

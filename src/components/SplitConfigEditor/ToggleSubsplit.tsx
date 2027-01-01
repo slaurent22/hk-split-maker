@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { useCallback } from "react";
 import { LuArrowLeftToLine, LuArrowRightToLine } from "react-icons/lu";
 import { cn } from "../../lib/cn.ts";
-import type { Config } from "../../lib/lss.ts";
+import type { Config, Split } from "../../lib/lss.ts";
 import Tooltip from "../Tooltip.tsx";
 
 interface Props {
@@ -10,15 +10,17 @@ interface Props {
   name: string;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
+  split: Split;
   subsplit?: boolean;
 }
 
 export default function ToggleSubsplit({
   index,
   name,
-  subsplit,
-  parsedConfig,
   onChange,
+  parsedConfig,
+  split,
+  subsplit,
 }: Props): ReactNode {
   const Component = subsplit ? LuArrowLeftToLine : LuArrowRightToLine;
   const tooltip = subsplit ? "Convert to normal split" : "Convert to subsplit";
@@ -26,7 +28,7 @@ export default function ToggleSubsplit({
     if (!parsedConfig.splits) {
       return;
     }
-    const { id: splitId, ...rest } = parsedConfig.splits[index];
+    const { id: splitId, ...rest } = split;
     const toggledSplitId = subsplit ? splitId.slice(1) : `-${splitId}`;
     const toggledSplit = { id: toggledSplitId, ...rest };
     onChange({
@@ -37,7 +39,7 @@ export default function ToggleSubsplit({
         ...parsedConfig.splits.slice(index + 1),
       ],
     });
-  }, [index, parsedConfig, onChange, subsplit]);
+  }, [index, parsedConfig, onChange, split, subsplit]);
   return (
     <Tooltip content={tooltip}>
       <button

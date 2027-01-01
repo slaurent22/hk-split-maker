@@ -35,12 +35,9 @@ export function useSplitOption(
   }
   let autosplitId = splitId;
   let subsplit = false;
-  const subSplitMatch = SUB_SPLIT_RE.exec(autosplitId);
-  if (subSplitMatch) {
-    if (!subSplitMatch.groups) {
-      throw new Error(`Failed to parse name out of "${splitId}"`);
-    }
-    autosplitId = subSplitMatch.groups.name;
+  const name = SUB_SPLIT_RE.exec(autosplitId)?.groups?.name;
+  if (name !== undefined) {
+    autosplitId = name;
     subsplit = true;
   }
   const splitDefinitions =
@@ -172,6 +169,7 @@ export default function SingleAutosplitSelect({
             name={name}
             onChange={onChange}
             parsedConfig={parsedConfig}
+            split={split}
             subsplit={value?.subsplit}
           />
           {isEditing ? (

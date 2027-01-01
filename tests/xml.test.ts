@@ -339,7 +339,8 @@ describe("getTextContent", () => {
   const doc = parse(
     "<root><a>  padded \n</a><b/><c>x<d> y </d>z</c><e>   </e></root>",
   );
-  const get = (tag: string): Element => doc.getElementsByTagName(tag)[0];
+  const get = (tag: string): Element =>
+    doc.getElementsByTagName(tag)[0] as Element;
 
   test("trims surrounding whitespace", () => {
     expect(getTextContent(get("a"))).toBe("padded");

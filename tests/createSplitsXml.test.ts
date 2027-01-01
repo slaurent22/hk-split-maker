@@ -113,7 +113,10 @@ describe("createSplitsXml", () => {
   });
 
   test("should include the ending split icon", async () => {
-    const [id, url] = [...splitsFunctions("hollowknight").getIconURLs()][0];
+    const [id, url] = [...splitsFunctions("hollowknight").getIconURLs()][0] as [
+      string,
+      string,
+    ];
     const xml = await createSplitsXml(
       {
         ...baseConfig,
@@ -127,7 +130,10 @@ describe("createSplitsXml", () => {
   });
 
   test("should leave the ending icon empty when icons are off", async () => {
-    const [id] = [...splitsFunctions("hollowknight").getIconURLs()][0];
+    const [id] = [...splitsFunctions("hollowknight").getIconURLs()][0] as [
+      string,
+      string,
+    ];
     const xml = await createSplitsXml(
       {
         ...baseConfig,

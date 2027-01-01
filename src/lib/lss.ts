@@ -154,12 +154,9 @@ export function isAutosplitIdSubsplit(split: Split): {
   subsplit: boolean;
   autosplitId: string;
 } {
-  const subSplitMatch = SUB_SPLIT_RE.exec(split.id);
-  if (subSplitMatch) {
-    if (!subSplitMatch.groups) {
-      throw new Error(`Failed to parse name out of "${split.id}"`);
-    }
-    return { autosplitId: subSplitMatch.groups.name, subsplit: true };
+  const name = SUB_SPLIT_RE.exec(split.id)?.groups?.name;
+  if (name !== undefined) {
+    return { autosplitId: name, subsplit: true };
   }
   return { autosplitId: split.id, subsplit: false };
 }
@@ -565,7 +562,7 @@ function applySegmentNames(
   for (let i = 0; i < segments.length; i++) {
     const raw = getTextContentByTagName(segments[i], "Name");
     if (i < count) {
-      const target = parsed[i + segmentOffset];
+      const target = parsed[i + segmentOffset] as ParsedSplitId;
       target.subsplit = raw.startsWith("-");
       target.name = target.subsplit ? raw.slice(1) : raw;
     } else if (i === count) {
