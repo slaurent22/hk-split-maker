@@ -4,6 +4,32 @@ import { LuTag } from "react-icons/lu";
 import type { Config } from "../../lib/lss";
 import Tooltip from "../Tooltip";
 
+// In a custom name, %s stands for the split's default name
+const PLACEHOLDER = "%s";
+
+function renderName(name: string, label: string): Array<ReactNode> {
+  let offset = 0;
+  return name.split(PLACEHOLDER).flatMap((text) => {
+    const key = offset;
+    offset += text.length + PLACEHOLDER.length;
+    if (key === 0) {
+      return [text];
+    }
+    return [
+      <span
+        className="mx-0.5 inline-block rounded-full bg-white/10 px-2"
+        key={key}
+      >
+        {label}
+      </span>,
+      text,
+    ];
+  });
+}
+
+// LiveSplit reads "{Section} Name" as a subsplit section header and split name
+const SECTION_RE = /^\{(?<section>[^}]*)\}\s*(?<rest>.*)$/u;
+
 interface Props {
   disabled: boolean;
   index: number;
@@ -74,18 +100,35 @@ export default function RenameSplit({
   const action = currentName ? "Rename split" : "Add custom name";
 
   const onClick = (): void => setIsRenaming(true);
+  const tooltip = currentName ? `${action}: ${currentName}` : action;
+  const spokenName = currentName.replaceAll(PLACEHOLDER, label);
+  // Only the split that closes a section (not an indented one) can name it
+  const sectionMatch = split.id?.startsWith("-")
+    ? null
+    : SECTION_RE.exec(currentName);
+  const section = sectionMatch?.groups?.section;
+  const splitName = sectionMatch?.groups?.rest ?? currentName;
 
   return (
-    <Tooltip content={action}>
+    <Tooltip content={tooltip}>
       <button
-        aria-label={`${action}: ${currentName || label}`}
+        aria-label={`${action}: ${spokenName || label}`}
         className="text-primary-light self-start rounded px-2 py-1 text-left text-sm transition-all duration-200 hover:bg-white/30 lg:self-auto lg:text-lg"
         disabled={disabled}
         onClick={onClick}
         type="button"
       >
         {currentName ? (
-          <span className="max-lg:line-clamp-2">{currentName}</span>
+          <span className="max-lg:line-clamp-2">
+            {section !== undefined && (
+              <>
+                <span className="font-bold text-white">{"{"}</span>
+                {renderName(section, label)}
+                <span className="font-bold text-white">{"}"}</span>{" "}
+              </>
+            )}
+            {renderName(splitName, label)}
+          </span>
         ) : (
           <LuTag className="opacity-60" />
         )}
