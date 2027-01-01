@@ -38,6 +38,7 @@ function shouldPreventDrag(event: Event): boolean {
   const isTouch = (event as PointerEvent).pointerType === "touch";
   return (
     list.querySelector("[role=combobox]") !== null ||
+    target.closest('input[type="text"]') !== null ||
     (isTouch && !target.closest(".drag-handle"))
   );
 }
