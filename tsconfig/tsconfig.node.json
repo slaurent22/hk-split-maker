@@ -1,6 +1,5 @@
 {
     "compilerOptions": {
-        "lib": ["ES2023"],
         "module": "nodenext",
         "tsBuildInfoFile": "../node_modules/.tmp/tsconfig.node.tsbuildinfo",
         "types": ["node"]

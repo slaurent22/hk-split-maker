@@ -2,7 +2,7 @@
     "compilerOptions": {
         "allowArbitraryExtensions": true,
         "jsx": "react-jsx",
-        "lib": ["ES2023", "DOM"],
+        "lib": ["ES2024", "DOM"],
         "module": "esnext",
         "moduleResolution": "bundler"
     },
