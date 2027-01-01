@@ -2,8 +2,10 @@ import type { ReactNode } from "react";
 import { useCallback } from "react";
 import { LuPlus } from "react-icons/lu";
 import type { Config } from "../../lib/lss.ts";
+import { DEFAULT_SPLIT } from "./AddAutosplit.tsx";
 
 interface Props {
+  onAdd: (newIndex: number) => void;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
 }
@@ -11,6 +13,7 @@ interface Props {
 export default function AddFirstAutosplit({
   parsedConfig,
   onChange,
+  onAdd,
 }: Props): ReactNode {
   const addOnChange = useCallback((): void => {
     if (!parsedConfig) {
@@ -19,13 +22,14 @@ export default function AddFirstAutosplit({
     const { splits, ...rest } = parsedConfig;
     if (splits) {
       onChange({
-        splits: [{ id: "AbyssShriek" }, ...splits],
+        splits: [DEFAULT_SPLIT, ...splits],
         ...rest,
       });
     } else {
-      onChange({ splits: [{ id: "AbyssShriek" }], ...rest });
+      onChange({ splits: [DEFAULT_SPLIT], ...rest });
     }
-  }, [parsedConfig, onChange]);
+    onAdd(0);
+  }, [parsedConfig, onChange, onAdd]);
   return (
     <button
       className="flex items-center gap-1"

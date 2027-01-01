@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { useState } from "react";
 import type { ItemInterface } from "react-sortablejs";
 import { ReactSortable } from "react-sortablejs";
 import type { Game } from "../../lib/game-param.ts";
@@ -58,6 +59,12 @@ export default function SplitConfigUIEditor({
   isLoading,
   onChange,
 }: Props): ReactNode {
+  const [editingIndex, setEditingIndex] = useState<number | null>(null);
+  const stopEditing = (index: number): void => {
+    // Only close this row, so a late blur can't close a newly opened one
+    setEditingIndex((current) => (current === index ? null : current));
+  };
+
   const sortableSetList = (items: Array<SplitIdItemInterface>): void => {
     const splits = items.map(({ split }) => split);
     // ReactSortable also calls setList on mount, which is not a user edit
@@ -95,6 +102,7 @@ export default function SplitConfigUIEditor({
               <AddAutosplit
                 index={-1}
                 label="Add split at the start"
+                onAdd={setEditingIndex}
                 onChange={onChange}
                 parsedConfig={config}
               />
@@ -111,9 +119,13 @@ export default function SplitConfigUIEditor({
                     disabled={disabled}
                     id={`single-autosplit-select-${index}`}
                     index={index}
+                    isEditing={editingIndex === index}
                     // biome-ignore lint/suspicious/noArrayIndexKey: designing a robust unique-key system for this list is too complicated for now
                     key={index}
+                    onAdd={setEditingIndex}
                     onChange={onChange}
+                    onStartEditing={setEditingIndex}
+                    onStopEditing={stopEditing}
                     parsedConfig={config}
                     split={split}
                   />
@@ -121,7 +133,11 @@ export default function SplitConfigUIEditor({
               </ReactSortable>
             </div>
           ) : (
-            <AddFirstAutosplit onChange={onChange} parsedConfig={config} />
+            <AddFirstAutosplit
+              onAdd={setEditingIndex}
+              onChange={onChange}
+              parsedConfig={config}
+            />
           )}
         </>
       )}

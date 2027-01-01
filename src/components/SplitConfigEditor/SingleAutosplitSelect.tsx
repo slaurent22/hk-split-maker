@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { useCallback, useState } from "react";
+import { useCallback } from "react";
 import { LuPencil, LuPlay } from "react-icons/lu";
 import { useCurrentGame } from "../../hooks/index.ts";
 import { cn } from "../../lib/cn.ts";
@@ -60,7 +60,11 @@ interface Props {
   disabled: boolean;
   id: string;
   index: number;
+  isEditing: boolean;
+  onAdd: (newIndex: number) => void;
   onChange: (newConfig: Partial<Config>) => void;
+  onStartEditing: (index: number) => void;
+  onStopEditing: (index: number) => void;
   parsedConfig: Partial<Config>;
   split: Split;
 }
@@ -69,7 +73,11 @@ export default function SingleAutosplitSelect({
   disabled,
   id,
   index,
+  isEditing,
+  onAdd,
   onChange,
+  onStartEditing,
+  onStopEditing,
   parsedConfig,
   split,
 }: Props): ReactNode {
@@ -77,7 +85,6 @@ export default function SingleAutosplitSelect({
   const isStartTrigger = game === "silksong" && index === 0;
   const splitId = split.id;
   const value = useSplitOption(splitId);
-  const [isEditing, setIsEditing] = useState(false);
   const splitSelectOnChange = useCallback(
     (val: SplitOption | null): void => {
       if (!(parsedConfig.splits && val)) {
@@ -98,8 +105,8 @@ export default function SingleAutosplitSelect({
     [index, onChange, parsedConfig, split, value],
   );
   const name = value?.name ?? splitId;
-  const startEditing = (): void => setIsEditing(true);
-  const stopEditing = (): void => setIsEditing(false);
+  const startEditing = (): void => onStartEditing(index);
+  const stopEditing = (): void => onStopEditing(index);
   const onSelectChange = (val: SplitOption | null): void => {
     console.log("onSelectChange (SingleAutosplitSelect): ", val);
     splitSelectOnChange(val);
@@ -147,6 +154,7 @@ export default function SingleAutosplitSelect({
         <AddAutosplit
           index={index}
           label={`Add split after ${name}`}
+          onAdd={onAdd}
           onChange={onChange}
           parsedConfig={parsedConfig}
         />
@@ -218,6 +226,7 @@ export default function SingleAutosplitSelect({
       <AddAutosplit
         index={index}
         label={`Add split after ${name}`}
+        onAdd={onAdd}
         onChange={onChange}
         parsedConfig={parsedConfig}
       />

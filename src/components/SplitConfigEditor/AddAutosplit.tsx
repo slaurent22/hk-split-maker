@@ -1,26 +1,26 @@
 import type { ReactNode } from "react";
 import { useCallback } from "react";
 import { LuCirclePlus } from "react-icons/lu";
-import { useCurrentGame } from "../../hooks/index.ts";
 import type { Config } from "../../lib/lss.ts";
 import Tooltip from "../Tooltip.tsx";
 
 interface Props {
   index: number;
   label: string;
+  onAdd: (newIndex: number) => void;
   onChange: (newConfig: Partial<Config>) => void;
   parsedConfig: Partial<Config>;
 }
+
+export const DEFAULT_SPLIT = { id: "" };
 
 export default function AddAutosplit({
   parsedConfig,
   onChange,
   index,
   label,
+  onAdd,
 }: Props): ReactNode {
-  const game = useCurrentGame();
-  const defaultSplit =
-    game === "hollowknight" ? { id: "AbyssShriek" } : { id: "SilkSpear" };
   const addOnChange = useCallback((): void => {
     if (!parsedConfig.splits) {
       return;
@@ -29,11 +29,12 @@ export default function AddAutosplit({
       ...parsedConfig,
       splits: [
         ...parsedConfig.splits.slice(0, index + 1),
-        defaultSplit,
+        DEFAULT_SPLIT,
         ...parsedConfig.splits.slice(index + 1),
       ],
     });
-  }, [parsedConfig, index, onChange, defaultSplit]);
+    onAdd(index + 1);
+  }, [parsedConfig, index, onChange, onAdd]);
   return (
     <div className="flex w-full items-center gap-2">
       <div className="bg-primary/40 h-0.5 w-full rounded-full" />
