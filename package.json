@@ -14,7 +14,7 @@
         "configs:check": "node tools/stringify-configs.ts --check \"src/asset/*/categories/*.json\"",
         "configs:format": "node tools/stringify-configs.ts \"src/asset/*/categories/*.json\"",
         "format": "biome check --write --linter-enabled=false && npm run configs:format -- --verbose",
-        "format-check": "biome check --linter-enabled=false",
+        "format:check": "biome check --linter-enabled=false && npm run configs:check -- --verbose",
         "gen-files": "tsx tools/gen-files.ts",
         "postinstall": "husky install",
         "knip": "knip",
