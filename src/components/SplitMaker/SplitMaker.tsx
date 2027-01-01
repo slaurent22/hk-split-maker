@@ -84,6 +84,7 @@ export default function SplitMaker({ modalAPI }: Props): ReactNode {
           isDownloadLoading={isDownloadLoading}
           modalAPI={modalAPI}
           setConfigInput={setConfigInput}
+          setConfigInputIsLoading={setConfigInputIsLoading}
           setIncludeIcons={setIncludeIcons}
           setIsDownloadLoading={setIsDownloadLoading}
           shareButtonDisabled={shareButtonDisabled}

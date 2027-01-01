@@ -51,6 +51,7 @@ interface Props {
   isDownloadLoading: boolean;
   modalAPI: ModalAPI;
   setConfigInput: Dispatch<SetStateAction<string>>;
+  setConfigInputIsLoading: Dispatch<SetStateAction<boolean>>;
   setIncludeIcons: Dispatch<SetStateAction<boolean>>;
   setIsDownloadLoading: Dispatch<SetStateAction<boolean>>;
   shareButtonDisabled: boolean;
@@ -62,6 +63,7 @@ export default function Configuration({
   includeIcons,
   modalAPI,
   setConfigInput,
+  setConfigInputIsLoading,
   setIncludeIcons,
   shareButtonDisabled,
   isDownloadLoading,
@@ -87,8 +89,13 @@ export default function Configuration({
     newParams.delete("builtin");
     newParams.delete("config");
     setConfigInput("{}");
+    setConfigInputIsLoading(true);
     // biome-ignore lint/nursery/noFloatingPromises: intentional
-    getInitialConfigJSON(parsedGame, newParams).then(setConfigInput);
+    getInitialConfigJSON(parsedGame, newParams)
+      .then(setConfigInput)
+      .finally(() => {
+        setConfigInputIsLoading(false);
+      });
 
     setSearchParams(newParams, { replace: true });
   };
