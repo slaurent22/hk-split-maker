@@ -10,7 +10,7 @@ export function getNameAndGroup({
 }: Pick<SplitDefinition, "description" | "id">): [string, string] {
   const match = DESCRIPTION_NAME_REGEX.exec(description);
   const name = match?.groups?.name ?? description;
-  const qualifier = match?.groups?.name ?? "Other";
+  const qualifier = match?.groups?.qualifier ?? "Other";
 
   switch (id) {
     case "AspidHunter":
